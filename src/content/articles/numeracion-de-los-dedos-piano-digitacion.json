@@ -1,0 +1,245 @@
+{
+  "id": 110,
+  "slug": "numeracion-de-los-dedos-piano-digitacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "Numeración de Dedos en Piano (1 al 5) y Reglas de Digitación Correcta",
+  "metaDescription": "Guía práctica en español sobre numeracion de dedos piano digitacion: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para",
+  "primaryKeyword": "numeracion de dedos piano digitacion",
+  "secondaryKeywords": [
+    "numeracion de dedos piano digitacion paso a paso",
+    "numeracion de dedos piano digitacion principiantes",
+    "guia numeracion de dedos piano digitacion",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"numeracion de dedos piano digitacion\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 / 88 teclas estándar",
+    "action": "Técnica universal (1 al 5)",
+    "polyphony": "Válido para ambas manos",
+    "idealFor": "Estudiantes de piano y teclado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1557,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En piano y teclado musical, los dedos de ambas manos se numeran de forma simétrica del 1 al 5: el pulgar siempre es el 1, el índice el 2, el corazón el 3, el anular el 4 y el meñique el 5. Seguir la digitación correcta evita cruces incómodos, permite tocar escalas continuas mediante el paso del pulgar y multiplica la velocidad y limpieza sin tensión muscular.",
+  "comparisonTable": {
+    "caption": "Tabla de numeración simétrica de los dedos en ambas manos",
+    "headers": [
+      "Número",
+      "Dedo",
+      "Tecla en posición base (Mano Derecha)",
+      "Tecla en posición base (Mano Izquierda)"
+    ],
+    "rows": [
+      [
+        "1",
+        "Pulgar",
+        "Do central (C4)",
+        "Sol3 (o Do3 en orden descendente)"
+      ],
+      [
+        "2",
+        "Índice",
+        "Re4",
+        "Fa3"
+      ],
+      [
+        "3",
+        "Corazón (Medio)",
+        "Mi4",
+        "Mi3"
+      ],
+      [
+        "4",
+        "Anular",
+        "Fa4",
+        "Re3"
+      ],
+      [
+        "5",
+        "Meñique",
+        "Sol4",
+        "Do3"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Ideal para empezar",
+      "bestFor": "Principiantes que practican digitación básica y ejercicios guiados",
+      "priceRange": "205 – 245 € / USD",
+      "keySpecs": [
+        "61 teclas tamaño estándar sensibles al tacto",
+        "Metrónomo integrado de precisión",
+        "Modo Lección para manos separadas",
+        "Salida de auriculares y USB-MIDI"
+      ],
+      "pros": [
+        "Ancho estándar de tecla que entrena la apertura real de los dedos",
+        "Función de práctica independiente para mano izquierda y derecha",
+        "Ligero y accesible para estudiar técnica diaria en casa"
+      ],
+      "cons": [
+        "Teclas ligeras sin resistencia de martillo",
+        "No incluye pedal de sustain en el paquete base"
+      ],
+      "analysis": "Para automatizar la numeración del 1 al 5 y practicar escalas básicas, es imprescindible huir de los teclados mini y usar teclas de tamaño estándar como las del Yamaha PSR-E383. Sus botones de metrónomo y estudio por manos separadas te permiten trabajar la digitación lentamente antes de subir la velocidad.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 61 key keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Referencia en técnica",
+      "bestFor": "Estudiantes que buscan desarrollar fuerza e independencia de dedos",
+      "priceRange": "390 – 450 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard contrapesadas",
+        "Superficie texturizada tipo marfil antideslizante",
+        "Bluetooth MIDI para apps de técnica",
+        "Sonido SuperNATURAL Piano"
+      ],
+      "pros": [
+        "Resistencia real de martillo que fortalece especialmente los dedos 4 y 5",
+        "Acabado mate antideslizante ideal para cruces y pasos de pulgar",
+        "Excelente control dinámico en notas suaves y fuertes"
+      ],
+      "cons": [
+        "Requiere soporte estable por sus 12,3 kg de peso",
+        "Precio superior al de un teclado portátil de 61 teclas"
+      ],
+      "analysis": "Cuando practicas el paso del pulgar y el control del dedo anular (4) y meñique (5), el teclado PHA-4 del Roland FP-10 marca una diferencia notable. Su superficie texturizada evita que los dedos resbalen en pasajes rápidos y la resistencia graduada te enseña a usar el peso natural del brazo en lugar de forzar las articulaciones.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 88 key digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-numera-igual-en-ambas-manos",
+      "heading": "Por qué ambas manos usan la misma numeración simétrica (1 al 5)",
+      "level": 2,
+      "paragraphs": [
+        "Una duda muy frecuente al abrir una partitura por primera vez es pensar que los dedos se cuentan de izquierda a derecha en las dos manos. En realidad, la numeración del piano funciona en espejo: el pulgar siempre es el dedo 1 y el meñique siempre es el dedo 5, tanto en la mano izquierda como en la mano derecha.",
+        "La razón es puramente anatómica: si juntas las palmas frente a ti o colocas ambas manos sobre el teclado, los pulgares quedan enfrentados en el centro y los meñiques en los extremos. De este modo, las instrucciones técnicas (como 'tocar una tríada con 1-3-5') sirven de forma lógica e idéntica para ambas manos."
+      ],
+      "bullets": [
+        "1 = Pulgar (el dedo más corto y fuerte, ideal como pivote).",
+        "2 = Índice y 3 = Corazón (los dedos más ágiles para melodías).",
+        "4 = Anular y 5 = Meñique (los más débiles por anatomía, requieren entrenamiento específico)."
+      ],
+      "callout": {
+        "label": "Dato útil",
+        "text": "En partituras de guitarra los dedos de la mano izquierda se numeran 1-2-3-4 desde el índice y el pulgar no se cuenta; en piano el 1 siempre es el pulgar."
+      }
+    },
+    {
+      "id": "como-leer-los-numeros-en-una-partitura",
+      "heading": "Cómo interpretar los números de digitación en una partitura",
+      "level": 2,
+      "paragraphs": [
+        "En las partituras para principiantes verás pequeños números del 1 al 5 impresos justo encima o debajo de ciertas notas. No significa que tengas que mirar un número distinto en cada nota de toda la obra; los editores suelen indicar únicamente el punto de partida y los momentos donde la mano debe abrirse, cerrarse o cambiar de posición.",
+        "Por regla general, los números encima del pentagrama superior corresponden a la mano derecha (clave de sol), y los números debajo o encima del pentagrama inferior corresponden a la mano izquierda (clave de fa). Cuando veas un número nuevo a mitad de una frase, tómalo como una señal de que tu mano debe desplazarse."
+      ],
+      "bullets": [
+        "Un número sobre una nota indica qué dedo debe pulsarla exactamente.",
+        "Dos números con guion (ej. 1–2) señalan un cambio de dedo silencioso sobre la misma tecla mantenida.",
+        "En acordes verticales, los números se apilan de arriba abajo correspondiendo a cada nota del acorde."
+      ],
+      "callout": null
+    },
+    {
+      "id": "las-4-reglas-de-oro-de-la-digitacion",
+      "heading": "Las 4 reglas de oro para elegir una buena digitación",
+      "level": 2,
+      "paragraphs": [
+        "Muchas piezas pop o arreglos de internet no traen números escritos. Cuando te toque decidir qué dedos usar, aplicar cuatro principios sencillos te evitará quedarte sin dedos a mitad de una frase ascendente o descendente:",
+        "Primero, evita usar el pulgar (1) y el meñique (5) sobre teclas negras salvo que sea estrictamente necesario (por ejemplo, en acordes grandes o tonalidades con muchos sostenidos). Al ser los dedos más cortos, obligan a meter toda la mano hacia dentro y frenan la fluidez. Segundo, mantén siempre la misma digitación cada vez que repitas un pasaje para que la memoria muscular lo automatice."
+      ],
+      "bullets": [
+        "Regla 1: Reserva las teclas negras principalmente para los dedos largos (2, 3 y 4).",
+        "Regla 2: No repitas el mismo dedo en notas rápidas consecutivas si puedes alternar (ej. 3-2-1).",
+        "Regla 3: Planifica la posición para la frase completa, no solo para la siguiente nota.",
+        "Regla 4: Busca la postura más natural y relajada sin girar el codo hacia fuera."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si dudas entre dos digitaciones posibles, anota con lápiz la que elijas sobre la partitura y respétala siempre igual; cambiar de dedos cada día impide memorizar la canción."
+      }
+    },
+    {
+      "id": "el-paso-del-pulgar-y-la-escala-de-do",
+      "heading": "El paso del pulgar: el secreto para tocar escalas sin quedarte sin dedos",
+      "level": 2,
+      "paragraphs": [
+        "Como solo tenemos cinco dedos pero las escalas musicales tienen siete notas distintas antes de repetir la octava, necesitamos un mecanismo para desplazarnos lateralmente sin cortar el sonido. Ese movimiento se llama paso del pulgar.",
+        "En la escala de Do mayor ascendente con la mano derecha, la digitación universal es: 1 (Do) – 2 (Re) – 3 (Mi), y aquí el pulgar (1) pasa suavemente por debajo de la palma para tocar el Fa, permitiendo que 2 (Sol), 3 (La), 4 (Si) y 5 (Do) completen la octava. Al bajar desde el Do agudo, haces exactamente el camino inverso: 5-4-3-2-1 y cruzas el dedo 3 (corazón) por encima del pulgar hacia el Mi."
+      ],
+      "bullets": [
+        "Mano derecha subiendo (Do4 a Do5): 1 – 2 – 3 – [pasa 1] – 2 – 3 – 4 – 5.",
+        "Mano izquierda subiendo (Do3 a Do4): 5 – 4 – 3 – 2 – 1 – [cruza 3] – 2 – 1.",
+        "Prepara el movimiento del pulgar antes de llegar al Mi, no de golpe en el último milisegundo."
+      ],
+      "callout": null
+    },
+    {
+      "id": "ejercicios-diarios-para-independencia-de-dedos",
+      "heading": "3 ejercicios de 5 minutos para fortalecer los dedos 4 y 5",
+      "level": 2,
+      "paragraphs": [
+        "Anatómicamente, el dedo anular (4) comparte tendones con el corazón y el meñique, lo que explica por qué se siente torpe al principio. No intentes forzarlo levantándolo mucho en el aire; la fuerza y el control llegan tocando despacio desde la articulación del nudillo con la mano relajada.",
+        "Dedica cinco minutos antes de tus canciones a estos tres ejercicios básicos:"
+      ],
+      "bullets": [
+        "1. Pentacordio ligado: toca Do-Re-Mi-Fa-Sol-Fa-Mi-Re-Do con ambas manos a la vez a 60 BPM.",
+        "2. Alternancia 3-4-5: sube y baja suavemente Mi-Fa-Sol-Fa-Mi cuidando que el volumen sea idéntico en los tres dedos.",
+        "3. Tríadas 1-3-5: pulsa juntos Do-Mi-Sol (1-3-5) haciendo que las tres notas suenen exactamente al unísono, sin desfasar el meñique."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Por qué el tamaño y peso de las teclas importan para tu digitación",
+    "paragraphs": [
+      "Aprender una digitación correcta exige que la distancia física entre teclas sea la estándar de un piano real (aproximadamente 16,5 cm por octava). Si practicas en un controlador mini, tu mano memorizará aperturas falsas que luego fallarán en cualquier otro teclado.",
+      "Un teclado portátil de 61 teclas estándar como el Yamaha PSR-E383 es suficiente para trabajar escalas, acordes y digitación básica desde cero. Si buscas además entrenar el control fino y la fuerza real de los dedos 4 y 5, dar el salto a un piano de 88 teclas contrapesadas como el Roland FP-10 acelerará tu técnica notablemente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El dedo pulgar es siempre el 1 en las dos manos?",
+      "answer": "Sí, sin excepciones. En piano y teclado musical la numeración es simétrica: 1 es pulgar, 2 índice, 3 corazón, 4 anular y 5 meñique tanto en la mano izquierda como en la derecha."
+    },
+    {
+      "question": "¿Qué digitación se usa para los acordes básicos de 3 notas?",
+      "answer": "Para tríadas en posición fundamental (como Do-Mi-Sol o Fa-La-Do) la digitación estándar es 1-3-5 en la mano derecha y 5-3-1 en la mano izquierda. En manos muy pequeñas o inversiones concretas a veces se usa 1-2-4 o 5-2-1."
+    },
+    {
+      "question": "¿Es malo mirar los dedos al practicar digitación?",
+      "answer": "Al principio es normal echar un vistazo rápido al aprender un cruce o un salto nuevo, pero conviene acostumbrarse gradualmente a sentir la distancia entre teclas negras sin mirar abajo todo el tiempo, especialmente si lees partituras."
+    },
+    {
+      "question": "¿Por qué me duele el dedo anular o el meñique al tocar?",
+      "answer": "Suele ocurrir por tocar con el dedo completamente plano o por hacer fuerza desde la muñeca tensa. Mantén las yemas ligeramente curvas, apoya el peso natural del brazo y detén el ejercicio si notas tensión en el antebrazo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

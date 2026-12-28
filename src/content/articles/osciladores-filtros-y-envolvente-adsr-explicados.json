@@ -1,0 +1,222 @@
+{
+  "id": 56,
+  "slug": "osciladores-filtros-y-envolvente-adsr-explicados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sintetizadores-arrangers",
+  "title": "Osciladores, Filtros Cutoff y Envolvente ADSR Explicados con Ejemplos",
+  "metaDescription": "Guía práctica en español sobre como funciona envolvente adsr filtro sintetizador: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo rec",
+  "primaryKeyword": "como funciona envolvente adsr filtro sintetizador",
+  "secondaryKeywords": [
+    "como funciona envolvente adsr filtro sintetizador paso a paso",
+    "como funciona envolvente adsr filtro sintetizador principiantes",
+    "guia como funciona envolvente adsr filtro sintetizador",
+    "consejos sintetizadores arrangers"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"como funciona envolvente adsr filtro sintetizador\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Korg Minilogue XD",
+    "Yamaha Reface CS"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "37 teclas",
+    "action": "Teclas mini / compactas",
+    "polyphony": "4 a 8 voces",
+    "idealFor": "Principiantes en diseño sonoro y síntesis"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1506,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un sintetizador sustractivo, el oscilador (VCO) genera la materia prima sonora mediante formas de onda ricas en armónicos; el filtro (VCF) recorta frecuencias mediante el control Cutoff para darle brillo o calidez; y la envolvente ADSR (Attack, Decay, Sustain, Release) moldea cómo evoluciona el volumen o el propio filtro desde que pulsas la tecla hasta que la sueltas.",
+  "comparisonTable": {
+    "caption": "Mapa rápido de parámetros: Oscilador, Filtro y Envolvente ADSR",
+    "headers": [
+      "Módulo",
+      "Parámetro principal",
+      "Qué cambia en el sonido",
+      "Ejemplo práctico"
+    ],
+    "rows": [
+      [
+        "Oscilador (VCO)",
+        "Forma de onda (Saw, Square, Sine)",
+        "Timbre base y cantidad de armónicos",
+        "Diente de sierra para cuerdas/leads; cuadrada para bajos retro"
+      ],
+      [
+        "Filtro (VCF)",
+        "Cutoff (Frecuencia de corte)",
+        "Brillo u oscuridad del sonido",
+        "Bajar Cutoff para volver un sonido agresivo en un pad suave"
+      ],
+      [
+        "Filtro (VCF)",
+        "Resonance (Resonancia)",
+        "Énfasis en la frecuencia exacta del corte",
+        "Subirla crea el clásico barrido ácido o efecto silbido"
+      ],
+      [
+        "Envolvente ADSR",
+        "Attack (Ataque)",
+        "Velocidad con la que sube el sonido",
+        "0 ms para percusión/bajo; alto para pads que entran lento"
+      ],
+      [
+        "Envolvente ADSR",
+        "Decay / Sustain / Release",
+        "Caída, nivel mantenido y cola final",
+        "Release alto deja estela al soltar las teclas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg Minilogue XD",
+      "badge": "Visual y Didáctico",
+      "bestFor": "Aprender síntesis viendo la forma de onda y envolvente en pantalla",
+      "priceRange": "550 – 650 € / USD",
+      "keySpecs": [
+        "Pantalla OLED con osciloscopio en vivo",
+        "Perillas dedicadas de Cutoff, Resonance y ADSR",
+        "4 voces analógicas + oscilador digital"
+      ],
+      "pros": [
+        "Su osciloscopio muestra visualmente cómo cambia la onda al girar el filtro",
+        "Controles de envolvente física separados para amplificador y filtro",
+        "Flujo de señal de izquierda a derecha muy fácil de memorizar"
+      ],
+      "cons": [
+        "La envolvente de modulación del filtro es simplificada (Attack/Decay)",
+        "Requiere amplificador o audífonos externos para sonar"
+      ],
+      "analysis": "Para entender cómo trabajan juntos un oscilador, un filtro y una envolvente ADSR, pocos instrumentos son tan pedagógicos como el Korg Minilogue XD. Al mover la perilla de Cutoff o cambiar la forma de onda entre diente de sierra y cuadrada, su pequeña pantalla OLED dibuja la señal en tiempo real. Esa retroalimentación visual acelera muchísimo el aprendizaje para principiantes que aún no educan su oído para identificar armónicos.",
+      "queryES": "Korg Minilogue XD sintetizador",
+      "queryUS": "Korg Minilogue XD synthesizer"
+    },
+    {
+      "name": "Yamaha Reface CS",
+      "badge": "Controles Directos",
+      "bestFor": "Experimentar con deslizadores físicos sin pantallas ni menús",
+      "priceRange": "320 – 390 € / USD",
+      "keySpecs": [
+        "5 tipos de osciladores distintos",
+        "Filtro pasa bajos con Cutoff y Resonance",
+        "Deslizadores ADSR completos"
+      ],
+      "pros": [
+        "Cada etapa (OSC, Filter, EG) está agrupada por bloques claros",
+        "Permite asignar la envolvente ADSR al filtro y al amplificador fácilmente",
+        "Altavoces integrados para practicar conceptos en cualquier mesa"
+      ],
+      "cons": [
+        "No tiene osciloscopio visual",
+        "No permite guardar tus parches de prueba en memoria interna"
+      ],
+      "analysis": "El Yamaha Reface CS está organizado exactamente como un libro de texto de síntesis sustractiva: oscilador a la izquierda, filtro en el centro y envolvente ADSR justo al lado. Al usar deslizadores (faders) en lugar de perillas infinitas, puedes ver de un solo vistazo la forma exacta de tu curva ADSR dibujada por la posición física de los controles, lo que resulta muy intuitivo al diseñar sonidos desde cero.",
+      "queryES": "Yamaha Reface CS sintetizador",
+      "queryUS": "Yamaha Reface CS synthesizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-oscilador-materia-prima-sonora",
+      "heading": "El oscilador (VCO): la materia prima de todo sonido",
+      "level": 2,
+      "paragraphs": [
+        "Imagina que esculpes una estatua: el oscilador es el bloque de mármol sin tallar. Su función es vibrar a una frecuencia determinada por la tecla que pulsas y generar una forma de onda continua. En la síntesis sustractiva empezamos con ondas ricas en armónicos para después recortar lo que sobra.",
+        "Las cuatro formas de onda fundamentales tienen personalidades muy marcadas. La onda senoidal (Sine) es pura y suave, casi sin armónicos, ideal para subgraves. La triangular añade un toque dulce tipo flauta. La cuadrada (Square) suena hueca y retro, muy usada en bajos y clarinetes sintéticos. Por último, la diente de sierra (Sawtooth) contiene todos los armónicos, sonando brillante, densa y perfecta para cuerdas, metales y leads potentes."
+      ],
+      "bullets": [
+        "Sine (Senoidal): sonido limpio y redondo, cero aspereza.",
+        "Triangle (Triangular): suave pero con un poco más de cuerpo en medios.",
+        "Square / Pulse (Cuadrada): carácter nasal, hueco y clásico de videojuegos.",
+        "Sawtooth (Diente de sierra): la más brillante y versátil para filtrar."
+      ]
+    },
+    {
+      "id": "filtro-cutoff-y-resonancia",
+      "heading": "El filtro (VCF): cómo funcionan el Cutoff y la Resonancia",
+      "level": 2,
+      "paragraphs": [
+        "Si dejaras sonar una onda diente de sierra sin filtrar, sonaría demasiado estridente y fatigante. Aquí entra el filtro, generalmente de tipo pasa bajos (Low-Pass Filter), que deja pasar las frecuencias graves y recorta las agudas por encima del punto que tú marques.",
+        "La perilla de Cutoff (frecuencia de corte) decide dónde empieza ese recorte. Si giras el Cutoff hacia la izquierda, el sonido se vuelve oscuro, cálido y apagado, como si escucharas el teclado desde la habitación de al lado. Si lo abres hacia la derecha, recuperas todo el brillo. Justo al lado encontrarás la Resonancia (Resonance o Q), que aumenta el volumen exactamente en la frecuencia de corte, creando un pico agudo muy expresivo."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Muchos filtros clásicos tienen una pendiente de 24 dB por octava (4 polos, sonido más gordo y cerrado) o 12 dB por octava (2 polos, sonido más abierto y aireado)."
+      }
+    },
+    {
+      "id": "envolvente-adsr-explicada-paso-a-paso",
+      "heading": "La envolvente ADSR: Attack, Decay, Sustain y Release",
+      "level": 2,
+      "paragraphs": [
+        "Un sonido estático al mismo volumen aburre al oído humano en segundos. La envolvente ADSR dibuja el contorno dinámico de cada nota a lo largo del tiempo mediante cuatro etapas claras desde que tu dedo baja hasta que sueltas la tecla.",
+        "Attack (Ataque) controla cuánto tarda el sonido en alcanzar su volumen máximo tras pulsar la tecla. Decay (Decaimiento) marca el tiempo que tarda en bajar desde ese pico máximo hasta el nivel de reposo. Sustain (Sostenimiento) es el único parámetro que mide nivel y no tiempo: indica a qué volumen se queda la nota mientras mantienes el dedo pulsado. Finalmente, Release (Relajación) determina cuánto tarda en desvanecerse el sonido después de levantar el dedo."
+      ],
+      "bullets": [
+        "Attack rápido (0 ms): golpe inmediato como un piano, bajo o batería.",
+        "Attack lento: entrada progresiva como un violín o un colchón ambiental.",
+        "Sustain en cero + Decay corto: sonido percusivo tipo marimba o pluck.",
+        "Release largo: las notas flotan y se mezclan suavemente tras soltarlas."
+      ]
+    },
+    {
+      "id": "recetas-practicas-diseno-sonoro",
+      "heading": "Tres recetas rápidas para practicar con tu sintetizador hoy",
+      "level": 2,
+      "paragraphs": [
+        "La mejor forma de interiorizar estos conceptos es programando tres timbres clásicos desde un sonido inicial (Init Patch). Primero, crea un Bajo Pluck: elige onda diente de sierra o cuadrada, baja el Cutoff casi al mínimo, asigna una segunda envolvente al filtro con Attack en 0, Decay corto y Sustain en 0. Al pulsar cada tecla el filtro se abrirá y cerrará de golpe, logrando un bajo con mucha pegada.",
+        "Segundo, diseña un Pad Ambiental: usa dos ondas diente de sierra ligeramente desafinadas, cierra el Cutoff a la mitad, sube el Attack a un segundo y el Release a dos segundos. Tercero, haz un Lead Solista clásico: onda cuadrada, Cutoff abierto al 70%, un toque de Resonancia, Attack en 0 y Sustain al máximo."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-empezar",
+      "heading": "Errores habituales de principiantes con filtros y envolventes",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al principio es dejar el Cutoff completamente cerrado y luego no entender por qué el sintetizador no suena al pulsar las teclas. Si el filtro pasa bajos está en 0 Hz, bloquea prácticamente todo el espectro audible. Asegúrate siempre de tenerlo al menos a un tercio de su recorrido cuando empieces a editar.",
+        "Otro fallo habitual es confundir el Sustain con el pedal de sustain del piano. En una envolvente ADSR, el Sustain solo actúa mientras tu dedo está presionando la tecla física; si quieres que la nota siga sonando después de levantar la mano, el parámetro que debes subir es el Release."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si quieres que un sonido suene vivo y natural, aplica una pequeña cantidad de envolvente al Cutoff del filtro, no solo al volumen general."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "En qué fijarte en un sintetizador para aprender síntesis sustractiva",
+    "paragraphs": [
+      "Si tu objetivo principal es dominar osciladores, filtros y envolventes, huye de los teclados que esconden el Cutoff o la envolvente ADSR dentro de menús digitales con una sola perilla multifunción. Necesitas un panel con controles físicos dedicados donde puedas mover el ataque y el filtro al mismo tiempo con ambas manos.",
+      "Busca también un equipo que cuente con al menos dos envolventes independientes (una para el amplificador y otra asignable al filtro), además de un LFO (oscilador de baja frecuencia) sencillo para añadir vibrato o movimiento automático al Cutoff."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre la envolvente del amplificador (VCA) y la del filtro (VCF)?",
+      "answer": "La envolvente del amplificador controla la evolución del volumen de la nota (cuándo aparece y desaparece el sonido). La envolvente del filtro controla la evolución del brillo: por ejemplo, hace que la nota empiece muy brillante al pulsar y se vuelva más cálida y apagada medio segundo después."
+    },
+    {
+      "question": "¿Qué pasa si subo demasiado la resonancia del filtro?",
+      "answer": "Al subir la resonancia cerca del máximo, muchos filtros analógicos y digitales de buena calidad entran en auto-oscilación. Esto significa que el filtro empieza a generar su propia onda senoidal pura, produciendo un silbido agudo incluso sin señal entrando desde los osciladores."
+    },
+    {
+      "question": "¿El parámetro Sustain de la envolvente ADSR mide segundos?",
+      "answer": "No. Attack, Decay y Release miden tiempo (milisegundos o segundos), pero Sustain mide nivel o porcentaje (de 0% a 100%). Indica el volumen o apertura del filtro en el que se estabiliza la nota mientras mantienes la tecla presionada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sintetizadores-principiantes",
+    "korg-minilogue-xd",
+    "pianos-sintetizadores-korg",
+    "sintetizadores-analogicos-economicos"
+  ]
+}

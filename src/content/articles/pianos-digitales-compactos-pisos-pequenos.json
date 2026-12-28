@@ -1,0 +1,254 @@
+{
+  "id": 30,
+  "slug": "pianos-digitales-compactos-pisos-pequenos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "pianos-digitales-mueble",
+  "title": "Mejores Pianos Digitales Compactos y Slim para Pisos Pequeños",
+  "metaDescription": "Comparativa actualizada de pianos digitales compactos para pisos pequeños en Amazon: tabla técnica, pros y contras de Casio Privia PX-S1100, Yamaha Arius YDP-S35, Roland F107 y Korg LP-380U.",
+  "primaryKeyword": "pianos digitales compactos pisos pequenos",
+  "secondaryKeywords": [
+    "pianos digitales compactos pisos pequenos amazon",
+    "pianos digitales compactos pisos pequenos precio",
+    "pianos digitales compactos pisos pequenos calidad precio",
+    "casio privia px-s1100",
+    "yamaha arius ydp-s35"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en \"pianos digitales compactos pisos pequenos\" evaluando Casio Privia PX-S1100, Yamaha Arius YDP-S35, Roland F107, Korg LP-380U en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Casio Privia PX-S1100",
+    "Yamaha Arius YDP-S35",
+    "Roland F107",
+    "Korg LP-380U"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "Martillo compacto (23–30 cm de fondo)",
+    "polyphony": "120 a 256 voces",
+    "idealFor": "Apartamentos, dormitorios y salones estrechos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "11 min de lectura",
+  "wordCount": 2185,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los pianos digitales compactos y slim permiten tener 88 teclas contrapesadas en habitaciones estrechas sin invadir el paso. El Casio Privia PX-S1100 es el más delgado y portátil del mercado con apenas 23,2 cm de profundidad y Bluetooth de serie; si prefieres un mueble fijo discreto con tapa plana, el Roland F107 ofrece el mejor tacto PHA-4 por su precio, mientras el Yamaha Arius YDP-S35 destaca por su timbre clásico y el Korg LP-380U por su potencia sonora.",
+  "comparisonTable": {
+    "caption": "Comparativa de pianos digitales compactos y slim para pisos pequeños",
+    "headers": [
+      "Modelo",
+      "Profundidad y formato",
+      "Acción y polifonía",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Casio Privia PX-S1100",
+        "23,2 cm / Portátil slim (11,2 kg)",
+        "Smart Scaled Hammer / 192 voces",
+        "590 – 680 € / USD"
+      ],
+      [
+        "Roland F107",
+        "34,5 cm / Mueble slim con tapa",
+        "PHA-4 Standard / 256 voces",
+        "790 – 890 € / USD"
+      ],
+      [
+        "Yamaha Arius YDP-S35",
+        "29,6 cm / Mueble slim con tapa",
+        "GHS / 192 voces",
+        "840 – 950 € / USD"
+      ],
+      [
+        "Korg LP-380U",
+        "26 cm / Mueble slim con tapa",
+        "RH3 japonesa / 120 voces",
+        "920 – 1,050 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio Privia PX-S1100",
+      "badge": "Más Delgado",
+      "bestFor": "Pisos mínimos donde necesitas guardar el piano o combinarlo con un soporte compacto y Bluetooth",
+      "priceRange": "590 – 680 € / USD",
+      "keySpecs": [
+        "Solo 23,2 cm de profundidad y 11,2 kg de peso (88 teclas)",
+        "Teclado Smart Scaled Hammer Action con textura de ébano y marfil",
+        "Adaptador Bluetooth Audio y MIDI WU-BT10 incluido de serie"
+      ],
+      "pros": [
+        "El piano contrapesado de 88 teclas más estrecho del mercado",
+        "Funciona también con 6 pilas AA para tocar en cualquier rincón sin cables",
+        "Panel táctil elegante que desaparece al apagar el instrumento"
+      ],
+      "cons": [
+        "Al tener teclas más cortas internamente, la zona cercana a la tapa es algo más dura",
+        "El soporte de madera CS-68 y la pedalera triple se venden aparte"
+      ],
+      "analysis": "El Casio Privia PX-S1100 es una maravilla de ingeniería pensada para pisos donde cada centímetro cuenta. Con apenas 23,2 centímetros de fondo, cabe encima de escritorios estrechos o sobre un soporte en X que puedes plegar cuando recibes visitas. A pesar de su perfil ultrafino, incorpora un teclado contrapesado real con superficie texturizada que evita que los dedos resbalen, junto a 192 voces de polifonía y el motor AiR de Casio. Incluye de fábrica el adaptador Bluetooth WU-BT10 para reproducir música desde el móvil por sus altavoces o conectar apps educativas sin cables. Es cierto que, por física pura, el punto de pivote de la tecla está más cerca que en un mueble profundo, algo que solo notarás si tocas repertorio clásico avanzado muy metido entre las teclas negras.",
+      "queryES": "Casio Privia PX-S1100 piano digital",
+      "queryUS": "Casio Privia PX-S1100 digital piano"
+    },
+    {
+      "name": "Roland F107",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Quienes buscan un mueble compacto moderno con el mejor tacto en su rango de precio",
+      "priceRange": "790 – 890 € / USD",
+      "keySpecs": [
+        "Teclado PHA-4 Standard de 88 teclas con escape y tacto marfil",
+        "Polifonía de 256 voces y motor SuperNATURAL Piano",
+        "Bluetooth Audio y MIDI integrado + tapa plana abatible"
+      ],
+      "pros": [
+        "Mecánica PHA-4 muy realista con doble escape apreciable al tocar suave",
+        "256 voces de polifonía que garantizan cero cortes con pedal de sustain",
+        "Diseño limpio sin salientes traseros para pegarlo al ras de la pared"
+      ],
+      "cons": [
+        "Sus altavoces de 8 W x 2 son correctos para pisos, pero sin gran pegada de concierto",
+        "Con la tapa abierta requiere unos 34,5 cm de profundidad en total"
+      ],
+      "analysis": "El Roland F107 traslada la tecnología del alabado FP-30X a un mueble minimalista diseñado específicamente para apartamentos contemporáneos. Su mayor baza frente al Yamaha YDP-S35 es el teclado PHA-4 Standard, que ofrece simulación de escape (ese pequeño clic sutil al presionar despacio como en un piano de cola) y una respuesta muy equilibrada para estudiantes de conservatorio o adultos exigentes. Con 256 voces de polifonía y el motor SuperNATURAL, las transiciones dinámicas suenan orgánicas y sin saltos artificiales. Además, incluye Bluetooth Audio y MIDI de serie para practicar con la app Roland Piano. Cuando cierras su tapa superior, el piano queda convertido en un mueble liso y discreto que protege las teclas del polvo y del sol.",
+      "queryES": "Roland F107 piano digital",
+      "queryUS": "Roland F107 digital piano"
+    },
+    {
+      "name": "Yamaha Arius YDP-S35",
+      "badge": "Sonido Clásico",
+      "bestFor": "Estudiantes que prefieren el timbre del piano de cola Yamaha CFX y un mueble de menos de 30 cm",
+      "priceRange": "840 – 950 € / USD",
+      "keySpecs": [
+        "Mueble slim de 29,6 cm de profundidad (con soportes antivuelco incluidos)",
+        "Teclado Graded Hammer Standard (GHS) de 88 teclas",
+        "Muestreo del piano de cola de concierto Yamaha CFX y 192 voces"
+      ],
+      "pros": [
+        "Tono CFX brillante, limpio y muy agradecido en música clásica y pop",
+        "Solo 29,6 cm de fondo real cuando la tapa está cerrada",
+        "Compatible con la app Smart Pianist mediante cable USB"
+      ],
+      "cons": [
+        "No incluye conectividad Bluetooth integrada (requiere cable USB)",
+        "La mecánica GHS tiene teclas negras brillantes algo más resbaladizas que el PHA-4"
+      ],
+      "analysis": "El Yamaha Arius YDP-S35 es la versión estilizada de la popular serie Arius para quienes no tienen espacio para un mueble tradicional de 42 cm de fondo. Al cerrar la tapa, ocupa menos de 30 centímetros desde la pared, integrándose sin agobiar en dormitorios juveniles o pasillos anchos. En el apartado sonoro apuesta sobre seguro con el muestreo del gran cola Yamaha CFX y la tecnología Virtual Resonance Modeling Lite, que recrea las resonancias simpáticas de las cuerdas al pisar el pedal. Su teclado GHS es robusto y fiable para los primeros años de estudio, aunque carece del acabado mate y el escape del Roland F107. También incorpora limitador de volumen y optimizador estereofónico para no fatigar el oído al practicar con auriculares.",
+      "queryES": "Yamaha Arius YDP-S35 piano digital",
+      "queryUS": "Yamaha Arius YDP-S35 digital piano"
+    },
+    {
+      "name": "Korg LP-380U",
+      "badge": "Mayor Potencia",
+      "bestFor": "Quienes desean máxima firmeza en el mueble, acción japonesa RH3 y altavoces potentes",
+      "priceRange": "920 – 1,050 € / USD",
+      "keySpecs": [
+        "Mecanismo Real Weighted Hammer Action 3 (RH3) fabricado en Japón",
+        "Profundidad ultraestrecha de solo 26 cm con tapa de cierre suave",
+        "Amplificación de 22 W x 2 (44 W totales) y USB Audio/MIDI"
+      ],
+      "pros": [
+        "El mueble fijo más estrecho de la comparativa (apenas 26 cm)",
+        "Acción RH3 de gama superior con gran control en repeticiones rápidas",
+        "Altavoces de 44 W totales con graves sorprendentes para su tamaño"
+      ],
+      "cons": [
+        "No dispone de Bluetooth ni pantalla LCD frontal",
+        "Algo más pesado y caro que el Roland F107 o el Casio PX-S1100"
+      ],
+      "analysis": "El Korg LP-380U demuestra que un piano de mueble de apenas 26 centímetros de fondo puede ofrecer prestaciones de gama media-alta. Su teclado RH3, fabricado en Kioto, proporciona una sensación sólida y precisa que supera claramente a las mecánicas de entrada como la GHS de Yamaha, especialmente en trinos y pasajes rápidos. Otro punto donde marca diferencias es en la caja acústica inferior: sus dos altavoces de 10 cm alimentados por 22 W por canal entregan un volumen y un cuerpo en graves que llenan un salón sin sonar encajonados. La actualización U añade puerto USB Audio/MIDI para grabar directamente en el ordenador sin interfaz externa. Si buscas un mueble definitivo, estrecho y de tacto serio, es una inversión excelente.",
+      "queryES": "Korg LP-380U piano digital",
+      "queryUS": "Korg LP-380U digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuanto-mide-un-piano-compacto",
+      "heading": "Medidas reales en un piso pequeño: ancho, fondo y espacio para la banqueta",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar un piano para un apartamento, casi todo el mundo mira primero el largo del instrumento. Sin embargo, como las 88 teclas estándar tienen un tamaño fijo universal, todos los pianos digitales miden entre 132 y 139 centímetros de ancho. Donde realmente ganas espacio en un dormitorio o salón pequeño es en la profundidad (el fondo desde la pared) y en la altura visual del mueble.",
+        "Un piano de mueble tradicional suele superar los 42 o 45 cm de fondo, mientras que los modelos slim bajan a entre 23 y 34 cm. A esa cifra debes sumar siempre el espacio que ocupa la banqueta o banco al sentarte: calcula al menos 75 u 85 cm libres desde la pared hasta el borde trasero de la banqueta cuando estás tocando. Cuando termines de practicar, basta deslizar la banqueta debajo del teclado para despejar el paso."
+      ],
+      "bullets": [
+        "Ancho estándar de 88 teclas: entre 132 cm (Casio PX-S1100) y 137 cm (Roland F107)",
+        "Fondo slim: 23,2 cm en el Casio PX-S1100, 26 cm en el Korg LP-380U y 29,6 cm en el Yamaha YDP-S35",
+        "Consejo de distribución: evita pegarlo a radiadores o ventanas con sol directo para proteger la madera y las teclas"
+      ]
+    },
+    {
+      "id": "portatil-slim-vs-mueble-slim",
+      "heading": "Portátil slim con soporte vs mueble slim con tapa: qué conviene más",
+      "level": 2,
+      "paragraphs": [
+        "En esta categoría existen dos enfoques muy claros. Por un lado están los pianos portátiles ultrafinos como el Casio Privia PX-S1100, que pesan poco más de 11 kilos y pueden colocarse sobre un soporte plegable en tijera o en Z. Si compartes piso, alquilas habitación o necesitas liberar el salón los fines de semana, poder guardarlo en un armario o detrás de una puerta es una ventaja enorme.",
+        "Por otro lado, los muebles slim como el Roland F107, el Yamaha YDP-S35 o el Korg LP-380U integran las patas, la pedalera triple fija y una tapa plana que cierra al ras. Su gran baza es la estabilidad absoluta al tocar fuerte, la ausencia de cables colgando y la protección constante contra el polvo. Además, al cerrar la tapa, muchos usuarios los aprovechan como consola decorativa en el pasillo o el salón."
+      ],
+      "callout": {
+        "label": "Dato importante",
+        "text": "Todos los pianos de mueble slim estrechos (como el YDP-S35, el F107 y el LP-380U) incluyen unas pequeñas piezas estabilizadoras traseras en la base para evitar que el mueble vuelque hacia adelante al abrir la tapa o pulsar fuerte."
+      }
+    },
+    {
+      "id": "tocar-en-apartamentos-sin-molestar",
+      "heading": "Cómo practicar en pisos con vecinos: auriculares y ruido mecánico",
+      "level": 2,
+      "paragraphs": [
+        "Vivir en un edificio con vecinos arriba y abajo hace que la salida de auriculares sea casi tan importante como los altavoces. Tanto el Yamaha YDP-S35 como el Roland F107 incluyen procesamiento espacial para auriculares (Stereophonic Optimizer y Headphones 3D Ambience), logrando que el sonido parezca provenir del instrumento y no de dentro de tu cabeza, lo que reduce la fatiga auditiva en sesiones largas.",
+        "No olvides tampoco el ruido físico de las teclas al golpear el fondo y el golpeteo de los pedales contra el suelo. Aunque bajes el volumen a cero, la vibración de los martillos puede transmitirse por el parqué o la tarima flotante por la noche. Colocar una alfombra gruesa o dos esterillas de goma fina bajo el soporte y los pedales amortigua prácticamente todo el ruido estructural."
+      ],
+      "bullets": [
+        "Usa auriculares abiertos o semiabiertos cómodos (32 a 80 ohmios) si practicas solo de día",
+        "Elige auriculares cerrados si compartes habitación y necesitas aislar el sonido mecánico de las teclas",
+        "Una alfombra bajo el piano reduce la transmisión de vibraciones al piso inferior"
+      ]
+    },
+    {
+      "id": "conectividad-bluetooth-y-aprendizaje",
+      "heading": "Bluetooth Audio/MIDI y apps: menos cables a la vista en espacios reducidos",
+      "level": 2,
+      "paragraphs": [
+        "En un piso pequeño, tener cables cruzando el suelo o atriles llenos de adaptadores resulta molesto. Aquí modelos como el Roland F107 y el Casio Privia PX-S1100 marcan puntos gracias a su conectividad Bluetooth integrada tanto para audio como para MIDI. Puedes colocar tu iPad o teléfono en el atril, abrir una app como Simply Piano, Flowkey o Skoove y que la aplicación reconozca cada nota que tocas sin enchufar nada.",
+        "El Yamaha Arius YDP-S35 y el Korg LP-380U optan por conexión USB tradicional por cable, que ofrece cero latencia y mayor estabilidad si vas a grabar en un ordenador portátil, aunque exige tener un cable USB-B y el adaptador correspondiente para tu tableta o móvil."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: elige el piano compacto ideal para tu piso",
+    "paragraphs": [
+      "Mide primero el hueco exacto donde irá el piano, comprobando que tengas al menos 140 cm de ancho y unos 105 cm libres desde la pared para sentarte cómodamente. Si necesitas guardarlo o moverlo de habitación con frecuencia, el Casio Privia PX-S1100 es imbatible por sus 23,2 cm de fondo, su peso de 11,2 kg y el Bluetooth incluido.",
+      "Si prefieres un mueble fijo definitivo que no ocupe más de un palmo y medio, el Roland F107 ofrece la mejor relación entre tacto realista (PHA-4), polifonía de 256 voces y conectividad sin cables. Quienes buscan el sonido clásico de cola Yamaha pueden ir a por el YDP-S35, mientras que el Korg LP-380U es la elección acertada si priorizas un mueble de apenas 26 cm con altavoces potentes y teclado japonés RH3."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un piano compacto de 26 o 30 cm de fondo tiene teclas más pequeñas?",
+      "answer": "No. Todos los modelos de esta guía (Casio PX-S1100, Roland F107, Yamaha YDP-S35 y Korg LP-380U) tienen 88 teclas de ancho estándar idéntico al de un piano acústico. Lo que se reduce es la profundidad de la caja trasera y el tamaño de la mecánica interna de los martillos."
+    },
+    {
+      "question": "¿Se puede colocar un piano slim justo pegado a la pared?",
+      "answer": "Sí, están diseñados precisamente para eso. Modelos como el Roland F107, el Korg LP-380U y el Yamaha YDP-S35 tienen la parte trasera plana y permiten pegarlos prácticamente a ras de pared, dejando apenas un par de centímetros si tienes rodapié alto."
+    },
+    {
+      "question": "¿El Casio Privia PX-S1100 incluye soporte y tres pedales?",
+      "answer": "De fábrica viene con el piano, el atril, la fuente de alimentación, el adaptador Bluetooth y un pedal de sustain sencillo (SP-3). El mueble de madera CS-68 y la unidad de tres pedales SP-34 se venden por separado o en packs específicos dentro de Amazon."
+    },
+    {
+      "question": "¿Cuál hace menos ruido mecánico al tocar con auriculares por la noche?",
+      "answer": "El mecanismo PHA-4 del Roland F107 y el RH3 del Korg LP-380U resultan algo más amortiguados y sólidos que la tecla ligera del PX-S1100 o la GHS de Yamaha, aunque cualquier piano contrapesado genera un leve golpe físico al tocar fuerte. Colocar una alfombra bajo el mueble ayuda muchísimo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-mueble-casa",
+    "yamaha-arius-ydp-145",
+    "roland-rp107",
+    "donner-ddp-80"
+  ]
+}

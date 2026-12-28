@@ -1,0 +1,265 @@
+{
+  "id": 36,
+  "slug": "cifrado-americano-piano-teclado-tabla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "Cifrado Americano en Piano (C, D, E, F, G, A, B): Guía Práctica",
+  "metaDescription": "Guía práctica en español sobre cifrado americano piano teclado: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa",
+  "primaryKeyword": "cifrado americano piano teclado",
+  "secondaryKeywords": [
+    "cifrado americano piano teclado paso a paso",
+    "cifrado americano piano teclado principiantes",
+    "guia cifrado americano piano teclado",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"cifrado americano piano teclado\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 u 88 teclas",
+    "action": "Sensible o contrapesada",
+    "polyphony": "48 a 96 voces",
+    "idealFor": "Estudiantes de acordes y música moderna"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "9 min de lectura",
+  "wordCount": 1724,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cifrado americano sustituye los nombres latinos de las notas por siete letras del alfabeto comenzando desde La: A = La, B = Si, C = Do, D = Re, E = Mi, F = Fa y G = Sol. Cuando una letra aparece sola en una canción o pantalla de teclado (por ejemplo C), indica un acorde mayor; si lleva una 'm' minúscula (Cm), es menor.",
+  "comparisonTable": {
+    "caption": "Tabla de equivalencias del cifrado americano y símbolos de acordes más usados",
+    "headers": [
+      "Letra (Cifrado)",
+      "Nota en español",
+      "Ejemplo de acorde",
+      "Notas que se tocan en el teclado"
+    ],
+    "rows": [
+      [
+        "C",
+        "Do",
+        "C (Do mayor)",
+        "Do - Mi - Sol"
+      ],
+      [
+        "D",
+        "Re",
+        "Dm (Re menor)",
+        "Re - Fa - La"
+      ],
+      [
+        "E",
+        "Mi",
+        "Em (Mi menor)",
+        "Mi - Sol - Si"
+      ],
+      [
+        "F",
+        "Fa",
+        "F (Fa mayor)",
+        "Fa - La - Do"
+      ],
+      [
+        "G",
+        "Sol",
+        "G7 (Sol séptima)",
+        "Sol - Si - Re - Fa"
+      ],
+      [
+        "A",
+        "La",
+        "Am (La menor)",
+        "La - Do - Mi"
+      ],
+      [
+        "B",
+        "Si",
+        "Bdim (Si disminuido)",
+        "Si - Re - Fa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Reconocimiento de Acordes",
+      "bestFor": "Principiantes que practican cifrado americano con acompañamientos",
+      "priceRange": "215 – 260 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles al tacto",
+        "Diccionario de acordes integrado en pantalla",
+        "260 estilos de acompañamiento automático"
+      ],
+      "pros": [
+        "Muestra el nombre en cifrado americano de cualquier acorde que toques",
+        "Incluye función Smart Chord para disparar acordes complejos con un dedo",
+        "Muy útil para aprender música pop, rock y baladas por cifrado"
+      ],
+      "cons": [
+        "Teclas sin peso de martillo para repertorio clásico exigente",
+        "Pantalla monocroma sencilla"
+      ],
+      "analysis": "Si estás aprendiendo a leer cifrado americano para acompañar canciones modernas, el Yamaha PSR-E383 es una herramienta muy didáctica. Su visor reconoce en tiempo real qué acorde estás tocando con la mano izquierda y te muestra en pantalla el símbolo exacto (por ejemplo C, Am7 o G/B), además de contar con un diccionario de acordes donde introduces la letra y el teclado te señala qué teclas pulsar. Su teclado de 61 teclas sensibles permite controlar la intensidad de la interpretación, y sus altavoces integrados ofrecen suficiente volumen para ensayar en casa o conectar unos auriculares por la noche.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Piano Completo 88 Teclas",
+      "bestFor": "Quienes acompañan canciones y buscan tacto de piano acústico",
+      "priceRange": "410 – 475 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4",
+        "Polifonía de 96 voces",
+        "Bluetooth MIDI para apps de acordes"
+      ],
+      "pros": [
+        "Excelente control dinámico para hacer que los acordes suenen suaves o potentes",
+        "Teclado completo para tocar bajos profundos con la izquierda",
+        "Compatible con tabletas y apps de cifrado sin cables"
+      ],
+      "cons": [
+        "No incluye ritmos automáticos ni visor de acordes integrado",
+        "Requiere soporte o mueble aparte"
+      ],
+      "analysis": "Cuando pasas de leer acordes sencillos a interpretar baladas o arreglos completos de piano, el tacto contrapesado marca una enorme diferencia. El Roland FP-10 te permite tocar un bajo profundo en octavas con la mano izquierda mientras construyes acordes con extensiones (como Cmaj7 o Dm9) en el registro medio, logrando un sonido cálido y equilibrado gracias a su motor SuperNATURAL. Aunque no incorpora pantalla de acordes en el panel, puedes enlazarlo por Bluetooth MIDI a tu móvil o iPad para seguir cancioneros digitales o aplicaciones de teoría que analizan cada acorde al instante.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-empieza-en-la-letra-a",
+      "heading": "Por qué el cifrado americano empieza en La (A) y no en Do (C)",
+      "level": 2,
+      "paragraphs": [
+        "Una de las primeras dudas al ver la tabla del cifrado americano es por qué la letra A corresponde a La en lugar de Do. La explicación es histórica: en la antigua notación alfabética griega y medieval europea, las notas se ordenaban a partir de la nota más grave utilizada entonces en la escala menor natural, que era La.",
+        "De ahí quedó fijado el orden alfabético A-B-C-D-E-F-G equivalente a La-Si-Do-Re-Mi-Fa-Sol. Aunque en países de habla hispana, Francia o Italia seguimos cantando Do-Re-Mi, en el mundo anglosajón —y en prácticamente toda la tecnología musical moderna— se impuso el sistema alfabético."
+      ],
+      "bullets": [
+        "A = La, B = Si, C = Do.",
+        "D = Re, E = Mi, F = Fa, G = Sol.",
+        "Memoriza el bloque C-D-E-F-G-A-B como Do-Re-Mi-Fa-Sol-La-Si."
+      ],
+      "callout": {
+        "label": "Truco mnemotécnico",
+        "text": "Asocia dos pares fáciles: F es Fa (empiezan igual) y A es La (termina en 'a'). Desde ahí el resto del abecedario cae por su propio peso: G es Sol y C es Do."
+      }
+    },
+    {
+      "id": "como-leer-simbolos-acordes-teclado",
+      "heading": "Cómo descifrar los símbolos que acompañan a cada letra",
+      "level": 2,
+      "paragraphs": [
+        "En el cifrado americano, una letra rara vez indica una sola tecla aislada; normalmente representa un acorde completo para tocar con varias notas a la vez. Entender los sufijos básicos te permitirá leer miles de canciones en internet o seguir la pantalla de tu teclado.",
+        "Si ves la letra mayúscula sola (C, G, F), toca el acorde mayor. Si aparece una 'm' minúscula pegada (Am, Dm, Em), se trata de un acorde menor, que suena más melancólico. Otros añadidos frecuentes son el número 7 (acorde de séptima dominante, muy usado para dar tensión antes de volver al acorde principal), 'maj7' (séptima mayor, habitual en jazz y pop suave) y 'sus4' (suspensión que sustituye la tercera nota del acorde)."
+      ],
+      "bullets": [
+        "Letra sola (ej. G): acorde mayor (Sol - Si - Re).",
+        "Letra + m (ej. Am): acorde menor (La - Do - Mi).",
+        "Letra + 7 (ej. C7): acorde mayor con séptima menor añadida (Do - Mi - Sol - Sib).",
+        "Letra + # o b (ej. F#, Bb): la fundamental del acorde es una tecla negra."
+      ],
+      "callout": {
+        "label": "Cuidado con 'm' y 'maj7'",
+        "text": "No confundas Cm7 (Do menor con séptima: Do-Mib-Sol-Sib) con Cmaj7 (Do mayor con séptima mayor: Do-Mi-Sol-Si). La 'm' minúscula siempre afecta al acorde base, mientras que 'maj' afecta al 7."
+      }
+    },
+    {
+      "id": "acordes-con-barra-inversiones-bajo",
+      "heading": "Qué significan los acordes con barra inclinada como C/G o D/F#",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas letras con acordes para piano, tarde o temprano te topas con expresiones como C/G, G/B o D/F#. No son dos acordes seguidos ni una elección libre entre uno u otro: se llaman acordes híbridos o inversiones con bajo cambiado.",
+        "La regla de lectura es muy sencilla: la letra situada a la izquierda de la barra indica el acorde que tocas con la mano derecha, y la letra a la derecha de la barra indica la nota grave única que debes pulsar con la mano izquierda. Así, en C/G, tu mano derecha toca el acorde de Do mayor (Do-Mi-Sol) y tu mano izquierda toca un Sol grave."
+      ],
+      "bullets": [
+        "Izquierda de la barra = acorde completo en la mano derecha.",
+        "Derecha de la barra = nota de bajo en la mano izquierda.",
+        "Sirven para crear líneas de bajo suaves que bajan o suben paso a paso."
+      ],
+      "callout": {
+        "label": "Ejemplo clásico",
+        "text": "La progresión C - G/B - Am permite que el bajo descienda suavemente de Do a Si y luego a La, sonando mucho más elegante que saltar de Do a Sol."
+      }
+    },
+    {
+      "id": "diferencia-cifrado-americano-y-partitura",
+      "heading": "Cifrado americano frente a partitura tradicional: cuándo usar cada uno",
+      "level": 2,
+      "paragraphs": [
+        "El cifrado americano y la partitura tradicional en pentagrama no compiten entre sí; cumplen funciones distintas. La partitura clásica te dicta exactamente qué nota tocar, en qué octava y durante cuánto tiempo exacto, algo indispensable para estudiar obras de Mozart, Chopin o bandas sonoras fieles al original.",
+        "El cifrado americano, en cambio, es un mapa armónico rápido. Te dice la armonía de cada compás para que tú decidas el ritmo, la inversión de los acordes y cómo acompañar mientras cantas o tocas en un grupo. Muchos libros modernos combinan ambos sistemas: la melodía escrita en pentagrama arriba y los símbolos C, Am, F, G encima de cada compás."
+      ],
+      "bullets": [
+        "Usa cifrado americano para acompañar canciones pop, rock, alabanza o improvisar.",
+        "Usa pentagrama para leer melodías exactas y repertorio clásico.",
+        "Aprender ambos multiplica tu soltura en cualquier estilo musical."
+      ],
+      "callout": {
+        "label": "Ventaja práctica",
+        "text": "Si tocas en un teclado con ritmos automáticos, la mano izquierda lee el cifrado americano para disparar la banda de acompañamiento mientras la derecha hace la melodía."
+      }
+    },
+    {
+      "id": "ejercicio-progresion-cuatro-acordes",
+      "heading": "Ejercicio práctico: toca tu primera progresión en cifrado americano",
+      "level": 2,
+      "paragraphs": [
+        "Para interiorizar el cifrado americano hoy mismo, nada funciona mejor que tocar una progresión real de cuatro acordes utilizada en cientos de canciones populares: C - G - Am - F.",
+        "Coloca tu mano derecha cerca del Do central y forma el acorde de C (Do-Mi-Sol), mientras tu mano izquierda pulsa un Do grave. Después cambia a G (Sol-Si-Re con bajo en Sol), pasa a Am (La-Do-Mi con bajo en La) y cierra en F (Fa-La-Do con bajo en Fa). Mantén cuatro pulsos por acorde contando en voz alta."
+      ],
+      "bullets": [
+        "Compás 1: C (Do-Mi-Sol) con bajo en Do.",
+        "Compás 2: G (Sol-Si-Re) con bajo en Sol.",
+        "Compás 3: Am (La-Do-Mi) con bajo en La.",
+        "Compás 4: F (Fa-La-Do) con bajo en Fa."
+      ],
+      "callout": {
+        "label": "Siguiente nivel",
+        "text": "Cuando te salga fluido, prueba a invertir el acorde de G a Si-Re-Sol para mover menos la mano derecha al pasar desde C."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué teclado conviene si quieres aprender a base de acordes y cifrado",
+    "paragraphs": [
+      "Si tu objetivo principal es acompañar canciones leyendo cifrado americano, cantar sobre acordes o usar ritmos de batería y bajo integrados, un teclado arranger de 61 teclas como el Yamaha PSR-E383 te lo pone muy fácil gracias a su visor de acordes y su ligereza.",
+      "En cambio, si prefieres tocar arreglos pianísticos donde el peso de la tecla te permita matizar cada acorde con la expresión de un piano real, un piano digital de 88 teclas contrapesadas como el Roland FP-10 te dará un rango grave mucho más rico para los bajos e inversiones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué significa el símbolo 'B' y 'H' en algunos libros europeos?",
+      "answer": "En el cifrado americano estándar, B es siempre Si y Bb es Si bemol. Sin embargo, en partituras alemanas antiguas verás la letra H para referirse a Si natural y la letra B para Si bemol. Tenlo en cuenta si descargas repertorio clásico editado en Alemania."
+    },
+    {
+      "question": "¿Tengo que tocar las notas del acorde siempre en el mismo orden?",
+      "answer": "No. Un acorde de C sigue siendo C tanto si tocas Do-Mi-Sol como Mi-Sol-Do o Sol-Do-Mi. A estos cambios de orden se les llama inversiones y sirven para enlazar acordes sin dar saltos incómodos con la mano derecha."
+    },
+    {
+      "question": "¿Puedo aprender cifrado americano sin saber leer solfeo?",
+      "answer": "Sí, por completo. El cifrado americano nació precisamente para que cualquier músico pueda leer armonías de forma directa sin necesidad de descifrar claves de Sol o Fa en un pentagrama."
+    },
+    {
+      "question": "¿Por qué mi teclado muestra acordes raros cuando toco con la mano izquierda?",
+      "answer": "La mayoría de teclados con acompañamiento automático tienen un punto de división (Split Point) alrededor de Fa#3. Si pulsas teclas a la izquierda de ese punto con el modo de acordes activado, el sistema interpreta esas notas como un cifrado. Desactiva el modo ACMP si quieres tocar libremente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "id": 105,
+  "slug": "alesis-recital",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Alesis Recital: Análisis de sus 88 Teclas Semicontrapesadas",
+  "metaDescription": "Análisis a fondo de Alesis Recital: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "alesis recital opiniones",
+  "secondaryKeywords": [
+    "alesis recital opiniones amazon",
+    "alesis recital opiniones precio",
+    "alesis recital opiniones calidad precio",
+    "alesis recital",
+    "alesis recital pro"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"alesis recital opiniones\" evaluando Alesis Recital, Alesis Recital Pro, Donner DEP-10 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Alesis Recital",
+    "Alesis Recital Pro",
+    "Donner DEP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas tamaño completo",
+    "action": "Semicontrapesada ajustable",
+    "polyphony": "128 voces",
+    "idealFor": "Principiantes con presupuesto ajustado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "11 min de lectura",
+  "wordCount": 2133,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Alesis Recital es un teclado digital de 88 teclas semicontrapesadas diseñado para quienes buscan el rango completo de un piano sin superar la barrera de los 250 € / USD. Destaca por su polifonía de 128 voces, altavoces de 20 W y funcionamiento a pilas, aunque no sustituye la mecánica de martillo real si planeas estudiar conservatorio clásico.",
+  "comparisonTable": {
+    "caption": "Comparativa del Alesis Recital frente a sus rivales directos de 88 teclas",
+    "headers": [
+      "Modelo",
+      "Tipo de tecla",
+      "Polifonía",
+      "Altavoces",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Alesis Recital",
+        "88 semicontrapesadas",
+        "128 voces",
+        "2 x 20 W",
+        "210 – 255 € / USD"
+      ],
+      [
+        "Alesis Recital Pro",
+        "88 acción martillo",
+        "128 voces",
+        "2 x 20 W + 2 x 10 W",
+        "340 – 390 € / USD"
+      ],
+      [
+        "Donner DEP-10",
+        "88 semicontrapesadas",
+        "128 voces",
+        "2 x 25 W",
+        "230 – 275 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Alesis Recital",
+      "badge": "Protagonista",
+      "bestFor": "Principiantes adultos y jóvenes que quieren 88 teclas a bajo coste",
+      "priceRange": "210 – 255 € / USD",
+      "keySpecs": [
+        "88 teclas semicontrapesadas de tamaño estándar",
+        "Polifonía de 128 voces",
+        "5 sonidos integrados (Piano, Eléctrico, Órgano, Synth, Bajo)",
+        "Altavoces estéreo de 20 W",
+        "Alimentación por adaptador o 6 pilas D"
+      ],
+      "pros": [
+        "Rango completo de 88 teclas por menos de la mitad que un piano de martillo",
+        "Polifonía de 128 voces muy generosa en su gama",
+        "Altavoces de 20 W con volumen de sobra para una habitación",
+        "Incluye salidas RCA estéreo y modo Lección dividido"
+      ],
+      "cons": [
+        "Tacto semicontrapesado con retorno por muelle, sin resistencia de martillo real",
+        "Solo 5 voces disponibles sin pantalla ni metrónomo visual avanzado",
+        "Pedal de sustain no incluido en el paquete básico (requiere compra aparte)"
+      ],
+      "analysis": "El Alesis Recital ocupa un espacio muy concreto: ofrecer las 88 teclas completas de un piano acústico al precio de un teclado portátil de 61 teclas. Al sentarte frente a él, notas enseguida que su chasis de plástico mate es ligero (apenas 7,1 kg) y fácil de mover entre habitaciones o guardar bajo la cama si vives en un piso pequeño. Sus teclas tienen un tamaño estándar y una ligera resistencia gracias a un sistema de muelles internos, lo que las sitúa por encima de los teclados tipo órgano totalmente blandos, pero claramente por debajo de un mecanismo de martillo contrapesado como el de un Roland FP-10. Para tocar pop, baladas, acordes de acompañamiento o empezar a leer partituras sin quedarte corto de octavas, responde con soltura y permite regular la curva de sensibilidad en tres niveles más modo fijo. Donde sorprende positivamente es en la polifonía de 128 voces: incluso pisando el pedal de sustain en pasajes densos o usando el modo Layer (dos sonidos a la vez), no corta notas. Su banco de sonidos es austero —apenas cinco timbres—, pero el piano acústico principal resulta claro y utilizable con auriculares o con sus altavoces de 20 W, que suenan con cuerpo suficiente para estudiar en casa sin amplificación externa.",
+      "queryES": "Alesis Recital 88 teclas",
+      "queryUS": "Alesis Recital 88 key digital piano"
+    },
+    {
+      "name": "Alesis Recital Pro",
+      "badge": "Salto a acción martillo",
+      "bestFor": "Estudiantes que buscan tacto contrapesado real en la misma marca",
+      "priceRange": "340 – 390 € / USD",
+      "keySpecs": [
+        "88 teclas con acción de martillo",
+        "Polifonía de 128 voces",
+        "12 voces integradas + efectos",
+        "Sistema de 4 altavoces (2 x 20 W + 2 x 10 W)"
+      ],
+      "pros": [
+        "Verdadero mecanismo de martillo para desarrollar fuerza en los dedos",
+        "Mayor variedad sonora con 12 timbres y grabación integrada",
+        "Pantalla OLED pequeña que facilita navegar entre funciones"
+      ],
+      "cons": [
+        "Pesa 11,8 kg, menos cómodo para transportar a menudo",
+        "Su precio se acerca al de marcas japonesas como Yamaha o Roland"
+      ],
+      "analysis": "El Alesis Recital Pro mantiene la estética sobria del modelo estándar pero cambia por completo el corazón del instrumento: el teclado pasa de ser semicontrapesado a incorporar acción de martillo real. Ese cambio transforma la experiencia para cualquiera que tome clases formales de piano, ya que los dedos encuentran la resistencia progresiva necesaria para controlar dinámicas suaves y fuertes. También amplía la paleta a 12 sonidos, añade función de grabación directa y duplica los tweeters para dar mayor nitidez en frecuencias agudas. Si tu presupuesto permite estirarse unos 130 € o dólares adicionales respecto al Recital normal y no necesitas moverlo con pilas, la versión Pro ofrece un recorrido formativo bastante más largo antes de pedir una renovación.",
+      "queryES": "Alesis Recital Pro",
+      "queryUS": "Alesis Recital Pro 88 key hammer action"
+    },
+    {
+      "name": "Donner DEP-10",
+      "badge": "Alternativa directa",
+      "bestFor": "Quienes quieren teclas semicontrapesadas con pedal metálico incluido",
+      "priceRange": "230 – 275 € / USD",
+      "keySpecs": [
+        "88 teclas semicontrapesadas",
+        "Polifonía de 128 voces",
+        "8 sonidos integrados",
+        "Altavoces de 2 x 25 W"
+      ],
+      "pros": [
+        "Suele incluir pedal de sustain y atril en la caja",
+        "8 timbres distintos frente a los 5 del Alesis Recital",
+        "Buena potencia de altavoces para estudio doméstico"
+      ],
+      "cons": [
+        "Acabado de las teclas algo más ruidoso al soltar rápido",
+        "Sin posibilidad de funcionar con pilas"
+      ],
+      "analysis": "El Donner DEP-10 compite cara a cara con el Alesis Recital en la franja económica de 88 teclas semicontrapesadas. Comparte la polifonía de 128 voces y una respuesta ligera basada en muelles, aunque añade tres sonidos adicionales (8 en total) y altavoces ligeramente más potentes sobre el papel. Su principal ventaja comercial radica en que muchos paquetes de Amazon ya traen el pedal de sustain en la caja, ahorrándote esa compra inicial. En tacto puro ambos quedan empatados para iniciación informal, aunque el Alesis resulta algo más silencioso mecánicamente cuando tocas de noche con auriculares.",
+      "queryES": "Donner DEP-10 88 teclas",
+      "queryUS": "Donner DEP-10 88 key semi weighted"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tacto-y-construccion-del-alesis-recital",
+      "heading": "Tacto semicontrapesado y construcción: qué esperar realmente",
+      "level": 2,
+      "paragraphs": [
+        "El mayor foco de confusión en las opiniones sobre el Alesis Recital viene de la palabra 'semicontrapesado'. No es sinónimo de contrapesado ni de acción martillo. En su interior no hay pequeños martillos basculantes que simulen la inercia de un piano acústico, sino un mecanismo de muelles calibrado para ofrecer algo más de resistencia que un teclado sintetizador barato.",
+        "En la práctica, esto significa que puedes tocar notas suaves y fuertes según la velocidad con la que pulses cada tecla, aprovechando sus cuatro ajustes de sensibilidad (baja, media, alta y fija). Sin embargo, el retorno de la tecla hacia arriba es rápido y elástico. Para aprender acordes, melodías pop, lectura básica y coordinación entre ambas manos funciona bien, pero si tu objetivo es preparar pruebas de conservatorio o repertorio clásico exigente, notarás pronto la falta de peso real."
+      ],
+      "bullets": [
+        "Peso ligero de 7,1 kg que permite guardarlo tras la puerta o transportarlo en funda.",
+        "Teclas de tamaño completo (ancho estándar de piano) con acabado liso.",
+        "Chasis robusto en plástico negro mate con controles físicos directos mediante botones y LEDs."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si nunca has tocado un piano acústico, el tacto semicontrapesado te parecerá cómodo desde el primer día porque no fatiga los dedos; el salto de exigencia solo aparece si luego pasas a un piano tradicional."
+      }
+    },
+    {
+      "id": "sonido-polifonia-y-altavoces",
+      "heading": "Calidad de sonido, polifonía de 128 voces y altavoces de 20 W",
+      "level": 2,
+      "paragraphs": [
+        "Alesis ha apostado por la sencillez extrema en el apartado sonoro: cinco voces integradas (Acoustic Piano, Electric Piano, Organ, Synth y Bass). No esperes cientos de ritmos automáticos ni bancos interminables de trompetas o baterías. El sonido principal de piano acústico tiene un carácter brillante y directo, pensado para destacar con claridad en estilos modernos.",
+        "Lo mejor de su arquitectura de audio es la polifonía de 128 voces. En teclados económicos es habitual quedarse en 32 o 48 voces, lo que provoca cortes bruscos en las notas sostenidas cuando usas el pedal o activas dos sonidos superpuestos. Aquí puedes combinar piano y cuerdas o dividir el teclado (Split) para tocar bajo con la mano izquierda y piano con la derecha sin ahogar el sonido. Además, la pareja de altavoces de 20 W ofrece un volumen generoso y limpio hasta aproximadamente el 80 % del potenciómetro."
+      ],
+      "bullets": [
+        "Efectos integrados básicos: Reverb y Chorus ajustables para dar ambiente.",
+        "Modo Layer para mezclar dos de los cinco sonidos simultáneamente.",
+        "Modo Split para asignar un instrumento distinto a cada mitad del teclado."
+      ],
+      "callout": null
+    },
+    {
+      "id": "conectividad-modo-leccion-y-apps",
+      "heading": "Conectividad USB-MIDI, modo Lección y uso con aplicaciones",
+      "level": 2,
+      "paragraphs": [
+        "En la parte trasera del Alesis Recital encontramos una dotación de conexiones superior a la media de su precio. Destaca la salida de auriculares jack de 6,35 mm (necesitarás un adaptador si usas audífonos de minijack 3,5 mm), una entrada para pedal de sustain estándar con polaridad conmutable y salidas de línea RCA estéreo para enchufar el teclado a unos monitores activos o a una interfaz de audio.",
+        "También incluye puerto USB-MIDI tipo B. Al conectarlo a un ordenador, tableta o teléfono mediante el cable adecuado, el Recital actúa como controlador MIDI de 88 teclas para programas de grabación (GarageBand, Ableton, Logic) o aplicaciones de aprendizaje interactivo como Simply Piano, Flowkey o Skoove. Para clases presenciales con profesor, el modo Lesson divide el teclado en dos zonas idénticas de 44 teclas con la misma afinación central."
+      ],
+      "bullets": [
+        "Puerto USB-MIDI plug-and-play compatible con Windows, macOS e iOS/Android.",
+        "Salidas RCA L/R poco habituales en teclados de menos de 250 € / USD.",
+        "Posibilidad de alimentación mediante 6 pilas tipo D para tocar en exteriores o sin enchufe cercano."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si usas el Recital con un software de piano virtual en tu portátil, conseguirás sonidos de cola muy realistas manteniendo la comodidad de sus 88 teclas físicas."
+      }
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no-conviene",
+      "heading": "Para quién sí vale la pena el Alesis Recital y para quién no",
+      "level": 2,
+      "paragraphs": [
+        "Elegir bien este modelo depende por completo de tu presupuesto máximo y de tus metas musicales a medio plazo. Es una compra inteligente si buscas un teclado de 88 teclas para empezar desde cero en casa, componer canciones en tu home studio como controlador MIDI gigante, o tener un segundo instrumento ligero para llevar a ensayos informales.",
+        "Por el contrario, conviene evitarlo si buscas un piano digital para estudiar grado elemental o profesional en conservatorio, si te interesan los ritmos de acompañamiento automático (para eso es mejor un Yamaha PSR-E383 de 61 teclas) o si puedes ampliar tu presupuesto hasta los 380–450 € / USD para acceder directamente a un teclado con acción de martillo como el Alesis Recital Pro o el Roland FP-10."
+      ],
+      "bullets": [
+        "Sí: adultos autodidactas con presupuesto tope de 250 € / USD que exigen 88 teclas.",
+        "Sí: productores musicales que quieren un controlador MIDI de rango completo con altavoces.",
+        "No: estudiantes de piano clásico que necesitan controlar dinámicas finas y peso de martillo."
+      ],
+      "callout": null
+    },
+    {
+      "id": "accesorios-imprescindibles-para-completar-el-set",
+      "heading": "Accesorios que debes sumar desde el primer día",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los detalles que conviene tener presentes al revisar el precio del Alesis Recital es que la caja estándar trae el adaptador de corriente y el atril de plástico para partituras, pero no incluye pedal de sustain ni soporte. Tocar sin pedal limita mucho el aprendizaje de acordes ligados y baladas desde el primer mes.",
+        "Un pedal universal tipo piano con interruptor de polaridad (como el M-Audio SP-2 o el propio Alesis ASP-2) cuesta entre 18 y 25 € / USD y cambia la sensación del instrumento. Acompáñalo de un soporte en X doble o en Z estable, una banqueta regulable en altura para no cargar las muñecas y unos auriculares cerrados de diadema con adaptador a jack grande."
+      ],
+      "bullets": [
+        "Pedal de sustain estilo piano (con interruptor de polaridad para evitar que funcione al revés).",
+        "Soporte en X reforzado o soporte tipo Z para evitar balanceos en sus 128 cm de ancho.",
+        "Adaptador jack de 3,5 mm a 6,35 mm si tus auriculares actuales son de minijack."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida antes de comprar el Alesis Recital",
+    "paragraphs": [
+      "Antes de pulsar el botón de compra en Amazon España o Amazon Estados Unidos, verifica si estás viendo el paquete individual o un bundle con soporte, auriculares y banqueta. Muchas veces el teclado suelto más un pedal universal y un soporte doble elegidos por separado ofrecen mejor estabilidad que los kits más baratos.",
+      "Compara también la diferencia de precio exacta del día frente al Alesis Recital Pro: si la brecha baja de 100 € / USD en alguna oferta puntual, el salto al mecanismo de martillo compensa con creces a medio plazo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Alesis Recital tiene teclas contrapesadas reales?",
+      "answer": "No. Sus 88 teclas son semicontrapesadas mediante un sistema de muelles, lo que aporta más firmeza que un teclado portátil básico pero sin llegar a la resistencia progresiva ni al peso de un mecanismo de martillo real. Para acción de martillo dentro de la misma marca debes optar por el Alesis Recital Pro."
+    },
+    {
+      "question": "¿Incluye pedal de sustain en la caja?",
+      "answer": "En la versión estándar individual no viene incluido el pedal de sustain; solo trae el adaptador de corriente y el atril de partituras. Algunos packs de Amazon sí lo añaden, por lo que conviene revisar el contenido del lote o comprar un pedal universal con selector de polaridad aparte."
+    },
+    {
+      "question": "¿Sirve el Alesis Recital para aprender piano desde cero?",
+      "answer": "Sí, sirve perfectamente para dar tus primeros pasos, aprender lectura en clave de sol y fa, memorizar acordes y tocar canciones modernas sin quedarte sin teclas. Solo si tu objetivo es la técnica clásica avanzada o el conservatorio necesitarás dar el salto a un teclado con acción de martillo."
+    },
+    {
+      "question": "¿Se pueden conectar auriculares normales al Alesis Recital?",
+      "answer": "Sí, dispone de una salida para auriculares en la parte trasera en formato jack grande de 6,35 mm. Al conectar unos auriculares se silencian automáticamente los altavoces integrados. Si tus audífonos tienen clavija pequeña de 3,5 mm, solo necesitarás un adaptador económico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": 66,
+  "slug": "inversiones-de-acordes-en-piano-explicadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "Inversiones de Acordes en Teclado: Cómo Tocar sin Saltar la Mano",
+  "metaDescription": "Guía práctica en español sobre inversiones de acordes piano: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa.",
+  "primaryKeyword": "inversiones de acordes piano",
+  "secondaryKeywords": [
+    "inversiones de acordes piano paso a paso",
+    "inversiones de acordes piano principiantes",
+    "guia inversiones de acordes piano",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"inversiones de acordes piano\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 u 88 teclas",
+    "action": "Sensible o contrapesada",
+    "polyphony": "48 a 96 voces",
+    "idealFor": "Estudiantes de acompañamiento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1843,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Invertir un acorde consiste en reordenar sus mismas tres notas subiendo la más grave una octava hacia la derecha para evitar saltos bruscos de la mano. Una tríada tiene tres posiciones: estado fundamental (Do–Mi–Sol), primera inversión (Mi–Sol–Do) y segunda inversión (Sol–Do–Mi). Al enlazar acordes buscando las notas comunes, consigues acompañamientos suaves, profesionales y con menos errores.",
+  "comparisonTable": {
+    "caption": "Las tres posiciones de una tríada usando el acorde de Do mayor (C) como ejemplo",
+    "headers": [
+      "Posición del acorde",
+      "Orden de notas (grave a agudo)",
+      "Digitación mano derecha",
+      "Para qué se usa"
+    ],
+    "rows": [
+      [
+        "Estado fundamental",
+        "Do – Mi – Sol",
+        "1 – 3 – 5",
+        "Punto de partida claro y estable"
+      ],
+      [
+        "1.ª Inversión (C/E)",
+        "Mi – Sol – Do",
+        "1 – 2 – 5",
+        "Suavizar enlaces y dar color ligero"
+      ],
+      [
+        "2.ª Inversión (C/G)",
+        "Sol – Do – Mi",
+        "1 – 3 – 5",
+        "Mantener la mano quieta al pasar a Fa o Sol"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Aprendizaje Visual",
+      "bestFor": "Principiantes que quieren comprobar en pantalla que el acorde invertido sigue siendo el mismo",
+      "priceRange": "195 – 240 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles al tacto",
+        "Reconocimiento de acordes invertidos en pantalla",
+        "650 sonidos y acompañamiento automático"
+      ],
+      "pros": [
+        "Detecta el acorde incluso cuando lo tocas en 1.ª o 2.ª inversión",
+        "Ideal para practicar conducción de voces con ritmos de batería suaves",
+        "Muy ligero y fácil de usar desde el primer día"
+      ],
+      "cons": [
+        "Teclas sin contrapeso tipo órgano",
+        "Solo dispone de cinco octavas (61 teclas)"
+      ],
+      "analysis": "Cuando empiezas a estudiar inversiones de acordes, a menudo dudas de si al cambiar el orden de las notas el acorde sigue sonando igual o si te has equivocado. El Yamaha PSR-E383 ayuda muchísimo en esta fase porque su procesador analiza las notas que pulsas en tiempo real y te muestra en la pantalla LCD que Sol–Do–Mi sigue siendo un Do mayor, independientemente de la inversión elegida. Poder disparar sus acompañamientos automáticos cambiando de acorde apenas moviendo dos dedos te hace entender al instante la utilidad práctica de las inversiones en canciones reales.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Control Dinámico",
+      "bestFor": "Pianistas que buscan destacar la nota superior de cada inversión con tacto real",
+      "priceRange": "390 – 460 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard",
+        "96 voces de polifonía con sonido SuperNATURAL",
+        "Bluetooth MIDI para apps educativas"
+      ],
+      "pros": [
+        "Permite dar más peso al meñique para resaltar la melodía superior del acorde",
+        "88 teclas completas para separar el bajo izquierdo de las inversiones derechas",
+        "Tacto profesional muy duradero para progresar años"
+      ],
+      "cons": [
+        "Sin pantalla integrada que muestre el nombre del acorde",
+        "Requiere soporte estable por su peso de 12,3 kg"
+      ],
+      "analysis": "El verdadero sentido musical de las inversiones aparece cuando aprendes a resaltar la nota más aguda del acorde (el llamado voicing o conducción de la voz superior) mientras acompañas suavemente con el resto de los dedos. En un teclado sin contrapeso cuesta controlar ese matiz, pero las teclas PHA-4 Standard del Roland FP-10 responden con precisión milimétrica a la presión de cada dedo. Además, sus 88 teclas te dan espacio de sobra para tocar la nota raíz grave con la mano izquierda mientras enlazas inversiones cómodamente en el centro con la derecha.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-saltar-la-mano-suena-mal",
+      "heading": "El problema de tocar todos los acordes en posición fundamental",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aprendes tus primeros acordes (por ejemplo Do mayor, Fa mayor y Sol mayor) en posición fundamental, la mano derecha se ve obligada a dar saltos enormes de izquierda a derecha por todo el teclado. Además del riesgo constante de fallar una tecla al mirar la partitura o cantar al mismo tiempo, el resultado sonoro suena brusco, como si alguien subiera y bajara escaleras a trompicones.",
+        "Las inversiones de acordes resuelven ambos problemas de un plumazo. Como un acorde se define por las notas que contiene y no por el orden en que las apilas, puedes reorganizar las notas del siguiente acorde para que queden justo debajo de tus dedos actuales. En lugar de mover toda la muñeca quince centímetros, apenas desplazas uno o dos dedos un par de teclas."
+      ],
+      "bullets": [
+        "Evitas mirar el teclado constantemente para acertar en los cambios rápidos.",
+        "El sonido fluye conectado (lo que en armonía se llama conducción de voces suave).",
+        "Tu mano derecha permanece relajada en una misma zona cómoda del registro central."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Escucha a cualquier pianista de baladas o pop: la mano izquierda suele llevar el peso del bajo cambiando de raíz, mientras la derecha apenas se mueve unos centímetros gracias a las inversiones."
+      }
+    },
+    {
+      "id": "como-construir-primera-y-segunda-inversion",
+      "heading": "Paso a paso: cómo sacar la primera y segunda inversión de cualquier acorde",
+      "level": 2,
+      "paragraphs": [
+        "El método visual para invertir cualquier tríada no requiere memorizar fórmulas nuevas, solo aplicar una regla mecánica muy sencilla: coge la nota más grave (la de la izquierda) y súbela exactamente una octava hacia la derecha. Hagamos el proceso completo con el acorde de Do mayor (Do – Mi – Sol).",
+        "En posición fundamental tienes Do abajo, Mi en medio y Sol arriba. Para obtener la primera inversión, quita el Do grave y tócalo arriba del todo: te queda Mi – Sol – Do. Para obtener la segunda inversión, repite el truco cogiendo ahora el Mi grave y pasándolo arriba: te queda Sol – Do – Mi. Si volvieras a pasar el Sol hacia arriba regresarías de nuevo a Do – Mi – Sol una octava más aguda."
+      ],
+      "bullets": [
+        "Fundamental: raíz abajo (Do – Mi – Sol).",
+        "Primera inversión: tercera abajo (Mi – Sol – Do).",
+        "Segunda inversión: quinta abajo (Sol – Do – Mi)."
+      ]
+    },
+    {
+      "id": "digitacion-clave-en-inversiones",
+      "heading": "La regla de digitación para que los dedos caigan solos",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde muchos estudiantes se atascan: intentan tocar la primera inversión con los mismos dedos 1-3-5 que usan en la posición fundamental y sienten la mano incómoda. Fíjate en la distancia física entre las teclas. En la primera inversión de Do (Mi – Sol – Do), entre Sol y Do hay un salto amplio de cuatro teclas, mientras que entre Mi y Sol solo hay un salto corto.",
+        "Por eso, en la mano derecha la digitación cómoda y natural para la primera inversión es 1 – 2 – 5 (pulgar, índice y meñique), dejando el dedo 2 cerca de la nota inferior y abriendo hacia el meñique en la parte alta. En cambio, para la segunda inversión (Sol – Do – Mi) el hueco grande está abajo (entre Sol y Do), así que volvemos a usar 1 – 3 – 5."
+      ],
+      "bullets": [
+        "Fundamental (mano derecha): 1 – 3 – 5.",
+        "1.ª Inversión (mano derecha): 1 – 2 – 5 (el dedo 2 sustituye al 3).",
+        "2.ª Inversión (mano derecha): 1 – 3 – 5 (el pulgar se separa hacia abajo)."
+      ],
+      "callout": {
+        "label": "Regla mnemotécnica",
+        "text": "En la mano derecha, usa siempre el dedo 2 en medio cuando el hueco grande del acorde quede arriba (1.ª inversión), y usa el dedo 3 cuando el hueco grande quede abajo o sean iguales."
+      }
+    },
+    {
+      "id": "ejemplo-practico-enlazar-c-f-g-sin-saltos",
+      "heading": "Ejemplo práctico: cómo enlazar Do, Fa y Sol moviendo solo dos dedos",
+      "level": 2,
+      "paragraphs": [
+        "Vamos a aplicar esto a la progresión más básica de la historia: Do mayor (C) → Fa mayor (F) → Sol mayor (G) → Do mayor (C). Empieza tocando Do mayor en posición fundamental con la mano derecha: Do (pulgar), Mi (corazón) y Sol (meñique). Ahora queremos pasar a Fa mayor (que tiene las notas Fa, La y Do).",
+        "Fíjate en qué nota comparten Do mayor y Fa mayor: ¡el Do! En lugar de saltar hasta Fa–La–Do, mantén tu pulgar quieto sobre el Do y simplemente sube un paso el dedo 3 (de Mi a Fa) y el dedo 5 (de Sol a La). Acabas de tocar Do – Fa – La, que es Fa mayor en segunda inversión, sin despegar la mano del sitio. Para ir después a Sol mayor (Sol – Si – Re), desliza un pelín hacia la izquierda a Si – Re – Sol (1.ª inversión) o sube todo un tono a Re – Sol – Si (2.ª inversión)."
+      ],
+      "bullets": [
+        "Paso 1: C fundamental (Do – Mi – Sol) con dedos 1-3-5.",
+        "Paso 2: F en 2.ª inversión (Do – Fa – La) dejando el pulgar en Do y usando dedos 1-3-5.",
+        "Paso 3: G en 1.ª inversión (Si – Re – Sol) bajando el pulgar un semitono a Si y usando dedos 1-2-5.",
+        "Paso 4: Regreso directo a C fundamental (Do – Mi – Sol)."
+      ]
+    },
+    {
+      "id": "que-hace-la-mano-izquierda-mientras-tanto",
+      "heading": "El papel de la mano izquierda: bajos y acordes con barra (C/E)",
+      "level": 2,
+      "paragraphs": [
+        "Mientras tu mano derecha utiliza inversiones para mantenerse estable en el centro del teclado, tu mano izquierda sigue tocando normalmente la nota raíz real del acorde en la zona grave (un Do grave para C, un Fa grave para F, un Sol grave para G). De ese modo el oído percibe siempre el acorde completo y limpio sin importar qué inversión use la mano derecha.",
+        "¿Y qué significan esos acordes escritos con una barra diagonal como C/E o G/B? Son acordes invertidos explícitos para el bajo: la letra a la izquierda de la barra indica el acorde que toca tu mano derecha (Do mayor), y la letra a la derecha indica la nota más grave que debe pisar tu mano izquierda (Mi en el caso de C/E, o Si en el caso de G/B)."
+      ],
+      "bullets": [
+        "C/E significa acorde de Do mayor con nota Mi en el bajo izquierdo.",
+        "Son muy habituales para crear líneas de bajo descendentes suaves (por ejemplo: C → G/B → Am).",
+        "Evita tocar tríadas completas muy juntas en el extremo izquierdo para no enturbiar el sonido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir teclado para practicar inversiones y acompañamiento",
+    "paragraphs": [
+      "Cualquier teclado de 61 teclas de tamaño estándar te permite practicar todas las inversiones de acordes en la mano derecha junto con el bajo en la izquierda. Si quieres un refuerzo visual que te confirme qué acorde estás formando cuando cambias el orden de las notas, un modelo arreglista con pantalla de acordes como el Yamaha PSR-E383 es un gran aliado.",
+      "Si en cambio ya tienes claro que quieres desarrollar fuerza, control de volumen entre dedos y un repertorio amplio con ambas manos, dar el paso a un piano digital de 88 teclas contrapesadas como el Roland FP-10 te dará el espacio y la sensibilidad necesarios para que tus acompañamientos suenen musicales desde el primer compás."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cambia el nombre del acorde si lo toco invertido?",
+      "answer": "En la mano derecha, no: Do–Mi–Sol, Mi–Sol–Do y Sol–Do–Mi siguen siendo el acorde de Do mayor (C) siempre que el bajo izquierdo toque Do. Solo cambia la notación (por ejemplo a C/E) cuando es la nota más grave del bajo la que deja de ser la tónica."
+    },
+    {
+      "question": "¿Con qué mano se practican primero las inversiones de acordes?",
+      "answer": "Conviene empezar con la mano derecha porque es la que lleva los acordes de acompañamiento en la mayoría de canciones modernas y la que enlaza con la melodía. Una vez automatizadas las digitaciones 1-3-5 y 1-2-5, puedes practicarlas también con la mano izquierda."
+    },
+    {
+      "question": "¿Cuántas inversiones tiene un acorde de cuatro notas (séptima)?",
+      "answer": "Al tener cuatro notas distintas, añade una posición más: estado fundamental, primera inversión, segunda inversión y tercera inversión (con la séptima en la parte más grave)."
+    },
+    {
+      "question": "¿Cómo sé qué inversión elegir en una canción nueva?",
+      "answer": "Busca siempre la nota que tienen en común el acorde actual y el siguiente. Elige la inversión del nuevo acorde que te permita dejar esa nota en el mismo sitio y mover el resto de dedos la menor distancia posible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": 209,
+  "slug": "teoria-musical-minima-para-tocar-canciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "La Teoría Musical Mínima que Sí Necesitas para Tocar Canciones Rápido",
+  "metaDescription": "Aprende la teoría musical básica para teclado paso a paso: escala mayor, fórmula de acordes mayores y menores, inversiones y progresiones para tocar canciones.",
+  "primaryKeyword": "teoria musical basica para teclado",
+  "secondaryKeywords": [
+    "teoria musical basica para teclado paso a paso",
+    "teoria musical basica para teclado principiantes",
+    "guia teoria musical basica para teclado",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"teoria musical basica para teclado\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 o 88 teclas",
+    "action": "Sensible o contrapesada",
+    "polyphony": "48 a 96+ voces",
+    "idealFor": "Principiantes y autodidactas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1485,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para empezar a tocar canciones en el teclado en pocas semanas no necesitas leer partituras complejas: basta con dominar cuatro conceptos prácticos: localizar las 12 notas en las teclas, aplicar la fórmula de semitonos para formar cualquier acorde mayor (4 + 3) o menor (3 + 4), usar inversiones para mover menos la mano y conocer los 4 acordes más repetidos del pop (I - V - vi - IV).",
+  "comparisonTable": {
+    "caption": "Fórmulas rápidas de teoría musical aplicada al teclado (contando semitonos)",
+    "headers": [
+      "Concepto",
+      "Fórmula en Semitonos",
+      "Ejemplo desde Do (C)",
+      "Para qué sirve al tocar"
+    ],
+    "rows": [
+      [
+        "Acorde Mayor",
+        "Nota base + 4 + 3 semitonos",
+        "Do - Mi - Sol (C)",
+        "Sonido alegre y estable para estribillos"
+      ],
+      [
+        "Acorde Menor",
+        "Nota base + 3 + 4 semitonos",
+        "La - Do - Mi (Am)",
+        "Sonido melancólico o emotivo"
+      ],
+      [
+        "Escala Mayor",
+        "Tono-Tono-Semi-T-T-T-Semi",
+        "Do-Re-Mi-Fa-Sol-La-Si-Do",
+        "Saber qué notas encajan en la melodía"
+      ],
+      [
+        "Progresión Pop (I-V-vi-IV)",
+        "Grados 1º, 5º, 6º menor, 4º",
+        "C - G - Am - F",
+        "Tocar cientos de canciones modernas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Mejor Teclado Didáctico",
+      "bestFor": "Principiantes que aprenden acordes, ritmos y lectura básica",
+      "priceRange": "195 – 235 € / 219 – 249 USD",
+      "keySpecs": [
+        "61 teclas sensibles a la pulsación",
+        "Función Smart Chord y detector de acordes en pantalla",
+        "Modo de lección Keys to Success por pasos",
+        "650 sonidos y 260 ritmos de acompañamiento"
+      ],
+      "pros": [
+        "La pantalla muestra al instante el nombre del acorde que estás pisando",
+        "Smart Chord permite acompañar canciones mientras practicas melodías",
+        "Muy ligero y con metrónomo y grabador integrados"
+      ],
+      "cons": [
+        "Teclas sin contrapeso de piano acústico",
+        "Rango de 61 teclas si más adelante estudias repertorio clásico"
+      ],
+      "analysis": "El Yamaha PSR-E383 es una herramienta fantástica para poner en práctica la teoría musical mínima desde el primer día. Su pantalla LCD te indica en tiempo real qué acorde estás formando con la mano izquierda, ayudándote a memorizar inversiones y cifrado americano (C, G, Am, F) sin dudas. Además, puedes activar una base rítmica pop o balada para tocar progresiones a tiempo en lugar de practicar en el vacío.",
+      "queryES": "Yamaha PSR-E383 teclado musical",
+      "queryUS": "Yamaha PSR-E383 portable keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Mejor para Tacto de Piano Real",
+      "bestFor": "Adultos y estudiantes que quieren aprender armonía con 88 teclas",
+      "priceRange": "390 – 450 € / 450 – 500 USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard",
+        "Bluetooth MIDI compatible con apps de acordes y aprendizaje",
+        "Metrónomo integrado y modo Twin Piano",
+        "Sonido de piano SuperNATURAL muy expresivo"
+      ],
+      "pros": [
+        "Tacto de martillo real para acostumbrar los dedos desde el inicio",
+        "Se conecta por Bluetooth a tablets con apps visuales de acordes",
+        "Compacto y silencioso con auriculares"
+      ],
+      "cons": [
+        "No incluye ritmos automáticos ni pantalla en el panel",
+        "Requiere un soporte estable aparte"
+      ],
+      "analysis": "Si tu objetivo es tocar canciones al piano con dinámica real y acompañamiento a dos manos, el Roland FP-10 te da la base física correcta desde cero. Al conectarlo por Bluetooth MIDI a aplicaciones como Flowkey, Simply Piano o Skoove en tu tablet, puedes practicar progresiones de acordes e inversiones recibiendo corrección inmediata sobre las notas que pulsas.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-mapa-de-las-12-notas-y-el-semitono",
+      "heading": "1. El mapa visual del teclado y el concepto de semitono",
+      "level": 2,
+      "paragraphs": [
+        "El teclado musical tiene una enorme ventaja visual frente a la guitarra o el violín: todas las notas están ordenadas de grave (izquierda) a agudo (derecha) siguiendo un patrón que se repite cada doce teclas. Fíjate en las teclas negras: siempre vienen agrupadas de dos en dos y de tres en tres. La tecla blanca situada inmediatamente a la izquierda de cualquier grupo de dos teclas negras es siempre un Do (C).",
+        "La distancia mínima entre una tecla y la siguiente contigua —contando tanto blancas como negras— se llama semitono. Por ejemplo, de Do a Do# hay un semitono; de Mi a Fa (donde no hay tecla negra en medio) también hay un semitono. Dos semitonos forman un tono completo. Entender el semitono es la única matemática que necesitas para construir cualquier acorde o escala sin memorizar tablas interminables."
+      ],
+      "bullets": [
+        "C = Do · D = Re · E = Mi · F = Fa · G = Sol · A = La · B = Si (aprende el cifrado americano, así aparecen todas las canciones en internet).",
+        "Localiza el Do central cerca del centro del teclado y usa los grupos de 2 negras como brújula visual."
+      ]
+    },
+    {
+      "id": "formula-de-acordes-mayores-y-menores",
+      "heading": "2. La fórmula infalible para sacar cualquier acorde mayor o menor",
+      "level": 2,
+      "paragraphs": [
+        "Un acorde básico (tríada) consiste en pulsar tres notas a la vez. En lugar de memorizar de golpe los veinticuatro acordes mayores y menores, aplica esta regla universal contando semitonos desde la nota que da nombre al acorde (la fundamental).",
+        "Para un acorde MAYOR: pulsa la nota base, sube 4 semitonos para encontrar la segunda nota, y desde ahí sube 3 semitonos más para la tercera. Ejemplo en Do mayor (C): Do + 4 semitonos = Mi + 3 semitonos = Sol. Para un acorde MENOR solo inviertes los números (3 + 4): pulsa la nota base, sube 3 semitonos y luego sube 4. Ejemplo en La menor (Am): La + 3 semitonos = Do + 4 semitonos = Mi."
+      ],
+      "callout": {
+        "label": "Regla de oro 4+3 / 3+4",
+        "text": "Mayor = 4 + 3 semitonos. Menor = 3 + 4 semitonos. Con esta sola fórmula puedes deducir en diez segundos acordes con sostenidos como Fa# mayor o Si menor."
+      }
+    },
+    {
+      "id": "inversiones-de-acordes-para-sonar-fluido",
+      "heading": "3. Inversiones: el truco para no dar saltos bruscos con la mano",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un principiante toca la secuencia Do mayor (Do-Mi-Sol) seguida de Fa mayor (Fa-La-Do), suele levantar toda la mano y saltar hasta el Fa siguiente. Eso suena cortado y te obliga a mirar las teclas constantemente. La solución profesional se llama inversión de acordes.",
+        "Como las notas de un acorde siguen siendo el mismo acorde sin importar en qué orden estén apiladas, puedes tocar Fa mayor manteniendo el Do abajo (Do-Fa-La). Así solo mueves dos dedos un centímetro hacia arriba mientras el pulgar sigue en Do. Tus transiciones sonarán conectadas, suaves y mucho más musicales."
+      ]
+    },
+    {
+      "id": "los-4-acordes-magicos-y-la-mano-izquierda",
+      "heading": "4. Los 4 acordes del pop y qué hace cada mano al acompañar",
+      "level": 2,
+      "paragraphs": [
+        "Cientos de canciones de pop, rock, baladas y música latina comparten exactamente la misma rueda armónica conocida como I - V - vi - IV. En la tonalidad de Do mayor (todas teclas blancas), esos cuatro acordes son: C (Do mayor) - G (Sol mayor) - Am (La menor) - F (Fa mayor).",
+        "Para sonar como un pianista real desde la primera semana, reparte el trabajo entre las dos manos: deja que la mano izquierda toque únicamente la nota grave principal del acorde (el bajo: Do, luego Sol, luego La, luego Fa) en negras o blancas, mientras la mano derecha toca el acorde completo de tres notas en ritmo constante o arpegiado, o bien la melodía si estás cantando."
+      ],
+      "bullets": [
+        "Paso 1: Toca los cuatro acordes en redondas (4 tiempos cada uno) con metrónomo lento a 70 BPM.",
+        "Paso 2: Marca el pulso en negras con la mano derecha (4 golpes suaves por compás) mientras la izquierda sostiene el bajo.",
+        "Paso 3: Prueba a dividir el acorde de la derecha en arpegio (pulgar - índice - meñique - índice) para baladas."
+      ]
+    },
+    {
+      "id": "cuando-empezar-a-leer-partituras",
+      "heading": "5. ¿Necesitas aprender solfeo desde el primer día?",
+      "level": 2,
+      "paragraphs": [
+        "Depende de tu meta. Si tu ilusión es tocar música clásica de conservatorio, leer partituras en clave de Sol y clave de Fa será indispensable tarde o temprano. Pero si quieres disfrutar tocando canciones actuales, acompañar tu voz o entender cómo funcionan tus temas favoritos, empezar por cifrado americano y acordes te dará resultados en días en lugar de meses.",
+        "Una vez que tus dedos ya se mueven con soltura por el teclado y reconocen acordes al instante, aprender a leer ritmo y notas en el pentagrama resulta muchísimo más fácil y menos frustrante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir teclado si estás empezando con esta teoría práctica",
+    "paragraphs": [
+      "Para aplicar estos conceptos necesitas un teclado con al menos 61 teclas sensibles a la velocidad (que suene más fuerte si pulsas con más energía y más suave si acaricias la tecla). Evita los teclados de juguete sin sensibilidad o con teclas mini.",
+      "Si quieres aprender con acompañamientos rítmicos y ver el nombre de los acordes en pantalla, un teclado portátil didáctico como el Yamaha PSR-E383 te lo pone muy fácil. Si prefieres estudiar directamente con tacto de piano acústico y 88 teclas, el Roland FP-10 es la inversión más sólida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo se tarda en tocar la primera canción usando acordes?",
+      "answer": "Practicando 15 o 20 minutos diarios, la mayoría de principiantes logra enlazar los cuatro acordes básicos (C, G, Am, F) y acompañar una canción lenta completa en una o dos semanas."
+    },
+    {
+      "question": "¿Qué es el cifrado americano que aparece sobre las letras de las canciones?",
+      "answer": "Es un sistema universal que usa letras de la A a la G para nombrar los acordes: A=La, B=Si, C=Do, D=Re, E=Mi, F=Fa, G=Sol. Si lleva una 'm' minúscula (por ejemplo Am) significa acorde menor; si no lleva nada (C) es acorde mayor."
+    },
+    {
+      "question": "¿Para qué sirve el pedal de sustain al tocar acordes?",
+      "answer": "El pedal derecho mantiene sonando las notas del acorde aunque levantes los dedos para cambiar al acorde siguiente. Debes pisarlo justo al tocar el acorde, soltarlo un instante cuando cambias al nuevo acorde y volver a pisarlo para que el sonido no se emborrone."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

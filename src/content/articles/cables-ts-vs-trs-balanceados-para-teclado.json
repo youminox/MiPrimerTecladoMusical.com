@@ -1,0 +1,226 @@
+{
+  "id": 220,
+  "slug": "cables-ts-vs-trs-balanceados-para-teclado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pedales-soportes-accesorios",
+  "title": "Cables Jack TS vs TRS en Teclados Musicales: Cuál Usar en Cada Salida",
+  "metaDescription": "Guía práctica en español sobre cables ts vs trs teclado musical: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para cas",
+  "primaryKeyword": "cables ts vs trs teclado musical",
+  "secondaryKeywords": [
+    "cables ts vs trs teclado musical paso a paso",
+    "cables ts vs trs teclado musical principiantes",
+    "guia cables ts vs trs teclado musical",
+    "consejos pedales soportes accesorios"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"cables ts vs trs teclado musical\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "M-Audio SP-2",
+    "Audio-Technica ATH-M40x"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "Cualquier teclado o piano digital",
+    "action": "Conectividad Jack 6,35 mm (1/4\")",
+    "polyphony": "Salidas de línea, auriculares y pedales",
+    "idealFor": "Home studio, ensayos y conexión sin zumbidos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "9 min de lectura",
+  "wordCount": 1828,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cables Jack TS (un anillo negro) transportan una señal mono no balanceada y son el estándar para conectar las salidas L/MONO y R de la mayoría de teclados hacia un amplificador, interfaz o caja DI en tiradas cortas. Los cables TRS (dos anillos negros) transportan señal estéreo en auriculares o señal mono balanceada sin ruido en pianos y sintetizadores profesionales con salidas balanceadas.",
+  "comparisonTable": {
+    "caption": "Diferencias visuales, eléctricas y de uso entre conectores Jack TS y TRS en teclados",
+    "headers": [
+      "Tipo de conector",
+      "Anillos en la punta",
+      "Función habitual",
+      "Dónde conectarlo en tu teclado"
+    ],
+    "rows": [
+      [
+        "Jack TS (Tip-Sleeve)",
+        "1 banda negra aislante",
+        "Mono no balanceado / Interruptor simple",
+        "Salidas L/MONO y R no balanceadas, pedal sustain estándar"
+      ],
+      [
+        "Jack TRS (Tip-Ring-Sleeve)",
+        "2 bandas negras aislantes",
+        "Estéreo (L+R) o Mono Balanceado (+/-/Tierra)",
+        "Salida de auriculares, salidas balanceadas pro, pedal de expresión"
+      ],
+      [
+        "Cable en Y (TRS a 2x TS)",
+        "1 TRS a dos puntas TS",
+        "Divide señal estéreo en dos canales mono",
+        "De salida de auriculares hacia dos entradas mono de mesa o interfaz"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "M-Audio SP-2",
+      "badge": "Estándar Jack TS en Pedales",
+      "bestFor": "Teclistas que necesitan un pedal de sustain robusto con conector TS compatible con cualquier marca",
+      "priceRange": "22 – 28 € / USD",
+      "keySpecs": [
+        "Conector Jack TS de 6,35 mm (1/4 de pulgada)",
+        "Interruptor inferior de polaridad (normalmente abierto/cerrado)",
+        "Base de goma antideslizante y lengüeta metálica tipo piano"
+      ],
+      "pros": [
+        "Compatible con Yamaha, Roland, Casio, Korg y controladores MIDI",
+        "Cable de 1,8 metros suficientemente largo para soportes altos",
+        "Respuesta mecánica sólida frente a pedales cuadrados de plástico"
+      ],
+      "cons": [
+        "Funciona en modo encendido/apagado (on/off), no admite medio pedal continuo",
+        "Su peso metálico requiere llevarlo sujeto en la funda si viajas mucho"
+      ],
+      "analysis": "El M-Audio SP-2 es el ejemplo perfecto de cómo funciona un conector TS en la práctica. A diferencia de los pedales de medio pedal continuo que requieren un jack TRS de tres contactos, un pedal de sustain clásico actúa como un simple interruptor eléctrico de dos hilos: punta (Tip) y malla (Sleeve). Al pisar la lengüeta cromada se cierra o abre el circuito enviando la orden al teclado. Gracias a su selector de polaridad inferior, evita el típico fallo de que las notas queden sonando al revés cuando sueltas el pie.",
+      "queryES": "M-Audio SP-2 pedal sustain",
+      "queryUS": "M-Audio SP-2 sustain pedal"
+    },
+    {
+      "name": "Audio-Technica ATH-M40x",
+      "badge": "Referencia Jack TRS Estéreo",
+      "bestFor": "Estudiantes y productores que necesitan cables TRS fiables para monitorear su teclado con precisión",
+      "priceRange": "95 – 115 € / USD",
+      "keySpecs": [
+        "Incluye cables desmontables con conector TRS de 3,5 mm y adaptador a 6,35 mm",
+        "Respuesta plana de 15 Hz a 24 kHz sin colorear graves artificialmente",
+        "Diseño cerrado circumaural con copas giratorias"
+      ],
+      "pros": [
+        "Cables intercambiables (liso y en espiral) que alargan la vida útil del equipo",
+        "Adaptador roscado TRS de 6,35 mm que no se suelta al mover la cabeza",
+        "Aislamiento excelente para practicar de noche sin molestar"
+      ],
+      "cons": [
+        "Algo firmes en la presión lateral durante las primeras semanas de uso",
+        "El cable en espiral puede resultar pesado si tocas lejos del piano"
+      ],
+      "analysis": "Los Audio-Technica ATH-M40x ilustran la segunda gran función del conector TRS: transportar audio estéreo (canal izquierdo en la punta, canal derecho en el anillo y masa común en la malla) por un único cable. Al enchufarlos en la salida de auriculares de cualquier piano digital con su adaptador roscado de 6,35 mm, recibes el panorama estéreo completo del muestreo del piano. Si alguna vez conectaras un cable TS mono por error en esa toma de auriculares, perderías el canal derecho y escucharías solo la mitad del instrumento.",
+      "queryES": "Audio-Technica ATH-M40x auriculares",
+      "queryUS": "Audio-Technica ATH-M40x headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-reconocer-ts-y-trs-a-simple-vista",
+      "heading": "Cómo identificar un cable TS y un TRS en dos segundos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por fuera dos cables de audio de 6,35 mm (un cuarto de pulgada) parezcan idénticos, la clave está en la punta metálica. Un conector TS (Tip-Sleeve) presenta una única banda o anillo aislante de color negro o blanco, dividiendo el metal en dos zonas: la punta (señal positiva) y el cuerpo o manga (tierra). Es el cable de instrumento clásico que también usan las guitarras eléctricas.",
+        "Un conector TRS (Tip-Ring-Sleeve) muestra dos bandas aislantes paralelas en la punta metálica, creando tres zonas conductoras independientes: punta, anillo central y cuerpo. Ese conductor extra permite que el mismo cable sirva para dos tareas completamente distintas según el aparato al que se enchufe: transportar audio estéreo o transportar una señal mono balanceada resistente a interferencias."
+      ],
+      "bullets": [
+        "1 anillo aislante = TS (2 conductores: mono no balanceado o interruptor).",
+        "2 anillos aislantes = TRS (3 conductores: estéreo o mono balanceado).",
+        "Nunca compres cables a ciegas por el grosor de la funda exterior; mira siempre los anillos de la punta."
+      ],
+      "callout": {
+        "label": "Regla rápida",
+        "text": "Un conector TRS no convierte por arte de magia una salida mono en estéreo, ni hace balanceada una salida que no lo es. El circuito interno del teclado manda siempre sobre el cable."
+      }
+    },
+    {
+      "id": "salidas-de-linea-balanceadas-vs-no-balanceadas",
+      "heading": "Salidas de línea L/MONO y R: cuándo necesitas cables balanceados",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los teclados portátiles y pianos digitales de gama de entrada (como el Yamaha PSR-E383 o el Roland FP-10 si usas adaptadores) tienen salidas no balanceadas. Si conectas un cable TS desde la salida L/MONO y otro TS desde la salida R hacia tu interfaz de audio o mesa de mezclas a menos de 3 o 4 metros de distancia, la señal sonará limpia y con todo su volumen.",
+        "En cambio, teclados profesionales de escenario, estaciones de trabajo y pianos de gama media-alta (como el Yamaha CK61, Roland RD-88 o Nord) incorporan salidas balanceadas TRS o XLR. En ellas, los dos conductores internos llevan la misma señal mono con la polaridad invertida; al llegar al mezclador, cualquier ruido eléctrico captado por el camino se cancela automáticamente, permitiendo tiradas largas de 10 metros sin zumbidos."
+      ],
+      "bullets": [
+        "Consulta el manual de tu teclado: si junto a 'OUTPUT L/R' pone 'Unbalanced', usa cables TS.",
+        "Si pone 'Balanced', utiliza dos cables TRS hacia entradas de línea balanceadas.",
+        "En directo con cables TS largos (> 5 metros), intercala una caja de inyección directa (DI) estéreo."
+      ],
+      "callout": null
+    },
+    {
+      "id": "el-peligro-de-conectar-mal-salida-auriculares",
+      "heading": "Qué pasa si usas un cable TRS en una salida de teclado o un TS en auriculares",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes compran un cable TRS creyendo que 'es mejor' y lo enchufan desde la salida de auriculares (Phones) de su teclado hacia una entrada mono de un amplificador o interfaz de audio. El resultado suele ser un sonido hueco, lejano y sin graves: al entrar señal estéreo en una entrada balanceada mono, la interfaz resta el canal izquierdo menos el derecho y cancela todo lo que está en el centro de la mezcla.",
+        "Para sacar audio desde una toma de auriculares hacia una mesa de mezclas o dos monitores activos sin perder calidad, necesitas un cable inserto o divisor en Y: una punta TRS estéreo que entra en el teclado y se bifurca en dos puntas TS mono (izquierda y derecha) que entran en dos canales independientes de la mesa."
+      ],
+      "bullets": [
+        "Cable TRS a TRS directo en toma de auriculares -> entrada de línea mono: cancelación de fase grave.",
+        "Cable TS mono en toma de auriculares: cortocircuita el anillo derecho a tierra y puede forzar el amplificador interno.",
+        "Solución correcta si tu piano solo tiene salida de auriculares: cable en Y (1 TRS macho a 2 TS macho)."
+      ],
+      "callout": {
+        "label": "Consejo de estudio",
+        "text": "Si tu teclado tiene salidas L/MONO y R dedicadas, úsalas siempre antes que la salida de auriculares para grabar; entregan un nivel de línea mucho más limpio y sin ruido de amplificación."
+      }
+    },
+    {
+      "id": "cables-en-pedales-de-sustain-y-expresion",
+      "heading": "TS y TRS en pedales: sustain básico, medio pedal y expresión",
+      "level": 2,
+      "paragraphs": [
+        "La distinción entre TS y TRS no afecta únicamente al audio; también determina qué pedales funcionan en tu teclado. Un pedal de sustain estándar de encendido/apagado utiliza un conector TS de un anillo. Sin embargo, si compras un pedal de medio pedal continuo (half-damper) compatible con pianos Yamaha, Roland o Kawai para lograr resonancias intermedias, el conector será obligatoriamente TRS.",
+        "Lo mismo ocurre con los pedales de expresión (Expression / Control Pedal) usados en sintetizadores y órganos para controlar el volumen o la apertura de un filtro con el pie. Estos pedales alojan un potenciómetro interno que recibe voltaje por un conductor, devuelve la posición por otro y cierra el circuito por el tercero, por lo que llevan cable TRS fijo de fábrica."
+      ],
+      "bullets": [
+        "Pedal Sustain ON/OFF (M-Audio SP-2): conector TS.",
+        "Pedal Half-Damper (Yamaha FC3A, Roland DP-10): conector TRS.",
+        "Pedal de Expresión (Roland EV-5, Yamaha FC7): conector TRS."
+      ],
+      "callout": null
+    },
+    {
+      "id": "paso-a-paso-comprobar-tu-cableado-sin-ruido",
+      "heading": "Lista de comprobación rápida para conectar tu teclado sin zumbidos",
+      "level": 2,
+      "paragraphs": [
+        "Si escuchas un zumbido constante (hum de 50/60 Hz) o un silbido eléctrico al conectar tu teclado a unos altavoces o a la interfaz del ordenador, el problema casi nunca está en el teclado sino en el cableado o en bucles de tierra. Sigue un orden lógico antes de comprar cables nuevos.",
+        "Primero, asegúrate de estar usando dos cables TS idénticos desde las salidas L y R hasta dos entradas de línea (no entradas de micrófono XLR ni entradas Hi-Z de guitarra). Segundo, mantén los cables de audio separados físicamente de los transformadores de corriente y regletas eléctricas, cruzándolos en ángulo recto si es inevitable que se toquen."
+      ],
+      "bullets": [
+        "Baja el volumen de los altavoces antes de enchufar o desenchufar cables TS/TRS para evitar chasquidos.",
+        "Activa el interruptor 'Line' en tu interfaz de audio si tiene selector Instrument/Line.",
+        "Usa cables apantallados de buena calidad entre 1,5 y 3 metros para reducir pérdidas en agudos."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué cables tener siempre en la funda",
+    "paragraphs": [
+      "Para cualquier teclista o estudiante que empiece a grabar o ensayar fuera de casa, el kit mínimo ideal consta de un par de cables Jack TS de 3 metros (preferiblemente con conectores metálicos desmontables y código de colores para distinguir L y R), un cable divisor en Y (TRS a doble TS) por si algún día tocas en un teclado sin salidas de línea, y un adaptador TRS de 3,5 mm a 6,35 mm de repuesto para tus auriculares.",
+      "Evita los cables de plástico moldeado ultrafinos de menos de 5 euros que se rompen en la soldadura tras diez conciertos. Invertir un poco más en cables de cobre libre de oxígeno con conectores robustos te ahorrará fallos intermitentes y ruidos molestos durante años."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cable de guitarra para conectar mi teclado a una interfaz o amplificador?",
+      "answer": "Sí, un cable estándar de guitarra eléctrica es un cable Jack TS mono no balanceado. Sirve perfectamente para conectar la salida L/MONO de tu teclado en distancias cortas (menos de 4 metros). Si quieres sonido estéreo real, necesitarás dos cables iguales, uno para L y otro para R."
+    },
+    {
+      "question": "¿Qué pasa si conecto un cable TRS en una salida no balanceada?",
+      "answer": "En la mayoría de teclados simplemente funcionará como si fuera un cable TS normal, o bien podría dejar un pin desconectado provocando una ligera caída de ganancia o ruido si la entrada del mezclador es balanceada. Por seguridad y estabilidad eléctrica, usa siempre cables TS en salidas no balanceadas."
+    },
+    {
+      "question": "¿Por qué mi teclado suena muy bajo y raro cuando lo grabo en el ordenador?",
+      "answer": "Es el síntoma clásico de conectar un cable TRS estéreo (desde la salida de auriculares del teclado) hacia una sola entrada balanceada mono de la interfaz de audio. Al restarse ambos canales se cancela el centro de la señal. Usa un cable en Y hacia dos entradas mono o las salidas L/R."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-soportes-teclado-piano-digital",
+    "mejores-pedales-sustain-universales-piano",
+    "mejores-banquetas-piano-teclado",
+    "mejores-auriculares-piano-digital"
+  ]
+}

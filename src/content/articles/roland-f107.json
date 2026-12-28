@@ -1,0 +1,251 @@
+{
+  "id": 166,
+  "slug": "roland-f107",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-mueble",
+  "title": "Roland F107: Diseño Minimalista Moderno y Bluetooth Integrado",
+  "metaDescription": "Análisis a fondo de Roland F107: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "roland f107 opiniones",
+  "secondaryKeywords": [
+    "roland f107 opiniones amazon",
+    "roland f107 opiniones precio",
+    "roland f107 opiniones calidad precio",
+    "roland f107",
+    "yamaha arius ydp-s35"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"roland f107 opiniones\" evaluando Roland F107, Yamaha Arius YDP-S35, Roland RP107 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Roland F107",
+    "Yamaha Arius YDP-S35",
+    "Roland RP107"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas PHA-4",
+    "action": "Martillo graduado con escape e Ivory Feel",
+    "polyphony": "256 voces",
+    "idealFor": "Pisos modernos y estudiantes de piano en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "9 min de lectura",
+  "wordCount": 1879,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Roland F107 es uno de los pianos digitales de mueble compacto más equilibrados para apartamentos modernos. Combina la reconocida mecánica contrapesada PHA-4 Standard, 256 voces de polifonía y el motor SuperNATURAL Piano con conectividad Bluetooth Audio y MIDI integrada, ocupando menos de 30 cm de profundidad con su tapa cerrada y ofreciendo tres pedales completos de serie.",
+  "comparisonTable": {
+    "caption": "Comparativa de pianos digitales de mueble compacto frente al Roland F107",
+    "headers": [
+      "Modelo",
+      "Teclado y polifonía",
+      "Bluetooth y conectividad",
+      "Profundidad y estilo",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Roland F107",
+        "PHA-4 Standard, 256 voces",
+        "Bluetooth Audio + MIDI, USB-B y USB-A",
+        "29,8 cm, mueble minimalista tapa plana",
+        "950 – 1.120 € / USD"
+      ],
+      [
+        "Yamaha Arius YDP-S35",
+        "GHS, 192 voces",
+        "Solo USB-B (sin Bluetooth)",
+        "29,6 cm, mueble slim moderno",
+        "980 – 1.150 € / USD"
+      ],
+      [
+        "Roland RP107",
+        "PHA-4 Standard, 256 voces",
+        "Bluetooth Audio + MIDI, USB-B y USB-A",
+        "41 cm, mueble vertical clásico con atril fijo",
+        "930 – 1.090 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland F107",
+      "badge": "Protagonista",
+      "bestFor": "Quienes buscan un piano de mueble moderno, ultracompacto y con Bluetooth Audio/MIDI",
+      "priceRange": "950 – 1.120 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard con escape",
+        "Motor SuperNATURAL Piano con 256 voces de polifonía",
+        "Bluetooth 4.2 Audio y MIDI + doble salida de auriculares",
+        "Mueble slim con tapa abatible que sirve de atril"
+      ],
+      "pros": [
+        "Ocupa poquísimo fondo en el salón (menos de 30 cm cerrado)",
+        "Bluetooth Audio para escuchar tu móvil por los altavoces del piano",
+        "256 voces de polifonía y triple pedal con medio pedal continuo"
+      ],
+      "cons": [
+        "Altavoces de 8 W x 2 suficientes para piso, pero no para salas enormes",
+        "Solo disponible en acabado negro mate (sin opción blanco o palisandro)"
+      ],
+      "analysis": "El Roland F107 hereda el diseño premiado del anterior F701 pero a un precio mucho más accesible, convirtiéndose en el hermano moderno del RP107. Lo primero que enamora al recibirlo en casa es su estética limpia: cuando cierras la tapa superior, el piano queda convertido en una consola minimalista de apenas 29,8 cm de profundidad que encaja en cualquier pasillo o salón pequeño; al abrirla, esa misma tapa actúa como un atril ancho para partituras o tablet. Bajo los dedos encontramos exactamente el mismo teclado PHA-4 Standard que montan pianos más caros de Roland, con superficie texturizada Ivory Feel, simulación de escape y una respuesta dinámica precisa desde el pianissimo hasta el fortissimo. Su motor SuperNATURAL Piano junto a las 256 voces de polifonía garantiza que nunca se corten notas aunque abuses del pedal sustain en obras románticas. Además, su conectividad Bluetooth Audio y MIDI funciona de maravilla con la app Roland Piano App, permitiéndote reproducir música desde Spotify por los altavoces del piano o estudiar partituras digitales sin cables por medio.",
+      "queryES": "Roland F107 piano digital mueble",
+      "queryUS": "Roland F107 88 key slim digital piano"
+    },
+    {
+      "name": "Yamaha Arius YDP-S35",
+      "badge": "Alternativa Clásica",
+      "bestFor": "Amantes del sonido de cola Yamaha CFX en formato slim sin necesidad de Bluetooth",
+      "priceRange": "980 – 1.150 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHS",
+        "Muestreo del piano de cola Yamaha CFX",
+        "192 voces de polifonía y VRM Lite",
+        "Disponible en negro, blanco y nogal claro"
+      ],
+      "pros": [
+        "Timbre brillante y cristalino del Yamaha CFX muy querido por profesores",
+        "Mayor variedad de acabados de madera y blanco mate",
+        "Control acústico inteligente (IAC) para estudiar a bajo volumen"
+      ],
+      "cons": [
+        "No incluye Bluetooth Audio ni Bluetooth MIDI de serie",
+        "La mecánica GHS es algo más ligera y veterana que la PHA-4 de Roland"
+      ],
+      "analysis": "El Yamaha Arius YDP-S35 es el rival directo del Roland F107 en formato de mueble estrecho. Su punto fuerte frente al Roland es la variedad estética —puedes comprarlo en blanco o madera clara si tu salón lo pide— y el carácter sonoro del piano de cola Yamaha CFX, que resulta muy nítido en agudos. Sin embargo, en el apartado técnico queda un paso por detrás: carece de Bluetooth inalámbrico y su acción GHS ofrece un tacto ligeramente más plástico y menos detallado en repeticiones rápidas que el teclado PHA-4 del F107.",
+      "queryES": "Yamaha Arius YDP-S35 piano digital",
+      "queryUS": "Yamaha Arius YDP-S35 slim digital piano"
+    },
+    {
+      "name": "Roland RP107",
+      "badge": "Alternativa Tradicional",
+      "bestFor": "Quienes prefieren la silueta clásica de piano vertical y tienen espacio extra",
+      "priceRange": "930 – 1.090 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard con Ivory Feel",
+        "Mismo motor SuperNATURAL y 256 voces",
+        "Bluetooth Audio/MIDI y triple pedal integrado",
+        "Mueble tradicional con tapa corredera"
+      ],
+      "pros": [
+        "Mismas entrañas sonoras y mecánicas que el F107 por un precio similar",
+        "Tapa deslizante tradicional muy cómoda y atril fijo elevado",
+        "Estética clásica de piano vertical tradicional"
+      ],
+      "cons": [
+        "Ocupa unos 11 cm más de profundidad que el F107",
+        "Diseño menos moderno para salones minimalistas"
+      ],
+      "analysis": "El Roland RP107 comparte exactamente el mismo corazón que el F107: teclado PHA-4, motor SuperNATURAL, 256 voces, altavoces de 8 W x 2 y Bluetooth dual. La única diferencia real está en la carpintería del mueble. Mientras el F107 apuesta por una caja estrecha con tapa abatible de diseño contemporáneo, el RP107 mantiene la estructura clásica de piano vertical con tapa corredera y mayor profundidad. Si tienes espacio de sobra y prefieres la presencia tradicional de un piano clásico, el RP107 te dará exactamente el mismo rendimiento musical.",
+      "queryES": "Roland RP107 piano digital",
+      "queryUS": "Roland RP107 88 key digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-minimalista-y-dimensiones-roland-f107",
+      "heading": "Diseño minimalista y medidas reales: por qué triunfa en pisos modernos",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los mayores frenos para comprar un piano de mueble en un apartamento urbano es el volumen visual y los centímetros que roba al salón. El Roland F107 resuelve este problema con un chasis estilizado de 136 cm de ancho por solo 29,8 cm de profundidad cuando la tapa está cerrada. Es prácticamente tan estrecho como un recibidor o una estantería fina.",
+        "La tapa superior se abre suavemente en una sola pieza, revelando el teclado y convirtiéndose automáticamente en un atril amplio con espacio de sobra para partituras abiertas o una tablet grande. Al no tener botones recargados en el frontal —los controles básicos están agrupados de forma discreta en el lateral izquierdo—, el aspecto general resulta limpio y elegante."
+      ],
+      "bullets": [
+        "Dimensiones cerrado: 1.360 x 298 x 781 mm y 34,5 kg de peso.",
+        "Tapa de una pieza que protege el teclado del polvo al cerrarse.",
+        "Pedalera fija de 3 pedales (Damper, Sostenuto y Soft) integrada en el mueble."
+      ]
+    },
+    {
+      "id": "tacto-pha4-y-motor-supernatural-piano",
+      "heading": "Tacto PHA-4 Standard y sonido SuperNATURAL: sensaciones bajo los dedos",
+      "level": 2,
+      "paragraphs": [
+        "En el plano puramente pianístico, las opiniones sobre el Roland F107 coinciden en que ofrece una experiencia muy por encima de lo habitual en muebles de entrada. Su teclado PHA-4 Standard incorpora contrapesado progresivo (más firme en los graves y más ligero en los agudos), escape perceptible al bajar la tecla despacio y un recubrimiento tipo marfil que absorbe ligeramente la humedad de los dedos.",
+        "El motor SuperNATURAL Piano no se limita a disparar grabaciones estáticas, sino que modela de forma continua la transición de timbre según la fuerza de pulsación y la resonancia de las cuerdas cuando pisas el pedal derecho. Con 256 voces de polifonía, puedes tocar obras densas o combinar piano con cuerdas sin temor a que se corten notas sostenidas."
+      ],
+      "bullets": [
+        "15 sonidos integrados seleccionados (pianos de cola, eléctricos, órganos y cuerdas).",
+        "Pedal de resonancia con detección continua para técnica de medio pedal.",
+        "Modo Twin Piano que divide el teclado en dos zonas idénticas para alumno y profesor."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Los altavoces de 8 W x 2 (12 cm cada uno) están calibrados para ofrecer claridad a volumen de hogar; si buscas potencia de concierto para una sala muy amplia, puedes conectar monitores externos o disfrutarlo con buenos auriculares."
+      }
+    },
+    {
+      "id": "bluetooth-audio-midi-y-roland-piano-app",
+      "heading": "Bluetooth Audio/MIDI y ecosistema con la Roland Piano App",
+      "level": 2,
+      "paragraphs": [
+        "Donde el Roland F107 saca clara ventaja a competidores como el Yamaha YDP-S35 es en la conectividad inalámbrica. Integra Bluetooth Audio y Bluetooth MIDI de serie. Gracias al Bluetooth Audio, puedes enviar música desde tu teléfono o tablet y escucharla a través de los altavoces del piano para tocar encima de tus canciones favoritas.",
+        "Por su parte, el Bluetooth MIDI te permite conectar de forma inalámbrica aplicaciones como Simply Piano, Flowkey, GarageBand o la propia Roland Piano App. Desde esta app oficial accedes a partituras digitales, metrónomo visual, grabador, tarjetas de lectura y selección rápida de los 15 sonidos sin memorizar combinaciones de teclas."
+      ],
+      "bullets": [
+        "Doble salida de auriculares (jack 6,35 mm y minijack 3,5 mm) para estudiar a dúo.",
+        "Puerto USB-B para ordenador y puerto USB-A para memorias flash.",
+        "377 canciones integradas para escuchar y practicar manos separadas."
+      ]
+    },
+    {
+      "id": "para-quien-conviene-el-roland-f107",
+      "heading": "Para quién sí vale la pena el Roland F107 y cuándo mirar otra opción",
+      "level": 2,
+      "paragraphs": [
+        "El Roland F107 es una elección redonda para adultos que empiezan o retoman el piano, familias que quieren un instrumento serio para niños en el salón sin destrozar la decoración, y estudiantes de grado elemental o medio de música que necesitan tres pedales fijos y un tacto fiable.",
+        "No lo recomendamos si necesitas mover el piano de habitación cada semana o llevarlo en coche a ensayos —para eso existe el portátil Roland FP-30X con la misma mecánica— ni si prefieres un mueble blanco o de madera clara, ya que el F107 se comercializa únicamente en negro mate."
+      ],
+      "bullets": [
+        "Sí: salones modernos y habitaciones estrechas que buscan estética minimalista.",
+        "Sí: estudiantes que usan tablet y apps inalámbricas a diario.",
+        "No: músicos que necesitan transportar el piano fuera de casa."
+      ]
+    },
+    {
+      "id": "montaje-y-accesorios-recomendados",
+      "heading": "Montaje en casa y accesorios que completan el Roland F107",
+      "level": 2,
+      "paragraphs": [
+        "Al ser un piano de mueble, el Roland F107 llega desmontado en una caja alargada de unos 42 kg totales. El ensamblaje entre dos personas lleva unos 30 a 40 minutos siguiendo el manual ilustrado: solo necesitas un destornillador de estrella para fijar los paneles laterales, la barra trasera y la pedalera.",
+        "Ten en cuenta que la caja no incluye banqueta ni auriculares en la versión estándar (salvo que compres un pack específico de tienda). Añadir una banqueta regulable en negro mate a juego y unos auriculares cerrados de impedancia media-baja te permitirá sacarle todo el partido desde el primer día."
+      ],
+      "bullets": [
+        "Banqueta fija o regulable en acabado negro mate.",
+        "Auriculares cerrados cómodos con adaptador de 6,35 mm o 3,5 mm.",
+        "Paño de microfibra seco para limpiar el acabado negro mate sin rayarlo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué comprobar antes de pedir el Roland F107 en Amazon",
+    "paragraphs": [
+      "Antes de confirmar tu pedido en Amazon España o Estados Unidos, revisa las condiciones de entrega del transportista, ya que la caja supera los 40 kg y en algunos edificios sin ascensor conviene coordinar la subida a domicilio. Comprueba también si el listado incluye únicamente el piano con su pedalera y adaptador de corriente o si se trata de un paquete con banqueta y auriculares.",
+      "Si dudas entre el Roland F107 y el Roland RP107, mide el fondo disponible en tu pared: con menos de 35 cm libres, el F107 encaja como un guante y aporta ese toque contemporáneo que lo hace lucir bien incluso cuando no estás tocando."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Roland F107 incluye banqueta en la caja?",
+      "answer": "De serie, el Roland F107 incluye el mueble completo con los tres pedales, el adaptador de corriente y el cable de alimentación, pero no incluye banqueta ni auriculares salvo que adquieras un pack promocional de distribuidor."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Roland F107 y el Roland FP-30X?",
+      "answer": "Ambos comparten la mecánica de teclas PHA-4 Standard y la polifonía de 256 voces, pero el FP-30X es un piano portátil sin mueble fijo, tiene altavoces algo más potentes (11 W x 2) y salidas de audio dedicadas para escenario, mientras que el F107 viene con mueble slim y tres pedales integrados para el hogar."
+    },
+    {
+      "question": "¿Se puede usar el Roland F107 con auriculares por la noche?",
+      "answer": "Sí, incorpora dos tomas de auriculares en la parte inferior izquierda (una de 6,35 mm y otra de 3,5 mm) junto con la tecnología Headphones 3D Ambience, que recrea una sensación espacial natural para que estudiar en silencio no resulte fatigoso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-mueble-casa",
+    "yamaha-arius-ydp-145",
+    "roland-rp107",
+    "donner-ddp-80"
+  ]
+}

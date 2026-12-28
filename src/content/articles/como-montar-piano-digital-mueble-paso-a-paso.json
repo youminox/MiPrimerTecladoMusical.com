@@ -1,0 +1,232 @@
+{
+  "id": 222,
+  "slug": "como-montar-piano-digital-mueble-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-mueble",
+  "title": "Cómo Montar un Piano Digital de Mueble en Casa sin Dañar el Bastidor",
+  "metaDescription": "Guía práctica en español sobre como montar piano digital mueble: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para cas",
+  "primaryKeyword": "como montar piano digital mueble",
+  "secondaryKeywords": [
+    "como montar piano digital mueble paso a paso",
+    "como montar piano digital mueble principiantes",
+    "guia como montar piano digital mueble",
+    "consejos pianos digitales mueble"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"como montar piano digital mueble\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha Arius YDP-145",
+    "Roland RP107"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "Piano digital de mueble (35–42 kg)",
+    "polyphony": "Pedalera fija de 3 pedales",
+    "idealFor": "Hogar, salón o estudio doméstico permanente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "9 min de lectura",
+  "wordCount": 1859,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para montar un piano digital de mueble sin dañar el bastidor ni las roscas, realiza el ensamblaje siempre entre dos personas sobre una alfombra o el propio cartón de la caja. Monta primero la base inferior con la barra de los tres pedales y los paneles laterales, deja los tornillos al 80 % de apriete para cuadrar el conjunto, coloca el cuerpo del teclado encima con ayuda y aprieta todo en cruz al final.",
+  "comparisonTable": {
+    "caption": "Fases críticas del montaje de un piano digital de mueble y errores a evitar",
+    "headers": [
+      "Fase de montaje",
+      "Acción recomendada",
+      "Error frecuente",
+      "Herramienta necesaria"
+    ],
+    "rows": [
+      [
+        "1. Desembalaje",
+        "Abrir la caja en horizontal y usar los corchos de apoyo",
+        "Arrastrar las piezas de melamina sobre suelo duro",
+        "Cúter con precaución (corte superficial)"
+      ],
+      [
+        "2. Base y pedalera",
+        "Alinear la barra de 3 pedales y ajustar el tornillo estabilizador trasero",
+        "Olvidar bajar el tope de apoyo bajo el pedal central",
+        "Destornillador de estrella PH2 largo"
+      ],
+      [
+        "3. Paneles laterales y trasera",
+        "Presentar tornillos sin apretar al máximo hasta encajar todo",
+        "Usar atornillador eléctrico con par alto (pasa la rosca)",
+        "Destornillador manual PH2"
+      ],
+      [
+        "4. Colocación del teclado",
+        "Levantar el cuerpo principal entre dos personas y encajar guías",
+        "Intentar subirlo solo apoyándolo sobre una esquina",
+        "Dos adultos (peso 20–28 kg solo la consola)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha Arius YDP-145",
+      "badge": "Montaje Sencillo y Preciso",
+      "bestFor": "Familias y estudiantes que buscan un piano de mueble fiable con instrucciones muy claras",
+      "priceRange": "890 – 1.050 € / USD",
+      "keySpecs": [
+        "Teclado contrapesado GHS de 88 teclas y 3 pedales integrados",
+        "Peso total ensamblado de 38 kg (fácil de mover entre dos)",
+        "Muestreo de piano de cola Yamaha CFX y tapa deslizante"
+      ],
+      "pros": [
+        "Mecanizado milimétrico de los orificios y tuercas metálicas incrustadas de serie",
+        "Bolsitas de tornillería perfectamente etiquetadas por pasos",
+        "Tope estabilizador bajo la barra de pedales muy firme y fácil de regular"
+      ],
+      "cons": [
+        "Requiere un destornillador de estrella largo propio (no suele venir incluido)",
+        "La caja completa supera los 45 kg; conviene desembalar en la planta baja si hay escaleras estrechas"
+      ],
+      "analysis": "El Yamaha Arius YDP-145 es un ejemplo de buena ingeniería doméstica a la hora de montarlo en casa. A diferencia de muebles genéricos donde los tornillos roscan directamente sobre aglomerado frágil, Yamaha inserta casquillos metálicos en los paneles laterales para que el bastidor soporte años de estudio intenso sin coger holguras. Siguiendo su manual ilustrado paso a paso, dos personas tardan entre 35 y 45 minutos en dejarlo listo y nivelado.",
+      "queryES": "Yamaha Arius YDP-145 piano digital",
+      "queryUS": "Yamaha Arius YDP-145 digital piano"
+    },
+    {
+      "name": "Roland RP107",
+      "badge": "Bastidor Robusto con Tapa Integrada",
+      "bestFor": "Estudiantes que priorizan la acción de martillo PHA-4 y un mueble compacto muy estable",
+      "priceRange": "920 – 1.090 € / USD",
+      "keySpecs": [
+        "Teclado PHA-4 Standard con escape y triple pedalera fija",
+        "Peso ensamblado de 37 kg con fondo reducido (solo 41 cm)",
+        "Bluetooth Audio/MIDI y doble salida de auriculares"
+      ],
+      "pros": [
+        "Mueble muy rígido una vez fijada la tabla trasera completa",
+        "Cableado interno limpio con guías y clips plásticos para que no cuelgue nada",
+        "Fácil de nivelar en suelos ligeramente irregulares gracias al apoyo de la pedalera"
+      ],
+      "cons": [
+        "El ajuste de la tapa deslizante requiere alinear bien ambos laterales antes de apretar del todo",
+        "Como en casi todos los modelos, hace falta ayuda física para elevar la consola superior"
+      ],
+      "analysis": "El Roland RP107 combina un formato estrecho ideal para pisos modernos con una estructura de mueble sorprendentemente sólida. Su montaje sigue el esquema clásico en U invertida: se unen las patas laterales a la caja de pedales inferior, se atornilla el panel trasero que da rigidez lateral al conjunto y finalmente se encaja la consola superior con sus conectores de audio y pedales. Si respetas el orden de apriete progresivo, no genera ningún crujido al tocar fortísimos.",
+      "queryES": "Roland RP107 piano digital",
+      "queryUS": "Roland RP107 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-y-herramientas-antes-de-abrir",
+      "heading": "Preparación del espacio y herramientas que necesitas antes de abrir la caja",
+      "level": 2,
+      "paragraphs": [
+        "Un piano digital de mueble llega en una caja larga y pesada (entre 42 y 55 kilos según el modelo). El primer error es intentar meter la caja entera en un dormitorio pequeño sin espacio de maniobra o arrastrar las piezas por el parqué. Despeja una zona de al menos 2 x 2 metros y extiende una manta vieja o las propias solapas de cartón de la caja para proteger tanto el suelo como el acabado laminado del mueble.",
+        "En cuanto a herramientas, guarda el taladro atornillador eléctrico en el armario. Un par de giro excesivo puede pasar de rosca los insertos o astillar la madera al hacer tope. Todo lo que necesitas es un destornillador manual de estrella PH2 de buena empuñadura (con punta magnética si es posible) y las manos de otra persona adulta para la parte final."
+      ],
+      "bullets": [
+        "Destornillador de estrella PH2 largo (mínimo 15 cm de vástago para acceder a rincones).",
+        "Manta o cartón limpio en el suelo para apoyar la consola boca abajo si hiciera falta.",
+        "Recipiente o cuenco para vaciar los tornillos agrupados por tamaño y evitar que rueden."
+      ],
+      "callout": {
+        "label": "Advertencia importante",
+        "text": "Nunca uses un atornillador eléctrico con impacto para montar muebles de piano. Apretar a mano te permite sentir exactamente cuándo hace tope el tornillo."
+      }
+    },
+    {
+      "id": "montaje-base-pedales-y-paneles-laterales",
+      "heading": "Paso 1 y 2: Armar la pedalera inferior, los laterales y el panel trasero",
+      "level": 2,
+      "paragraphs": [
+        "Comienza montando las patas estabilizadoras (los soportes en L que evitan que el piano vuelque hacia delante) en la parte inferior de los dos paneles laterales. Acto seguido, coloca la caja metálica o barra de los tres pedales entre ambos laterales y encaja los tornillos principales sin llegar a apretarlos a muerte; dejar un milímetro de holgura facilita encajar el tablero trasero.",
+        "El panel trasero de madera no es meramente decorativo: es la viga estructural que impide que el piano se balancee lateralmente cuando tocas pasajes rápidos. Atorníllalo siguiendo el orden indicado en el manual, verificando que los cantos quedan perfectamente enrasados con los paneles laterales antes de fijar las escuadras."
+      ],
+      "bullets": [
+        "Comprueba que el cable de la pedalera queda mirando hacia atrás o por el canal previsto antes de cerrar.",
+        "Fija los pequeños topes antivuelco traseros si tu modelo los incluye.",
+        "Revisa que las guías metálicas superiores de la tapa deslizante queden niveladas."
+      ],
+      "callout": null
+    },
+    {
+      "id": "colocacion-consola-superior-y-cableado",
+      "heading": "Paso 3: Subir el cuerpo del teclado entre dos personas y conectar cables",
+      "level": 2,
+      "paragraphs": [
+        "La consola superior aloja las 88 teclas contrapesadas, los martillos metálicos, los altavoces y la electrónica, por lo que concentra más de la mitad del peso total. Sujétala siempre por los extremos sólidos de la carcasa (nunca por el teclado expuesto ni por la tapa corredera si ya está instalada) y bájala verticalmente sobre los soportes de los paneles laterales hasta que encaje en las espigas guía.",
+        "Una vez asegurada la consola con sus tornillos inferiores, pasa a la parte trasera o inferior para conectar dos cables esenciales: el cable multipin de la barra de pedales y el cable de alimentación eléctrica que va al transformador. Encaja los conectores hasta escuchar un clic firme sin forzar la orientación de los pines, y sujeta el cable sobrante con las grapas adhesivas incluidas para que no golpee contra las rodillas al tocar."
+      ],
+      "bullets": [
+        "Asegúrate de que el cable de los pedales no quede pinzado entre la madera y la consola.",
+        "Conecta los cuatro tornillos de sujeción del teclado en diagonal (cruz) para repartir la presión.",
+        "Coloca los tapones plásticos embellecedores sobre las cabezas de los tornillos visibles."
+      ],
+      "callout": null
+    },
+    {
+      "id": "ajuste-tornillo-estabilizador-de-pedales",
+      "heading": "El paso que casi todo el mundo olvida: el tornillo de apoyo de los pedales",
+      "level": 2,
+      "paragraphs": [
+        "Debajo de la caja de los tres pedales encontrarás un tornillo negro con base de goma o plástico roscado hacia el suelo. Mucha gente termina de montar el piano, lo enchufa y empieza a tocar sin girar ese ajustador. El resultado es que, al pisar el pedal de sustain con fuerza, toda la barra horizontal flexiona hacia abajo y puede llegar a rajar los anclajes laterales con el tiempo.",
+        "Una vez que hayas colocado el piano en su ubicación definitiva en la habitación, gira ese tornillo regulador en sentido horario o antihorario hasta que toque firmemente el suelo y quede haciendo presión constante. Si cambias el piano de habitación en el futuro, acuérdate de subirlo un poco antes de arrastrar o levantar el mueble."
+      ],
+      "bullets": [
+        "El regulador debe tocar el suelo sin levantar las patas laterales del piano.",
+        "Si el suelo tiene moqueta o alfombra gruesa, comprueba la firmeza tras las primeras semanas de uso.",
+        "Evita apoyar todo el peso del cuerpo sobre los pedales si el regulador no está bajado."
+      ],
+      "callout": {
+        "label": "Truco de mantenimiento",
+        "text": "Si notas que el piano cojea levemente en un suelo antiguo, coloca fieltros finos bajo una de las patas traseras antes de ajustar el tope central de la pedalera."
+      }
+    },
+    {
+      "id": "comprobacion-final-antes-de-estrenar",
+      "heading": "Pruebas de funcionamiento tras el montaje y cómo moverlo sin romperlo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de guardar la caja o tirar los embalajes, realiza una comprobación completa de cinco minutos. Enciende el piano, prueba todas las teclas desde el La grave hasta el Do agudo verificando que ninguna roza con los laterales ni hace clic extraño, y comprueba los tres pedales: el derecho debe sostener las notas, el izquierdo suavizar el timbre y el central activar el modo sostenuto.",
+        "Si alguna vez necesitas mover el piano de mueble para limpiar detrás o cambiarlo de pared, nunca lo empujes desde la parte superior ni tires de la consola. Levántalo ligeramente entre dos personas agarrando por debajo de los paneles laterales o deslízalo sobre patines de fieltro para no descuadrar las uniones de madera."
+      ],
+      "bullets": [
+        "Conserva las bolsas originales de tornillos de repuesto y el manual en un sobre pegado bajo el piano.",
+        "Deja al menos 3–5 cm de separación respecto a la pared si el panel trasero tiene rejillas de ventilación.",
+        "Coloca la banqueta centrada frente al Do central (C4) regulando la altura para que los antebrazos queden horizontales."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: modelos de mueble fáciles de ensamblar",
+    "paragraphs": [
+      "Si te preocupa que el montaje sea complejo o que el mueble cojee con el paso del tiempo, apuesta por marcas consolidadas como Yamaha o Roland. Tanto el Yamaha Arius YDP-145 como el Roland RP107 ofrecen tolerancias de fabricación muy precisas, instrucciones gráficas claras en español y herrajes metálicos resistentes que permiten incluso desmontar y volver a montar el piano si te mudas de piso.",
+      "Antes de comprar, mide el ancho disponible (unos 135 a 140 cm de media) y confirma si el repartidor entrega a pie de calle o sube el bulto hasta tu domicilio, ya que una caja de casi 50 kilos requiere planificación previa si vives en un piso sin ascensor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo se tarda en montar un piano digital de mueble?",
+      "answer": "Entre dos personas con un destornillador manual adecuado se tarda entre 35 y 55 minutos desde que se abre la caja hasta que se conectan los cables y se coloca la tapa. La mayor parte del tiempo se dedica a desembalar protecciones con cuidado para no rayar el acabado."
+    },
+    {
+      "question": "¿Puedo montar un piano digital de mueble yo solo sin ayuda?",
+      "answer": "Puedes armar la base, la pedalera y los paneles laterales tú solo sin problemas, pero para levantar la consola del teclado (que pesa entre 20 y 28 kilos y mide 1,35 metros de largo) y encajarla en las guías superiores sin dañar la madera es imprescindible pedir ayuda a otra persona durante cinco minutos."
+    },
+    {
+      "question": "¿Se puede desmontar el piano si me mudo de casa?",
+      "answer": "Sí, los pianos de mueble actuales están pensados para montarse y desmontarse con tornillos roscados en casquillos metálicos. En una mudanza basta con desenchufar el cable de la pedalera, retirar la consola superior y proteger las teclas con una manta acolchada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-mueble-casa",
+    "yamaha-arius-ydp-145",
+    "roland-rp107",
+    "donner-ddp-80"
+  ]
+}

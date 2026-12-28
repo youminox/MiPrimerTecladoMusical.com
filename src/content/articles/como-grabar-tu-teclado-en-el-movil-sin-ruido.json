@@ -1,0 +1,229 @@
+{
+  "id": 238,
+  "slug": "como-grabar-tu-teclado-en-el-movil-sin-ruido",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "teclados-portatiles-principiantes",
+  "title": "Cómo Grabar el Sonido Directo de tu Teclado en el Móvil (Sin Micrófono)",
+  "metaDescription": "Aprende a grabar el sonido directo de tu teclado o piano digital en el móvil sin ruido ambiente: cable USB Audio, interfaz de audio, adaptadores OTG y trucos.",
+  "primaryKeyword": "grabar sonido teclado directo al movil",
+  "secondaryKeywords": [
+    "grabar sonido teclado directo al movil paso a paso",
+    "grabar sonido teclado directo al movil principiantes",
+    "guia grabar sonido teclado directo al movil",
+    "consejos teclados portatiles principiantes"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"grabar sonido teclado directo al movil\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Casio Casiotone CT-S300"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 teclas",
+    "action": "Sensible al tacto",
+    "polyphony": "48 voces",
+    "idealFor": "Grabar covers y clases en móvil"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1728,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar el sonido de tu teclado directo al móvil sin capturar ruido de la habitación ni clics de teclas, necesitas enviar la señal por cable en lugar de usar el micrófono del teléfono. La forma más limpia y moderna es mediante un teclado con USB Audio integrado conectado con un cable OTG; si tu teclado solo tiene salida de auriculares o línea, necesitarás una pequeña interfaz de audio compatible con smartphone.",
+  "comparisonTable": {
+    "caption": "Métodos para grabar el audio directo del teclado en el teléfono móvil",
+    "headers": [
+      "Método de conexión",
+      "Calidad de sonido",
+      "Estéreo real",
+      "Equipo necesario"
+    ],
+    "rows": [
+      [
+        "USB Audio directo (OTG)",
+        "Excelente (digital sin pérdidas)",
+        "Sí, estéreo limpio",
+        "Teclado con USB Audio + adaptador USB-C/Lightning"
+      ],
+      [
+        "Interfaz de audio USB",
+        "Excelente (nivel estudio)",
+        "Sí (en interfaces de 2 entradas)",
+        "Interfaz Class Compliant + cables Jack + OTG"
+      ],
+      [
+        "Grabador portátil tipo iRig",
+        "Buena (depende del modelo)",
+        "Mono en modelos básicos",
+        "Adaptador interfaz guitarra/teclado para móvil"
+      ],
+      [
+        "Cable TRRS directo al jack",
+        "Baja (suele saturar o ir en mono)",
+        "No (entrada de micro es mono)",
+        "Cable divisor TRRS (no recomendado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Con USB Audio Integrado",
+      "bestFor": "Principiantes que quieren grabar audio directo al móvil o PC con un solo cable",
+      "priceRange": "200 – 245 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles a la pulsación",
+        "Interfaz de audio y MIDI integrada por puerto USB-B",
+        "650 sonidos y 260 estilos de acompañamiento"
+      ],
+      "pros": [
+        "Envía audio digital directo al móvil sin necesidad de interfaz externa",
+        "Permite grabar vídeo en la app de cámara tomando el audio limpio del teclado",
+        "Muy completo para empezar a tocar y grabar maquetas en casa"
+      ],
+      "cons": [
+        "Necesita un adaptador USB-B a USB-C o Lightning OTG (no incluido)",
+        "Teclas sin contrapeso tipo órgano/sintetizador"
+      ],
+      "analysis": "El Yamaha PSR-E383 resuelve de raíz el problema de grabar en el móvil sin ruido ambiente gracias a su interfaz USB Audio integrada en el propio puerto USB TO HOST. Mientras muchos teclados económicos solo envían datos MIDI por USB (que no suenan por sí solos en la cámara del teléfono), el PSR-E383 transmite el sonido estéreo real de sus 650 voces directamente hacia Android o iPhone mediante un simple cable de impresora USB-B y un adaptador OTG. Así puedes grabarte en vídeo tocando una canción con acompañamientos y escuchar el resultado limpio, sin el golpe plástico de las teclas ni el ladrido de un perro de fondo.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 keyboard"
+    },
+    {
+      "name": "Casio Casiotone CT-S300",
+      "badge": "Ligero y Portátil",
+      "bestFor": "Quienes buscan un teclado ultraligero para practicar y conectar por audio/MIDI",
+      "priceRange": "155 – 185 € / USD",
+      "keySpecs": [
+        "61 teclas con sensibilidad al tacto y asa de transporte",
+        "Salida estéreo minijack 3.5 mm y puerto micro-USB MIDI",
+        "Funciona con pilas AA o adaptador de corriente"
+      ],
+      "pros": [
+        "Peso pluma (3,3 kg) ideal para moverlo por toda la casa",
+        "Rueda de Pitch Bend poco habitual en este rango de precio",
+        "Compatible con la app Chordana Play / Casio Music Space"
+      ],
+      "cons": [
+        "Su puerto USB solo transmite MIDI, no audio digital directo",
+        "Para grabar su sonido real en el móvil requiere una interfaz de audio externa"
+      ],
+      "analysis": "El Casio Casiotone CT-S300 es uno de los teclados portátiles más cómodos para empezar por su tamaño compacto, teclas con bordes redondeados y buen tacto sensible. En cuanto a grabación en el móvil, es un ejemplo perfecto de lo que conviene revisar antes de comprar cables: su puerto micro-USB envía MIDI para usar apps educativas, pero no transmite audio directo. Para grabar sus propios sonidos en el smartphone sin micrófono, basta conectar su salida de auriculares (minijack 3.5 mm) a una pequeña interfaz de audio USB estéreo conectada al teléfono, logrando una toma limpia sin ruido de sala.",
+      "queryES": "Casio Casiotone CT-S300",
+      "queryUS": "Casio Casiotone CT-S300"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suena-mal-con-microfono-y-cable-simple",
+      "heading": "Por qué falla grabar con el micro del móvil o con un cable barato",
+      "level": 2,
+      "paragraphs": [
+        "Cuando colocas el teléfono sobre una mesa para grabarte tocando, el micrófono capta los altavoces del teclado mezclados con el rebote acústico de la habitación, el tecleo mecánico de los dedos e incluso cualquier ruido exterior. El resultado suena lejano, hueco y poco definido.",
+        "El error más común al intentar evitar esto es comprar un cable auxiliar minijack normal y enchufarlo en el teléfono. Los móviles no tienen entrada de línea estéreo: el conector de auriculares (o el adaptador USB-C a jack) espera una señal de micrófono mono con impedancia y voltaje mucho menores. Al meter la salida de auriculares del teclado ahí, el audio distorsiona, se escucha saturado o directamente el móvil no lo detecta."
+      ],
+      "bullets": [
+        "La salida de auriculares de un teclado es señal de línea/auriculares estéreo amplificada.",
+        "La entrada de un móvil espera un micrófono mono de muy bajo nivel.",
+        "Conectar ambos sin adaptador o interfaz provoca saturación o silencio."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Antes de comprar ningún cable, revisa el manual de tu teclado para comprobar si su puerto USB transmite 'USB Audio' o solo 'USB MIDI'. Esa diferencia define todo el montaje."
+      }
+    },
+    {
+      "id": "metodo-1-cable-usb-audio-directo",
+      "heading": "Método 1: Grabar en digital con un solo cable (si tu teclado tiene USB Audio)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pianos digitales y teclados actuales —como el Yamaha PSR-E383, Roland FP-10/FP-30X o Yamaha P-145/P-225— incorporan una tarjeta de sonido interna en su puerto USB. Esto te permite enviar el audio digital puro desde el teclado hasta el teléfono sin pasar por cables analógicos ni ruido eléctrico.",
+        "Solo necesitas el cable USB adecuado (normalmente USB-B a USB-A, como el de impresora) unido a un adaptador OTG USB-C para Android/iPhone 15-16, o el adaptador Lightning a USB original de Apple para iPhones anteriores. Al enchufarlo, la propia app de cámara del móvil reconocerá el teclado como micrófono externo automáticamente."
+      ],
+      "bullets": [
+        "Conecta el cable USB del teclado al adaptador OTG y este al móvil.",
+        "Abre la app de Cámara o una app de grabación de vídeo/audio.",
+        "Haz una prueba de 5 segundos y comprueba que al golpear la mesa no se oye nada, solo el piano."
+      ]
+    },
+    {
+      "id": "metodo-2-interfaz-de-audio-portatil",
+      "heading": "Método 2: Usar una interfaz de audio USB (válido para cualquier teclado)",
+      "level": 2,
+      "paragraphs": [
+        "Si tu teclado tiene unos años o su puerto USB es únicamente MIDI (como ocurre en el Casio CT-S300 o en teclados de iniciación económicos), la solución profesional y definitiva es usar una interfaz de audio USB Class Compliant de 2 entradas, como una Focusrite Scarlett 2i2, Steinberg UR22C o Behringer UCA222.",
+        "El esquema es sencillo: sacas el sonido desde las salidas Line Out (L/R) o desde la toma de auriculares del teclado mediante un cable en Y hacia las dos entradas de la interfaz. La interfaz convierte esa señal analógica en audio digital limpio y la envía al móvil a través del adaptador OTG."
+      ],
+      "bullets": [
+        "Ajusta la ganancia (Gain) de la interfaz al mínimo al empezar y súbela poco a poco.",
+        "Vigila que el LED de señal se ilumine en verde/ámbar, nunca en rojo (clipping).",
+        "Conecta tus auriculares a la interfaz para escuchar lo que tocas sin latencia."
+      ]
+    },
+    {
+      "id": "como-grabar-video-y-audio-sincronizados",
+      "heading": "Cómo grabar vídeo para redes sociales o profesores sin desincronización",
+      "level": 2,
+      "paragraphs": [
+        "Si tu objetivo es enviar un ejercicio a tu profesor de música o subir un cover a Instagram, TikTok o YouTube, lo más práctico es capturar imagen y audio directo al mismo tiempo. En iPhone, la cámara nativa suele tomar automáticamente la entrada de audio USB externa en cuanto la conectas.",
+        "En algunos teléfonos Android, la cámara de serie ignora los micrófonos USB y sigue grabando con el micro interno. Si notas que al tocar se sigue oyendo el ruido de la habitación, instala una aplicación gratuita como Open Camera, entra en Ajustes de vídeo > Fuente de audio y selecciona 'Micrófono externo (si está presente)'."
+      ],
+      "bullets": [
+        "Activa el 'Modo Avión' antes de grabar para evitar cortes por llamadas o interferencias.",
+        "Mantén el volumen maestro del teclado al 70-80 % para tener buena relación señal-ruido.",
+        "Graba primero un clip corto de prueba y escúchalo con auriculares antes de tocar toda la pieza."
+      ]
+    },
+    {
+      "id": "solucion-problemas-ruido-zumbido-latencia",
+      "heading": "Cómo eliminar zumbidos eléctricos y cortes en la grabación",
+      "level": 2,
+      "paragraphs": [
+        "A veces, incluso grabando por cable, aparece un leve zumbido grave (hum de 50/60 Hz) o un chisporroteo de fondo. Suele deberse a un bucle de masa eléctrico entre el cargador del móvil, la fuente del teclado y otros aparatos enchufados en la misma regleta.",
+        "Desenchufa el cargador del teléfono mientras grabas y, si tu teclado permite funcionar con pilas durante la toma, notarás que el silencio de fondo es absoluto. Revisa también que las clavijas Jack estén insertadas hasta el fondo y evita enrollar cables de audio junto a transformadores de corriente."
+      ],
+      "bullets": [
+        "Desconecta el móvil de la corriente durante la grabación.",
+        "Usa cables blindados cortos (1,5 a 3 metros máximo) para evitar interferencias.",
+        "En interfaces USB alimentadas por el móvil, comprueba que la batería del teléfono supere el 30 %."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué cable o equipo elegir",
+    "paragraphs": [
+      "Antes de gastar dinero en accesorios, comprueba la parte trasera de tu teclado. Si ves un puerto USB TO HOST y en las especificaciones del fabricante figura 'Audio Interface' o 'USB Audio', te bastará con un cable USB-B y un adaptador OTG de unos 10 € / USD para grabar con calidad de estudio en tu teléfono.",
+      "Si estás por comprar tu primer teclado y sabes que quieres grabarte a menudo para redes sociales o clases online, prioriza modelos que ya integren USB Audio como el Yamaha PSR-E383. Si ya tienes un teclado básico solo con salida de auriculares, una interfaz USB estéreo económica te servirá tanto para el móvil como para grabar en ordenador en el futuro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cable de guitarra barato de USB a Jack para grabar en el móvil?",
+      "answer": "No es recomendable para teclados. Esos cables económicos suelen ser mono, tienen conversores de baja calidad con mucho ruido de fondo y no están pensados para la señal estéreo ni el rango dinámico de un piano digital."
+    },
+    {
+      "question": "¿Si conecto el teclado por Bluetooth MIDI al móvil se graba el sonido?",
+      "answer": "No. El Bluetooth MIDI solo envía órdenes digitales (qué nota pulsaste y con qué fuerza), pero no transmite el audio real de los altavoces de tu teclado. Para grabar sonido real necesitas conexión por cable USB Audio o interfaz."
+    },
+    {
+      "question": "¿Cómo escucho lo que estoy tocando si conecto el cable en la salida de auriculares del teclado?",
+      "answer": "Si usas la salida de auriculares del teclado para ir hacia una interfaz, los altavoces internos se silenciarán. Para escucharte, debes conectar tus auriculares directamente a la salida de monitorización de la interfaz de audio o usar un adaptador divisor pasivo (aunque lo ideal es monitorizar desde la interfaz)."
+    },
+    {
+      "question": "¿Sirve este método para dar clases de piano por Zoom o WhatsApp?",
+      "answer": "Sí. Al conectar el teclado por USB Audio o interfaz de audio, aplicaciones de videollamada en el móvil o tablet captan el sonido limpio del instrumento sin ecos, mejorando muchísimo lo que escucha tu profesor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-teclados-musicales-principiantes",
+    "mejores-teclados-musicales-ninos",
+    "yamaha-psr-e383",
+    "casio-casiotone-ct-s300"
+  ]
+}

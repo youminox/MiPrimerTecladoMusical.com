@@ -1,0 +1,205 @@
+{
+  "id": 298,
+  "slug": "resonancia-de-cuerdas-y-damper-piano-digital",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-mueble",
+  "title": "Qué Es la Resonancia de Cuerdas y Damper en un Piano Digital Moderno",
+  "metaDescription": "Guía práctica en español sobre resonancia de cuerdas piano digital: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para ",
+  "primaryKeyword": "resonancia de cuerdas piano digital",
+  "secondaryKeywords": [
+    "resonancia de cuerdas piano digital paso a paso",
+    "resonancia de cuerdas piano digital principiantes",
+    "guia resonancia de cuerdas piano digital",
+    "consejos pianos digitales mueble"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"resonancia de cuerdas piano digital\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha Arius YDP-145",
+    "Roland RP107"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "GHS / PHA-4 Standard",
+    "polyphony": "192 a 256 voces",
+    "idealFor": "Pianistas que buscan realismo acústico en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1466,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La resonancia de cuerdas y la resonancia de damper (apagadores) son tecnologías de modelado acústico que simulan cómo vibran por simpatía las cuerdas vecinas dentro de un piano acústico al pulsar teclas o pisar el pedal derecho. Aportan profundidad, calidez y realismo espacial, evitando que el piano digital suene seco o artificial como una grabación estática.",
+  "comparisonTable": {
+    "caption": "Tipos de resonancia acústica en pianos digitales modernos",
+    "headers": [
+      "Tecnología",
+      "Qué simula en el piano real",
+      "Cuándo se nota más",
+      "Modelos que la integran"
+    ],
+    "rows": [
+      [
+        "Resonancia de cuerdas (String)",
+        "Vibración simpática entre cuerdas armónicamente relacionadas",
+        "Al mantener una tecla pulsada en silencio y golpear su octava",
+        "Roland RP107, Yamaha YDP-145 (VRM Lite)"
+      ],
+      [
+        "Resonancia de damper (Pedal)",
+        "Todas las cuerdas vibrando libres al levantar los apagadores",
+        "Al pisar el pedal derecho en acordes lentos y arpegios",
+        "Casi todos los pianos digitales de gama media"
+      ],
+      [
+        "Muestreo Key-Off",
+        "El roce sutil del fieltro al volver sobre la cuerda",
+        "Al soltar teclas tras notas cortas o staccato",
+        "Yamaha YDP-145, Roland RP107, Kawai KDP120"
+      ],
+      [
+        "Escala Dúplex (Aliquot)",
+        "Brillo de los tramos libres de cuerda en la zona aguda",
+        "En pasajes agudos con mucha expresión",
+        "Motores SuperNATURAL y VRM avanzados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha Arius YDP-145",
+      "badge": "Sonido CFX con VRM Lite",
+      "bestFor": "Hogares que buscan mueble clásico y timbre brillante tipo cola Yamaha",
+      "priceRange": "890 – 1.050 € / USD",
+      "keySpecs": [
+        "88 teclas GHS con acabado mate en negras",
+        "Muestras Yamaha CFX + Virtual Resonance Modeling Lite",
+        "Polifonía de 192 voces y mueble con 3 pedales"
+      ],
+      "pros": [
+        "VRM Lite recrea con naturalidad la resonancia de cuerdas y apagadores",
+        "Incluye muestras Key-Off y efecto Stereophonic Optimizer para auriculares",
+        "Mueble robusto con tapa deslizante y tres pedales con medio pedal"
+      ],
+      "cons": [
+        "La acción GHS es algo más ligera que la de modelos superiores",
+        "No cuenta con conectividad Bluetooth de serie"
+      ],
+      "analysis": "El Yamaha Arius YDP-145 demuestra por qué la resonancia digital marca la diferencia en un piano de mueble para casa. Gracias a su tecnología VRM Lite (Virtual Resonance Modeling Lite), el instrumento calcula en tiempo real cómo interactuarían las cuerdas y la tabla armónica del piano de cola Yamaha CFX según las notas que mantienes pulsadas y el recorrido del pedal damper. Al tocar baladas o repertorio clásico con pedal sostenido, el sonido respira con una amplitud orgánica muy agradable tanto por sus altavoces orientados hacia el intérprete como con auriculares.",
+      "queryES": "Yamaha Arius YDP-145",
+      "queryUS": "Yamaha Arius YDP-145"
+    },
+    {
+      "name": "Roland RP107",
+      "badge": "Máxima Expresividad y Polifonía",
+      "bestFor": "Estudiantes que priorizan realismo dinámico y Bluetooth integrado",
+      "priceRange": "850 – 980 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard con escape",
+        "Motor SuperNATURAL Piano con 256 voces",
+        "Bluetooth Audio y MIDI + 3 pedales con medio pedal"
+      ],
+      "pros": [
+        "El motor SuperNATURAL combina muestreo y modelado físico sin saltos de timbre",
+        "Polifonía de 256 voces para usar resonancias densas sin cortes",
+        "Teclado PHA-4 con tacto muy fiel y mecanismo de escape"
+      ],
+      "cons": [
+        "Mueble algo más compacto y minimalista que el Arius",
+        "Panel de control con botones básicos (mejor gestionado desde la app)"
+      ],
+      "analysis": "El Roland RP107 aborda la resonancia de cuerdas y damper desde un motor híbrido llamado SuperNATURAL Piano. En lugar de limitarse a reproducir un archivo de audio grabado por cada tecla, modela físicamente el comportamiento armónico de las cuerdas cuando pisas el pedal derecho o sostienes acordes en silencio. Sumado a sus 256 voces de polifonía y al tacto de la mecánica PHA-4 Standard, permite trabajar el medio pedal con gran precisión y percibir cómo el timbre cambia de forma continua desde un toque suave hasta un fortissimo contundente.",
+      "queryES": "Roland RP107",
+      "queryUS": "Roland RP107"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-ocurre-dentro-de-un-piano-acustico",
+      "heading": "Qué ocurre físicamente dentro de un piano acústico",
+      "level": 2,
+      "paragraphs": [
+        "Para entender por qué los fabricantes hablan tanto de resonancia en sus especificaciones, conviene mirar dentro de un piano de cola o vertical. Cada tecla acciona un macillo de fieltro que golpea una, dos o tres cuerdas afinadas a esa nota. En reposo, sobre casi todas las cuerdas descansa un apagador (damper) de fieltro que impide que vibren.",
+        "Cuando mantienes pulsada una tecla —o pisas el pedal derecho, que levanta todos los apagadores a la vez—, esas cuerdas quedan libres. Si en ese momento golpeas otra nota relacionada armónicamente (como su octava o su quinta), las ondas sonoras viajan por el aire y por el puente de madera haciendo vibrar por simpatía las cuerdas que estaban en silencio. Esa nube armónica sutil es la que da al piano acústico su aura tridimensional."
+      ]
+    },
+    {
+      "id": "diferencia-entre-resonancia-de-cuerdas-y-damper",
+      "heading": "Diferencia entre resonancia de cuerdas y resonancia de damper",
+      "level": 2,
+      "paragraphs": [
+        "Aunque suelen ir de la mano, no son exactamente lo mismo. La resonancia de cuerdas (String Resonance) se produce incluso sin pisar ningún pedal: ocurre únicamente entre las notas cuyas teclas mantienes físicamente presionadas en el teclado, generando armónicos limpios y selectivos entre intervalos concretos.",
+        "La resonancia de damper (Damper Resonance), en cambio, entra en juego al pisar el pedal de sustain. Al quedar liberadas todas las cuerdas del arpa virtual al mismo tiempo, el instrumento añade una reverberación interna compleja y rica en graves que simula el cuerpo entero del piano resonando como una caja acústica viva, no como un simple eco de sala."
+      ],
+      "bullets": [
+        "String Resonance: interacción directa entre teclas sujetas con los dedos.",
+        "Damper Resonance: respuesta global de todas las cuerdas al levantar los apagadores con el pedal.",
+        "En un piano barato sin estas funciones, el pedal solo alarga el sonido de cada nota aislada como si fuera un órgano."
+      ]
+    },
+    {
+      "id": "como-probar-si-tu-piano-digital-la-tiene",
+      "heading": "Cómo comprobar en diez segundos si tu piano digital simula bien la resonancia",
+      "level": 2,
+      "paragraphs": [
+        "Existe una prueba clásica muy fácil que puedes hacer en cualquier tienda de música o en tu propia casa. Coloca el dedo en el Do central y presiónalo muy despacio hasta el fondo, tan lento que no suene ningún martillo. Mantén esa tecla sujetada abajo sin soltarla.",
+        "Ahora, con la otra mano, golpea con fuerza y suelta inmediatamente el Do una octava más grave (staccato seco). En un piano acústico —y en un digital con buena resonancia de cuerdas como el YDP-145 o el RP107—, aunque hayas soltado la tecla grave, seguirás escuchando vibrar suavemente el Do central que mantienes sujeto. Si el silencio es absoluto, ese teclado carece de modelado de resonancia simpática."
+      ],
+      "callout": {
+        "label": "Prueba del pedal damper",
+        "text": "Pisa el pedal derecho y golpea brevemente un acorde agudo: un buen motor digital te permitirá oír un ligero zumbido armónico cálido de fondo, distinto a una reverb artificial."
+      }
+    },
+    {
+      "id": "importancia-de-la-polifonia-y-el-medio-pedal",
+      "heading": "Por qué la resonancia exige buena polifonía y soporte de medio pedal",
+      "level": 2,
+      "paragraphs": [
+        "Simular en tiempo real docenas de cuerdas vibrando consume capacidad de procesamiento. Si un teclado tiene solo 32 o 48 voces de polifonía y activas la resonancia de cuerdas junto con el pedal de sustain en un pasaje rápido, el procesador se quedará sin recursos y empezará a cortar notas antiguas de golpe.",
+        "Por eso los pianos digitales de mueble serios parten de 128, 192 o 256 voces de polifonía. Además, para exprimir la resonancia de damper hace falta un pedal compatible con medio pedal (half-pedaling), que permite levantar los apagadores parcialmente para dosificar cuánta resonancia quieres sin emborronar la armonía."
+      ]
+    },
+    {
+      "id": "cuando-importa-de-verdad-y-cuando-no",
+      "heading": "¿Es imprescindible para principiantes o solo para niveles avanzados?",
+      "level": 2,
+      "paragraphs": [
+        "Si estás en tus primeras semanas aprendiendo a leer notas básicas en un teclado portátil, no necesitas obsesionarte con el modelado físico de cuerdas. Sin embargo, en cuanto empiezas a tocar piezas con pedal, música romántica, bandas sonoras o baladas pop con auriculares, la diferencia entre un teclado con resonancia y uno sin ella es enorme en términos de disfrute e inspiración.",
+        "Además, entrenar el oído desde el principio con un piano digital que responde al pedal con realismo te enseña a dosificar los cambios de pedal para no ensuciar el sonido, un hábito clave si algún día te sientas frente a un piano acústico de conservatorio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué especificaciones revisar si buscas un piano digital con buena resonancia",
+    "paragraphs": [
+      "Busca términos específicos en la ficha técnica: Yamaha lo llama VRM o VRM Lite, Roland lo integra dentro de SuperNATURAL Piano Modeling, y Kawai lo denomina Acoustic Rendering / String & Damper Resonance. Evita modelos que solo mencionen 'Reverb' genérica pensando que es lo mismo.",
+      "Acompaña esa tecnología con al menos 128 voces de polifonía y una pedalera triple (o pedal continuo) que soporte medio pedal. Solo así notarás la transición suave entre un sonido seco y una resonancia envolvente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La resonancia de cuerdas es lo mismo que el efecto Reverb?",
+      "answer": "No. La reverb simula el eco de una habitación o sala de conciertos alrededor del instrumento. La resonancia de cuerdas y damper simula las vibraciones internas entre las propias cuerdas y la tabla armónica dentro de la caja del piano."
+    },
+    {
+      "question": "¿Se nota la resonancia cuando tocas con auriculares?",
+      "answer": "Sí, incluso más que con los altavoces integrados. Con unos buenos auriculares cerrados de estudio percibirás con total claridad los armónicos simpáticos y la cola sutil del pedal al soltar las teclas."
+    },
+    {
+      "question": "¿Puedo ajustar la intensidad de la resonancia en un piano digital?",
+      "answer": "En la mayoría de pianos de gama media como el Roland RP107 o el Yamaha YDP-145 puedes regular el nivel de resonancia o brillo desde las combinaciones de teclas o directamente desde su aplicación móvil oficial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-mueble-casa",
+    "yamaha-arius-ydp-145",
+    "roland-rp107",
+    "donner-ddp-80"
+  ]
+}

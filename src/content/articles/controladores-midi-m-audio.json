@@ -1,0 +1,272 @@
+{
+  "id": 175,
+  "slug": "controladores-midi-m-audio",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "controladores-midi-usb",
+  "title": "Mejores Teclados MIDI y Pedales M-Audio para Empezar en Casa",
+  "metaDescription": "Guía comercial de mejores teclados m-audio: comparamos las series vigentes en Amazon (M-Audio Keystation 61 MK3, M-Audio Oxygen 49 MKV, M-Audio Hammer 88) para acertar.",
+  "primaryKeyword": "mejores teclados m-audio",
+  "secondaryKeywords": [
+    "mejores teclados m-audio amazon",
+    "mejores teclados m-audio precio",
+    "mejores teclados m-audio calidad precio",
+    "m-audio keystation 61 mk3",
+    "m-audio oxygen 49 mkv"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en \"mejores teclados m-audio\" evaluando M-Audio Keystation 61 MK3, M-Audio Oxygen 49 MKV, M-Audio Hammer 88, M-Audio SP-2 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "M-Audio Keystation 61 MK3",
+    "M-Audio Oxygen 49 MKV",
+    "M-Audio Hammer 88",
+    "M-Audio SP-2"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "49, 61 y 88 teclas USB-MIDI",
+    "action": "Semicontrapesada, sinte o martillo",
+    "polyphony": "Depende de tu ordenador o app",
+    "idealFor": "Productores caseros y estudiantes con DAW"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "11 min de lectura",
+  "wordCount": 2261,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los teclados M-Audio destacan en Amazon por su relación calidad-precio y compatibilidad plug-and-play con Ableton Live, Logic Pro, FL Studio y GarageBand. Si buscas sencillez para tocar acordes a dos manos sin llenar el escritorio, el M-Audio Keystation 61 MK3 es la compra más equilibrada. Para producir beats con pads y faders elige el Oxygen 49 MKV, y si priorizas tacto real de piano, el Hammer 88 ofrece acción de martillo completa.",
+  "comparisonTable": {
+    "caption": "Comparativa de los principales controladores MIDI y accesorios M-Audio en Amazon",
+    "headers": [
+      "Modelo M-Audio",
+      "Teclas y acción",
+      "Controles extra",
+      "Perfil ideal",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "M-Audio Keystation 61 MK3",
+        "61 semicontrapesadas",
+        "Ruedas pitch/mod, transporte básico",
+        "Aprender y grabar en DAW sin líos",
+        "125 – 155 € / USD"
+      ],
+      [
+        "M-Audio Oxygen 49 MKV",
+        "49 sensibles tipo sinte",
+        "8 pads, 8 perillas, 9 faders, Smart Chord",
+        "Beatmaking y mezcla en estudio casero",
+        "135 – 165 € / USD"
+      ],
+      [
+        "M-Audio Hammer 88",
+        "88 acción martillo",
+        "Ruedas pitch/mod, fader de volumen",
+        "Pianistas que graban VST pesados",
+        "390 – 450 € / USD"
+      ],
+      [
+        "M-Audio SP-2",
+        "Pedal sustain universal",
+        "Selector de polaridad, base goma",
+        "Imprescindible para cualquiera de los tres",
+        "20 – 28 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "M-Audio Keystation 61 MK3",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Quienes quieren 5 octavas limpias para tocar a dos manos en el ordenador",
+      "priceRange": "125 – 155 € / USD",
+      "keySpecs": [
+        "61 teclas tamaño completo semicontrapesadas sensibles a la velocidad",
+        "Alimentación directa por USB sin transformador externo",
+        "Botones de octava, transporte DAW y ruedas de pitch/modulación"
+      ],
+      "pros": [
+        "Diseño estilizado que ocupa poquísimo fondo en el escritorio",
+        "5 octavas permiten tocar acordes y melodías simultáneamente",
+        "Incluye paquete de software (MPC Beats, Ableton Live Lite, AIR)"
+      ],
+      "cons": [
+        "No tiene pads de batería ni perillas asignables para efectos",
+        "Las teclas semicontrapesadas son ligeras comparadas con un piano real"
+      ],
+      "analysis": "El M-Audio Keystation 61 MK3 es desde hace años uno de los controladores MIDI más vendidos en Amazon España y Estados Unidos, y hay una razón clara: elimina todo lo superfluo para centrarse en un teclado de 5 octavas cómodo y barato. Sus teclas semicontrapesadas tienen algo más de cuerpo que un sintetizador plástico básico, lo que permite controlar la dinámica en instrumentos virtuales de piano, cuerdas o bajos sin cansar las muñecas. Al carecer de filas de pads o perillas arriba, su profundidad es de apenas 18,9 cm, cabiendo delante del monitor del ordenador sin desplazar el ratón. Incluye salida MIDI DIN de 5 pines trasera (útil si algún día compras módulos de sonido externos) y entrada para pedal de sustain de 6,3 mm.",
+      "queryES": "M-Audio Keystation 61 MK3 controlador MIDI",
+      "queryUS": "M-Audio Keystation 61 MK3 MIDI controller"
+    },
+    {
+      "name": "M-Audio Oxygen 49 MKV",
+      "badge": "Mejor para Producción",
+      "bestFor": "Productores de música urbana, electrónica y beatmakers que trabajan con Ableton o FL Studio",
+      "priceRange": "135 – 165 € / USD",
+      "keySpecs": [
+        "49 teclas sensibles a la velocidad",
+        "8 pads retroiluminados con Note Repeat + 8 perillas + 9 faders",
+        "Modos Smart Chord, Smart Scale y arpegiador integrado"
+      ],
+      "pros": [
+        "Mapeo automático con los DAW más populares del mercado",
+        "Funciones Smart Scale y Smart Chord ayudan a no dar notas falsas",
+        "Control completo de mezcla y filtros sin tocar el ratón"
+      ],
+      "cons": [
+        "49 teclas se quedan cortas para piezas pianísticas a dos manos",
+        "Tacto de teclas más ligero tipo sintetizador"
+      ],
+      "analysis": "Si tu objetivo principal no es estudiar repertorio pianístico tradicional, sino producir canciones completas en tu home studio, el M-Audio Oxygen 49 MKV supera al Keystation en control creativo. Esta quinta generación renovó por completo la electrónica interna incorporando automapeo instantáneo para Ableton Live, Logic Pro, Cubase y FL Studio: enchufas el cable USB y los 9 faders ya controlan el volumen de tus pistas mientras las 8 perillas mueven filtros o envíos de reverb. Sus 8 pads sensibles a la velocidad permiten programar ritmos de batería con dedos de forma mucho más orgánica que dibujando clics con el ratón. Además, los modos Smart Chord y Smart Scale bloquean el teclado en una tonalidad concreta para improvisar ideas rápidas sin errores.",
+      "queryES": "M-Audio Oxygen 49 MKV controlador MIDI",
+      "queryUS": "M-Audio Oxygen 49 MKV MIDI controller"
+    },
+    {
+      "name": "M-Audio Hammer 88",
+      "badge": "Tacto de Piano Real",
+      "bestFor": "Pianistas y compositores que graban librerías de piano VST y necesitan las 88 teclas",
+      "priceRange": "390 – 450 € / USD",
+      "keySpecs": [
+        "88 teclas totalmente contrapesadas con acción de martillo",
+        "Rango completo de 7 octavas + fader maestro asignable",
+        "Salida MIDI de 5 pines y tres entradas para pedales"
+      ],
+      "pros": [
+        "Sensación pianística genuina por debajo de los 450 € / USD",
+        "Construcción sólida de 17,5 kg pensada para no moverse al tocar fuerte",
+        "Incluye entradas para sustain, expresión y soft pedal"
+      ],
+      "cons": [
+        "No tiene altavoces ni sonidos propios (requiere PC/Mac)",
+        "Peso elevado si planeas transportarlo con frecuencia"
+      ],
+      "analysis": "El M-Audio Hammer 88 ocupa un nicho muy concreto y demandado: el del pianista que ya tiene buenas librerías de piano en su ordenador (como Keyscape, Pianoteq, Native Instruments Noire o Spitfire) y no quiere pagar por altavoces ni motores de sonido que no va a usar. Su mecanismo de acción de martillo graduado ofrece una resistencia realista en todo el recorrido de la tecla, permitiéndote ejecutar pasajes clásicos, jazz o baladas con el control dinámico que un teclado semicontrapesado jamás alcanza. Cuenta con entradas dedicadas para tres pedales y ruedas de pitch y modulación ergonómicas, aunque debes tener en cuenta que su peso de 17,5 kg pide una mesa muy robusta o un soporte en Z.",
+      "queryES": "M-Audio Hammer 88 controlador MIDI",
+      "queryUS": "M-Audio Hammer 88 MIDI controller"
+    },
+    {
+      "name": "M-Audio SP-2",
+      "badge": "Accesorio Imprescindible",
+      "bestFor": "Cualquier usuario de Keystation, Oxygen o Hammer que necesite pedal de sustain",
+      "priceRange": "20 – 28 € / USD",
+      "keySpecs": [
+        "Pedal metálico cromado estilo piano acústico",
+        "Interruptor de polaridad inferior para compatibilidad universal",
+        "Base de goma antideslizante y cable de 1,8 m con jack 6,3 mm"
+      ],
+      "pros": [
+        "Precio muy accesible y durabilidad probada durante años",
+        "No resbala sobre suelos de madera o baldosa",
+        "Funciona también con teclados Yamaha, Roland, Korg y Casio"
+      ],
+      "cons": [
+        "Solo actúa como interruptor on/off (no soporta medio pedal)",
+        "El cromado puede mostrar rayones tras mucho uso con calzado"
+      ],
+      "analysis": "Ningún controlador MIDI de M-Audio incluye pedal de sustain en la caja, y tocar acordes de piano en un ordenador sin pedal suena seco y cortado. El M-Audio SP-2 es el compañero estándar de la propia marca y uno de los accesorios musicales mejor valorados en Amazon. Su chasis pesado con base de goma evita que salga volando por debajo de la mesa al pisarlo, y su selector de polaridad en la parte inferior garantiza que la señal funcione en el sentido correcto tanto en controladores M-Audio como en cualquier teclado portátil que ya tengas en casa.",
+      "queryES": "M-Audio SP-2 pedal sustain",
+      "queryUS": "M-Audio SP-2 sustain pedal"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-controlador-midi-y-que-necesitas",
+      "heading": "Qué es un controlador MIDI M-Audio (y por qué no suena solo)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir cualquiera de estos modelos al carrito, conviene aclarar una duda habitual entre principiantes: un controlador MIDI no tiene altavoces ni genera sonido por sí mismo. Su función es enviar mensajes digitales (qué nota has pulsado, con qué fuerza y durante cuánto tiempo) a través de un cable USB hacia tu ordenador, iPad o teléfono móvil.",
+        "Es el software de tu dispositivo —un programa de grabación llamado DAW como GarageBand, Ableton Live, Logic Pro o FL Studio, o una app educativa como Simply Piano— quien convierte esos datos en sonido de piano, sintetizador o batería. La gran ventaja es que por 130 € / USD obtienes un teclado de estudio capaz de sonar como un piano de cola grabado en Londres o un sintetizador analógico de 3.000 euros, porque la calidad del audio depende de los instrumentos virtuales que cargues en tu equipo."
+      ],
+      "bullets": [
+        "Requiere conectarse por USB a un PC, Mac o tablet para producir sonido.",
+        "Todos los teclados M-Audio actuales son Class Compliant: no necesitan drivers complejos.",
+        "Incluyen licencias de software gratuitas (MPC Beats, Ableton Live Lite, instrumentos AIR) para empezar desde el primer día."
+      ]
+    },
+    {
+      "id": "diferencias-entre-gamas-keystation-oxygen-hammer",
+      "heading": "Keystation vs. Oxygen vs. Hammer: diferencias reales entre series",
+      "level": 2,
+      "paragraphs": [
+        "M-Audio organiza su catálogo en tres familias muy diferenciadas para no solaparse. La serie Keystation (disponible en 49, 61 y 88 teclas semicontrapesadas) apuesta por la pureza minimalista: teclas, ruedas de pitch y modulación, botones de octava y transporte básico. Es la serie ideal si tocas el teclado de forma tradicional o quieres gastar lo mínimo posible teniendo un rango amplio.",
+        "La serie Oxygen (y su hermana Oxygen Pro) añade una capa de control táctil pensada para productores: 8 pads de goma para disparar baterías, perillas giratorias para automatizar efectos y faders deslizantes para mezclar pistas. Por último, la serie Hammer está pensada exclusivamente para pianistas que exigen teclas con peso real de martillo y no quieren las limitaciones de las teclas ligeras de plástico."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si dudas entre Keystation 49 y Keystation 61, elige siempre el de 61 teclas si te cabe en la mesa (mide unos 99,5 cm de ancho): las 5 octavas marcan la diferencia entre tocar con una mano o poder estudiar piezas reales a dos manos."
+      }
+    },
+    {
+      "id": "tacto-de-las-teclas-y-calidad-de-construccion",
+      "heading": "Tacto de las teclas y calidad de construcción en casa",
+      "level": 2,
+      "paragraphs": [
+        "Es importante ajustar expectativas según el rango de precio. Tanto el Keystation 61 MK3 como el Oxygen 49 MKV están construidos en plástico ABS ligero (pesan entre 3,4 y 4,8 kg). Sus teclas no tienen el tacto refinado de un piano acústico, pero responden de forma predecible y uniforme en toda su longitud si no tocas cerca de la bisagra trasera.",
+        "El M-Audio Hammer 88 juega en otra liga física: supera los 17 kg y su mecanismo interno imita la inercia de los martillos reales. Aunque sigue siendo un controlador orientado al estudio doméstico más que a giras intensivas sin funda rígida, ofrece una estabilidad excelente cuando tocas acordes fortísimos."
+      ],
+      "bullets": [
+        "Oxygen MKV: pulsación ligera tipo sintetizador, ideal para líneas rápidas y bajos.",
+        "Keystation MK3: pulsación semicontrapesada con un punto extra de resistencia.",
+        "Hammer 88: contrapeso completo con acción de martillo para técnica pianística."
+      ]
+    },
+    {
+      "id": "software-incluido-y-conexion-pc-mac-ipad",
+      "heading": "Software incluido y conexión paso a paso con PC, Mac o iPad",
+      "level": 2,
+      "paragraphs": [
+        "Al registrar tu número de serie en la web de M-Audio (o mediante su gestor M-Audio Software Manager), desbloqueas un paquete de inicio muy útil que incluye Ableton Live Lite, Akai MPC Beats y varios sintetizadores y pianos virtuales de AIR Music Tech como Mini Grand o Velvet. Con eso ya tienes material de sobra para grabar tus primeras maquetas sin gastar un euro adicional en plugins.",
+        "Para conectarlo a un ordenador Windows o Mac solo necesitas el cable USB tipo B a tipo A incluido (o un adaptador USB-C si usas un MacBook moderno). En Windows, si notas un pequeño retraso al tocar con el sonido integrado del portátil, descarga el controlador gratuito ASIO4ALL o usa una interfaz de audio externa para bajar la latencia por debajo de 10 ms. En iPad o iPhone con USB-C o adaptador Lightning Camera Connection Kit, tanto el Keystation como el Oxygen funcionan alimentados directamente por la tablet en la mayoría de casos."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "En el Keystation 61 MK3 o Oxygen 49 MKV, añade el pedal M-Audio SP-2 desde el primer día. Si al pisarlo las notas suenan cortadas y al soltarlo se quedan pegadas, simplemente desliza el pequeño interruptor negro de la base del pedal a la posición contraria."
+      }
+    },
+    {
+      "id": "alternativas-y-cuando-no-comprar-un-midi",
+      "heading": "Cuándo elegir un controlador M-Audio y cuándo un piano portátil",
+      "level": 2,
+      "paragraphs": [
+        "Comprar un controlador MIDI M-Audio es la decisión más inteligente si ya tienes un ordenador cerca de tu zona de práctica, te atrae grabar canciones, usar librerías virtuales o aprender con apps interactivas gastando entre 125 y 160 € / USD. Aprovechas la potencia de tu procesador para tener sonidos muy superiores a los de un teclado barato.",
+        "Sin embargo, si quieres encender el instrumento con un botón y ponerte a tocar al instante sin encender el ordenador, o quieres llevarte el teclado a casa de amigos sin cables ni portátil, te conviene más un teclado autónomo con altavoces como el Casio CT-S1 o el Roland GO:KEYS 3, que además también pueden funcionar como teclados MIDI por USB cuando los conectes al PC."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo elegir tu teclado M-Audio ideal",
+    "paragraphs": [
+      "Mide primero el ancho disponible en tu escritorio antes de pedir nada en Amazon. Un Keystation 49 MK3 mide unos 82 cm, un Oxygen 49 MKV ronda los 81 cm, el Keystation 61 MK3 llega a casi 100 cm y el Hammer 88 supera los 142 cm de ancho. Dejar espacio suficiente para tu ratón o poder colocar el controlador en una bandeja extraíble debajo de la mesa marca la diferencia entre practicar todos los días o acabar guardando el teclado en el armario.",
+      "Si tu presupuesto total ronda los 170 € / USD, la combinación ganadora para empezar en producción y teclado es el M-Audio Keystation 61 MK3 junto al pedal M-Audio SP-2. Si vas directo a crear beats de hip-hop, pop o electrónica en Ableton o FL Studio, el Oxygen 49 MKV te dará pads y faders que acelerarían muchísimo tu flujo de trabajo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los teclados M-Audio funcionan sin ordenador?",
+      "answer": "No tienen altavoces ni sonidos propios, por lo que necesitan estar conectados a un ordenador (Windows o Mac), un iPad, un iPhone o un módulo de sonido externo por MIDI para que puedas escuchar lo que tocas."
+    },
+    {
+      "question": "¿Cuántas teclas necesito en un controlador M-Audio: 49, 61 u 88?",
+      "answer": "49 teclas bastan para programar melodías, bajos y acordes básicos en producción musical ocupando poco espacio. 61 teclas es el mínimo recomendable si quieres aprender a tocar con ambas manos a la vez. 88 teclas solo son necesarias si tocas repertorio pianístico clásico o jazz completo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre M-Audio Oxygen MKV y Oxygen Pro?",
+      "answer": "La serie Oxygen Pro mejora la calidad de las teclas (semicontrapesadas con aftertouch), ofrece una pantalla OLED más nítida, pads RGB más sensibles y una construcción más robusta, mientras que el Oxygen MKV estándar ofrece los mismos controles esenciales (pads, faders, perillas y Smart Chord) a un precio bastante más bajo."
+    },
+    {
+      "question": "¿El pedal M-Audio SP-2 viene incluido con el Keystation o el Hammer 88?",
+      "answer": "No, ninguno de los controladores MIDI de M-Audio incluye pedal de sustain en la caja. Tendrás que comprarlo por separado; el M-Audio SP-2 cuesta alrededor de 20-25 € / USD y es totalmente compatible gracias a su interruptor de polaridad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-midi-principiantes",
+    "akai-mpk-mini-mk3",
+    "arturia-minilab-3",
+    "arturia-keylab-essential-49-mk3"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": 70,
+  "slug": "acordes-suspendidos-sus2-sus4-piano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "Acordes Sus2 y Sus4 en Teclado: Truco para Baladas Más Emotivas",
+  "metaDescription": "Guía práctica en español sobre acordes sus2 y sus4 piano: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa.",
+  "primaryKeyword": "acordes sus2 y sus4 piano",
+  "secondaryKeywords": [
+    "acordes sus2 y sus4 piano paso a paso",
+    "acordes sus2 y sus4 piano principiantes",
+    "guia acordes sus2 y sus4 piano",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"acordes sus2 y sus4 piano\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 u 88 teclas sensibles",
+    "action": "Semicontrapesada o contrapesada",
+    "polyphony": "48 a 96 voces",
+    "idealFor": "Principiantes de pop, baladas y adoración"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1612,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los acordes suspendidos (sus2 y sus4) sustituyen la tercera de un acorde mayor o menor por la segunda mayor (sus2) o la cuarta justa (sus4). Al eliminar la tercera, el acorde deja de sonar claramente alegre o triste y adquiere una sensación abierta, flotante y emotiva. Son el recurso favorito en baladas de pop, rock acústico y música cinematográfica para crear movimiento sin cambiar de bajo.",
+  "comparisonTable": {
+    "caption": "Comparación rápida entre tríada mayor, acorde sus2 y acorde sus4 en Do (C)",
+    "headers": [
+      "Acorde",
+      "Notas en Do (C)",
+      "Qué cambia respecto a Do mayor",
+      "Sensación musical"
+    ],
+    "rows": [
+      [
+        "Do mayor (C)",
+        "Do – Mi – Sol",
+        "Base estándar (1 – 3 – 5)",
+        "Estable, brillante y definido"
+      ],
+      [
+        "Do sus2 (Csus2)",
+        "Do – Re – Sol",
+        "La tercera (Mi) baja un tono a Re",
+        "Abierto, atmosférico, moderno"
+      ],
+      [
+        "Do sus4 (Csus4)",
+        "Do – Fa – Sol",
+        "La tercera (Mi) sube medio tono a Fa",
+        "Tensión suave que pide volver a Mi"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Ideal para Aprender Acordes",
+      "bestFor": "Quienes empiezan en casa y quieren practicar baladas con sonidos de piano, pads de cuerdas y detección de acordes",
+      "priceRange": "210 – 250 € / 219 – 249 USD",
+      "keySpecs": [
+        "61 teclas sensibles a la pulsación",
+        "650 voces incluyendo pianos cálidos y pads atmosféricos",
+        "Función Dual para superponer piano con cuerdas",
+        "Reconocimiento de acordes en pantalla LCD"
+      ],
+      "pros": [
+        "Permite combinar piano y colchón de cuerdas para escuchar el brillo de los acordes sus2",
+        "Ligero, asequible y con entrada auxiliar para tocar sobre canciones",
+        "Ideal para ensayar progresiones pop con metrónomo integrado"
+      ],
+      "cons": [
+        "Teclas sin contrapeso de piano acústico",
+        "Altavoces de 2,5 W x 2 pensados para habitaciones pequeñas"
+      ],
+      "analysis": "Los acordes suspendidos cobran vida cuando se tocan con dinámica suave y un buen acompañamiento de cuerdas de fondo. El Yamaha PSR-E383 facilita mucho este aprendizaje gracias a su botón Dual, que mezcla al instante un sonido de piano eléctrico o acústico con un pad ambiental, logrando ese carácter cinematográfico de balada moderna. Además, su pantalla te confirma en tiempo real cuando estás tocando un Csus2 o un Csus4.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Sonido de Piano Realista",
+      "bestFor": "Estudiantes que buscan 88 teclas contrapesadas para controlar el matiz suave de las baladas y el uso del pedal",
+      "priceRange": "399 – 460 € / 449 – 499 USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard con escape",
+        "Motor SuperNATURAL Piano con 96 voces de polifonía",
+        "Bluetooth MIDI integrado y salida de auriculares",
+        "Chasis compacto de 12,6 kg"
+      ],
+      "pros": [
+        "Control expresivo sobresaliente en pasajes pianissimo y baladas lentas",
+        "Polifonía de 96 voces que aguanta arpegios largos con pedal de sustain",
+        "Teclado completo de 88 teclas para progresiones abiertas con ambas manos"
+      ],
+      "cons": [
+        "No incluye pantalla LCD ni ritmos de acompañamiento",
+        "Requiere un pedal damper continuo opcional para exprimir el medio pedal"
+      ],
+      "analysis": "En una balada basada en acordes sus2 y sus4, la magia está en el control del volumen: tocar la nota que resuelve (del Fa al Mi) con suavidad exige una tecla con buena respuesta dinámica. El Roland FP-10 ofrece la acción PHA-4 Standard, que permite dosificar cada pulsación con precisión de piano real y disfrutar de resonancias naturales cuando mantienes el pedal pisado.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-acorde-suspendido",
+      "heading": "Qué significa realmente que un acorde sea suspendido",
+      "level": 2,
+      "paragraphs": [
+        "En armonía tradicional, la tercera del acorde es la nota encargada de decirnos si el acorde es mayor (alegre, luminoso) o menor (melancólico, oscuro). Cuando tocamos un acorde suspendido, eliminamos temporalmente esa tercera y la reemplazamos por una nota vecina: la segunda o la cuarta.",
+        "De ahí viene el nombre de suspendido: la melodía queda en el aire, en una espera agradable antes de aterrizar. Aunque antiguamente la regla obligaba a resolver siempre esa tensión hacia la tercera, en la música pop, el rock y las bandas sonoras actuales los acordes sus2 y sus4 se usan de forma independiente por su color abierto y moderno."
+      ],
+      "bullets": [
+        "Sus2: sustituye la 3.ª por la 2.ª mayor (2 semitonos arriba de la fundamental)",
+        "Sus4: sustituye la 3.ª por la 4.ª justa (5 semitonos arriba de la fundamental)",
+        "Al no tener tercera, un acorde sus2 o sus4 sirve tanto en contextos mayores como menores"
+      ]
+    },
+    {
+      "id": "como-formar-sus2-y-sus4-en-cualquier-nota",
+      "heading": "Cómo formar sus2 y sus4 en cualquier tonalidad en segundos",
+      "level": 2,
+      "paragraphs": [
+        "La forma más rápida de construir cualquier acorde suspendido en el teclado es partir de la tríada mayor que ya conoces y mover únicamente el dedo central (generalmente el dedo 3 en posición fundamental).",
+        "Si estás tocando Re mayor (Re – Fa# – La) y bajas el Fa# un tono hasta el Mi, obtienes Dsus2 (Re – Mi – La). Si en cambio subes el Fa# medio tono hasta el Sol, obtienes Dsus4 (Re – Sol – La). Fíjate que la primera nota (Re) y la quinta (La) no se mueven nunca; todo ocurre en el dedo del medio. Prueba esto mismo en Sol (G): Gsus2 es Sol – La – Re y Gsus4 es Sol – Do – Re."
+      ],
+      "bullets": [
+        "Paso 1: coloca una tríada mayor con dedos 1, 3 y 5 en tu mano derecha",
+        "Paso 2: para sus2, mueve el dedo 3 hacia la izquierda (2 semitonos arriba de la raíz)",
+        "Paso 3: para sus4, mueve el dedo 3 medio tono hacia la derecha (justo debajo de la quinta)"
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "En Do, Fa y Sol, tanto el sus2 como el sus4 se forman únicamente con teclas blancas. Son los tres acordes perfectos para practicar este truco durante tu primera semana."
+      }
+    },
+    {
+      "id": "truco-movimiento-en-baladas",
+      "heading": "El truco infalible para dar vida a baladas lentas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tocas una canción lenta donde un mismo acorde dura cuatro u ocho tiempos seguidos, repetir el mismo bloque cuatro veces suele sonar estático y aburrido. Aquí es donde los acordes suspendidos brillan como recurso de arreglo instantáneo.",
+        "En lugar de quedarte quieto en un Do mayor durante dos compases, alterna suavemente entre Csus2, C y Csus4 mientras mantienes Do en el bajo con la mano izquierda. Por ejemplo: toca Csus2 en el primer tiempo, resuelve a Do mayor en el segundo, pasa a Csus4 en el tercero y vuelve a Do mayor en el cuarto. Ese pequeño movimiento interno de una sola nota crea una melodía sutil que recuerda al estilo de Coldplay, Adele o las baladas de piano pop."
+      ],
+      "bullets": [
+        "Adorno ascendente: Csus2 → C (da sensación de apertura y esperanza)",
+        "Adorno descendente clásico: Csus4 → C (da sensación de descanso y conclusión)",
+        "Funciona igual de bien en los acordes de Fa (Fsus2 → F) y Sol (Gsus4 → G)"
+      ]
+    },
+    {
+      "id": "arpegios-abiertos-con-sus2",
+      "heading": "Cómo arpegiar acordes sus2 para sonar cinematográfico",
+      "level": 2,
+      "paragraphs": [
+        "El acorde sus2 es especialmente agradecido cuando lo tocas arpegiado (nota por nota) con el pedal de sustain pisado. Como la distancia entre la segunda y la quinta es muy abierta, puedes repartir las notas por todo el teclado sin que suenen chocantes.",
+        "Prueba este patrón con ambas manos sobre un bajo en La (A): con la mano izquierda toca La y Mi en el registro medio-grave (quinta abierta), y con la mano derecha sube y baja por Si – Do# – Mi o directamente Si – Mi – La para un sonido Asus2 cristalino. Si mantienes el pedal limpio cambiando solo cuando cambia la nota del bajo, conseguirás una textura envolvente digna de banda sonora."
+      ],
+      "bullets": [
+        "Mano izquierda en quintas abiertas (1 – 5) en lugar de tríadas completas para evitar barro en graves",
+        "Mano derecha alternando fundamental, segunda y quinta en corcheas constantes",
+        "Controla el volumen de la segunda (el dedo 2 o 3) para que se funda con la resonancia"
+      ]
+    },
+    {
+      "id": "diferencia-entre-sus2-y-add9",
+      "heading": "No confundas sus2 con add9 (y cuándo usar cada uno)",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común ver cifrados como Cadd9 junto a Csus2 y pensar que son exactamente lo mismo, pero hay una diferencia clave. En un acorde Csus2 (Do – Re – Sol), la tercera (Mi) desaparece por completo. En cambio, en un acorde Cadd9 (Do – Mi – Sol – Re), la tercera se mantiene y la novena (el Re una octava más arriba) se suma como color extra.",
+        "En la práctica, Csus2 suena más ambiguo, espacioso y neutro, mientras que Cadd9 suena claramente mayor, dulce y brillante. Si quieres que la balada suene nostálgica o misteriosa, usa sus2; si quieres un estribillo luminoso y cálido, añade la tercera para convertirlo en add9."
+      ],
+      "bullets": [
+        "Csus2 = Do – Re – Sol (sin tercera)",
+        "Cadd9 = Do – Mi – Sol – Re (con tercera incluida)",
+        "Un truco fácil: toca Mi – Sol – Re con la derecha sobre un bajo de Do para lograr un Cadd9 cómodo"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué buscar en un teclado para tocar baladas y acordes suspendidos",
+    "paragraphs": [
+      "Para disfrutar de los matices de los acordes sus2 y sus4 es imprescindible que el teclado tenga sensibilidad a la pulsación (touch response) y conexión para pedal de sustain. Sin pedal de sustain, los arpegios abiertos pierden su continuidad y suenan cortados.",
+      "Si estás empezando con un presupuesto contenido, un teclado portátil de 61 teclas como el Yamaha PSR-E383 te permite practicar con buenos sonidos de piano y capas de cuerdas. Si ya tienes claro que quieres profundizar en el piano y buscas dinámica realista en tus dedos, un modelo de 88 teclas contrapesadas como el Roland FP-10 te dará el control necesario para que cada resolución suene delicada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un acorde sus2 o sus4 es mayor o menor?",
+      "answer": "No es ni mayor ni menor, porque precisamente se ha eliminado la tercera que define esa cualidad. Por eso los acordes suspendidos suenan neutros y versátiles, y pueden sustituir a acordes mayores o menores en muchos arreglos modernos."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre Csus2 y Csus4?",
+      "answer": "En Csus2 reemplazas el Mi por el Re (la segunda), creando un sonido abierto y flotante. En Csus4 reemplazas el Mi por el Fa (la cuarta), generando una tensión suave que normalmente pide volver hacia el acorde de Do mayor."
+    },
+    {
+      "question": "¿Necesito un pedal de sustain para practicar estos acordes?",
+      "answer": "Es muy recomendable. Aunque puedes practicar las digitaciones sin pedal, gran parte del efecto emotivo en baladas depende de mantener sonando las notas mientras cambias de sus4 a acorde mayor o arpegias con ambas manos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

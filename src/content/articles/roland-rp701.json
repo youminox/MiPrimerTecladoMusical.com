@@ -1,0 +1,245 @@
+{
+  "id": 172,
+  "slug": "roland-rp701",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-mueble",
+  "title": "Roland RP701: Piano Familiar Intuitivo con Bluetooth Audio",
+  "metaDescription": "Análisis a fondo de Roland RP701: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "roland rp701 analisis",
+  "secondaryKeywords": [
+    "roland rp701 analisis amazon",
+    "roland rp701 analisis precio",
+    "roland rp701 analisis calidad precio",
+    "roland rp701",
+    "yamaha arius ydp-165"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"roland rp701 analisis\" evaluando Roland RP701, Yamaha Arius YDP-165, Kawai KDP120 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Roland RP701",
+    "Yamaha Arius YDP-165",
+    "Kawai KDP120"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "PHA-4 Standard con escape e Ivory Feel",
+    "polyphony": "256 voces",
+    "idealFor": "Familias, salón de casa y estudiantes exigentes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "11 min de lectura",
+  "wordCount": 2126,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Roland RP701 es uno de los pianos digitales de mueble más intuitivos y completos para el hogar gracias a su mecánica PHA-4 Standard con tacto de marfil, sus 256 voces de polifonía, su panel frontal con pantalla OLED de iconos claros y su conectividad Bluetooth Audio y MIDI de serie. Frente a rivales directos como el Yamaha Arius YDP-165 o el Kawai KDP120, sacrifica algo de potencia bruta en vatios de altavoz a cambio de una experiencia mucho más moderna, visual y fácil de usar para toda la familia.",
+  "comparisonTable": {
+    "caption": "Comparativa de pianos digitales de mueble en gama media: Roland RP701 vs rivales",
+    "headers": [
+      "Modelo",
+      "Acción de teclado",
+      "Polifonía y sonidos",
+      "Altavoces",
+      "Bluetooth y pantalla"
+    ],
+    "rows": [
+      [
+        "Roland RP701",
+        "PHA-4 Standard (Ivory Feel y escape)",
+        "256 voces / 324 sonidos",
+        "2 x 12 W (24 W total)",
+        "Bluetooth Audio + MIDI / Pantalla OLED"
+      ],
+      [
+        "Yamaha Arius YDP-165",
+        "GH3 (marfil y ébano sintéticos)",
+        "192 voces / 10 sonidos",
+        "2 x 20 W (40 W total)",
+        "Sin Bluetooth / Sin pantalla"
+      ],
+      [
+        "Kawai KDP120",
+        "Responsive Hammer Compact II (RHCII)",
+        "192 voces / 15 sonidos",
+        "2 x 20 W (40 W total)",
+        "Solo Bluetooth MIDI / Sin pantalla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland RP701",
+      "badge": "Protagonista",
+      "bestFor": "Familias y estudiantes que buscan un piano elegante, fácil de manejar sin manual y con Bluetooth Audio",
+      "priceRange": "1.120 – 1.290 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard con escape y superficie Ivory Feel",
+        "Motor SuperNATURAL Piano con 256 voces de polifonía y 324 tonos",
+        "Bluetooth Audio (reproduce música por los altavoces) y Bluetooth MIDI",
+        "3 pedales (Damper progresivo) y tapa deslizante con posición clásica"
+      ],
+      "pros": [
+        "Panel de control con iconos claros y pantalla OLED: no dependes de combinaciones de teclas",
+        "Bluetooth Audio integrado para tocar encima de canciones desde el móvil sin cables",
+        "Polifonía de 256 voces y 324 sonidos que amplían muchísimo las posibilidades creativas"
+      ],
+      "cons": [
+        "Sus altavoces de 2 x 12 W tienen menos pegada que los 40 W de Yamaha y Kawai",
+        "La mecánica PHA-4 es la misma que montan modelos portátiles más baratos de la marca"
+      ],
+      "analysis": "El Roland RP701 está diseñado pensando en cómo se usa realmente un piano en el salón de casa. Mientras la mayoría de pianos de mueble obligan a memorizar combinaciones ocultas de teclas para cambiar el metrónomo o elegir otro timbre, el RP701 integra una pequeña pantalla OLED y botones con iconos universales que hasta un niño de 7 años entiende al instante. Bajo los dedos ofrece la fiable mecánica PHA-4 Standard con escape y acabado antideslizante Ivory Feel, respaldada por el motor SuperNATURAL Piano de 256 voces de polifonía, que responde con una transición orgánica desde el pianísimo más delicado hasta acordes fortísimos. Su gran baza diferencial es el Bluetooth Audio: puedes enviar una canción desde Spotify o YouTube directamente a los altavoces del piano para acompañarla, o escuchar música de ambiente en el salón. Sus altavoces de 24 W totales ofrecen un sonido limpio y cálido para habitaciones medianas, aunque si buscas llenar un salón enorme con volumen de concierto, el Yamaha YDP-165 empuja más aire.",
+      "queryES": "Roland RP701 piano digital",
+      "queryUS": "Roland RP701 Digital Home Piano"
+    },
+    {
+      "name": "Yamaha Arius YDP-165",
+      "badge": "Rival en potencia acústica",
+      "bestFor": "Estudiantes clásicos que priorizan el timbre Yamaha CFX y altavoces más potentes",
+      "priceRange": "1.150 – 1.290 € / USD",
+      "keySpecs": [
+        "88 teclas GH3 (Graded Hammer 3) con acabado marfil/ébano",
+        "Muestreo del piano de cola Yamaha CFX y 192 voces de polifonía",
+        "Amplificación estéreo de 2 x 20 W (40 W totales)",
+        "10 sonidos esenciales y compatibilidad por cable con Smart Pianist"
+      ],
+      "pros": [
+        "40 W de potencia con graves más profundos y mayor proyección en salones grandes",
+        "Teclado GH3 con tres sensores muy apreciado en conservatorios",
+        "Construcción sobria y atemporal con excelente valor de reventa"
+      ],
+      "cons": [
+        "No incluye Bluetooth Audio ni Bluetooth MIDI (requiere cable USB)",
+        "Solo ofrece 10 sonidos y no tiene pantalla en el panel"
+      ],
+      "analysis": "El Yamaha Arius YDP-165 es el competidor más duro del Roland RP701 en precio y presencia física. Su enfoque es mucho más purista: solo 10 sonidos, sin pantalla y sin Bluetooth inalámbrico, pero a cambio entrega un muestreo espectacular del cola de concierto Yamaha CFX proyectado a través de 40 vatios reales. Para quien solo quiere sentarse, encender el piano y estudiar repertorio clásico con un sonido acústico contundente, es difícil superarlo; para familias que quieren variedad sonora y conexión inalámbrica sencilla, el Roland resulta mucho más práctico.",
+      "queryES": "Yamaha Arius YDP-165",
+      "queryUS": "Yamaha Arius YDP-165 Digital Piano"
+    },
+    {
+      "name": "Kawai KDP120",
+      "badge": "Mejor relación precio-timbre",
+      "bestFor": "Quienes buscan un sonido de piano cálido y buena potencia por algo menos de presupuesto",
+      "priceRange": "950 – 1.090 € / USD",
+      "keySpecs": [
+        "88 teclas Responsive Hammer Compact II (RHCII) con triple sensor",
+        "Sonido de piano de cola Shigeru Kawai SK-EX y 192 voces",
+        "Altavoces estéreo de 2 x 20 W (40 W)",
+        "Bluetooth MIDI integrado (sin Bluetooth Audio)"
+      ],
+      "pros": [
+        "Precio habitualmente más ajustado con 40 W reales de sonido",
+        "Tacto ágil y silencioso gracias a los amortiguadores mejorados en las teclas",
+        "Timbre cálido y envolvente muy agradable con auriculares"
+      ],
+      "cons": [
+        "Solo incluye Bluetooth MIDI, no reproduce audio inalámbrico desde el móvil",
+        "Sin pantalla y con solo 15 sonidos integrados"
+      ],
+      "analysis": "El Kawai KDP120 se sitúa ligeramente por debajo en precio respecto al Roland RP701 y ofrece una alternativa muy seria para estudiar en casa. Sus altavoces de 40 W y el muestreo del piano de cola Shigeru Kawai SK-EX producen un timbre cálido y dulce, menos brillante que el Yamaha y muy agradecido en sesiones largas. Sin embargo, carece de pantalla OLED, tiene un catálogo de sonidos mucho más reducido y su Bluetooth únicamente transmite datos MIDI hacia apps de aprendizaje, sin función de altavoz Bluetooth Audio.",
+      "queryES": "Kawai KDP120 piano digital",
+      "queryUS": "Kawai KDP120 Digital Piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-mueble-y-tacto-pha-4",
+      "heading": "Diseño del mueble, tapa deslizante y tacto de las teclas PHA-4",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los pianos portátiles sobre un soporte metálico, el Roland RP701 llega como un mueble completo con líneas ligeramente redondeadas en la parte superior que suavizan su presencia en un salón moderno. Se comercializa en varios acabados (negro contemporáneo, palisandro oscuro, roble claro y blanco) e incluye una cubierta deslizante inteligente: puedes cerrarla por completo para proteger el teclado o dejarla abierta cubriendo únicamente los botones del panel, creando un aspecto de piano tradicional muy limpio.",
+        "En el apartado mecánico monta el teclado PHA-4 Standard de 88 teclas contrapesadas gradualmente: más pesadas en el registro grave y más ligeras en los agudos. Incorpora triple sensor para repeticiones rápidas sin tener que soltar la tecla hasta arriba, simulación de escape (ese leve escalón mecánico al pulsar muy suave) y superficie sintética Ivory Feel que absorbe la humedad de los dedos. Es una acción cómoda tanto para niños que empiezan como para adultos de nivel intermedio."
+      ],
+      "bullets": [
+        "Atril abatible con dos topes físicos para sujetar partituras gruesas o una tableta sin que resbalen",
+        "Tres pedales metálicos integrados en la base: Damper progresivo (medio pedal), Sostenuto y Una Corda",
+        "Doble salida de auriculares frontal (6,35 mm y 3,5 mm) bajo el lado izquierdo para dúos en silencio"
+      ]
+    },
+    {
+      "id": "sonido-supernatural-y-altavoces-24w",
+      "heading": "Motor de sonido SuperNATURAL Piano y rendimiento de los altavoces",
+      "level": 2,
+      "paragraphs": [
+        "El corazón sonoro del Roland RP701 es la tecnología SuperNATURAL Piano, que combina muestreo con modelado físico para lograr transiciones continuas sin saltos artificiales entre capas de volumen. Sus 256 voces de polifonía garantizan que jamás se corten notas incluso tocando pasajes densos con pedal de resonancia, capas dobles de piano y cuerdas o acompañamientos de la app.",
+        "Además de sus pianos acústicos principales, ofrece un catálogo enorme de 324 sonidos (pianos eléctricos, órganos, claves, cuerdas, bajos y kits de batería). En cuanto a la proyección acústica, integra dos altavoces de 12 centímetros alimentados por 12 W por canal (24 W totales). El sonido es nítido, equilibrado y con buena definición estéreo para una habitación o salón doméstico estándar, aunque si buscas una pegada de graves muy contundente a alto volumen, modelos de 40 W como el Yamaha YDP-165 ofrecen mayor reserva de potencia."
+      ],
+      "callout": {
+        "label": "Experiencia con auriculares",
+        "text": "El Roland RP701 incluye la tecnología Headphones 3D Ambience, que recrea la sensación de que el sonido emana del mueble del piano y no directamente dentro de las orejas, reduciendo la fatiga auditiva en prácticas nocturnas."
+      }
+    },
+    {
+      "id": "conectividad-bluetooth-audio-y-app",
+      "heading": "Bluetooth Audio, Bluetooth MIDI y uso con la Roland Piano App",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde el Roland RP701 marca una diferencia enorme frente a gran parte de su competencia directa. Incluye doble conectividad inalámbrica de fábrica: Bluetooth MIDI para conectarse sin cables a aplicaciones educativas (como Roland Piano App, Simply Piano o Flowkey) y Bluetooth Audio para enviar música desde tu teléfono o tableta directamente a los altavoces del piano.",
+        "Con la aplicación gratuita Roland Piano App puedes controlar desde la pantalla de tu iPad o móvil los 324 sonidos, activar ritmos de acompañamiento automático, grabarte para escuchar tus fallos o seguir ejercicios diarios de lectura con metrónomo visual. También dispone de puerto USB to Host para conectarlo por cable a un ordenador y puerto USB to Device para enchufar una memoria USB y guardar grabaciones en formato audio o MIDI."
+      ],
+      "bullets": [
+        "Reproduce pistas de acompañamiento desde YouTube o Spotify por los altavoces del piano",
+        "Control visual intuitivo de transpositor, división del teclado (Split) y modo Twin Piano",
+        "Modo Twin Piano: divide las 88 teclas en dos pianos idénticos de 44 notas para tocar profesor y alumno lado a lado"
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no-conviene",
+      "heading": "¿Para quién es ideal el Roland RP701 y cuándo mirar otras alternativas?",
+      "level": 2,
+      "paragraphs": [
+        "El Roland RP701 es la compra redonda para hogares donde conviven distintos niveles o edades: niños que empiezan con apps en el iPad, adultos que retoman el piano por placer y quieren tocar encima de sus canciones favoritas por Bluetooth Audio, o estudiantes de grado elemental y medio que necesitan un mueble estable que quede bien en el salón.",
+        "¿Cuándo conviene mirar otra opción? Si tu único objetivo es la preparación clásica estricta y prefieres sacrificar pantalla, Bluetooth y variedad de sonidos a cambio de 40 W de potencia y el timbre Yamaha CFX, el Arius YDP-165 es una alternativa fantástica. Y si el presupuesto es más ajustado pero no quieres renunciar al mueble, el propio Roland RP107 o el Kawai KDP120 ofrecen el núcleo pianístico por unos cientos de euros menos."
+      ]
+    },
+    {
+      "id": "montaje-y-accesorios-necesarios",
+      "heading": "Montaje en casa y accesorios que conviene añadir",
+      "level": 2,
+      "paragraphs": [
+        "Como todo piano digital de mueble, el Roland RP701 viene desmontado en una caja grande y pesada (alrededor de 46 kg montado), por lo que conviene contar con dos personas para ensamblar los paneles laterales, la pedalera y colocar la unidad principal encima. El montaje lleva unos 30–40 minutos con un destornillador de estrella siguiendo el manual ilustrado.",
+        "En algunas ofertas de Amazon el piano se vende solo y en otras en paquete con banqueta y auriculares. Asegúrate de comprobar la ficha del vendedor: si no incluye banqueta regulable en altura ni unos auriculares cerrados cómodos con adaptador de 6,35 mm o 3,5 mm, añádelos desde el primer día para cuidar la postura desde la primera sesión."
+      ],
+      "bullets": [
+        "Banqueta de piano regulable en altura (imprescindible si lo usan niños y adultos)",
+        "Auriculares circumaurales cerrados para aprovechar el modo Headphones 3D Ambience",
+        "Paño de microfibra seco para limpiar el acabado mate y las teclas Ivory Feel sin químicos"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar el Roland RP701 en Amazon",
+    "paragraphs": [
+      "Fíjate bien en el acabado de color (Negro Contemporáneo, Palisandro Oscuro, Blanco o Roble Claro), ya que la disponibilidad y los descuentos puntuales varían bastante entre colores. Comprueba también si el vendedor incluye la banqueta a juego en el precio o si se trata únicamente del piano con su atril y fuente de alimentación.",
+      "Por último, verifica las medidas de la estancia donde lo vas a colocar (136,6 cm de ancho por 46,3 cm de fondo) y evita pegarlo directamente a un radiador o a una ventana con sol directo para proteger tanto el mueble de madera laminada como las teclas Ivory Feel."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Roland RP701 incluye banqueta en la caja?",
+      "answer": "De fábrica, Roland vende el RP701 sin banqueta en la mayoría de mercados, aunque muchas tiendas en Amazon ofrecen packs que sí incluyen banqueta regulable y auriculares. Revisa siempre el título y la lista de contenido del paquete antes de confirmar la compra."
+    },
+    {
+      "question": "¿Cuál es la diferencia principal entre el Roland RP701 y el Roland RP107?",
+      "answer": "Ambos comparten la misma mecánica de teclado PHA-4 Standard y el motor SuperNATURAL Piano de 256 voces, pero el RP701 añade pantalla OLED con botones intuitivos, 324 sonidos frente a 15, Bluetooth Audio (el RP107 solo tiene Bluetooth MIDI), altavoces más grandes (24 W frente a 16 W) y un mueble más alto con cubierta de dos posiciones."
+    },
+    {
+      "question": "¿Puedo conectar auriculares Bluetooth al Roland RP701 para tocar en silencio?",
+      "answer": "No es recomendable. El Bluetooth Audio del RP701 está pensado para recibir música desde tu móvil hacia los altavoces del piano, no para transmitir hacia auriculares inalámbricos, ya que el audio Bluetooth introduce un retardo (latencia) perceptible entre que pulsas la tecla y escuchas la nota. Para estudiar en silencio usa cualquiera de sus dos salidas de auriculares con cable."
+    },
+    {
+      "question": "¿Sirve el Roland RP701 para conservatorio?",
+      "answer": "Sí, especialmente para los cursos de grado elemental y primeros años de grado profesional. Su teclado PHA-4 contrapesado con triple sensor, escape y tres pedales progresivos permite trabajar dinámicas, articulación y medio pedal con total solvencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-mueble-casa",
+    "yamaha-arius-ydp-145",
+    "roland-rp107",
+    "donner-ddp-80"
+  ]
+}

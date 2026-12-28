@@ -1,0 +1,238 @@
+{
+  "id": 194,
+  "slug": "como-usar-garageband-con-teclado-midi-principiantes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladores-midi-usb",
+  "title": "Cómo Usar GarageBand Gratis con tu Teclado MIDI en Mac o iPad",
+  "metaDescription": "Guía práctica en español sobre cómo usar GarageBand con teclado MIDI paso a paso: conexión USB, configuración sin latencia, grabación y controladores recomendados.",
+  "primaryKeyword": "usar garageband con teclado midi",
+  "secondaryKeywords": [
+    "usar garageband con teclado midi paso a paso",
+    "usar garageband con teclado midi principiantes",
+    "guia usar garageband con teclado midi",
+    "consejos controladores midi usb"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"usar garageband con teclado midi\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Arturia MiniLab 3",
+    "Akai MPK Mini MK3"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "25 miniteclas / 49 teclas",
+    "action": "Sensibles a la velocidad + pads",
+    "polyphony": "Depende de GarageBand (ilimitada)",
+    "idealFor": "Producción musical en Mac, iPad y iPhone"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "9 min de lectura",
+  "wordCount": 1758,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar GarageBand con un teclado MIDI, solo debes conectar el controlador al puerto USB de tu Mac (o mediante un adaptador USB-C / Lightning en iPad), abrir GarageBand, crear una pista de Instrumento de Software y empezar a tocar. macOS e iPadOS reconocen la mayoría de teclados Class Compliant al instante sin instalar drivers adicionales.",
+  "comparisonTable": {
+    "caption": "Qué cable o adaptador necesitas según tu dispositivo Apple y tu teclado",
+    "headers": [
+      "Dispositivo Apple",
+      "Conexión del teclado",
+      "Cable o adaptador necesario",
+      "Alimentación del teclado"
+    ],
+    "rows": [
+      [
+        "Mac con puertos USB-C / Thunderbolt",
+        "USB-B o USB-C en el teclado",
+        "Cable USB-B a USB-C o adaptador USB-A a USB-C",
+        "Directa por el mismo cable USB"
+      ],
+      [
+        "iPad moderno con puerto USB-C",
+        "USB-B o USB-C en el teclado",
+        "Cable USB-C a USB-C o adaptador OTG USB-C",
+        "Desde el iPad (o hub con carga para sesiones largas)"
+      ],
+      [
+        "iPad o iPhone con puerto Lightning",
+        "USB estándar del teclado",
+        "Adaptador oficial Apple Lightning a USB 3",
+        "Conviene conectar cargador al adaptador para evitar avisos"
+      ],
+      [
+        "Teclado con MIDI inalámbrico (BLE)",
+        "Bluetooth MIDI integrado",
+        "Sin cables (emparejar desde Ajustes de GarageBand)",
+        "Pilas o batería interna del teclado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arturia MiniLab 3",
+      "badge": "Mejor Controlador para GarageBand",
+      "bestFor": "Principiantes que buscan buena respuesta de teclas, faders y pantalla integrada",
+      "priceRange": "95 – 115 € / USD",
+      "keySpecs": [
+        "25 miniteclas sensibles a la velocidad",
+        "8 pads RGB y 8 perillas giratorias + 4 faders",
+        "Conexión USB-C nativa Class Compliant",
+        "Incluye Analog Lab Intro y Ableton Live Lite"
+      ],
+      "pros": [
+        "Conexión directa USB-C a Mac o iPad sin adaptadores intermedios",
+        "Tacto de teclas más suave y musical que la media de miniteclados",
+        "Tiras táctiles de Pitch y Modulación muy cómodas y precisas"
+      ],
+      "cons": [
+        "25 teclas obligan a usar los botones de octava para tocar con dos manos",
+        "Los faders no están motorizados"
+      ],
+      "analysis": "El Arturia MiniLab 3 es uno de los controladores MIDI más agradecidos para estrenarse con GarageBand en Mac o iPad. Al incorporar puerto USB-C nativo, puedes enchufarlo directamente a un MacBook o a un iPad moderno con un único cable incluido en la caja, sin necesidad de adaptadores adicionales. Sus 25 teclas tienen una respuesta dinámica muy equilibrada para grabar pianos eléctricos, bajos o sintetizadores de la librería de GarageBand, y su pequeña pantalla OLED te muestra al instante el valor de cada parámetro que ajustas. Además, los cuatro faders físicos facilitan mezclar volúmenes de pistas de forma intuitiva.",
+      "queryES": "Arturia MiniLab 3 controlador MIDI",
+      "queryUS": "Arturia MiniLab 3 MIDI controller"
+    },
+    {
+      "name": "Akai MPK Mini MK3",
+      "badge": "Favorito para Ritmos y Beats",
+      "bestFor": "Quienes combinan melodías en GarageBand con baterías en los pads MPC",
+      "priceRange": "90 – 110 € / USD",
+      "keySpecs": [
+        "25 miniteclas Gen 2 dinámicas",
+        "8 pads estilo MPC retroiluminados con Note Repeat",
+        "Joystick de 4 direcciones para Pitch y Modulación",
+        "Arpegiador integrado por hardware"
+      ],
+      "pros": [
+        "Los mejores pads de batería en su rango de precio",
+        "Arpegiador propio muy divertido para sacar ideas rápidas",
+        "Tamaño compacto que cabe en cualquier mochila junto al portátil"
+      ],
+      "cons": [
+        "El puerto del teclado es USB-B tradicional (requiere adaptador en Mac USB-C)",
+        "Teclas algo más cortas si vienes de un piano acústico"
+      ],
+      "analysis": "Si tu objetivo en GarageBand es crear bases de hip-hop, pop, lo-fi o música electrónica, el Akai MPK Mini MK3 brilla especialmente gracias a sus ocho pads heredados de las clásicas cajas de ritmos MPC. Al seleccionar un kit de batería en GarageBand, los pads responden con gran sensibilidad a la fuerza del golpe y te permiten grabar bombos, cajas y hi-hats de forma mucho más natural que pulsando teclas. Su arpegiador integrado y la pantalla OLED facilitan experimentar con patrones rítmicos antes incluso de pulsar el botón de grabar. Solo ten en cuenta que necesitarás un adaptador USB-A a USB-C si tu Mac no tiene puertos USB clásicos.",
+      "queryES": "Akai MPK Mini MK3 controlador MIDI",
+      "queryUS": "Akai MPK Mini MK3 MIDI controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "antes-de-empezar-que-es-midi",
+      "heading": "Qué envía tu teclado MIDI a GarageBand (y por qué no suena solo)",
+      "level": 2,
+      "paragraphs": [
+        "Un controlador MIDI puro como el Arturia MiniLab 3 o el Akai MPK Mini MK3 no contiene altavoces ni sonidos propios en su interior. Cuando pulsas una tecla, el dispositivo envía datos digitales por el cable USB indicando qué nota has tocado, con qué fuerza (velocidad) y durante cuánto tiempo la mantienes pulsada.",
+        "GarageBand recibe esas órdenes al instante y las transforma en el sonido del instrumento virtual que hayas elegido: un piano de cola Steinway, un órgano Hammond, un sintetizador analógico o una batería acústica. Si también tienes un piano digital con salida USB-MIDI, el funcionamiento es idéntico, solo que conviene bajar el volumen del propio piano para escuchar únicamente el sonido de GarageBand."
+      ],
+      "bullets": [
+        "El MIDI transmite notas e intensidad, nunca audio grabado.",
+        "Puedes cambiar el sonido de piano a violines incluso después de haber grabado la pista.",
+        "Los teclados Class Compliant no requieren instalar programas externos en Mac ni iPad."
+      ],
+      "callout": {
+        "label": "Dato importante",
+        "text": "Si usas auriculares, conéctalos al Mac o al iPad (por cable, nunca por Bluetooth) para escuchar GarageBand sin retardo."
+      }
+    },
+    {
+      "id": "paso-a-paso-conectar-teclado-en-mac",
+      "heading": "Cómo conectar y configurar tu teclado MIDI en GarageBand para Mac",
+      "level": 2,
+      "paragraphs": [
+        "El proceso en macOS es prácticamente automático. Conecta el cable USB del teclado al ordenador antes de abrir el programa para que se encienda la alimentación del controlador. A continuación, abre GarageBand, elige 'Proyecto vacío' y selecciona el icono verde de 'Instrumento de software' en la ventana de nueva pista.",
+        "En la parte izquierda aparecerá la biblioteca de sonidos con el piano eléctrico o el clásico piano de cola cargado por defecto. Al pulsar cualquier tecla de tu controlador, verás parpadear un pequeño punto verde en la barra LCD superior (si tienes activada la vista personalizada) y escucharás el instrumento de inmediato. Si no suena, entra en GarageBand > Ajustes > Audio/MIDI y verifica que el recuadro 'Estado de MIDI' muestre al menos '1 entrada MIDI detectada'."
+      ],
+      "bullets": [
+        "Paso 1: Conecta el teclado por USB al Mac (evita concentradores USB baratos sin alimentación).",
+        "Paso 2: Abre GarageBand y crea una pista de 'Instrumento de software'.",
+        "Paso 3: Elige tu sonido en la biblioteca de la izquierda (Pianos, Sintetizadores, Batería).",
+        "Paso 4: Activa el metrónomo (icono 1234) y pulsa el botón rojo R o la tecla R para grabar."
+      ],
+      "callout": null
+    },
+    {
+      "id": "usar-garageband-en-ipad-o-iphone",
+      "heading": "Cómo conectarlo en iPad o iPhone sin errores de energía",
+      "level": 2,
+      "paragraphs": [
+        "GarageBand para iPad es gratuito, sorprende por su calidad de sonido y funciona de maravilla con teclados MIDI portátiles. Si tu iPad tiene puerto USB-C, basta un cable USB-C a USB-C (o un adaptador USB-A a USB-C) para que el teclado se encienda y sea reconocido automáticamente al abrir una pista de Teclado o Alchemy Synth.",
+        "En dispositivos con conector Lightning necesitarás el adaptador original de cámara Apple (Lightning a USB 3). Muchos controladores con luces RGB piden más corriente de la que entrega el puerto Lightning solo; si aparece el aviso 'Este accesorio consume demasiada energía', conecta el cargador del iPad al segundo puerto del adaptador o utiliza un hub USB con alimentación externa."
+      ],
+      "bullets": [
+        "En iPadOS no hace falta configurar menús MIDI: al abrir un instrumento, el teclado ya responde.",
+        "Si usas teclado Bluetooth MIDI, ve al icono de llave inglesa > Avanzado > Dispositivos MIDI Bluetooth."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Desactiva los auriculares Bluetooth mientras grabas en iPad o Mac. El Bluetooth de audio añade entre 150 y 250 milisegundos de retardo y hace imposible tocar a tiempo."
+      }
+    },
+    {
+      "id": "grabar-cuantizar-y-corregir-errores",
+      "heading": "Trucos básicos para grabar, cuantizar y sonar profesional desde el día uno",
+      "level": 2,
+      "paragraphs": [
+        "Una vez grabada tu primera melodía, haz doble clic sobre la región verde que se ha creado en la pista para abrir el Editor de teclado (Piano Roll). Allí verás cada nota dibujada como una barra horizontal. Puedes arrastrar notas que hayas tocado mal, alargar su duración o ajustar su volumen individualmente con el deslizador de velocidad.",
+        "Si sientes que el ritmo se te ha ido ligeramente, selecciona las notas dentro del editor y utiliza la función 'Cuantización de tiempo' eligiendo 1/8 o 1/16 según la subdivisión de tu tema. GarageBand alineará automáticamente las notas a la rejilla del compás sin perder tu interpretación."
+      ],
+      "bullets": [
+        "Activa 'Grabación en ciclo' (botón amarillo superior) para repetir 4 compases hasta lograr la toma perfecta.",
+        "Usa las teclas Comando + Z si quieres deshacer una grabación al instante.",
+        "Aplica el pedal de sustain (CC64) o dibuja las líneas de sustain en el editor si tu controlador compacto no tiene pedal conectado."
+      ],
+      "callout": null
+    },
+    {
+      "id": "problemas-comunes-y-soluciones-rapidas",
+      "heading": "Solución rápida si GarageBand no detecta tu teclado MIDI",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un teclado MIDI no suena en GarageBand, en nueve de cada diez casos se trata de un detalle muy sencillo. Primero comprueba que el cable USB transmite datos y no es un cable exclusivo de carga (algo muy común en cables USB-C de teléfonos). Segundo, revisa que los botones de octava no estén desplazados al extremo grave o agudo fuera del rango del instrumento elegido.",
+        "Si todo está bien conectado y sigue sin responder, abre la utilidad nativa de Mac llamada 'Configuración de Audio MIDI' (desde Spotlight), abre la ventana 'Mostrar estudio MIDI' y pulsa el botón de 'Volver a explorar MIDI'. Si aun así no aparece el icono del teclado, prueba otro puerto USB directo del ordenador."
+      ],
+      "bullets": [
+        "Reinicia GarageBand tras enchufar el teclado si lo conectaste con la app ya abierta.",
+        "Comprueba que el volumen principal de la pista y del Mac no estén silenciados.",
+        "En GarageBand > Ajustes > Audio/MIDI, pulsa 'Restablecer drivers MIDI'."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué teclado MIDI elegir para empezar con GarageBand",
+    "paragraphs": [
+      "Si vas a producir en un escritorio pequeño o llevar tu estudio en la mochila, un controlador de 25 teclas como el Arturia MiniLab 3 o el Akai MPK Mini MK3 es la puerta de entrada más rápida y económica para dominar GarageBand en pocas tardes.",
+      "En cambio, si tu objetivo principal es aprender a tocar el piano con las dos manos dentro de GarageBand, te conviene dar el salto a un controlador de 49 o 61 teclas (como el Arturia KeyLab Essential 49 mk3) o conectar directamente un piano digital con salida USB-MIDI."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿GarageBand es totalmente gratis para usar con teclado MIDI?",
+      "answer": "Sí, GarageBand es 100 % gratuito para usuarios de Mac, iPad y iPhone. Incluye cientos de instrumentos virtuales de piano, sintetizadores, bajos, baterías y efectos de estudio sin pagos ocultos ni suscripciones."
+    },
+    {
+      "question": "¿Puedo conectar un teclado Yamaha o Casio normal a GarageBand?",
+      "answer": "Sí, siempre que tu teclado o piano digital tenga un puerto USB-B (cuadrado, llamado USB to Host) o Bluetooth MIDI. Al conectarlo al Mac o iPad funcionará exactamente igual que un controlador MIDI dedicado."
+    },
+    {
+      "question": "¿Por qué hay retardo cuando toco una tecla y escucho el sonido?",
+      "answer": "Ese retardo se llama latencia y suele deberse a dos motivos: estás usando altavoces o auriculares Bluetooth para escuchar el audio, o tienes demasiados efectos pesados en el proyecto. Usa auriculares con cable conectados al Mac o iPad y el retardo desaparecerá."
+    },
+    {
+      "question": "¿Funciona GarageBand en ordenadores Windows?",
+      "answer": "No, GarageBand es exclusivo del ecosistema Apple (macOS e iPadOS). Si usas Windows, las mejores alternativas gratuitas equivalentes para tu teclado MIDI son BandLab (en navegador), Cakewalk by BandLab o Waveform Free."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-midi-principiantes",
+    "akai-mpk-mini-mk3",
+    "arturia-minilab-3",
+    "arturia-keylab-essential-49-mk3"
+  ]
+}

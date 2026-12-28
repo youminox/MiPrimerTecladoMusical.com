@@ -1,0 +1,221 @@
+{
+  "id": 58,
+  "slug": "pedal-sustain-funciona-al-reves-solucion-polaridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pedales-soportes-accesorios",
+  "title": "Mi Pedal de Sustain Funciona al Revés: Cómo Invertir la Polaridad",
+  "metaDescription": "Guía práctica en español sobre pedal sustain funciona al reves solucion: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado ",
+  "primaryKeyword": "pedal sustain funciona al reves solucion",
+  "secondaryKeywords": [
+    "pedal sustain funciona al reves solucion paso a paso",
+    "pedal sustain funciona al reves solucion principiantes",
+    "guia pedal sustain funciona al reves solucion",
+    "consejos pedales soportes accesorios"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"pedal sustain funciona al reves solucion\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "M-Audio SP-2",
+    "Audio-Technica ATH-M40x"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "Universal (61 a 88 teclas)",
+    "action": "Entrada Sustain Jack 6.3 mm",
+    "polyphony": "Compatible con todas las marcas",
+    "idealFor": "Usuarios de Yamaha, Casio, Roland, Korg y MIDI"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1513,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu pedal de sustain mantiene las notas sonando sin pisarlo y las corta al presionarlo, el problema no es una avería sino una incompatibilidad de polaridad eléctrica (Normalmente Abierto vs Normalmente Cerrado). Para solucionarlo al instante, acciona el pequeño interruptor de polaridad ubicado debajo o en el lateral del pedal, o apaga el teclado, mantén pisado el pedal mientras lo vuelves a encender para que autodetecte la señal.",
+  "comparisonTable": {
+    "caption": "Polaridad estándar de pedal sustain según la marca de tu teclado o piano",
+    "headers": [
+      "Marca del teclado",
+      "Polaridad nativa",
+      "Tipo de circuito",
+      "¿Autodetecta al encender?"
+    ],
+    "rows": [
+      [
+        "Yamaha",
+        "Negativa (-)",
+        "Normalmente Cerrado (NC)",
+        "En la mayoría de modelos modernos sí"
+      ],
+      [
+        "Korg",
+        "Negativa (-)",
+        "Normalmente Cerrado (NC)",
+        "Depende del modelo; mejor usar selector"
+      ],
+      [
+        "Roland",
+        "Positiva (+)",
+        "Normalmente Abierto (NO)",
+        "Sí en muchos teclados y controladores"
+      ],
+      [
+        "Casio",
+        "Positiva (+)",
+        "Normalmente Abierto (NO)",
+        "En gamas recientes sí; en antiguas requiere selector"
+      ],
+      [
+        "Controladores MIDI (Arturia, Akai, Novation)",
+        "Variable / Autodetectable",
+        "NO o NC según configuración",
+        "Casi todos autodetectan o tienen menú interno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "M-Audio SP-2",
+      "badge": "Selector Universal",
+      "bestFor": "Evitar para siempre problemas de polaridad al cambiar de teclado o marca",
+      "priceRange": "20 – 30 € / USD",
+      "keySpecs": [
+        "Interruptor físico de polaridad (+/-)",
+        "Clavija jack estándar de 6.35 mm (1/4\")",
+        "Chasis robusto estilo piano acústico"
+      ],
+      "pros": [
+        "Un solo clic en su selector inferior corrige la polaridad en un segundo",
+        "Funciona con Yamaha, Roland, Casio, Korg y controladores MIDI USB",
+        "Base pesada antideslizante que no baila por el suelo"
+      ],
+      "cons": [
+        "No incluye función de medio pedal continuo",
+        "El selector está en la parte inferior y debes levantar el pedal para moverlo"
+      ],
+      "analysis": "La causa principal de que un pedal funcione al revés es comprar un accesorio barato de marca fija (sin selector de polaridad) y conectarlo a un teclado de otro fabricante. El M-Audio SP-2 soluciona este dolor de cabeza de raíz gracias a su interruptor físico integrado en la base. Si hoy tocas en un Casio y mañana llevas tu pedal a un ensayo con un teclado Yamaha o Korg, solo deslizas el conmutador al lado contrario y funciona al instante.",
+      "queryES": "M-Audio SP-2 pedal sustain",
+      "queryUS": "M-Audio SP-2 sustain pedal"
+    },
+    {
+      "name": "Audio-Technica ATH-M40x",
+      "badge": "Complemento de Estudio",
+      "bestFor": "Practicar con tu piano o controlador MIDI comprobando cortes y sustain limpio",
+      "priceRange": "95 – 115 € / USD",
+      "keySpecs": [
+        "Conectores de 3.5 mm y adaptador 6.3 mm",
+        "Sonido neutro sin coloración artificial",
+        "Diseño plegable y resistente"
+      ],
+      "pros": [
+        "Permite comprobar con precisión si el sustain corta o mantiene las colas",
+        "Aislamiento eficaz para estudiar a cualquier hora sin molestar",
+        "Cable recto y cable en espiral incluidos"
+      ],
+      "cons": [
+        "No es un accesorio de pedal, sino un complemento de escucha",
+        "Requiere cuidar la tensión del cable si tocas de pie"
+      ],
+      "analysis": "Cuando ajustas la polaridad o configuras el sustain en un controlador MIDI dentro de tu computadora, unos auriculares cerrados y fiables como los Audio-Technica ATH-M40x te ayudan a verificar que no quedan colas de notas colgadas por mensajes MIDI erróneos (CC64). Además, su adaptador roscado de 6.3 mm encaja directo en cualquier piano digital de escenario o estudio casero.",
+      "queryES": "Audio-Technica ATH-M40x auriculares",
+      "queryUS": "Audio-Technica ATH-M40x headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-un-pedal-funciona-al-reves",
+      "heading": "Por qué ocurre esto: la diferencia entre polaridad positiva y negativa",
+      "level": 2,
+      "paragraphs": [
+        "Un pedal de sustain estándar es en realidad un simple interruptor eléctrico con dos cables que se unen o se separan dentro de la carcasa. Sin embargo, los fabricantes de instrumentos musicales nunca se pusieron de acuerdo en un único estándar eléctrico sobre qué significa 'pisado' y qué significa 'suelto'.",
+        "Marcas como Roland y Casio diseñaron sus entradas esperando un circuito Normalmente Abierto (polaridad positiva): en reposo no pasa corriente, y al pisar el pedal cierras el circuito para activar el sustain. En cambio, Yamaha y Korg usan históricamente un circuito Normalmente Cerrado (polaridad negativa): en reposo el circuito está cerrado, y al pisar el pedal lo abres. Si conectas un pedal de una escuela en un teclado de la otra, la lógica se invierte por completo."
+      ],
+      "bullets": [
+        "En reposo suena todo largo: el teclado lee el estado de reposo como si estuvieras pisando.",
+        "Al pisar se corta seco: el teclado interpreta tu pisada como si hubieras levantado el pie.",
+        "No daña el teclado en absoluto: es una señal eléctrica pasiva de bajo voltaje."
+      ]
+    },
+    {
+      "id": "solucion-1-interruptor-fisico-del-pedal",
+      "heading": "Solución 1: busca el interruptor de polaridad en el propio pedal",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar ningún ajuste del teclado, da la vuelta al pedal y revisa cuidadosamente su base, el lateral trasero y la zona cercana a la salida del cable. La gran mayoría de pedales universales modernos (como M-Audio, Nektar, On-Stage o Bespeco) incorporan un pequeño conmutador deslizante.",
+        "Este interruptor suele estar etiquetado como 'Polarity', 'N/O - N/C', '+ / -' o incluso con nombres de marcas. Desenchufa el pedal o simplemente desliza el interruptor hacia la posición opuesta con el teclado encendido; en el 90% de los casos el problema quedará resuelto de inmediato."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si tu pedal funciona al revés y es de una marca específica (por ejemplo, un Yamaha FC4A conectado a un piano Casio), es probable que no tenga interruptor físico en la base."
+      }
+    },
+    {
+      "id": "solucion-2-truco-de-autodeteccion-al-encender",
+      "heading": "Solución 2: el truco de encender el teclado con el pedal pisado",
+      "level": 2,
+      "paragraphs": [
+        "¿Qué pasa si tu pedal no tiene interruptor físico porque venía en la caja de un teclado antiguo? No todo está perdido. Muchos pianos digitales modernos, sintetizadores y controladores MIDI USB realizan un escaneo de la entrada de sustain durante los primeros dos segundos al encenderse para calibrar cuál es el estado de reposo.",
+        "Prueba este procedimiento exacto: apaga el teclado por completo. Conecta el pedal en la entrada 'Sustain' o 'Damper'. Mantén el pedal pisado firmemente con el pie y, sin soltarlo, pulsa el botón de encendido del teclado. Espera unos cinco segundos hasta que arranque por completo y entonces suelta el pedal. Si tu modelo soporta autodetección, habrá invertido la polaridad automáticamente."
+      ],
+      "bullets": [
+        "Paso 1: Apaga el teclado o desconecta el cable USB del controlador MIDI.",
+        "Paso 2: Mantén el pedal presionado al máximo.",
+        "Paso 3: Enciende el equipo sin soltar el pie durante 5 segundos.",
+        "Paso 4: Suelta el pedal y prueba una nota."
+      ]
+    },
+    {
+      "id": "solucion-3-ajustar-polaridad-en-menu-o-daw",
+      "heading": "Solución 3: cambiar la polaridad en el menú interno o programa MIDI",
+      "level": 2,
+      "paragraphs": [
+        "Si el truco del encendido no funcionó y el pedal carece de interruptor, revisa el menú de configuración global (Utility, Global o Settings) de tu teclado o controlador MIDI. Equipos de marcas como Arturia, Novation, M-Audio, Akai, Nord o Roland suelen incluir un parámetro llamado 'Pedal Polarity', 'Sustain Invert' o 'Damper Polarity' que permite elegir entre Normal y Reverse.",
+        "Si usas el teclado exclusivamente conectado a una computadora con un DAW (Ableton Live, Logic Pro, FL Studio o Reaper), también puedes invertir el mensaje MIDI CC64 (Sustain) mediante un filtro MIDI gratuito antes de que llegue a tu piano virtual, transformando el valor 127 en 0 y viceversa."
+      ]
+    },
+    {
+      "id": "cuando-es-un-problema-de-clavija-o-cable",
+      "heading": "Cómo descartar un fallo de clavija, conector o medio pedal",
+      "level": 2,
+      "paragraphs": [
+        "A veces el pedal no funciona al revés de forma limpia, sino que se queda atascado o responde de manera errática. Asegúrate primero de haber conectado la clavija en la entrada correcta: muchos teclados tienen dos puertos juntos, uno llamado 'Sustain / Damper' y otro llamado 'Expression / Foot Volume'. Si lo enchufas en Expression, no funcionará correctamente.",
+        "Comprueba también que la clavija jack esté empujada hasta el fondo y que no estés usando un pedal de tipo TRS (estéreo/continuo, con dos anillos negros en la punta) en un teclado que espera un conector TS simple (un solo anillo negro) o viceversa, ya que eso puede provocar lecturas cruzadas."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si enchufas el pedal con el teclado ya encendido y tocas antes de que se estabilice el contacto, algunos modelos leen mal la señal inicial. Conecta siempre el pedal antes de encender el instrumento."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar al comprar un pedal nuevo para evitar incompatibilidades",
+    "paragraphs": [
+      "La regla más sencilla para no equivocarte nunca al comprar un pedal de sustain es exigir que incluya un interruptor de polaridad (+/-) en su ficha técnica. Así te aseguras compatibilidad de por vida tanto si hoy tienes un teclado de iniciación como si el día de mañana cambias de marca o compras un controlador MIDI para producir.",
+      "Solo debes optar por un pedal específico de marca sin selector (como los pedales de tres anillos para medio pedal) cuando hayas verificado en el manual oficial de tu piano digital que admite función half-damper continua."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede romper mi teclado si conecto un pedal con la polaridad invertida?",
+      "answer": "No, es totalmente seguro. El pedal de sustain no envía electricidad al teclado ni tiene alimentación propia; es un interruptor mecánico pasivo. Lo único que ocurre es que el procesador interpreta la señal abierta como cerrada y viceversa, sin riesgo alguno para la placa interna."
+    },
+    {
+      "question": "¿Por qué mi pedal dejó de funcionar bien al cambiar de teclado?",
+      "answer": "Porque tu teclado anterior y el nuevo pertenecen a estándares de polaridad distintos (por ejemplo, pasaste de un Casio a un Yamaha). Si tu pedal tiene interruptor de polaridad, solo debes moverlo a la otra posición; si no lo tiene, necesitarás el truco de encendido con pedal pisado o un pedal universal."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una clavija TS (mono) y TRS (estéreo) en pedales?",
+      "answer": "Los pedales de sustain simples On/Off usan una clavija TS con una sola banda negra aislante en la punta. Los pedales continuos con función de medio pedal (half-damper) usan una clavija TRS con dos bandas negras para enviar valores graduales de presión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-soportes-teclado-piano-digital",
+    "mejores-pedales-sustain-universales-piano",
+    "mejores-banquetas-piano-teclado",
+    "mejores-auriculares-piano-digital"
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": 223,
+  "slug": "que-es-una-octava-en-piano-cuantas-tiene",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "Qué Es una Octava en el Teclado y Cuántas Tiene un 61 vs 88 Teclas",
+  "metaDescription": "Guía práctica en español sobre qué es una octava en teclado: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa.",
+  "primaryKeyword": "que es una octava en teclado",
+  "secondaryKeywords": [
+    "que es una octava en teclado paso a paso",
+    "que es una octava en teclado principiantes",
+    "guia que es una octava en teclado",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"que es una octava en teclado\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 teclas (5 octavas) / 88 teclas (7,25 octavas)",
+    "action": "Sensible o contrapesada según nivel",
+    "polyphony": "48 a 96 voces recomendadas",
+    "idealFor": "Estudiantes de teoría y principiantes desde cero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "9 min de lectura",
+  "wordCount": 1882,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una octava en el teclado es el intervalo que separa una nota de otra con el mismo nombre cuya frecuencia sonora es exactamente el doble o la mitad, abarcando 8 teclas blancas consecutivas (por ejemplo, de Do a Do) y 5 teclas negras intermedias (12 semitonos en total). Un teclado portátil de 61 teclas tiene 5 octavas completas, mientras que un piano digital estándar de 88 teclas ofrece 7 octavas y una tercera menor.",
+  "comparisonTable": {
+    "caption": "Relación entre número de teclas, octavas disponibles y repertorio compatible",
+    "headers": [
+      "Tamaño del teclado",
+      "Octavas reales",
+      "Nota más grave y más aguda",
+      "Uso principal recomendado"
+    ],
+    "rows": [
+      [
+        "32 - 37 teclas (mini)",
+        "2,5 a 3 octavas",
+        "Fa3 a Fa6 (aprox.)",
+        "Niños pequeños, melodías con una mano o viaje"
+      ],
+      [
+        "49 teclas",
+        "4 octavas",
+        "Do2 a Do6",
+        "Producción musical MIDI, bajos y acordes básicos"
+      ],
+      [
+        "61 teclas",
+        "5 octavas",
+        "Do2 a Do7",
+        "Principiantes en teclado portátil, pop, rock y aprendizaje inicial"
+      ],
+      [
+        "73 - 76 teclas",
+        "6 a 6,25 octavas",
+        "Mi1 a Sol7",
+        "Teclistas de directo, órgano, piano eléctrico y repertorio moderno"
+      ],
+      [
+        "88 teclas",
+        "7,25 octavas",
+        "La0 a Do8",
+        "Piano clásico, jazz, conservatorio y estudio completo a dos manos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Mejor 61 Teclas (5 Octavas)",
+      "bestFor": "Principiantes que buscan un teclado portátil de 5 octavas con lecciones",
+      "priceRange": "210 – 255 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles a la pulsación (5 octavas)",
+        "Polifonía de 48 voces",
+        "650 sonidos y función de estudio Smart Chord"
+      ],
+      "pros": [
+        "Rango de 5 octavas suficiente para los dos primeros años de estudio",
+        "Pantalla clara que muestra las notas en el pentagrama al tocar",
+        "Muy ligero y fácil de guardar en cualquier habitación"
+      ],
+      "cons": [
+        "Teclas sin contrapeso tipo muelle",
+        "Se queda corto si avanzas hacia repertorio clásico de conservatorio"
+      ],
+      "analysis": "El Yamaha PSR-E383 es la referencia más equilibrada para entender y dominar las 5 octavas de un teclado estándar. Al contar con 61 teclas de tamaño completo y sensibilidad a la velocidad, permite practicar escalas en paralelo con ambas manos y cambiar de registro sin tropezar con los extremos. Su pantalla LCD muestra en tiempo real qué notas y acordes estás pulsando sobre el pentagrama, algo sumamente útil cuando empiezas a ubicar el Do central y a contar octavas hacia arriba o hacia abajo. Además, sus 650 voces y acompañamientos automáticos ayudan a entrenar el oído distinguiendo cómo cambia el timbre de un mismo acorde según la octava en la que lo toques. Es una compra segura si dispones de poco espacio o presupuesto moderado.",
+      "queryES": "Yamaha PSR-E383 teclado 61 teclas",
+      "queryUS": "Yamaha PSR-E383 61 key keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Mejor 88 Teclas (7+ Octavas)",
+      "bestFor": "Estudiantes de piano que necesitan el rango completo de 88 teclas contrapesadas",
+      "priceRange": "399 – 460 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard",
+        "Polifonía de 96 voces",
+        "Bluetooth MIDI integrado"
+      ],
+      "pros": [
+        "Rango completo de 7 octavas y cuarto idéntico al de un piano acústico",
+        "Mecanismo de martillo graduado más pesado en las octavas graves",
+        "Motor de sonido SuperNATURAL con gran riqueza armónica"
+      ],
+      "cons": [
+        "Altavoces integrados algo discretos para salones grandes",
+        "Requiere soporte robusto debido a sus 12,3 kg de peso"
+      ],
+      "analysis": "Si tu objetivo es estudiar piano en serio desde el primer día, el Roland FP-10 te da las 88 teclas completas (7 octavas más tres notas graves adicionales) sin recortes. Su teclado PHA-4 Standard reproduce la resistencia progresiva de un piano acústico: las octavas graves se sienten ligeramente más firmes bajo los dedos que las octavas agudas, educando la fuerza de ambas manos desde el inicio. Gracias al Bluetooth MIDI puedes conectarlo a tabletas con apps como Simply Piano o Flowkey para practicar lectura de octavas en clave de Sol y clave de Fa. Aunque sus altavoces de 6 W están pensados para estudio doméstico, con unos buenos auriculares el sonido de piano de cola resulta envolvente y muy preciso.",
+      "queryES": "Roland FP-10 piano digital 88 teclas",
+      "queryUS": "Roland FP-10 88 key digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-una-octava-explicacion-clara",
+      "heading": "Qué es exactamente una octava y por qué se llama así",
+      "level": 2,
+      "paragraphs": [
+        "En música, una octava es la distancia que hay entre una nota cualquiera y la siguiente nota con el mismo nombre, ya sea hacia la derecha (más aguda) o hacia la izquierda (más grave). Recibe el nombre de octava porque, si cuentas las teclas blancas de la escala natural desde un Do hasta el siguiente Do, obtienes exactamente ocho pasos: Do, Re, Mi, Fa, Sol, La, Si y el nuevo Do.",
+        "Desde el punto de vista acústico, cada vez que subes una octava estás duplicando la frecuencia de vibración de la nota. Por ejemplo, el La central de referencia (La4) vibra a 440 Hz; el La situado una octava por encima (La5) vibra a 880 Hz, y el La situado una octava por debajo (La3) vibra a 220 Hz. Por eso nuestro oído percibe ambas notas como si fueran la misma esencia sonora, solo que más brillante o más profunda."
+      ],
+      "bullets": [
+        "Cada octava completa incluye 7 teclas blancas naturales y 5 teclas negras (sostenidos y bemoles).",
+        "En total, dentro de una octava hay 12 semitonos cromáticos antes de que el patrón visual se repita.",
+        "El patrón visual de las teclas negras en grupos de 2 y de 3 es tu brújula infalible para localizar cada nueva octava sin mirar pegatinas."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "En la notación científica internacional (SPN), las octavas se numeran de grave a agudo: el Do central de un piano estándar es C4 (Do4) y el La de afinación es A4 (440 Hz)."
+      }
+    },
+    {
+      "id": "como-contar-octavas-en-teclado",
+      "heading": "Cómo contar las octavas en tu teclado paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes cometen el error de contar las octavas empezando por cualquier tecla o contando solo las teclas totales divididas entre diez. La forma correcta consiste en localizar el grupo de dos teclas negras y fijarse en la tecla blanca que está justo a la izquierda de ese par: esa tecla siempre es un Do.",
+        "Si empiezas en el primer Do situado a la izquierda de tu teclado y vas contando hasta llegar al siguiente Do, habrás recorrido tu primera octava completa. Si repites este proceso de izquierda a derecha hasta el final del instrumento, sabrás al instante cuántas octavas completas tienes disponibles para tocar con ambas manos."
+      ],
+      "bullets": [
+        "Paso 1: Busca los grupos de 2 teclas negras repetidos a lo largo de todo el teclado.",
+        "Paso 2: Señala la tecla blanca inmediatamente a la izquierda de cada grupo de 2 negras (es el Do).",
+        "Paso 3: Cuenta los tramos de Do a Do; en un teclado de 61 teclas contarás exactamente 5 tramos completos más el Do final."
+      ]
+    },
+    {
+      "id": "cuantas-octavas-tiene-61-vs-88-teclas",
+      "heading": "Cuántas octavas tiene un teclado de 61 teclas frente a uno de 88",
+      "level": 2,
+      "paragraphs": [
+        "Un teclado portátil de 61 teclas ofrece exactamente 5 octavas completas, empezando en Do2 (C2) y terminando en Do7 (C7). Es el formato estándar para teclados de aprendizaje, sintetizadores polifónicos y arrangers compactos. Permite tocar la gran mayoría de canciones pop, acordes con la mano izquierda y melodías con la derecha sin sentir estrechez durante los primeros meses.",
+        "Por su parte, un piano digital de 88 teclas reproduce el teclado íntegro de un piano acústico de cola: 7 octavas completas (de Do1 a Do8) más tres teclas graves adicionales (La0, Si bemol 0 y Si0) en el extremo izquierdo. Esas octavas extra en los graves y agudos son imprescindibles para obras de Chopin, Debussy, Beethoven o arreglos modernos de jazz donde la mano izquierda baja al registro profundo."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si tu teclado tiene 61 teclas pero necesitas tocar una pieza que baja más allá de Do2, busca el botón 'Octave - / +' en el panel: desplaza todo el teclado una octava hacia lo grave o lo agudo al instante."
+      }
+    },
+    {
+      "id": "que-pasa-con-teclados-49-y-76-teclas",
+      "heading": "Qué ocurre con los teclados de 49 y 76 teclas",
+      "level": 2,
+      "paragraphs": [
+        "En el mercado también encontrarás controladores MIDI de 49 teclas (4 octavas, de Do2 a Do6) y teclados de escenario de 73 o 76 teclas (algo más de 6 octavas, normalmente de Mi1 a Sol7). Los modelos de 49 teclas están pensados para productores que graban pistas por separado en un ordenador y no necesitan abarcar grandes saltos con las dos manos a la vez.",
+        "Los formatos de 73 y 76 teclas representan un punto intermedio muy apreciado por músicos que viajan con frecuencia. Sacrifican únicamente las notas extremas menos utilizadas del piano clásico, manteniendo suficiente amplitud para dividir el teclado en dos zonas (bajo en la izquierda y piano o cuerdas en la derecha) durante un concierto."
+      ],
+      "bullets": [
+        "49 teclas (4 octavas): suficiente para armonía básica y líneas de bajo o sinte en estudio.",
+        "61 teclas (5 octavas): mínimo recomendable para aprender a tocar con ambas manos.",
+        "76 teclas (6,25 octavas): equilibrio ideal entre rango pianístico y portabilidad en directo."
+      ]
+    },
+    {
+      "id": "ejercicios-practicos-para-dominar-octavas",
+      "heading": "Ejercicios prácticos para dominar las octavas desde el primer día",
+      "level": 2,
+      "paragraphs": [
+        "Entender la teoría de la octava es solo el principio; el siguiente paso es entrenar la apertura de la mano y la memoria espacial para saltar de una octava a otra sin mirar constantemente las teclas. En la mayoría de adultos, la distancia entre el pulgar (dedo 1) y el meñique (dedo 5) alcanza de forma natural la anchura de una octava.",
+        "Dedica cinco minutos al inicio de cada sesión a tocar octavas alternas (primero el pulgar y luego el meñique) subiendo por todas las teclas blancas de Do a Do. Mantén la muñeca relajada y evita tensar los dedos intermedios; este hábito mejora la precisión en acompañamientos de mano izquierda y te prepara para tocar acordes más amplios."
+      ],
+      "bullets": [
+        "Ejercicio de Do a Do con ojos cerrados: localiza el grupo de dos teclas negras al tacto y salta a la siguiente octava.",
+        "Octavas quebradas en mano izquierda: alterna el bajo en octavas (Do2 - Do3) siguiendo un metrónomo lento a 60 BPM.",
+        "Lectura en dos claves: identifica dónde está el Do central (C4) y ubica C3 hacia la izquierda y C5 hacia la derecha."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el número de octavas adecuado según tu objetivo",
+    "paragraphs": [
+      "Antes de comprar un teclado o piano digital, piensa en el estilo musical que vas a estudiar durante los próximos dos años. Si buscas aprender piano clásico, acompañar cantantes o matricularte en una escuela de música, elige directamente 88 teclas (7,25 octavas) con acción contrapesada para no tener que cambiar de instrumento a medio camino.",
+      "Si tu prioridad es ahorrar espacio en un escritorio, tocar música pop moderna, usar sonidos electrónicos o probar si te gusta el instrumento sin hacer un gran desembolso, un teclado de 61 teclas (5 octavas) con sensibilidad a la pulsación como el Yamaha PSR-E383 te dará margen de sobra para avanzar con soltura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas teclas tiene una octava en el piano?",
+      "answer": "Una octava completa abarca 12 teclas en total si cuentas blancas y negras: 7 teclas blancas naturales (por ejemplo de Do a Si) y 5 teclas negras alteradas, más la octava tecla blanca que inicia la siguiente repetición."
+    },
+    {
+      "question": "¿Son suficientes 5 octavas (61 teclas) para aprender a tocar?",
+      "answer": "Sí, 5 octavas bastan para aprender lectura básica, escalas, acordes y la mayoría de canciones pop o rock durante el primer y segundo año. Solo echarás en falta más octavas al abordar repertorio clásico avanzado."
+    },
+    {
+      "question": "¿Dónde está exactamente la octava central o Do central?",
+      "answer": "En un piano de 88 teclas, el Do central (C4) es el cuarto Do contando desde la izquierda y queda justo en el centro del mueble, debajo del logotipo de la marca. En un teclado de 61 teclas, es el tercer Do desde la izquierda."
+    },
+    {
+      "question": "¿Para qué sirve el botón Octave +/- de los teclados portátiles?",
+      "answer": "Permite desplazar la afinación del teclado hacia arriba o hacia abajo en bloques de una octava completa (12 semitonos). Así puedes tocar notas muy graves o muy agudas aunque tu instrumento tenga 49 o 61 teclas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

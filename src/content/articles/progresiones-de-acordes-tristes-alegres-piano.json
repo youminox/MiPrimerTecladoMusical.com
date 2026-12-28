@@ -1,0 +1,272 @@
+{
+  "id": 234,
+  "slug": "progresiones-de-acordes-tristes-alegres-piano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "10 Progresiones de Acordes Más Usadas en Piano para Componer Temas",
+  "metaDescription": "Guía práctica en español sobre progresiones de acordes piano: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa.",
+  "primaryKeyword": "progresiones de acordes piano",
+  "secondaryKeywords": [
+    "progresiones de acordes piano paso a paso",
+    "progresiones de acordes piano principiantes",
+    "guia progresiones de acordes piano",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"progresiones de acordes piano\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 a 88 teclas",
+    "action": "Sensible o contrapesada",
+    "polyphony": "48 a 96 voces",
+    "idealFor": "Compositores y pianistas principiantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "9 min de lectura",
+  "wordCount": 1788,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las progresiones de acordes en piano determinan el clima emocional de una canción según el orden de sus grados mayores y menores. Las secuencias alegres y épicas suelen arrancar en el primer grado mayor (como I–V–vi–IV: Do–Sol–Lam–Fa), mientras que las progresiones tristes o nostálgicas comienzan en el sexto grado menor (vi–IV–I–V) o utilizan giros cromáticos descendentes sobre el bajo.",
+  "comparisonTable": {
+    "caption": "Las 10 progresiones de acordes esenciales en tonalidad de Do mayor / La menor",
+    "headers": [
+      "Fórmula (grados)",
+      "Acordes en Do mayor",
+      "Carácter emocional",
+      "Estilo habitual"
+    ],
+    "rows": [
+      [
+        "I – V – vi – IV",
+        "Do – Sol – Lam – Fa",
+        "Alegre, épico, abierto",
+        "Pop internacional, balada luminosa"
+      ],
+      [
+        "vi – IV – I – V",
+        "Lam – Fa – Do – Sol",
+        "Nostálgico, emotivo",
+        "Pop melancólico, cine"
+      ],
+      [
+        "I – vi – IV – V",
+        "Do – Lam – Fa – Sol",
+        "Cálido, retro, romántico",
+        "Doo-wop, balada años 50–60"
+      ],
+      [
+        "I – IV – V – I",
+        "Do – Fa – Sol – Do",
+        "Directo, optimista, firme",
+        "Rock clásico, folk"
+      ],
+      [
+        "ii – V – I",
+        "Rem7 – Sol7 – DoMaj7",
+        "Elegante, resuelto, sofisticado",
+        "Jazz, neo-soul, R&B"
+      ],
+      [
+        "vi – V – IV – III",
+        "Lam – Sol – Fa – Mi",
+        "Dramático, apasionado",
+        "Cadencia andaluza, flamenco, rock"
+      ],
+      [
+        "I – V – vi – iii – IV",
+        "Do – Sol – Lam – Mim – Fa",
+        "Emotivo, ascendente",
+        "Canon de Pachelbel, pop clásico"
+      ],
+      [
+        "iv – I (préstamo modal)",
+        "Fam – Do",
+        "Agridulce, cinematográfico",
+        "Bandas sonoras, indie"
+      ],
+      [
+        "I – III – IV – iv",
+        "Do – Mi – Fa – Fam",
+        "Melancólico con giro inesperado",
+        "Rock alternativo, balada moderna"
+      ],
+      [
+        "vi – ii – V – I",
+        "Lam7 – Rem7 – Sol7 – DoMaj7",
+        "Fluido, circular, nocturno",
+        "Lo-fi, bossa nova, pop suave"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Ideal para Arreglos Rápidos",
+      "bestFor": "Principiantes que quieren probar progresiones con acompañamientos automáticos",
+      "priceRange": "205 – 245 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles a la pulsación",
+        "Reconocimiento de acordes Smart Chord en mano izquierda",
+        "260 estilos de acompañamiento y 48 voces de polifonía"
+      ],
+      "pros": [
+        "Función Smart Chord permite disparar progresiones complejas con un dedo",
+        "Base rítmica integrada para componer con batería y bajo al instante",
+        "Modo de grabación rápida para guardar ideas de canciones"
+      ],
+      "cons": [
+        "Teclas sin contrapeso pensadas para portabilidad",
+        "61 teclas pueden quedarse justas para voicings muy abiertos a dos manos"
+      ],
+      "analysis": "Para experimentar con progresiones de acordes en piano cuando estás empezando a componer, el Yamaha PSR-E383 acelera muchísimo el proceso creativo. Gracias a su detector de acordes y a sus 260 estilos de acompañamiento, basta tocar la tríada en la mano izquierda para escuchar al instante cómo suena una secuencia I–V–vi–IV en ritmo de balada pop, bossa nova o synth-pop. Además, su función Smart Chord ayuda a quienes aún no dominan todas las alteraciones a probar cambios de tonalidad sin trabas técnicas.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Mejor Expresividad",
+      "bestFor": "Quienes componen baladas y buscan matices suaves en acordes con pedal",
+      "priceRange": "395 – 460 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard",
+        "96 voces de polifonía para capas con pedal de sustain",
+        "Motor SuperNATURAL Piano y Bluetooth MIDI"
+      ],
+      "pros": [
+        "96 voces evitan cortes de sonido al sostener bajos y arpegios densos",
+        "Respuesta dinámica precisa para separar volumen de melodía y acompañamiento",
+        "88 teclas permiten graves profundos en progresiones cinematográficas"
+      ],
+      "cons": [
+        "No incluye ritmos automáticos de batería ni acompañamientos",
+        "Altavoces orientados hacia abajo pensados para estudio en casa"
+      ],
+      "analysis": "Cuando compones progresiones tristes o cinematográficas basadas en arpegios largos y pedal de sustain, el Roland FP-10 marca la diferencia frente a teclados básicos. Sus 96 voces de polifonía garantizan que las notas graves no desaparezcan mientras añades séptimas y novenas en la mano derecha, y su mecánica contrapesada PHA-4 permite dosificar con finura el peso del acorde para que no tape la melodía cantada. Con Bluetooth MIDI puedes capturar tus progresiones directamente en cualquier grabador multipista o aplicación de partituras.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-unas-progresiones-suenan-alegres-y-otras-tristes",
+      "heading": "Por qué unas progresiones suenan alegres y otras despiertan melancolía",
+      "level": 2,
+      "paragraphs": [
+        "El secreto emocional de las progresiones de acordes en piano no reside en tocar rápido o lento, sino en qué acorde actúa como centro de gravedad (tónica) y cómo se combinan acordes mayores, menores y de séptima alrededor de él. En una escala mayor como Do mayor (todas las teclas blancas), tienes tres acordes mayores (Do, Fa, Sol), tres menores (Rem, Mim, Lam) y uno disminuido (Si°).",
+        "Cuando una secuencia arranca y descansa sobre un acorde mayor como Do o Fa, el oído percibe estabilidad luminosa y apertura. En cambio, si el mismo grupo de notas gira alrededor del sexto grado menor (La menor) o introduce un acorde menor prestado de otra escala (como Fa menor dentro de Do mayor), la sensación cambia al instante hacia la introspección o la nostalgia."
+      ],
+      "bullets": [
+        "Acorde mayor (tríada 1–3M–5): suena firme, claro y positivo.",
+        "Acorde menor (tríada 1–3m–5): suena serio, íntimo o melancólico.",
+        "Acorde dominante (Sol7): crea tensión magnética que pide resolver en Do."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "En cifrado romano, las letras mayúsculas (I, IV, V) indican acordes mayores y las minúsculas (ii, iii, vi) indican acordes menores."
+      }
+    },
+    {
+      "id": "las-cuatro-progresiones-alegres-y-epicas-imprescindibles",
+      "heading": "Progresiones luminosas y épicas para arrancar temas pop y rock",
+      "level": 2,
+      "paragraphs": [
+        "La progresión reina de la música moderna es I–V–vi–IV (Do – Sol – Lam – Fa). Su éxito se debe a que equilibra dos acordes brillantes al inicio con un giro emotivo en el tercer compás antes de preparar la vuelta con el cuarto grado. Si quieres un aire más clásico de los años cincuenta o balada romántica, prueba I–vi–IV–V (Do – Lam – Fa – Sol).",
+        "Para canciones enérgicas de corte rock o folk sin complicaciones, I–IV–V–I (Do – Fa – Sol – Do) ofrece una sensación directa y optimista. Y si buscas un desarrollo más largo y elegante para un estribillo que crezca poco a poco, la secuencia heredada del Canon de Pachelbel (I–V–vi–iii–IV–I–IV–V) sigue funcionando en decenas de éxitos actuales."
+      ],
+      "bullets": [
+        "I–V–vi–IV: ideal para estribillos pegadizos a 110–125 BPM.",
+        "I–vi–IV–V: funciona muy bien con arpegios en tresillos de 6/8 o 12/8.",
+        "I–IV–V–I: perfecta para ritmos marcados con mano izquierda en octavas."
+      ],
+      "callout": null
+    },
+    {
+      "id": "progresiones-tristes-nostalgicas-y-cinematograficas",
+      "heading": "Progresiones tristes, nostálgicas y con giros cinematográficos",
+      "level": 2,
+      "paragraphs": [
+        "Para conseguir un tono melancólico sin salir de las teclas blancas, basta con empezar en el sexto grado menor: vi–IV–I–V (Lam – Fa – Do – Sol). Aunque usa exactamente los mismos cuatro acordes que la progresión pop alegre, arrancar en La menor tiñe toda la frase de fragilidad y funciona de maravilla en baladas a tiempo lento.",
+        "Si quieres dar un paso más allá y sonar cinematográfico, utiliza el recurso del intercambio modal: sustituye el Fa mayor habitual por un Fa menor justo antes de volver a Do (I – V – iv – I o I – III – IV – iv). Ese único cambio de una tecla blanca (La) a una negra (Lab) provoca una caída emocional instantánea que atrapa al oyente."
+      ],
+      "bullets": [
+        "vi–V–IV–III (Lam – Sol – Fa – Mi): cadencia andaluza, intensa y dramática.",
+        "iv–I (Fam – Do): cadencia plagal menor, muy usada en bandas sonoras.",
+        "vi–ii–V–I con séptimas: añade un matiz nocturno, adulto y relajado."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Mantén una nota común en el agudo (por ejemplo, el Sol o el Do repetidos arriba) mientras cambian los acordes debajo; ese truco une la progresión con suavidad profesional."
+      }
+    },
+    {
+      "id": "inversiones-de-acordes-para-que-no-suene-a-salto-brusco",
+      "heading": "Cómo usar inversiones para que tus manos no salten por todo el teclado",
+      "level": 2,
+      "paragraphs": [
+        "Un error típico al tocar progresiones de acordes en piano es colocar todas las tríadas en posición fundamental (Do–Mi–Sol, luego saltar hasta Sol–Si–Re y luego a La–Do–Mi). Eso obliga a mover la mano derecha de un lado a otro y genera un sonido saltado y poco elegante.",
+        "La solución se llama conducción de voces mediante inversiones: reordena las tres notas de cada acorde para mover los dedos lo mínimo posible. Por ejemplo, de Do mayor (Do–Mi–Sol) pasa a Sol mayor usando Si–Re–Sol (primera inversión): el Sol de arriba ni siquiera se mueve y los otros dos dedos bajan solo una tecla blanca."
+      ],
+      "bullets": [
+        "Mano izquierda: toca solo la nota raíz (el nombre del acorde) en registro grave.",
+        "Mano derecha: busca la inversión más cercana sin saltar más de una o dos teclas.",
+        "Añade el pedal de sustain levantándolo justo al cambiar de acorde para no embarrar el sonido."
+      ],
+      "callout": null
+    },
+    {
+      "id": "como-convertir-una-progresion-en-una-cancion-completa",
+      "heading": "Cómo transformar cuatro acordes en una canción con estructura",
+      "level": 2,
+      "paragraphs": [
+        "Tener una buena progresión no basta si la repites exactamente igual durante tres minutos. Para construir una canción completa, asigna una textura distinta a cada sección: en la estrofa, toca los acordes muy suaves en el registro medio o arpegiados nota por nota; en el estribillo, duplica la nota grave en octava con la mano izquierda y marca el pulso con acordes firmes en la derecha.",
+        "Otra técnica sencilla para diferenciar el puente de la canción es cambiar de orden los mismos cuatro acordes —por ejemplo, pasar de I–V–vi–IV en el estribillo a vi–IV–I–V en la estrofa— manteniendo la unidad armónica pero renovando la tensión narrativa."
+      ],
+      "bullets": [
+        "Estrofa: arpegio suave + registro medio.",
+        "Estribillo: octavas graves en izquierda + acordes plenos en derecha.",
+        "Puente: empieza por el acorde menor (vi o ii) para cambiar de color antes del final."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué teclado facilita más componer con acordes en casa",
+    "paragraphs": [
+      "Si estás dando tus primeros pasos y te ayuda escuchar una banda de acompañamiento mientras pruebas acordes, el Yamaha PSR-E383 te permite lanzar ritmos realistas y explorar progresiones con mucha agilidad. Si ya prefieres componer baladas expresivas al piano solo, un modelo de 88 teclas contrapesadas como el Roland FP-10 te dará la dinámica, la profundidad en graves y la polifonía necesarias para que cada acorde respire.",
+      "En ambos casos, acompaña tu teclado con un pedal de sustain de calidad y unos auriculares cómodos para grabar ideas en cualquier momento del día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos acordes necesito saber para empezar a componer mis propios temas?",
+      "answer": "Con dominar cuatro acordes básicos —Do mayor, Fa mayor, Sol mayor y La menor— ya puedes componer y tocar cientos de canciones pop, rock y baladas. A partir de ahí, añadir Re menor y Mi menor completa toda la paleta natural de Do mayor sin usar teclas negras."
+    },
+    {
+      "question": "¿Qué diferencia hay entre tocar acordes en bloque y arpegiados?",
+      "answer": "Tocar en bloque significa pulsar todas las notas del acorde a la vez, lo que aporta fuerza rítmica e impacto (ideal para estribillos). Arpegiar consiste en tocar las notas una tras otra en orden ascendente o descendente, creando movimiento fluido e intimidad para estrofas e intros."
+    },
+    {
+      "question": "¿Por qué suenan mejor los acordes cuando añado la séptima o la novena?",
+      "answer": "Las tríadas básicas de tres notas suenan claras pero a veces predecibles. Al sumar una cuarta nota (como la séptima mayor o menor) o sustituir la tercera por una segunda suspendida (sus2), introduces color armónico, calidez y una transición más suave hacia el siguiente acorde."
+    },
+    {
+      "question": "¿Puedo usar las mismas fórmulas de grados en otras tonalidades?",
+      "answer": "Sí, esa es la gran ventaja de aprender con números romanos. Una vez que entiendes la relación I–V–vi–IV en Do mayor, puedes transportarla a Sol mayor (Sol–Re–Mim–Do) o a Fa mayor (Fa–Do–Rem–Sib) manteniendo exactamente la misma sensación emocional."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

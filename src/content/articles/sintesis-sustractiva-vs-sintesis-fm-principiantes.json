@@ -1,0 +1,224 @@
+{
+  "id": 198,
+  "slug": "sintesis-sustractiva-vs-sintesis-fm-principiantes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sintetizadores-arrangers",
+  "title": "Síntesis Sustractiva vs Síntesis FM: Cómo Crear tus Primeros Sonidos",
+  "metaDescription": "Guía práctica en español sobre sintesis sustractiva vs fm: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa.",
+  "primaryKeyword": "sintesis sustractiva vs fm",
+  "secondaryKeywords": [
+    "sintesis sustractiva vs fm paso a paso",
+    "sintesis sustractiva vs fm principiantes",
+    "guia sintesis sustractiva vs fm",
+    "consejos sintetizadores arrangers"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"sintesis sustractiva vs fm\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Korg Minilogue XD",
+    "Yamaha Reface CS"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "37 teclas mini / estándar",
+    "action": "Teclado de sintetizador ligero",
+    "polyphony": "4 a 8 voces habituales",
+    "idealFor": "Principiantes en diseño sonoro y música electrónica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "9 min de lectura",
+  "wordCount": 1739,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La síntesis sustractiva parte de una onda rica en armónicos —como sierra o cuadrada— y recorta frecuencias con un filtro para esculpir bajos cálidos, leads y colchones. La síntesis FM, en cambio, modula la frecuencia de una onda con otra para generar timbres complejos, metálicos o cristalinos como campanas y pianos eléctricos ochenteros. Para empezar desde cero, la sustractiva resulta mucho más intuitiva y visual.",
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre síntesis sustractiva y síntesis FM para principiantes",
+    "headers": [
+      "Criterio técnico",
+      "Síntesis sustractiva",
+      "Síntesis FM (modulación de frecuencia)",
+      "Impacto al aprender"
+    ],
+    "rows": [
+      [
+        "Punto de partida",
+        "Ondas ricas (sierra, pulso, triángulo)",
+        "Ondas simples (senoidal) que se modulan",
+        "Sustractiva es más predecible desde el minuto uno"
+      ],
+      [
+        "Herramienta principal",
+        "Filtro paso bajo (Cutoff y Resonancia)",
+        "Operadores y algoritmos de modulación",
+        "Mover un filtro se entiende al instante de oído"
+      ],
+      [
+        "Timbres característicos",
+        "Bajos gruesos, pads cálidos, brass analógico",
+        "Campanas, pianos eléctricos DX, bajos metálicos",
+        "Ambos mundos se complementan en una mezcla"
+      ],
+      [
+        "Curva de aprendizaje",
+        "Baja: pocos controles con efecto directo",
+        "Media-alta: pequeños cambios alteran todo el timbre",
+        "Ideal empezar con sustractiva y sumar FM luego"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg Minilogue XD",
+      "badge": "Híbrido ideal para aprender",
+      "bestFor": "Quienes quieren síntesis analógica sustractiva con un motor digital extra",
+      "priceRange": "560 – 630 € / USD",
+      "keySpecs": [
+        "37 teclas slim sensibles a la velocidad",
+        "Polifonía de 4 voces analógicas + oscilador digital",
+        "Osciloscopio OLED integrado en tiempo real"
+      ],
+      "pros": [
+        "Un potenciómetro por función: entiendes qué hace cada parámetro al instante",
+        "El osciloscopio en pantalla muestra cómo cambia la forma de onda",
+        "Incluye efectos estéreo de reverb, delay y modulación listos para mezclar"
+      ],
+      "cons": [
+        "Polifonía limitada a 4 voces para acordes muy amplios a dos manos",
+        "Teclas ligeramente más estrechas que un piano convencional"
+      ],
+      "analysis": "El Korg Minilogue XD destaca como herramienta didáctica porque reúne dos mundos en un solo chasis robusto. Sus dos osciladores analógicos permiten practicar síntesis sustractiva clásica con un filtro musical muy agradecido, mientras que el tercer oscilador Multi-Engine abre la puerta a síntesis digital y FM básica. Además, el pequeño osciloscopio OLED resulta oro puro cuando estás empezando: ves literalmente cómo se aplana o se afila la onda al girar el filtro o la resonancia. Su secuenciador de 16 pasos y el joystick de modulación invitan a experimentar sin depender del ordenador.",
+      "queryES": "Korg Minilogue XD sintetizador",
+      "queryUS": "Korg Minilogue XD synthesizer"
+    },
+    {
+      "name": "Yamaha Reface CS",
+      "badge": "Portátil y ultra intuitivo",
+      "bestFor": "Principiantes que buscan deslizar faders y entender la síntesis sin menús",
+      "priceRange": "320 – 380 € / USD",
+      "keySpecs": [
+        "37 miniteclas HQ de buena respuesta",
+        "Polifonía de 8 voces con motor de modelado físico",
+        "Altavoces integrados y funcionamiento a pilas"
+      ],
+      "pros": [
+        "Interfaz por faders sin pantallas ni submenús escondidos",
+        "8 voces de polifonía reales para tocar acordes completos",
+        "Altavoces propios para practicar en el sofá o llevarlo de viaje"
+      ],
+      "cons": [
+        "No guarda presets internos sin usar la app Soundmondo",
+        "Miniteclas poco cómodas para pianistas acostumbrados a tamaño estándar"
+      ],
+      "analysis": "El Yamaha Reface CS elimina cualquier barrera técnica entre tu cabeza y el sonido. En lugar de pantallas diminutas, todo está a la vista mediante deslizadores físicos agrupados por secciones: oscilador, filtro, envolvente, LFO y efectos. Aunque su motor es de modelado analógico virtual, permite explorar formas de onda tipo sierra, pulso e incluso modulación de frecuencia básica desde el propio panel de osciladores. Sus 8 voces de polifonía y sus altavoces estéreo integrados lo convierten en un compañero comodísimo para aprender teoría del sonido en cualquier rincón de casa.",
+      "queryES": "Yamaha Reface CS sintetizador",
+      "queryUS": "Yamaha Reface CS synthesizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-la-sintesis-sustractiva",
+      "heading": "Cómo funciona la síntesis sustractiva: esculpir el sonido desde el exceso",
+      "level": 2,
+      "paragraphs": [
+        "Imagina un bloque de mármol lleno de material sobrante. En la síntesis sustractiva haces exactamente lo mismo que un escultor: empiezas con una forma de onda brillante y cargada de armónicos (como una onda de diente de sierra o una onda cuadrada) y utilizas un filtro para recortar las frecuencias que no quieres escuchar.",
+        "El corazón de este sistema sigue una ruta de señal muy lógica llamada flujo de izquierda a derecha: primero el oscilador (VCO) genera la altura de la nota y su color base; después el filtro (VCF) suaviza el brillo cerrando los agudos mediante la frecuencia de corte (Cutoff); y por último el amplificador (VCA) controla el volumen en el tiempo con una envolvente ADSR (Ataque, Decaimiento, Sostenimiento y Relajación)."
+      ],
+      "bullets": [
+        "Onda sierra: brillante y rica en todos los armónicos, perfecta para bajos potentes y cuerdas sintéticas.",
+        "Onda cuadrada o pulso: sonido hueco y nasal, ideal para leads solistas y bajos tipo clarinetes electrónicos.",
+        "Cutoff y Resonancia: al bajar el Cutoff el sonido se vuelve oscuro y cálido; al subir la Resonancia enfatizas el punto exacto de corte creando ese silbido clásico."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Cuando programes tu primer bajo sustractivo, empieza con una sola onda de diente de sierra, cierra el filtro a la mitad y ajusta el ataque de la envolvente al mínimo para lograr pegada inmediata."
+      }
+    },
+    {
+      "id": "que-es-la-sintesis-fm-sin-complicaciones",
+      "heading": "Qué es la síntesis FM y por qué suena tan distinta",
+      "level": 2,
+      "paragraphs": [
+        "En lugar de quitar frecuencias a una onda compleja, la síntesis FM (modulación de frecuencia) construye timbres sumando armónicos nuevos a partir de ondas senoidales muy puras. Para lograrlo utiliza bloques llamados operadores: un operador portador (Carrier) es el que realmente escuchas, y un operador modulador (Modulator) altera rapidísimamente la afinación del primero.",
+        "Cuando esa modulación ocurre a velocidades audibles —cientos de veces por segundo—, nuestro oído deja de percibir un vibrato y escucha un timbre completamente nuevo, lleno de armónicos metálicos, vítreos o percusivos. Así nacieron los famosos pianos eléctricos del Yamaha DX7 en los años ochenta, las campanas tubulares y muchos bajos agresivos de música electrónica moderna."
+      ],
+      "bullets": [
+        "Portador (Carrier): define el volumen final y la nota fundamental que escuchamos.",
+        "Modulador (Modulator): controla cuántos armónicos extra y qué aspereza o brillo se añaden al sonido.",
+        "Algoritmo: es el mapa de cableado que decide qué operadores modulan a otros dentro del sintetizador."
+      ]
+    },
+    {
+      "id": "ejercicios-practicos-para-notar-la-diferencia",
+      "heading": "Tres ejercicios de cinco minutos para entrenar el oído",
+      "level": 2,
+      "paragraphs": [
+        "La mejor forma de asimilar la teoría consiste en sentarse frente a un sintetizador físico o un instrumento virtual gratuito en el ordenador y reproducir estos tres experimentos sencillos. No necesitas saber solfeo avanzado; basta con mantener pulsada una nota grave o media mientras giras dos controles.",
+        "En el primer ejercicio, carga un sonido inicial (Init Patch) en un sinte sustractivo con onda sierra y gira lentamente la perilla de Cutoff desde el máximo hasta cero. Notarás cómo el timbre pasa de agresivo a aterciopelado. En el segundo, sube el ataque de la envolvente de volumen a un segundo: la nota entrará suavemente como un violín o un colchón ambiental. En el tercero, abre un sinte FM con dos operadores senoidales y sube poco a poco el nivel del modulador: escucharás nacer armónicos metálicos de la nada."
+      ],
+      "bullets": [
+        "Experimento 1 (Sustractiva): onda sierra + filtro paso bajo en movimiento para crear un barrido clásico.",
+        "Experimento 2 (Envolvente): ataque lento + relajación larga para transformar cualquier sonido en un pad atmosférico.",
+        "Experimento 3 (FM): modulador afinado una octava arriba o en relación 2:1 para imitar un xilófono o campana."
+      ]
+    },
+    {
+      "id": "que-tipo-de-sintesis-elegir-segun-tu-musica",
+      "heading": "Cuál elegir primero según el estilo musical que quieras producir",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas tocar synthwave, pop ochentero, house clásico, funk o ambient cálido, la síntesis sustractiva te dará resultados satisfactorios desde la primera tarde. Casi todos los sintetizadores analógicos y virtuales económicos siguen esta arquitectura porque permite corregir un sonido en vivo en cuestión de segundos.",
+        "Por el contrario, si te atraen el dubstep, el techno industrial, las bandas sonoras con campanas cristalinas, el city pop japonés o los bajos percusivos con mucha pegada digital, la síntesis FM te ofrecerá texturas imposibles de conseguir solo con filtros. Hoy en día muchos teclados y programas combinan ambos mundos para que no tengas que renunciar a ninguno."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Un sintetizador sustractivo suele tener entre 15 y 30 controles directos en el panel, mientras que un sinte FM clásico de 6 operadores puede esconder más de 100 parámetros en menús."
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-empezar-con-sintetizadores",
+      "heading": "Errores frecuentes al programar tus primeros presets",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al iniciarse con un sintetizador sustractivo es dejar la resonancia del filtro demasiado alta todo el tiempo, lo que adelgaza los graves del sonido y puede provocar picos molestos en los auriculares o audífonos. Otro error habitual es abusar de la reverb y el delay integrados desde el principio: maquillan el timbre real e impiden escuchar con claridad qué está haciendo el oscilador.",
+        "En síntesis FM, la trampa principal consiste en subir demasiado el nivel del modulador sin envolvente. Un modulador estático al máximo suele sonar a ruido blanco estridente; el secreto de los buenos timbres FM reside en aplicar una envolvente rápida al modulador para que el brillo metálico aparezca solo en el golpe inicial de la tecla y desaparezca enseguida."
+      ],
+      "bullets": [
+        "Apaga los efectos espaciales mientras diseñes el timbre base y actívalos solo al final.",
+        "Empieza siempre con un solo oscilador antes de activar el segundo o el sub-oscilador.",
+        "Guarda tus parches en limpio con nombres descriptivos para reutilizarlos como plantilla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: en qué fijarte si buscas tu primer sintetizador",
+    "paragraphs": [
+      "Si vas a comprar tu primer sintetizador hardware para aprender diseño sonoro, prioriza modelos con interfaz de un control por función. Poder tocar la perilla de Cutoff, los deslizadores de la envolvente ADSR y el selector de onda sin navegar por menús multiplica tu velocidad de aprendizaje y hace que practicar sea mucho más divertido.",
+      "Revisa también la polifonía y el tamaño de las teclas según cómo vayas a tocar. Un sintetizador monofónico es fantástico para bajos y melodías, pero si quieres practicar acordes y progresiones armónicas necesitarás al menos 4 voces de polifonía, como en el Korg Minilogue XD, o mejor aún 8 voces como ofrece el Yamaha Reface CS. Si además quieres conectarlo al ordenador, confirma que incluya puerto USB-MIDI."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es más fácil de aprender desde cero, sustractiva o FM?",
+      "answer": "La síntesis sustractiva es claramente más fácil para principiantes. Sus controles tienen una relación directa y predecible con el oído: si cierras el filtro suena más grave y suave, y si lo abres suena más brillante. En cambio, la síntesis FM requiere entender relaciones matemáticas entre portadores y moduladores."
+    },
+    {
+      "question": "¿Se pueden hacer sonidos cálidos y analógicos con síntesis FM?",
+      "answer": "Sí, aunque requiere más ajuste fino. Usando relaciones suaves entre operadores y modulaciones sutiles con envolventes lentas se logran colchones muy orgánicos y bajos profundos. De hecho, varios sintetizadores FM modernos incluyen un filtro sustractivo al final de la cadena para redondear las frecuencias agudas."
+    },
+    {
+      "question": "¿Necesito un sintetizador caro para practicar estas técnicas?",
+      "answer": "No hace falta gastar mucho dinero al principio. Puedes empezar gratis en tu ordenador con sintetizadores virtuales como Vital (sustractivo) o Dexed (FM clásico) usando un teclado controlador MIDI sencillo, y dar el salto a un sinte físico cuando tengas claro qué flujo de trabajo disfrutas más."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sintetizadores-principiantes",
+    "korg-minilogue-xd",
+    "pianos-sintetizadores-korg",
+    "sintetizadores-analogicos-economicos"
+  ]
+}

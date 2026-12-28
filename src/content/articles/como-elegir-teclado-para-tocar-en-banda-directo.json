@@ -1,0 +1,211 @@
+{
+  "id": 300,
+  "slug": "como-elegir-teclado-para-tocar-en-banda-directo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sintetizadores-arrangers",
+  "title": "Cómo Elegir Teclado para Tocar en Banda o Directo: Peso, Salidas y Parches",
+  "metaDescription": "Guía práctica en español sobre como elegir teclado para tocar en banda: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado p",
+  "primaryKeyword": "como elegir teclado para tocar en banda",
+  "secondaryKeywords": [
+    "como elegir teclado para tocar en banda paso a paso",
+    "como elegir teclado para tocar en banda principiantes",
+    "guia como elegir teclado para tocar en banda",
+    "consejos sintetizadores arrangers"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"como elegir teclado para tocar en banda\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Korg Minilogue XD",
+    "Yamaha Reface CS"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "37 a 73/88 teclas según rol",
+    "action": "Semicontrapesada o sinte ágil",
+    "polyphony": "Salidas L/R dedicadas",
+    "idealFor": "Ensayos, bolos y escenarios en vivo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1486,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir un teclado para tocar en banda y directo debes priorizar cuatro pilares: salidas de audio L/R independientes de 6,35 mm (nunca solo minijack de auriculares), peso transportable por debajo de 12–15 kg, cambios rápidos entre parches o favoritos sin menús lentos, y funciones de división (Split) y capas (Layer) para cubrir varios sonidos en una misma canción.",
+  "comparisonTable": {
+    "caption": "Qué exige un teclado de directo frente a uno doméstico de estudio",
+    "headers": [
+      "Criterio clave",
+      "Teclado de casa",
+      "Teclado para banda / directo",
+      "Por qué importa en vivo"
+    ],
+    "rows": [
+      [
+        "Salidas de audio",
+        "Solo auriculares o altavoces",
+        "Salidas Line Out L(Mono) / R de 6,35 mm",
+        "Conexión directa a mesa de mezclas o caja DI"
+      ],
+      [
+        "Peso y tamaño",
+        "15 a 45 kg (mueble fijo)",
+        "2 a 13 kg con chasis resistente",
+        "Subir escaleras y cargar en el maletero"
+      ],
+      [
+        "Cambio de sonidos",
+        "Por categorías o pantalla lenta",
+        "Bancos de favoritos y perillas dedicadas",
+        "Pasar de piano a órgano en medio segundo"
+      ],
+      [
+        "Altavoces integrados",
+        "Imprescindibles",
+        "Opcionales (en vivo usas monitor o PA)",
+        "Los altavoces pequeños no compiten con una batería"
+      ],
+      [
+        "Polifonía y corte",
+        "Estándar (48–128 voces)",
+        "Cambio fluido (Seamless Sound Transition)",
+        "Que no se corte un acorde al cambiar de parche"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg Minilogue XD",
+      "badge": "Sintetizador Polifónico de Escenario",
+      "bestFor": "Teclistas de indie, rock, pop y electrónica que buscan leads, bajos y pads reales",
+      "priceRange": "590 – 660 € / USD",
+      "keySpecs": [
+        "37 miniteclas sensibles con chasis de aluminio",
+        "4 voces analógicas + multimotor digital personalizable",
+        "Salidas estéreo L/R, MIDI DIN, USB y secuenciador"
+      ],
+      "pros": [
+        "Sonido analógico cálido y con pegada que corta muy bien entre guitarras y batería",
+        "Controles físicos directos para modificar filtros y envolventes en mitad de un tema",
+        "Compacto y ligero (2,8 kg) para llevar como segundo teclado sobre el piano principal"
+      ],
+      "cons": [
+        "Polifonía de 4 voces pensada para leads, arpegios y acordes sencillos, no para piano clásico",
+        "No incluye sonidos acústicos de piano ni órgano Hammond"
+      ],
+      "analysis": "En muchas bandas modernas el teclista necesita algo más que un piano acústico: requiere bajos de sintetizador con cuerpo, pads atmosféricos y solos expresivos que no queden enterrados por las guitarras eléctricas. El Korg Minilogue XD brilla precisamente en ese papel como segundo teclado de escenario o sintetizador principal en proyectos electrónicos. Su panel lleno de perillas reales permite esculpir el timbre en tiempo real sin bucear por submenús, y sus salidas estéreo dedicadas conectan sin problemas a cualquier mesa de directo.",
+      "queryES": "Korg Minilogue XD",
+      "queryUS": "Korg Minilogue XD"
+    },
+    {
+      "name": "Yamaha Reface CS",
+      "badge": "Ultraportátil para Ensayos",
+      "bestFor": "Músicos que necesitan un sinte polifónico ligero en la mochila para ensayos y directos",
+      "priceRange": "340 – 390 € / USD",
+      "keySpecs": [
+        "37 miniteclas HQ de excelente tacto",
+        "Motor de modelado analógico con 8 voces de polifonía",
+        "Salidas L/R de 6,35 mm, altavoces y uso con pilas"
+      ],
+      "pros": [
+        "8 voces de polifonía para tocar acordes completos de sinte y pads sin cortes",
+        "Interfaz por deslizadores muy intuitiva: ves el sonido al instante",
+        "Pesa menos de 2 kg y funciona incluso con pilas para ensayos rápidos"
+      ],
+      "cons": [
+        "No guarda presets internos sin usar la app Soundmondo del móvil",
+        "Miniteclas estrechas si tienes manos muy grandes"
+      ],
+      "analysis": "Si vas al local de ensayo en transporte público o compartes coche con el resto de la banda, el Yamaha Reface CS es una solución sorprendentemente capaz. A pesar de su tamaño reducido, ofrece 8 voces de polifonía —el doble que muchos sintes analógicos económicos— y salidas de línea estéreo de 6,35 mm listas para enchufar a la mesa del local. Su diseño basado en deslizadores directos hace que ajustar un brillo o un ataque en pleno ensayo lleve dos segundos.",
+      "queryES": "Yamaha Reface CS",
+      "queryUS": "Yamaha Reface CS"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-y-portabilidad-la-prueba-de-la-espalda",
+      "heading": "Peso, formato y número de teclas: la prueba real de la espalda",
+      "level": 2,
+      "paragraphs": [
+        "En una tienda todo parece manejable, pero cargar un piano de escenario de 22 kilos más una funda rígida a las dos de la madrugada después de un concierto cambia rápido tu perspectiva. Para tocar en banda, el equilibrio ideal suele estar entre los 6 y los 13 kilos si necesitas 73 u 88 teclas, o por debajo de los 5 kilos si usas un sintetizador o teclado de 61 teclas.",
+        "Pregúntate qué papel cumples en la banda. Si tocas pop, rock, funk o versiones donde alternas pianos eléctricos, órganos y sintetizadores, un teclado de 61 o 73 teclas semicontrapesadas (tipo cascada o sinte ágil) te resultará mucho más rápido para glissandos y solos que una mecánica pesada de piano clásico."
+      ]
+    },
+    {
+      "id": "salidas-de-audio-y-conectividad-en-escenario",
+      "heading": "Salidas de audio dedicadas: por qué huir de la toma de auriculares",
+      "level": 2,
+      "paragraphs": [
+        "Un teclado pensado para estudiar en casa suele tener únicamente altavoces integrados y una salida de auriculares minijack. En un escenario o local de ensayo, eso es un problema serio: los cables minijack se sueltan con cualquier tirón, meten ruido eléctrico y obligan a usar adaptadores frágiles para llegar a la caja de inyección (DI) del técnico de sonido.",
+        "Asegúrate de que tu teclado para banda incluya salidas de línea dedicadas L (Mono) y R en formato jack de 6,35 mm. Así podrás enviar señal estéreo a la mesa cuando el técnico disponga de dos canales, o conectar un solo cable a la salida L/Mono en salas pequeñas sin perder la mitad del sonido."
+      ],
+      "bullets": [
+        "Salidas L/Mono y R de 6,35 mm: estándar indiscutible en cualquier escenario.",
+        "Entrada de pedal de expresión o volumen: muy útil para controlar swells de órgano y pads con el pie.",
+        "Entrada Audio In / Aux: práctica si quieres pasar pistas o la claqueta por tu monitorización."
+      ]
+    },
+    {
+      "id": "parches-splits-layers-y-corte-en-la-mezcla",
+      "heading": "Parches que corten en la mezcla, Splits y Layers",
+      "level": 2,
+      "paragraphs": [
+        "Un sonido de piano que suena precioso y enorme en tu dormitorio puede desaparecer por completo cuando entran un bajo eléctrico, una batería acústica y dos guitarras distorsionadas. En banda se necesitan sonidos con presencia en frecuencias medias y un punto de compresión natural que se abra paso sin necesidad de subir el volumen a niveles molestos.",
+        "También es fundamental que el teclado permita hacer Splits (dividir el teclado para tocar bajo o cuerdas con la mano izquierda y piano o sinte con la derecha) y Layers (superponer dos sonidos a la vez, como piano acústico más pad suave). Y si vas a cambiar de sonido en mitad de un estribillo, busca bancos de acceso rápido o botones de favoritos."
+      ],
+      "callout": {
+        "label": "Consejo de mezcla en vivo",
+        "text": "Recorta un poco los graves extremos de tu teclado cuando toques con bajista en la banda; ganarás claridad al instante y evitarás pelearte por las mismas frecuencias."
+      }
+    },
+    {
+      "id": "alimentacion-y-robustez-fisica",
+      "heading": "Robustez física, conectores y fuentes de alimentación",
+      "level": 2,
+      "paragraphs": [
+        "Los escenarios son entornos duros: golpes al montar el soporte en X, cables pisados por otros músicos y cambios de temperatura. Un chasis metálico o de plástico ABS reforzado y potenciómetros firmes marcan la diferencia frente a teclados domésticos muy ligeros pero frágiles.",
+        "Presta atención también al transformador de corriente. Muchos teclados modernos usan adaptadores externos de cable fino que se desconectan si alguien tropieza con la regleta. Busca modelos con gancho sujetacables en la parte trasera o acostúmbrate a hacer un pequeño nudo de seguridad en la pata del soporte."
+      ]
+    },
+    {
+      "id": "un-teclado-para-todo-o-dos-especializados",
+      "heading": "¿Un solo teclado todoterreno o un setup de dos pisos?",
+      "level": 2,
+      "paragraphs": [
+        "Si estás montando tu primer equipo de directo, empieza con un único teclado versátil y fácil de transportar: ahorrarás tiempo de montaje en los cambios de banda y dinero en soportes y cables. Muchos teclistas cubren todo un concierto con un piano de escenario ligero de 73 teclas o un sintetizador workstation de 61 teclas.",
+        "Con el tiempo, si tu repertorio exige a la vez tacto pesado para baladas de piano y un sintetizador analógico con perillas reales para solos o secuencias, un soporte de dos alturas combinando un piano digital portátil abajo y un sinte compacto arriba (como el Korg Minilogue XD o el Yamaha Reface CS) es la configuración reina en el directo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápida antes de comprar tu teclado de directo",
+    "paragraphs": [
+      "Verifica tres puntos innegociables en la hoja técnica: peso total que puedas cargar solo sin lesionarte, salidas de línea L/Mono y R de 6,35 mm, y botones físicos para guardar y recuperar tus parches favoritos durante el concierto.",
+      "No olvides presupuestar una funda acolchada a medida, un soporte estable que no baile al tocar acordes rápidos y al menos un par de cables jack TS de buena calidad para tus ensayos y bolos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un piano digital doméstico portátil (como un Roland FP-10) para tocar en banda?",
+      "answer": "Para ensayos puntuales puede servir conectado por su salida de auriculares, pero no es lo ideal a medio plazo porque carece de salidas L/R independientes, ofrece pocos sonidos variados y cambiar de parche en directo resulta lento."
+    },
+    {
+      "question": "¿Cuántas teclas necesito para tocar en una banda de rock o pop?",
+      "answer": "Con 61 o 73 teclas cubres el 95 % del repertorio de pop, rock y funk con comodidad y ahorras mucho peso. Las 88 teclas solo son necesarias si haces arreglos pianísticos muy amplios o divisiones complejas."
+    },
+    {
+      "question": "¿Necesito llevar mi propio amplificador de teclado a los conciertos?",
+      "answer": "En salas con equipo de sonido (PA) y técnicos no suele hacer falta: conectas tu teclado a una caja DI y escuchas por los monitores del escenario. Para locales de ensayo pequeños sí conviene tener un monitor autoamplificado o conectarte al equipo de voces."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sintetizadores-principiantes",
+    "korg-minilogue-xd",
+    "pianos-sintetizadores-korg",
+    "sintetizadores-analogicos-economicos"
+  ]
+}

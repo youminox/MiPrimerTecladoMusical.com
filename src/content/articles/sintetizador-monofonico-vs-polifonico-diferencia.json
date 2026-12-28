@@ -1,0 +1,225 @@
+{
+  "id": 55,
+  "slug": "sintetizador-monofonico-vs-polifonico-diferencia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sintetizadores-arrangers",
+  "title": "Sintetizador Monofónico vs Polifónico: Cuál Comprar Primero",
+  "metaDescription": "Guía práctica en español sobre sintetizador monofonico vs polifonico: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado par",
+  "primaryKeyword": "sintetizador monofonico vs polifonico",
+  "secondaryKeywords": [
+    "sintetizador monofonico vs polifonico paso a paso",
+    "sintetizador monofonico vs polifonico principiantes",
+    "guia sintetizador monofonico vs polifonico",
+    "consejos sintetizadores arrangers"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"sintetizador monofonico vs polifonico\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Korg Minilogue XD",
+    "Yamaha Reface CS"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "37 teclas",
+    "action": "Teclas mini / compactas",
+    "polyphony": "1 voz vs 4-8 voces",
+    "idealFor": "Estudiantes de síntesis y tecladistas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1471,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un sintetizador monofónico solo reproduce una nota a la vez, lo que lo hace ideal para líneas de bajo potentes, melodías solistas (leads) y aprendizaje enfocado de síntesis sin gastar presupuesto extra en voces múltiples. Un sintetizador polifónico permite tocar varias notas simultáneamente (habitualmente de 4 a 16 voces), siendo indispensable si quieres tocar acordes, pads envolventes o acompañar canciones a dos manos.",
+  "comparisonTable": {
+    "caption": "Comparativa directa entre sintetizador monofónico, parafónico y polifónico",
+    "headers": [
+      "Aspecto clave",
+      "Monofónico",
+      "Parafónico",
+      "Polifónico"
+    ],
+    "rows": [
+      [
+        "Notas simultáneas",
+        "1 nota a la vez",
+        "2 a 4 notas compartiendo un filtro",
+        "4, 8, 16 o más notas independientes"
+      ],
+      [
+        "Uso musical principal",
+        "Bajos (basslines), leads y efectos",
+        "Intervalos y acordes con carácter crudo",
+        "Acordes, colchones (pads) y piano synth"
+      ],
+      [
+        "Relación precio / arquitectura",
+        "Más económico en analógico puro",
+        "Intermedio con circuitos optimizados",
+        "Mayor costo en hardware analógico"
+      ],
+      [
+        "Curva de aprendizaje",
+        "Muy directa para entender cada módulo",
+        "Media; requiere controlar el disparo de filtro",
+        "Natural para quien ya toca piano o teclado"
+      ],
+      [
+        "Necesidad de pedal sustain",
+        "Rara vez se usa",
+        "Ocasional",
+        "Muy útil para ligar acordes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg Minilogue XD",
+      "badge": "Polifónico Analógico 4 Voces",
+      "bestFor": "Quienes quieren su primer sintetizador capaz de hacer bajos mono y acordes",
+      "priceRange": "550 – 650 € / USD",
+      "keySpecs": [
+        "Polifonía analógica de 4 voces",
+        "Modo Mono y Unison integrados",
+        "Oscilador digital extra + efectos"
+      ],
+      "pros": [
+        "Incluye modo polifónico de 4 voces y modo monofónico con sub-octava",
+        "Secuenciador integrado para disparar patrones mientras tocas encima",
+        "Excelente construcción en aluminio y panel de madera trasera"
+      ],
+      "cons": [
+        "Con 4 voces, al soltar un acorde largo puedes notar corte de notas",
+        "Teclado de 3 octavas pensado para diseño sonoro más que técnica pianística"
+      ],
+      "analysis": "La gran ventaja del Korg Minilogue XD para quien duda entre monofónico y polifónico es que resuelve ambos mundos en un solo equipo. En modo Poly puedes tocar tríadas y séptimas con calidez analógica real; y con un solo toque en el selector de modo de voz pasas a Mono o Unison, apilando las cuatro voces sobre una sola tecla para conseguir bajos masivos y solistas cortantes que compiten con cualquier sintetizador puramente monofónico.",
+      "queryES": "Korg Minilogue XD sintetizador",
+      "queryUS": "Korg Minilogue XD synthesizer"
+    },
+    {
+      "name": "Yamaha Reface CS",
+      "badge": "Mejor Polifonía 8 Voces",
+      "bestFor": "Tecladistas que necesitan tocar acordes amplios y pads sin cortes de notas",
+      "priceRange": "320 – 390 € / USD",
+      "keySpecs": [
+        "8 voces de polifonía real",
+        "Modo Mono con portamento ajustable",
+        "Looper de frases integrado"
+      ],
+      "pros": [
+        "Ocho voces permiten tocar acordes con bajo en mano izquierda sin robos de nota",
+        "Deslizadores físicos muy rápidos para moldear pads y leads",
+        "Portátil, ligero y con entrada de pedal de expresión/volumen"
+      ],
+      "cons": [
+        "No tiene pantalla ni memoria física para guardar bancos de sonidos",
+        "Sin conexión MIDI estándar de 5 pines directa (requiere cable adaptador incluido)"
+      ],
+      "analysis": "Si tu prioridad es la polifonía cómoda desde el primer día, el Yamaha Reface CS ofrece ocho voces completas por un precio muy contenido. A diferencia de los equipos de cuatro voces, aquí puedes mantener un acorde en la mano izquierda mientras improvisas una melodía en la derecha sin que las notas anteriores desaparezcan abruptamente. Además, cuenta con un modo Mono dedicado con control de deslizamiento (portamento) para líneas solistas expresivas.",
+      "queryES": "Yamaha Reface CS sintetizador",
+      "queryUS": "Yamaha Reface CS synthesizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-monofonico-en-sintesis",
+      "heading": "Qué es exactamente un sintetizador monofónico y por qué sigue vigente",
+      "level": 2,
+      "paragraphs": [
+        "Un sintetizador monofónico es un instrumento diseñado para reproducir una única nota cada vez que presionas una tecla. Si mantienes pulsado un Do y presionas un Mi sin soltar el Do, la primera nota se corta de inmediato para dar paso a la segunda. Lejos de ser un defecto antiguo, esta limitación es una herramienta musical muy valorada.",
+        "Al tener que generar una sola voz, el fabricante puede dedicar todos los recursos del circuito a engordar ese único sonido mediante múltiples osciladores desafinados entre sí, subosciladores y filtros agresivos. Por eso, los mejores bajos de música electrónica, funk, synthwave y pop moderno suelen grabarse con sintetizadores monofónicos."
+      ],
+      "bullets": [
+        "Prioridad de nota configurable (última, más grave o más aguda).",
+        "Ideal para usar técnica de legato y portamento (deslizamiento entre notas).",
+        "Evita que el bajo se emborrone al impedir tocar dos notas graves juntas."
+      ]
+    },
+    {
+      "id": "que-ofrece-sintetizador-polifonico",
+      "heading": "Qué aporta un sintetizador polifónico al tocar y componer",
+      "level": 2,
+      "paragraphs": [
+        "Un sintetizador polifónico cuenta con múltiples voces independientes trabajando en paralelo. Si tiene cuatro voces, puedes pulsar cuatro teclas a la vez; si tiene ocho o dieciséis, puedes tocar acordes complejos, usar el pedal de sustain y dejar colas largas de relajación (release) sin que las notas nuevas interrumpan a las anteriores.",
+        "Esta capacidad resulta fundamental si tu intención es componer canciones completas desde el teclado, acompañar a un cantante o crear atmósferas ambientales (pads) con armonías ricas. Además, casi todos los polifónicos modernos incluyen un botón para cambiar temporalmente a modo monofónico cuando necesites un solo."
+      ],
+      "bullets": [
+        "Permite tocar progresiones de acordes y armonías a dos manos.",
+        "Las colas largas de envolvente (release) suenan naturales y sin cortes.",
+        "Más versátil como único teclado principal en un estudio pequeño."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si un acorde de 4 notas tiene una cola larga de release y tocas otro acorde encima en un sinte de 4 voces, escucharás el fenómeno llamado voice stealing (robo de voces), cortando el acorde anterior."
+      }
+    },
+    {
+      "id": "el-punto-medio-sintetizador-parafonico",
+      "heading": "El término medio: qué es un sintetizador parafónico",
+      "level": 2,
+      "paragraphs": [
+        "Al investigar modelos económicos verás a menudo la palabra parafónico. Un sintetizador parafónico permite que sus osciladores toquen dos, tres o cuatro notas distintas al mismo tiempo, pero todas esas notas atraviesan un único filtro (VCF) y un único amplificador (VCA) compartidos.",
+        "Esto significa que no tienen articulación independiente por cada dedo: si presionas una nueva nota mientras sostienes otra, la envolvente del filtro puede reiniciarse para todo el acorde o mantenerse abierta. Tiene un sonido crudo con mucho encanto clásico, pero no sustituye la fluidez de un polifónico verdadero para tocar como en un piano."
+      ]
+    },
+    {
+      "id": "ejercicios-practicos-para-elegir",
+      "heading": "Cómo saber cuál necesitas según tu forma de tocar",
+      "level": 2,
+      "paragraphs": [
+        "Haz una prueba mental sencilla antes de gastar dinero: piensa en los últimos cinco temas que te gustaría aprender o producir. Si te imaginas tocando acordes cálidos tipo synth-pop, bandas sonoras o acompañamientos armónicos, un monofónico te frustrará en la primera semana porque no podrás construir ni una tríada básica.",
+        "Por el contrario, si ya tienes un piano digital o un controlador MIDI para tus acordes y buscas un instrumento especializado para diseñar bajos contundentes, efectos especiales o melodías expresivas con rueda de pitch bend, un monofónico analógico te dará una pegada y una inmediatez difíciles de igualar."
+      ],
+      "bullets": [
+        "¿Vienes del piano tradicional? Elige polifónico de 8 voces o más.",
+        "¿Produces música urbana, techno o synthwave y ya tienes teclado MIDI? Un monofónico es un gran complemento.",
+        "¿Será tu único teclado en casa? Elige polifónico con modo mono conmutable."
+      ]
+    },
+    {
+      "id": "cual-comprar-primero-veredicto",
+      "heading": "Veredicto práctico: cuál comprar como primer sintetizador",
+      "level": 2,
+      "paragraphs": [
+        "Para la gran mayoría de principiantes, la recomendación más sensata es empezar con un sintetizador polifónico (al menos de 4 a 8 voces) que incorpore modo monofónico y Unison. De ese modo no cierras ninguna puerta creativa: aprendes cómo funcionan los osciladores, el filtro y las envolventes tanto en líneas de bajo como en acordes completos.",
+        "Solo conviene empezar directamente por un monofónico puro si tienes un presupuesto muy ajustado por debajo de los 300 € / USD y quieres obligarte a aprender síntesis analógica modular o semimodular sin distracciones."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Un sintetizador polifónico siempre puede comportarse como monofónico activando su modo Mono o Unison; un monofónico jamás podrá tocar un acorde real de tres notas."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida antes de comprar tu primer sintetizador",
+    "paragraphs": [
+      "Al revisar las especificaciones técnicas de un sintetizador, no te dejes llevar únicamente por el número de osciladores. Fíjate en la cifra exacta de polifonía: 4 voces es el mínimo funcional para acordes sencillos, mientras que 8 voces ofrecen comodidad real para tocar con ambas manos y usar pedal de sustain.",
+      "Evalúa también si el modelo incluye memorias para guardar tus propios patches. Muchos monofónicos puristas no guardan presets y suenan tal como están colocadas las perillas en ese instante, lo cual es genial para aprender en casa pero complicado si tocas en directo y necesitas cambiar de timbre entre canciones en dos segundos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo tocar acordes en un sintetizador monofónico?",
+      "answer": "No de forma tradicional, ya que solo dispara una nota por pulsación. Algunas unidades monofónicas con dos o tres osciladores permiten afinar cada oscilador en intervalos fijos (por ejemplo, una tercera y una quinta) para generar un acorde paralelo al pulsar una sola tecla, pero no podrás cambiar entre acordes mayores y menores libremente."
+    },
+    {
+      "question": "¿Cuántas voces de polifonía necesito como mínimo?",
+      "answer": "Para empezar a tocar acordes básicos de tres o cuatro notas, 4 voces son suficientes si no dejas notas largas superpuestas. Sin embargo, si estás acostumbrado al piano o te gustan los pads ambientales con mucho release, busca un sintetizador de al menos 8 voces para evitar cortes de sonido."
+    },
+    {
+      "question": "¿Un sintetizador monofónico suena más potente que un polifónico?",
+      "answer": "En bajos y melodías solistas suele dar esa sensación porque toda su arquitectura analógica está optimizada para una sola voz con subosciladores dedicados. No obstante, muchos polifónicos ofrecen el modo Unison, que apila todas sus voces sobre una única tecla para igualar esa densidad sonora."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sintetizadores-principiantes",
+    "korg-minilogue-xd",
+    "pianos-sintetizadores-korg",
+    "sintetizadores-analogicos-economicos"
+  ]
+}

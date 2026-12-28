@@ -1,0 +1,260 @@
+{
+  "id": 67,
+  "slug": "yamaha-p-s500",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Yamaha P-S500: Análisis del Piano Inteligente con Stream Lights",
+  "metaDescription": "Análisis a fondo de Yamaha P-S500: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "yamaha p-s500 analisis",
+  "secondaryKeywords": [
+    "yamaha p-s500 analisis amazon",
+    "yamaha p-s500 analisis precio",
+    "yamaha p-s500 analisis calidad precio",
+    "yamaha p-s500",
+    "yamaha p-225"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"yamaha p-s500 analisis\" evaluando Yamaha P-S500, Yamaha P-225, Roland FP-30X en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Yamaha P-S500",
+    "Yamaha P-225",
+    "Roland FP-30X"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas GHS contrapesadas",
+    "action": "Graded Hammer Standard (GHS)",
+    "polyphony": "256 voces",
+    "idealFor": "Autodidactas con app Smart Pianist"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "12 min de lectura",
+  "wordCount": 2497,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Yamaha P-S500 destaca como el piano digital portátil más orientado al aprendizaje guiado gracias a sus luces Stream Lights sobre las 88 teclas contrapesadas GHS, su polifonía de 256 voces y los muestreos de concierto Yamaha CFX y Bösendorfer Imperial. Es una compra sobresaliente si planeas estudiar con tablet y la app Smart Pianist, aunque su precio resulta elevado frente al Yamaha P-225 o el Roland FP-30X si no vas a aprovechar el sistema luminoso ni sus funciones de acompañamiento.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Yamaha P-S500 frente a sus rivales directos de 88 teclas",
+    "headers": [
+      "Modelo",
+      "Acción de tecla",
+      "Polifonía y voces",
+      "Altavoces",
+      "Diferencial clave"
+    ],
+    "rows": [
+      [
+        "Yamaha P-S500",
+        "GHS contrapesada (mate en negras)",
+        "256 voces / 660 sonidos + 370 estilos",
+        "2 x 20 W (12x6 cm x2)",
+        "Stream Lights LED + Smart Pianist"
+      ],
+      [
+        "Yamaha P-225",
+        "GHC contrapesada más compacta",
+        "192 voces / 24 sonidos",
+        "2 x 7 W (ovalados)",
+        "Diseño delgado y precio muy contenido"
+      ],
+      [
+        "Roland FP-30X",
+        "PHA-4 Standard con escape",
+        "256 voces / 56 sonidos",
+        "2 x 11 W",
+        "Mejor tacto de tecla por debajo de 750 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha P-S500",
+      "badge": "Protagonista",
+      "bestFor": "Estudiantes autodidactas, adultos que vuelven al piano y familias que quieren aprender canciones paso a paso con tablet",
+      "priceRange": "1.550 – 1.790 € / 1.700 – 1.999 USD",
+      "keySpecs": [
+        "88 teclas contrapesadas Graded Hammer Standard (GHS)",
+        "Polifonía de 256 voces con muestras CFX y Bösendorfer Imperial",
+        "Sistema Stream Lights de 4 luces LED por tecla",
+        "Amplificación estéreo de 20 W + 20 W y entrada de micrófono"
+      ],
+      "pros": [
+        "Las luces Stream Lights convierten canciones y partituras de la tablet en una guía visual intuitiva",
+        "Motor de sonido generoso con 660 voces, 370 estilos de acompañamiento y muestreo CFX / Bösendorfer",
+        "Sistema de altavoces de 40 W totales con graves llenos para un chasis portátil",
+        "Función Audio to Score en Smart Pianist que extrae acordes de canciones MP3"
+      ],
+      "cons": [
+        "Utiliza la mecánica GHS básica de Yamaha en un rango de precio donde existen acciones superiores",
+        "Depende casi por completo de una tablet o teléfono para navegar cómodamente por sus cientos de sonidos",
+        "Cuesta más del doble que un Yamaha P-225 o un Roland FP-30X"
+      ],
+      "analysis": "El Yamaha P-S500 ocupa un lugar muy particular dentro del catálogo portátil de la marca japonesa. A simple vista parece un hermano mayor del clásico P-125, pero en realidad traslada la filosofía de la serie Clavinova CSP a un formato transportable de 21,8 kg. Al sentarte frente a él, lo primero que llama la atención es la ausencia de pantalla y de botones tradicionales: el panel superior es minimalista, con controles táctiles discretos y una tira continua de diodos rojos y azules justo encima del teclado. Su mecánica GHS ofrece resistencia gradual de graves a agudos y teclas negras con acabado mate. Cumple con solvencia para estudiar repertorio clásico, pop o jazz ligero, aunque un pianista avanzado notará que no tiene el punto de escape ni la densidad de una acción GHC de nueva generación o de la PHA-4 de Roland. Donde brilla sin discusión es en la combinación de sonido y software: escuchar el Yamaha CFX y el Bösendorfer Imperial a través de sus altavoces de 20 W por canal ofrece un cuerpo y una proyección muy por encima de la media en pianos portátiles, y la integración con Smart Pianist hace que practicar cada día resulte ameno.",
+      "queryES": "Yamaha P-S500 piano digital",
+      "queryUS": "Yamaha P-S500 digital piano"
+    },
+    {
+      "name": "Yamaha P-225",
+      "badge": "Alternativa Económica Yamaha",
+      "bestFor": "Principiantes y estudiantes que prefieren un piano ligero, moderno y sin funciones de luces",
+      "priceRange": "590 – 680 € / 649 – 749 USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHC (Graded Hammer Compact)",
+        "Polifonía de 192 voces y sonido de cola Yamaha CFX",
+        "Peso muy ligero de 11,5 kg y diseño ultracompacto",
+        "Interfaz de audio USB integrada y compatibilidad con Smart Pianist"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el P-S500 manteniendo el sonido CFX",
+        "Chasis mucho más compacto y fácil de transportar en funda",
+        "Ideal si prefieres concentrarte en leer partituras sin luces guía"
+      ],
+      "cons": [
+        "Altavoces de 7 W por lado con menor profundidad en graves",
+        "Solo incluye 24 sonidos y carece de ritmos de acompañamiento completos"
+      ],
+      "analysis": "Si te atrae el timbre brillante y equilibrado de Yamaha pero no necesitas las luces LED ni los cientos de timbres de arreglista, el Yamaha P-225 es la alternativa más racional. Su nueva acción GHC logra una respuesta ágil en un cuerpo mucho más estrecho y casi 10 kilos más ligero que el P-S500. Es perfecto para pisos pequeños o para llevarlo a clases y ensayos. Aunque sus altavoces de 7 W quedan por debajo en volumen puro frente a los 20 W del P-S500, con unos buenos auriculares o monitores de estudio la diferencia de motor principal en el piano de cola CFX se reduce drásticamente, dejándote margen de presupuesto para una banqueta, un mueble dedicado y un pedal triple.",
+      "queryES": "Yamaha P-225 piano digital",
+      "queryUS": "Yamaha P-225 digital piano"
+    },
+    {
+      "name": "Roland FP-30X",
+      "badge": "Mejor Tacto por Precio",
+      "bestFor": "Quienes priorizan una sensación de teclado más cercana al piano acústico gastando menos",
+      "priceRange": "640 – 730 € / 699 – 799 USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard con tacto marfil y escape",
+        "Polifonía de 256 voces con motor SuperNATURAL Piano",
+        "Bluetooth Audio y Bluetooth MIDI integrados",
+        "Salidas estéreo independientes de 6,3 mm (L/Mono, R)"
+      ],
+      "pros": [
+        "Mecánica PHA-4 más precisa y expresiva que la GHS del P-S500",
+        "Conectividad Bluetooth inalámbrica nativa sin adaptadores obligatorios",
+        "Excelente relación calidad-precio para conservatorio o estudio serio"
+      ],
+      "cons": [
+        "No incluye guías luminosas ni funciones de acompañamiento tipo arreglista",
+        "Su pantalla es inexistente y los ajustes avanzados requieren app o combinaciones de teclas"
+      ],
+      "analysis": "El Roland FP-30X representa el argumento contrario al Yamaha P-S500: menos efectos visuales y menos sonidos de relleno, pero una inversión total en la mecánica de la tecla y el modelado acústico. Su acción PHA-4 incorpora sensor triple y simulación de escape, lo que permite controlar repeticiones rápidas y pasajes suaves con mayor fidelidad. Además, incluye Bluetooth Audio de serie para reproducir bases musicales por sus altavoces de 11 W sin cables. Para quien ya sabe leer partituras o estudia con profesor, el FP-30X ofrece más piano por cada euro invertido, aunque el P-S500 gana en potencia sonora y en su sistema didáctico visual.",
+      "queryES": "Roland FP-30X piano digital",
+      "queryUS": "Roland FP-30X digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tacto-construccion-yamaha-p-s500",
+      "heading": "Tacto de las teclas y construcción: ¿cumple la acción GHS?",
+      "level": 2,
+      "paragraphs": [
+        "Al analizar un instrumento que supera los 1.500 euros o dólares, la primera pregunta obligada es qué mecánica hay bajo los dedos. Yamaha ha montado en el P-S500 su conocida acción Graded Hammer Standard (GHS) de 88 teclas, con mayor peso en la zona grave y un retorno más ligero en los agudos, acompañada de teclas negras con acabado mate antideslizante.",
+        "En la práctica, el teclado es fiable, silencioso y cómodo para sesiones largas de estudio, especialmente para quienes vienen de teclados sin contrapesar o empiezan desde cero. Sin embargo, si ya tocas repertorio intermedio-avanzado de conservatorio o vienes de un piano acústico vertical, notarás que la GHS tiene un recorrido algo más blando y menos matices en el rebote que la acción PHA-4 de Roland o las mecánicas de madera de gama alta. El chasis, disponible en negro o blanco, se siente sólido, bien rematado y con un atril ancho donde cabe sin problemas un iPad Pro o una tablet grande."
+      ],
+      "bullets": [
+        "88 teclas contrapesadas gradualmente con sensibilidad ajustable (Hard, Medium, Soft, Fixed)",
+        "Dimensiones de 1.329 x 410 x 167 mm y peso de 21,8 kg (pensado para quedarse fijo o moverse entre dos personas)",
+        "Panel superior limpio con controles capacitivos que desaparecen visualmente cuando el piano está apagado"
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "El Yamaha P-S500 pesa casi el doble que un Yamaha P-225 (21,8 kg frente a 11,5 kg) debido a sus altavoces más grandes y a la estructura interna que aloja los LEDs del sistema Stream Lights."
+      }
+    },
+    {
+      "id": "sonido-altavoces-stream-lights",
+      "heading": "Sonido de concierto, altavoces de 40 W y experiencia con Stream Lights",
+      "level": 2,
+      "paragraphs": [
+        "Donde el Yamaha P-S500 justifica gran parte de su posicionamiento es en el apartado sonoro. Incluye los muestreos estrella de la marca: el piano de cola de concierto Yamaha CFX, brillante y definido para pop y repertorio moderno, y el Bösendorfer Imperial, más cálido y redondo para piezas clásicas e intimistas. A esto suma 660 voces adicionales (órganos, pianos eléctricos, cuerdas, bajos y baterías) junto con 370 estilos de acompañamiento automático que reaccionan a los acordes de tu mano izquierda.",
+        "Toda esta riqueza tímbrica cobra vida gracias a una amplificación de 20 W + 20 W con altavoces ovalados de 12 x 6 cm. En una sala de estar mediana, el instrumento llena la habitación con holgura sin distorsionar en los fortísimos. Por su parte, las luces Stream Lights muestran cuatro puntos luminosos en cascada sobre cada tecla para indicarte qué nota viene a continuación y en qué momento exacto pulsarla, usando colores distintos para mano izquierda y derecha. Además, el sistema espera a que toques la nota correcta si activas el modo de práctica guiada."
+      ],
+      "bullets": [
+        "Polifonía máxima de 256 notas: suficiente para tocar con pedal de resonancia y capas de cuerdas sin cortes",
+        "Modelado VRM (Virtual Resonance Modeling) que recrea la vibración simpática de las cuerdas y la tabla armónica",
+        "370 estilos de acompañamiento y 403 canciones integradas para practicar distintos géneros"
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Usa las luces Stream Lights como apoyo inicial para memorizar pasajes difíciles o leer ritmos nuevos, pero apágalas en cuanto domines la pieza para no depender siempre de la guía visual."
+      }
+    },
+    {
+      "id": "conectividad-app-smart-pianist",
+      "heading": "Conectividad, entrada de micrófono y dependencia de Smart Pianist",
+      "level": 2,
+      "paragraphs": [
+        "El Yamaha P-S500 está diseñado para convivir con una tablet iPad o Android mediante la aplicación gratuita Smart Pianist. Puedes conectarla por cable USB (incluye puertos compatibles con dispositivos iOS/Android) o mediante el adaptador inalámbrico opcional Yamaha UD-WL01. Desde la app controlas los 660 sonidos, ajustas la afinación, grabas pistas en audio o MIDI y utilizas la celebrada función Audio to Score, que analiza cualquier canción de tu biblioteca musical y genera automáticamente la progresión de acordes para que la toques siguiendo las luces.",
+        "Otro punto a favor poco habitual en pianos portátiles de este formato es su entrada de micrófono con efecto de armonía vocal (Vocal Harmony). Si te gusta cantar mientras te acompañas, puedes conectar un micrófono dinámico y escuchar tu voz mezclada por los altavoces del piano o grabarlo todo directamente. También dispone de dos salidas de auriculares estéreo para estudiar a dúo o en silencio, salida auxiliar L/R para conectarlo a un equipo de sonido externo y puerto para pedalera triple opcional LP-1."
+      ],
+      "bullets": [
+        "Dos tomas de auriculares frontales de 6,3 mm para profesor y alumno",
+        "Entrada auxiliar minijack y salidas de línea estéreo independientes (L/L+R, R)",
+        "Entrada de micrófono con volumen dedicado y armonizador vocal integrado"
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no-conviene",
+      "heading": "Para quién sí y para quién no conviene el Yamaha P-S500",
+      "level": 2,
+      "paragraphs": [
+        "Comprar el Yamaha P-S500 tiene todo el sentido del mundo si eres un adulto que siempre quiso tocar sus canciones favoritas sin pasar años leyendo solfeo tradicional, o si en casa hay niños y jóvenes que se motivan mucho más con una interfaz visual tipo videojuego musical bien ejecutada. También es ideal para cantautores caseros que quieren estilos de banda completa, entrada de micro y un sonido de piano potente sin llenar el salón de cables ni ordenadores.",
+        "En cambio, no es la compra más eficiente si tu objetivo principal es cursar estudios reglados de piano clásico donde el profesor exige una mecánica de tecla superior, ni si odias depender de una tablet cada vez que quieres cambiar de instrumento o activar un metrónomo complejo. Tampoco conviene si buscas un teclado para transportar cada semana a ensayos en banda: sus casi 22 kilos y su profundidad de 41 cm lo hacen bastante más voluminoso que un Roland FP-30X o un Yamaha P-225."
+      ],
+      "bullets": [
+        "Sí conviene: aprendizaje visual autodidacta, práctica en familia, canto con acompañamiento y ocio musical avanzado",
+        "No conviene: transporte frecuente en solitario, presupuesto ajustado o búsqueda de la mejor mecánica pura por debajo de 1.800 €"
+      ]
+    },
+    {
+      "id": "accesorios-recomendados-p-s500",
+      "heading": "Accesorios clave para completar tu Yamaha P-S500",
+      "level": 2,
+      "paragraphs": [
+        "De fábrica, el Yamaha P-S500 incluye el atril para partituras o tablet, la fuente de alimentación y un pedal de sustain sencillo tipo interruptor. Para sacarle verdadero partido y proteger una inversión importante, conviene sumar tres elementos desde el primer día: un soporte estable (el mueble Yamaha L-300 si se quedará fijo en casa, o un soporte en Z reforzado si prefieres movilidad), una unidad de tres pedales Yamaha LP-1 para trabajar el medio pedal con precisión y unos auriculares cerrados o semiabiertos de estudio.",
+        "Recuerda también comprobar el cable adecuado para tu tablet: aunque Yamaha incluye cables adaptadores en la caja según la región, si usas un iPad moderno con USB-C o un modelo con puerto Lightning antiguo te asegurarás una conexión estable y sin latencia para que las luces Stream Lights vayan sincronizadas al milisegundo."
+      ],
+      "bullets": [
+        "Soporte oficial Yamaha L-300 (disponible en negro o blanco a juego con el chasis)",
+        "Pedalera triple Yamaha LP-1 para usar sustain progresivo, sostenuto y una corda",
+        "Banqueta regulable en altura y auriculares de impedancia media (32–80 ohmios)"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué valorar antes de elegir el Yamaha P-S500",
+    "paragraphs": [
+      "Antes de decidirte por el Yamaha P-S500 en Amazon España o Amazon Estados Unidos, compara tu perfil real de uso frente a su coste. Si vas a practicar al menos tres o cuatro veces por semana utilizando Smart Pianist, sacando canciones con Audio to Score y disfrutando de sus acompañamientos, la inversión se amortiza rápido en horas de motivación y disfrute. Su polifonía de 256 voces y su amplificación de 40 W garantizan que no se te quedará corto en sonido durante muchos años.",
+      "Por otro lado, si sabes que el 90 % del tiempo tocarás únicamente el sonido de piano de cola acústico leyendo partituras en papel, ahorrarás bastante dinero apostando por el Yamaha P-225 o dando el salto a modelos con mejor tacto de tecla como el Roland FP-60X o el Kawai ES520. Ten en cuenta también el espacio: mide bien el rincón donde irá colocado y suma al presupuesto el soporte y una banqueta firme."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Yamaha P-S500 funciona sin conectar una tablet o teléfono?",
+      "answer": "Sí, puedes encenderlo y tocar de inmediato con sus sonidos principales de piano, ajustar el volumen y usar funciones básicas desde el panel táctil. No obstante, para acceder a las 660 voces, los 370 estilos, las canciones con Stream Lights y la configuración profunda necesitas la app Smart Pianist en una tablet o móvil."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el Yamaha P-S500 y el Yamaha P-225?",
+      "answer": "La diferencia es enorme en enfoque y precio: el P-225 es un piano portátil compacto (11,5 kg) centrado en 24 sonidos esenciales sin luces guía y con altavoces de 14 W totales. El P-S500 pesa 21,8 kg, añade luces Stream Lights sobre las teclas, 660 sonidos, 370 ritmos, entrada de micrófono y altavoces de 40 W."
+    },
+    {
+      "question": "¿Incluye pedal de sustain y soporte en la caja?",
+      "answer": "Incluye un pedal de sustain básico, el atril y el adaptador de corriente, además de cables de conexión USB según el lote. El soporte de madera Yamaha L-300 y la pedalera triple LP-1 se venden por separado, aunque en Amazon suelen aparecer paquetes completos."
+    },
+    {
+      "question": "¿Se puede usar Bluetooth para enviar el sonido de la tablet al piano?",
+      "answer": "El Yamaha P-S500 no integra Bluetooth Audio de fábrica; la conexión principal para la app Smart Pianist y la reproducción de audio se realiza por cable USB, aunque admite un adaptador Wi-Fi USB opcional (UD-WL01) para comunicarse de forma inalámbrica con dispositivos iOS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

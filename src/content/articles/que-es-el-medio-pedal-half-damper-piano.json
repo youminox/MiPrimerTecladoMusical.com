@@ -1,0 +1,245 @@
+{
+  "id": 44,
+  "slug": "que-es-el-medio-pedal-half-damper-piano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-mueble",
+  "title": "Qué Es el Medio Pedal (Half-Damper) y Cuándo Empiezas a Necesitarlo",
+  "metaDescription": "Guía práctica en español sobre que es medio pedal half damper piano: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para",
+  "primaryKeyword": "que es medio pedal half damper piano",
+  "secondaryKeywords": [
+    "que es medio pedal half damper piano paso a paso",
+    "que es medio pedal half damper piano principiantes",
+    "guia que es medio pedal half damper piano",
+    "consejos pianos digitales mueble"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"que es medio pedal half damper piano\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha Arius YDP-145",
+    "Roland RP107"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "Martillo graduado + pedal continuo",
+    "polyphony": "192 a 256 voces",
+    "idealFor": "Estudiantes de piano clásico y moderno"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "9 min de lectura",
+  "wordCount": 1875,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El medio pedal o half-damper es una función del pedal derecho (sustain) que detecta qué tan profundo lo pisas, en lugar de actuar como un simple interruptor de encendido o apagado. Permite sostener las notas de forma parcial y controlar la resonancia simpática sin emborronar la armonía, algo esencial a partir de nivel intermedio.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre pedal estándar On/Off, medio pedal digital y pedal acústico",
+    "headers": [
+      "Característica",
+      "Pedal On/Off básico",
+      "Medio pedal (Half-Damper)",
+      "Piano acústico real"
+    ],
+    "rows": [
+      [
+        "Tipo de sensor",
+        "Interruptor binario (0 o 127)",
+        "Potenciómetro o sensor óptico continuo",
+        "Palanca mecánica hacia apagadores de fieltro"
+      ],
+      [
+        "Niveles de resonancia",
+        "Solo 2 estados (suelto o pisado)",
+        "Múltiples posiciones intermedias graduales",
+        "Continuo e infinito según presión del pie"
+      ],
+      [
+        "Limpieza armónica",
+        "Baja en pasajes rápidos",
+        "Alta, permite despejar graves sin cortar melodía",
+        "Máxima precisión tímbrica y de caída"
+      ],
+      [
+        "Nivel recomendado",
+        "Iniciación y primeros 6-12 meses",
+        "Conservatorio, clásico, jazz y baladas expresivas",
+        "Todos los niveles con exigencia acústica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha Arius YDP-145",
+      "badge": "Referencia en Mueble",
+      "bestFor": "Estudiantes de piano que buscan mueble estable y pedalera completa desde el día uno",
+      "priceRange": "890 – 990 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHS",
+        "Pedalera triple con soporte Half-Damper",
+        "Motor de sonido Yamaha CFX + 192 voces"
+      ],
+      "pros": [
+        "Pedal derecho progresivo muy bien calibrado de fábrica",
+        "Mueble compacto con tapa corredera para proteger las teclas",
+        "App Smart Pianist para gestionar partituras y ajustes"
+      ],
+      "cons": [
+        "Altavoces de 8 W x 2 suficientes para habitación, justos en salón grande",
+        "No incluye conectividad Bluetooth audio"
+      ],
+      "analysis": "El Yamaha Arius YDP-145 integra de serie una unidad de tres pedales fijada al mueble donde el pedal derecho ofrece respuesta de medio pedal real. Al pisar suavemente hasta la mitad del recorrido, el motor de sonido CFX simula cómo los apagadores rozan ligeramente las cuerdas, acortando la cola de reverberación sin cortar de golpe la nota cantada en la mano derecha. Su teclado GHS (Graded Hammer Standard) ofrece mayor peso en los graves que en los agudos, ayudando a coordinar la fuerza de los dedos con la limpieza del pie. Es una opción muy equilibrada para estudiar piezas de Bach, Chopin o repertorio pop avanzado en casa con auriculares o audífonos.",
+      "queryES": "Yamaha Arius YDP-145 piano digital",
+      "queryUS": "Yamaha Arius YDP-145 digital piano"
+    },
+    {
+      "name": "Roland RP107",
+      "badge": "Mejor Polifonía y Tacto",
+      "bestFor": "Quienes priorizan mecánica de escape, polifonía amplia y Bluetooth integrado",
+      "priceRange": "950 – 1,080 € / USD",
+      "keySpecs": [
+        "Teclado PHA-4 Standard con escape",
+        "256 voces de polifonía SuperNATURAL",
+        "3 pedales con detección continua (PDA)"
+      ],
+      "pros": [
+        "Polifonía de 256 voces que evita cortes al usar medio pedal intenso",
+        "Superficie Ivory Feel antideslizante en teclas blancas",
+        "Bluetooth MIDI y Audio integrados de serie"
+      ],
+      "cons": [
+        "Diseño algo más sobrio y menos variedad de acabados",
+        "Controles mediante combinaciones de teclas si no usas la app"
+      ],
+      "analysis": "El Roland RP107 destaca por combinar la mecánica PHA-4 Standard con un sistema de detección continua en su pedalera de tres pedales (Progressive Damper Action). Esta combinación marca una diferencia palpable cuando trabajas con medio pedal: al contar con 256 voces de polifonía, puedes mantener un colchón armónico sutil en el registro medio mientras articulas notas rápidas en los agudos sin que el procesador robe notas antiguas. Además, el tacto de su pedal derecho ofrece una resistencia progresiva muy natural bajo el pie, facilitando transiciones finas en obras románticas o impresionistas donde el pedal define el color del timbre.",
+      "queryES": "Roland RP107 piano digital",
+      "queryUS": "Roland RP107 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-medio-pedal",
+      "heading": "Cómo funciona mecánica y digitalmente el medio pedal",
+      "level": 2,
+      "paragraphs": [
+        "En un piano acústico, al pisar el pedal derecho (llamado pedal de resonancia o damper) levantas simultáneamente todos los apagadores de fieltro que descansan sobre las cuerdas. Si lo pisas hasta el fondo, las cuerdas vibran libremente incluso después de soltar las teclas. Si lo sueltas por completo, los fieltros caen y silencian el sonido de inmediato.",
+        "El medio pedal ocurre en el punto intermedio de ese recorrido. Cuando pisas el pedal solo un tercio o la mitad, los apagadores se separan apenas unos milímetros de las cuerdas, o bien vuelven a rozarlas suavemente. En los pianos digitales, este comportamiento se replica mediante un potenciómetro continuo que envía valores MIDI graduados del 0 al 127, permitiendo que el motor de sonido calcule una caída más rápida pero aún resonante."
+      ],
+      "bullets": [
+        "Posición 0 %: apagadores apoyados, sonido seco y articulado.",
+        "Posición 25 % - 50 %: medio pedal; los graves se limpian rápido mientras los medios conservan brillo.",
+        "Posición 100 %: pedal a fondo, resonancia completa y máxima duración de la nota."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Un pedal compatible con half-damper utiliza siempre un conector TRS estéreo (tres polos en la clavija jack) o un cable propietario multipin, nunca un jack TS mono estándar."
+      }
+    },
+    {
+      "id": "diferencia-frente-pedal-on-off",
+      "heading": "Diferencia real frente a un pedal sustain de interruptor (On/Off)",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los teclados portátiles económicos y controladores MIDI incluyen en la caja un pequeño pedal cuadrado de plástico. Ese accesorio funciona exactamente igual que el interruptor de una lámpara: o está apagado (valor 0) o está encendido (valor 127), sin términos medios.",
+        "Al tocar baladas sencillas con cambios claros de acorde por compás, un pedal On/Off cumple sin problemas. Sin embargo, en cuanto intentas enlazar armonías densas o mantener una nota en el bajo mientras cambian las notas superiores, el sistema binario te obliga a elegir entre cortar el sonido de golpe o arrastrar una mezcla turbia de acordes anteriores."
+      ],
+      "bullets": [
+        "Con pedal On/Off el sonido se corta bruscamente al levantar el pie.",
+        "Con half-damper puedes 'airear' la armonía bajando el pie parcialmente sin perder el colchón sonoro.",
+        "Mejora drásticamente la respuesta con auriculares o audífonos, donde los choques armónicos se notan el doble."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si tu piano portátil es de gama de entrada, revisa el manual antes de comprar un pedal caro: aunque el pedal soporte medio pedal, el teclado debe tener la entrada preparada para leer señales continuas."
+      }
+    },
+    {
+      "id": "cuando-empiezas-a-necesitarlo",
+      "heading": "Cuándo empiezas a necesitarlo según tu nivel y repertorio",
+      "level": 2,
+      "paragraphs": [
+        "Durante los primeros seis a doce meses de aprendizaje, tu prioridad absoluta debe ser la independencia de dedos, la lectura rítmica, la postura en la banqueta o banco y el control del pedal sincopado básico (pisar justo después de atacar la nota). En esta etapa inicial, no contar con medio pedal no frenará tu progreso.",
+        "La necesidad real aparece cuando pasas al nivel intermedio o preparas pruebas de conservatorio. Compositores como Chopin, Debussy, Ravel o incluso arreglos modernos de jazz y bandas sonoras exigen limpiar el registro grave manteniendo la melodía flotando arriba. Si practicas estas obras con un pedal binario, notarás que el resultado suena sucio o excesivamente seco."
+      ],
+      "bullets": [
+        "Principiante (0 a 1 año): prescindible; basta un buen pedal tipo piano con polaridad conmutable.",
+        "Intermedio (1 a 3 años): muy recomendable para evitar vicios al pasar al piano acústico.",
+        "Avanzado y clásico: imprescindible para controlar color, eco y resonancia simpática."
+      ],
+      "callout": {
+        "label": "Señal de cambio",
+        "text": "Si al tocar con tu profesor en un piano acústico sientes que todo suena embarrado respecto a tu casa, probablemente estés pisando demasiado a fondo por haberte acostumbrado a un pedal On/Off."
+      }
+    },
+    {
+      "id": "ejercicios-practicos-medio-pedal",
+      "heading": "Ejercicios prácticos en casa para dominar el medio pedal",
+      "level": 2,
+      "paragraphs": [
+        "Dominar el medio pedal requiere educar el tobillo derecho con el talón siempre apoyado en el suelo. No se trata de levantar toda la pierna, sino de dosificar milímetros de presión con la punta del pie mientras escuchas con atención el decaimiento de las notas.",
+        "Dedica cinco minutos al inicio de tu sesión a practicar estos movimientos en un acorde sencillo de Do mayor antes de pasar a tus partituras. Escucharás de inmediato cómo cambia el timbre."
+      ],
+      "bullets": [
+        "Ejercicio de limpieza de bajos: toca un Do grave fuerte, pisa el pedal a fondo y, dos segundos después, toca un acorde agudo. Sube el pie solo hasta la mitad y vuelve a bajarlo: el grave debe atenuarse casi por completo sin apagar del todo el acorde agudo.",
+        "Resonancia progresiva: toca una escala lenta ligada con una mano mientras mantienes el pedal fijo a un tercio de su recorrido; busca un halo cálido sin que dos notas consecutivas choquen.",
+        "Práctica con ojos cerrados: pisa y suelta lentamente sobre un acorde mantenido hasta identificar el punto exacto donde tu piano digital empieza a cortar las frecuencias graves."
+      ],
+      "callout": {
+        "label": "Postura correcta",
+        "text": "Mantén siempre el talón pegado al suelo frente al pedal derecho; si despegas el talón perderás la referencia física de profundidad."
+      }
+    },
+    {
+      "id": "que-mirar-en-tu-piano-o-pedal",
+      "heading": "Qué mirar en tu piano digital o pedal externo para no equivocarte",
+      "level": 2,
+      "paragraphs": [
+        "No todos los pedales con forma metálica de piano tienen función half-damper. Muchos modelos económicos imitan la estética del pedal tradicional pero siguen llevando un interruptor simple en su interior. Fíjate siempre en la ficha técnica del fabricante antes de comprar.",
+        "Si tienes un piano portátil como un Yamaha P-145, Roland FP-10 o Kawai ES120, puedes adquirir su pedal suelto oficial compatible (como el Yamaha FC3A o el Roland DP-10) para desbloquear el medio pedal sin cambiar de instrumento. En pianos de mueble como el YDP-145 o el RP107 ya viene integrado en la pedalera inferior."
+      ],
+      "bullets": [
+        "Busca términos exactos en el manual: 'Half-Damper', 'Continuous Pedal' o 'Progressive Damper Action'.",
+        "Comprueba la compatibilidad de marca: Yamaha, Roland y Kawai usan valores de resistencia distintos en sus potenciómetros.",
+        "Verifica la polifonía mínima: al usar medio pedal necesitarás al menos 128 voces para no perder notas sostenidas."
+      ],
+      "callout": {
+        "label": "Compatibilidad clave",
+        "text": "Un pedal continuo de Roland (como el DP-10) no funcionará correctamente en modo half-damper si lo conectas a un piano Yamaha, porque sus polaridades y curvas de resistencia internas son diferentes."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo invertir en un piano con medio pedal",
+    "paragraphs": [
+      "Si estás comprando tu primer instrumento y tu presupuesto ronda los 450 a 1,000 € / USD, prioriza siempre que el teclado admita medio pedal aunque empieces usando un pedal sencillo. En modelos portátiles de gama media, añadir un pedal continuo original cuesta alrededor de 40 a 60 € / USD y transforma por completo la expresividad del piano.",
+      "Para quienes buscan un piano fijo en el salón o habitación de estudio, apostar directamente por un piano de mueble con pedalera triple integrada es la decisión más cómoda. Evitas que el pedal se resbale por el suelo al estudiar y dispones desde el primer día de los tres pedales en su distancia y altura reglamentarias."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un pedal half-damper a cualquier teclado de 61 teclas?",
+      "answer": "No. La gran mayoría de teclados portátiles de 61 teclas para principiantes solo cuentan con una entrada de sustain tipo interruptor (On/Off). Aunque conectes físicamente un pedal con sensor continuo, el teclado lo leerá únicamente como encendido o apagado, sin posiciones intermedias."
+    },
+    {
+      "question": "¿Qué diferencia hay entre half-damper y los tres pedales de un piano?",
+      "answer": "Los tres pedales tienen funciones distintas: el izquierdo suaviza el timbre (una corda), el central sostiene solo las notas pulsadas en ese instante (sostenuto) y el derecho es el sustain general. El medio pedal o half-damper es una cualidad específica del pedal derecho para graduar cuánta resonancia dejas pasar."
+    },
+    {
+      "question": "¿Cuánta polifonía necesito si uso mucho el medio pedal?",
+      "answer": "Lo recomendable es contar con un mínimo de 128 voces de polifonía, siendo 192 o 256 voces el estándar ideal en pianos de mueble actuales. Como el medio pedal mantiene sonando decenas de notas superpuestas en estéreo, una polifonía de 48 o 64 voces podría provocar cortes audibles en pasajes densos."
+    },
+    {
+      "question": "¿Es obligatorio el medio pedal para aprender a tocar música pop o moderna?",
+      "answer": "Para acompañamientos básicos de pop o rock no es obligatorio, ya que los cambios de acorde suelen ser limpios y marcados. No obstante, en baladas de piano solo, neo-clásico o jazz, el medio pedal aporta una calidez y un control de las frecuencias graves que marca una gran diferencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-mueble-casa",
+    "yamaha-arius-ydp-145",
+    "roland-rp107",
+    "donner-ddp-80"
+  ]
+}

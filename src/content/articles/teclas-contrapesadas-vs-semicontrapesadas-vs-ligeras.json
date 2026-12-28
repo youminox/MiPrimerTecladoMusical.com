@@ -1,0 +1,239 @@
+{
+  "id": 39,
+  "slug": "teclas-contrapesadas-vs-semicontrapesadas-vs-ligeras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Teclas Contrapesadas vs Semicontrapesadas vs Synth Action: Guía Clara",
+  "metaDescription": "Guía práctica en español sobre teclas contrapesadas vs semicontrapesadas y ligeras: diferencias de tacto, ejercicios útiles, tabla resumen y equipo recomendado.",
+  "primaryKeyword": "teclas contrapesadas vs semicontrapesadas",
+  "secondaryKeywords": [
+    "teclas contrapesadas vs semicontrapesadas paso a paso",
+    "teclas contrapesadas vs semicontrapesadas principiantes",
+    "guia teclas contrapesadas vs semicontrapesadas",
+    "consejos pianos digitales portatiles"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"teclas contrapesadas vs semicontrapesadas\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Roland FP-10",
+    "Yamaha P-145"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas vs 61/73 teclas",
+    "action": "Martillo graduado / Semicontrapesada / Muelle",
+    "polyphony": "64 a 128 voces recomendadas",
+    "idealFor": "Estudiantes de piano, productores y teclistas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "9 min de lectura",
+  "wordCount": 1763,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Las teclas contrapesadas imitan el mecanismo de martillo de un piano acústico, ofreciendo resistencia real y graduada para desarrollar fuerza y control dinámico. Las semicontrapesadas combinan muelles con un pequeño peso añadido, resultando más rápidas para órgano o pop pero insuficientes para técnica clásica. Las ligeras (synth action) usan solo muelles, ideales para sintetizadores y líneas rápidas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre los tres tipos de acción de teclado",
+    "headers": [
+      "Tipo de acción",
+      "Mecanismo interno",
+      "Sensación al tacto",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Contrapesada (Hammer Action)",
+        "Martillos físicos sin muelles (a menudo graduados)",
+        "Resistencia firme en graves, algo más ligera en agudos",
+        "Piano clásico, jazz, conservatorio y estudio serio"
+      ],
+      [
+        "Semicontrapesada (Semi-Weighted)",
+        "Muelles tensados con contrapesos metálicos bajo la tecla",
+        "Rebote rápido con resistencia media y uniforme",
+        "Pop, rock, órgano, teclados portátiles y escenario"
+      ],
+      [
+        "Ligera (Synth Action)",
+        "Muelles ligeros sin peso adicional",
+        "Muy blanda, rápida y de retorno inmediato",
+        "Sintetizadores, música electrónica y controladores MIDI"
+      ],
+      [
+        "Sensible sin peso (Touch Sensitive)",
+        "Muelles básicos con sensores de velocidad",
+        "Blanda, pero varía el volumen según la fuerza",
+        "Iniciación económica en teclados de 61 teclas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland FP-10",
+      "badge": "Mejor Tacto Contrapesado Económico",
+      "bestFor": "Estudiantes que priorizan una acción realista desde el primer día",
+      "priceRange": "410 – 475 € / USD",
+      "keySpecs": [
+        "88 teclas con acción PHA-4 Standard y escape",
+        "Polifonía de 96 voces",
+        "Bluetooth MIDI y USB-MIDI integrado"
+      ],
+      "pros": [
+        "Mecanismo con triple sensor y tacto tipo marfil",
+        "Simulación de escape fiel al piano de cola",
+        "Chasis compacto fácil de ubicar en pisos pequeños"
+      ],
+      "cons": [
+        "Altavoces de 2 x 6 W pensados para estudio cercano",
+        "Incluye pedal de sustain básico tipo interruptor"
+      ],
+      "analysis": "El Roland FP-10 destaca en su rango de precio por incorporar el teclado PHA-4 Standard, el mismo mecanismo de martillo que Roland monta en gamas superiores. Al tocar notas repetidas rápidamente o pasajes suaves en pianissimo, los tres sensores captan con precisión cada matiz sin obligarte a soltar la tecla del todo. Sus teclas tienen un acabado ligeramente rugoso que absorbe la humedad de los dedos y evita resbalones tras sesiones largas. Aunque sus altavoces de 12 W totales cumplen de sobra para practicar en una habitación con auriculares o audífonos, si buscas tocar en salas amplias conviene conectarlo a monitores externos.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    },
+    {
+      "name": "Yamaha P-145",
+      "badge": "Alternativa Ligera y Compacta",
+      "bestFor": "Principiantes y músicos que transportan el piano con frecuencia",
+      "priceRange": "430 – 490 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHC (Graded Hammer Compact)",
+        "Polifonía de 64 voces",
+        "Peso reducido de 11,1 kg"
+      ],
+      "pros": [
+        "Acción graduada más firme en graves que en agudos",
+        "Muy ligero para moverlo entre casa y ensayos",
+        "Sonido de piano de cola Yamaha CFIIIS equilibrado"
+      ],
+      "cons": [
+        "Polifonía de 64 voces justa si abusas de capas dobles",
+        "No incluye conectividad Bluetooth nativa"
+      ],
+      "analysis": "El Yamaha P-145 estrena el teclado GHC, diseñado para mantener la resistencia graduada de un piano acústico en un cuerpo más delgado y manejable. Al pulsar las teclas graves notas un peso mayor que va aligerándose de forma progresiva hacia el registro agudo, lo que ayuda a educar la independencia de los dedos sin fatigar las muñecas. Su respuesta dinámica resulta muy predecible para quienes empiezan desde cero, y su peso de poco más de once kilos lo convierte en un compañero cómodo para llevarlo en funda a clases o ensayos.",
+      "queryES": "Yamaha P-145 piano digital",
+      "queryUS": "Yamaha P-145 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-mecanismo-contrapesado",
+      "heading": "Cómo funciona una tecla contrapesada de martillo (Hammer Action)",
+      "level": 2,
+      "paragraphs": [
+        "En un piano acústico no existen muelles que empujen la tecla hacia arriba: cuando presionas una tecla, accionas una palanca que lanza un macillo de fieltro contra las cuerdas y regresa por pura gravedad. Los pianos digitales contrapesados replican este principio físico sustituyendo el macillo y las cuerdas por pequeños contrapesos metálicos articulados debajo de cada tecla.",
+        "Cuando el fabricante indica que la acción es graduada (Graded Hammer), significa que los pesos de la zona izquierda (graves) son más pesados que los de la zona derecha (agudos), igual que las cuerdas gruesas y martillos grandes de un piano real. Además, los modelos de gama media y alta incorporan tres sensores por tecla para detectar repeticiones rápidas sin tener que levantar el dedo por completo."
+      ],
+      "bullets": [
+        "Permite controlar dinámicas extremas desde pianissimo hasta fortissimo con precisión.",
+        "Desarrolla la musculatura real de los dedos y la muñeca para pasar sin trauma a un piano acústico.",
+        "Aumenta el peso total del instrumento, situando la mayoría de portátiles de 88 teclas entre 11 y 15 kg."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si tu objetivo es aprender a tocar el piano como instrumento principal o preparar pruebas de conservatorio, elige siempre acción contrapesada de 88 teclas; empezar en un teclado blando crea vicios de digitación difíciles de corregir."
+      }
+    },
+    {
+      "id": "que-son-teclas-semicontrapesadas",
+      "heading": "Qué ofrecen exactamente las teclas semicontrapesadas",
+      "level": 2,
+      "paragraphs": [
+        "Un teclado semicontrapesado utiliza muelles para devolver la tecla a su posición inicial, pero añade una pequeña pieza de metal en la parte inferior del plástico para darle algo de inercia. El resultado es una resistencia intermedia: no se siente tan hueco como un teclado de iniciación barato, pero tampoco ofrece la caída firme ni el fondo amortiguado de un martillo contrapesado.",
+        "Este formato es muy popular en teclados de escenario (stage keyboards) de 73 o 76 teclas, órganos combo y controladores MIDI de estudio. Su retorno rápido facilita técnicas como el glissando de órgano Hammond o líneas rápidas de piano eléctrico Rhodes y Wurlitzer, donde un teclado de martillo resultaría demasiado lento o pesado."
+      ],
+      "bullets": [
+        "Mantiene la sensibilidad a la velocidad (velocity), variando el volumen según la fuerza del golpe.",
+        "Reduce drásticamente el peso del instrumento, ideal si cargas el teclado en transporte público.",
+        "La resistencia es uniforme en todas las octavas, sin gradación entre graves y agudos."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Muchos compradores confunden 'tecla sensible' con 'tecla contrapesada'. La sensibilidad es electrónica (mide fuerza), mientras que el contrapeso es mecánico (resistencia física)."
+      }
+    },
+    {
+      "id": "teclas-ligeras-synth-action",
+      "heading": "Teclas ligeras o Synth Action: cuándo tienen sentido",
+      "level": 2,
+      "paragraphs": [
+        "Las teclas tipo synth action prescinden por completo de contrapesos metálicos y confían únicamente en muelles flexibles. Están pensadas para sintetizadores analógicos o digitales, teclados arranger de 61 teclas y controladores MIDI compactos orientados a la producción musical en DAW.",
+        "Su mayor virtud es la velocidad de ejecución. Si programas bajos sintéticos, arpegios rápidos, baterías virtuales o colchones de cuerdas, una tecla ligera responde al instante y evita la fatiga. Por el contrario, intentar estudiar repertorio pianístico en ellas suele derivar en acordes descompensados y falta de control en pasajes suaves."
+      ],
+      "bullets": [
+        "Ideales para música electrónica, pop, producción en home studio y directos con varios teclados.",
+        "Suelen encontrarse en formatos de 25, 37, 49 y 61 teclas fáciles de guardar en un escritorio.",
+        "Algunas gamas altas de sintetizador añaden aftertouch (presión posterior) para modular efectos."
+      ],
+      "callout": null
+    },
+    {
+      "id": "como-comprobar-accion-al-probar-teclado",
+      "heading": "Prueba práctica: 3 ejercicios rápidos para distinguir el tacto",
+      "level": 2,
+      "paragraphs": [
+        "Si acudes a una tienda física o pruebas el instrumento recién llegado a casa, no te limites a tocar una escala rápida. Realiza tres comprobaciones concretas que revelan de inmediato la calidad del mecanismo y si se adapta a lo que buscas.",
+        "Primero, pulsa una tecla muy despacio intentando que no suene o que suene apenas audible: en un buen mecanismo contrapesado notarás un control progresivo; en un teclado de muelles barato la nota saltará de golpe o no sonará. Segundo, toca una nota repetida con los dedos 3-2-1 rápidamente sin soltar la tecla hasta arriba del todo para evaluar el retorno. Tercero, compara la fuerza necesaria en el Do más grave frente al Do más agudo."
+      ],
+      "bullets": [
+        "Ejercicio de pianissimo: mide la resolución de los sensores de velocidad.",
+        "Trino o nota repetida: comprueba si el mecanismo rebota sin atascarse ni hacer ruido plástico.",
+        "Comparación graves-agudos: verifica si existe contrapesado graduado real."
+      ],
+      "callout": null
+    },
+    {
+      "id": "errores-frecuentes-al-elegir-teclado",
+      "heading": "Errores comunes al elegir entre contrapesado y semicontrapesado",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual entre principiantes adultos es comprar un teclado de 61 teclas semicontrapesadas o ligeras por miedo a que las teclas contrapesadas sean 'demasiado duras'. Aunque las primeras semanas los dedos notan el esfuerzo, la técnica correcta usa el peso natural del brazo, no la fuerza bruta de los dedos.",
+        "El fallo inverso ocurre con productores musicales que compran un piano digital de 88 teclas contrapesadas esperando usarlo como controlador principal de sintetizadores y baterías en un escritorio pequeño. Su profundidad y peso hacen incómodo alcanzar el ratón y el teclado del ordenador, además de cansar al disparar percusiones."
+      ],
+      "bullets": [
+        "Para estudiar piano clásico, jazz o pop pianístico: 88 teclas contrapesadas.",
+        "Para tocar en banda de rock/pop con sonidos de órgano y sinte: 73 o 76 teclas semicontrapesadas.",
+        "Para producir beats y usar instrumentos virtuales en ordenador: 49 o 61 teclas synth action."
+      ],
+      "callout": {
+        "label": "Recomendación de compra",
+        "text": "Si tu presupuesto ronda los 400–500 € / USD y quieres aprender piano, prioriza el tacto contrapesado (como el Roland FP-10 o el Yamaha P-145) por encima de tener cientos de ritmos y acompañamientos."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: en qué fijarte antes de elegir la acción de tu teclado",
+    "paragraphs": [
+      "Antes de decidirte, define qué instrumento quieres tocar dentro de un año. Si te ves interpretando piezas a dos manos con pedal de sustain, un teclado contrapesado de 88 teclas es la inversión más rentable porque no tendrás que cambiar de equipo a los seis meses. Asegúrate de incluir en tu presupuesto una banqueta o banco regulable en altura y un soporte estable en doble X o mueble para evitar posturas forzadas.",
+      "Si en cambio tu prioridad es componer en Ableton, Logic o FL Studio, o necesitas un segundo teclado ligero para llevar a ensayos en autobús o metro, una acción semicontrapesada o synth action de 49 a 73 teclas te dará más agilidad y ocupará la mitad de espacio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las teclas contrapesadas son demasiado duras para niños pequeños?",
+      "answer": "No. Aunque al principio requieren algo más de apoyo del brazo, los niños a partir de 6 o 7 años se adaptan rápidamente y desarrollan una postura natural de la mano. Si el niño es muy pequeño (4 o 5 años), puede empezar con un teclado sensible de 61 teclas durante el primer curso antes de pasar a 88 contrapesadas."
+    },
+    {
+      "question": "¿Un teclado semicontrapesado sirve para estudiar conservatorio?",
+      "answer": "No es recomendable. En el conservatorio o en escuelas de música con pianos acústicos verticales y de cola necesitarás controlar el peso de los martillos. Practicar en casa con muelles semicontrapesados hará que al llegar a clase notes el piano demasiado duro y pierdas control sobre los matices."
+    },
+    {
+      "question": "¿Qué diferencia hay entre teclas sensibles y contrapesadas?",
+      "answer": "La sensibilidad (touch response) significa que la tecla suena más fuerte si la golpeas con más velocidad y más suave si la pulsas despacio. Casi todos los teclados actuales son sensibles, pero solo los contrapesados añaden un mecanismo de martillo con peso físico real."
+    },
+    {
+      "question": "¿Cuántas teclas necesito si compro acción contrapesada?",
+      "answer": "Lo estándar y más aconsejable son 88 teclas, que cubren las siete octavas y cuarta completas de un piano acústico. Existen modelos portátiles contrapesados de 73 teclas pensados para escenarios pequeños, pero para estudiar repertorio completo en casa conviene ir directamente a las 88 teclas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": 14,
+  "slug": "korg-b2",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Korg B2: Análisis del Tacto NH, Altavoces y Opiniones Reales",
+  "metaDescription": "Análisis a fondo de Korg B2: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "korg b2 opiniones",
+  "secondaryKeywords": [
+    "korg b2 opiniones amazon",
+    "korg b2 opiniones precio",
+    "korg b2 opiniones calidad precio",
+    "korg b2",
+    "yamaha p-145"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"korg b2 opiniones\" evaluando Korg B2, Yamaha P-145, Roland FP-10 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Korg B2",
+    "Yamaha P-145",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas",
+    "action": "NH (Natural Weighted Hammer Action)",
+    "polyphony": "120 voces",
+    "idealFor": "Estudiantes que tocan sin auriculares y buscan buen volumen"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "10 min de lectura",
+  "wordCount": 1891,
+  "requiresImage": true,
+  "image": "/images/articles/korg-b2.webp",
+  "imageAlt": "Piano digital Korg B2 de 88 teclas contrapesadas en acabado negro satinado con rejilla de altavoces inclinada y atril amplio en un estudio minimalista",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Korg B2 destaca entre los pianos digitales de iniciación por su enorme potencia sonora de 30 W (2 x 15 W), su polifonía de 120 voces y una colección de 12 sonidos muy expresivos que incluye pianos de cola alemanes e italianos. Su teclado NH ofrece un contrapeso equilibrado de graves a agudos, aunque resulta algo más ligero que el Roland FP-10.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Korg B2 frente a Yamaha P-145 y Roland FP-10",
+    "headers": [
+      "Modelo",
+      "Acción de teclado",
+      "Polifonía / Sonidos",
+      "Altavoces y conectividad"
+    ],
+    "rows": [
+      [
+        "Korg B2",
+        "88 teclas NH contrapesadas",
+        "120 voces / 12 sonidos",
+        "2 x 15 W / USB Audio+MIDI, Audio In"
+      ],
+      [
+        "Yamaha P-145",
+        "88 teclas GHC contrapesadas",
+        "64 voces / 10 sonidos",
+        "2 x 7 W / USB Audio+MIDI, salida auriculares"
+      ],
+      [
+        "Roland FP-10",
+        "88 teclas PHA-4 Standard con escape",
+        "96 voces / 15 sonidos",
+        "2 x 6 W / Bluetooth MIDI, USB MIDI"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg B2",
+      "badge": "Protagonista del análisis",
+      "bestFor": "Quienes practican en casa sin auriculares y valoran unos altavoces potentes con gran polifonía",
+      "priceRange": "395 – 460 € / USD",
+      "keySpecs": [
+        "88 teclas NH (Natural Weighted Hammer Action)",
+        "Polifonía máxima de 120 voces",
+        "Altavoces de 2 x 15 W (30 W totales)",
+        "USB Audio/MIDI y entrada Audio In 3,5 mm",
+        "Incluye pedal de sustain metálico tipo piano"
+      ],
+      "pros": [
+        "Sistema de altavoces de 30 W con gran cuerpo y proyección directa hacia el intérprete",
+        "Polifonía de 120 voces y bancos de piano alemán e italiano muy diferenciados",
+        "Viene de serie con un pedal de sustain sólido de tamaño estándar, no un interruptor plástico"
+      ],
+      "cons": [
+        "Chasis algo más profundo (33,6 cm) y algo más pesado en su versión estándar",
+        "No incluye conectividad Bluetooth MIDI ni Bluetooth Audio integrada"
+      ],
+      "analysis": "El Korg B2 es uno de los secretos mejor guardados de la gama de entrada por una razón muy práctica: suena más grande y lleno que casi cualquier competidor de su precio. Mientras el Yamaha P-145 y el Roland FP-10 montan amplificadores modestos de 12 a 14 W totales, Korg equipa al B2 con dos altavoces de 15 W alojados en una carcasa con cámara acústica y tecnología MFB (Motional Feedback) que controla la distorsión de los graves. Al tocar acordes abiertos en el registro bajo, el instrumento vibra con una calidez que invita a seguir practicando sin necesidad de ponerse auriculares. Su mecánica NH (Natural Weighted Hammer Action), fabricada en Japón en modelos superiores y calibrada con precisión en esta serie, ofrece una resistencia progresiva muy agradable: un poco más ágil y liviana que la del Roland FP-10, lo cual agradecen niños o adultos con manos pequeñas en sesiones largas. Además, Korg incluye en la caja un pedal damper metálico con aspecto de piano real y un atril ancho que sujeta sin problemas libros gruesos de partituras o una tablet. Con USB Audio/MIDI y entrada auxiliar analógica, resuelve tanto la práctica diaria como la grabación doméstica con una relación calidad-precio sobresaliente.",
+      "queryES": "Korg B2 piano digital",
+      "queryUS": "Korg B2 digital piano"
+    },
+    {
+      "name": "Yamaha P-145",
+      "badge": "Alternativa más compacta",
+      "bestFor": "Quienes tienen un escritorio estrecho y prefieren el timbre brillante tradicional de Yamaha",
+      "priceRange": "415 – 475 € / USD",
+      "keySpecs": [
+        "88 teclas GHC contrapesadas",
+        "Motor de sonido Yamaha CFIIIS",
+        "Polifonía de 64 voces",
+        "Peso de 11,1 kg y 26,8 cm de fondo"
+      ],
+      "pros": [
+        "Mucho más estrecho y fácil de encajar en dormitorios pequeños",
+        "Integración directa con la aplicación Yamaha Smart Pianist",
+        "Sonido CFIIIS nítido y definido para estudiar articulación"
+      ],
+      "cons": [
+        "Sus altavoces de 2 x 7 W quedan por detrás de los 30 W del Korg B2",
+        "Polifonía de 64 voces frente a las 120 voces del Korg"
+      ],
+      "analysis": "El Yamaha P-145 gana al Korg B2 en compacidad: mide casi siete centímetros menos de profundidad y es más cómodo si necesitas guardarlo después de cada sesión. Sin embargo, al tocar al aire libre en una sala de estar, la diferencia entre los 14 W totales del Yamaha y los 30 W del Korg B2 se nota al instante en presencia y graves.",
+      "queryES": "Yamaha P-145 piano digital",
+      "queryUS": "Yamaha P-145 digital piano"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Tacto más firme",
+      "bestFor": "Estudiantes de clásico que priorizan la resistencia mecánica de las teclas por encima del volumen",
+      "priceRange": "390 – 450 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard con escape",
+        "Motor SuperNATURAL Piano",
+        "Polifonía de 96 voces",
+        "Bluetooth MIDI integrado"
+      ],
+      "pros": [
+        "Teclado PHA-4 con textura marfil y simulación de escape muy realista",
+        "Bluetooth MIDI sin cables para conectar apps de aprendizaje",
+        "Excelente control de matices suaves"
+      ],
+      "cons": [
+        "Altavoces de 2 x 6 W claramente más flojos que los del Korg B2",
+        "No incluye entrada de audio auxiliar ni transmisión USB Audio"
+      ],
+      "analysis": "Si vas a estudiar casi siempre con auriculares y tu prioridad absoluta es preparar los dedos para un piano acústico de conservatorio, el Roland FP-10 ofrece una pulsación algo más pesada y texturizada que el Korg B2. A cambio, el Korg arrasa en potencia de altavoces, polifonía, entrada auxiliar y calidad del pedal incluido.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-nh-y-sensacion-de-pulsacion",
+      "heading": "El teclado NH del Korg B2: cómo responde en la práctica diaria",
+      "level": 2,
+      "paragraphs": [
+        "El Korg B2 utiliza la acción NH (Natural Weighted Hammer Action), un sistema de contrapesos graduados que reproduce la diferencia de peso entre las notas graves —más densas— y las agudas —más ligeras— de un piano acústico tradicional. No incorpora textura de marfil ni clic de escape, pero su recorrido es limpio, uniforme y con un retorno rápido que facilita trinos y repeticiones.",
+        "Comparado directamente con el Roland FP-10, el teclado NH del Korg B2 se siente ligeramente más suave al inicio de la pulsación. Para adultos que empiezan desde cero o niños a partir de 6 años, esa menor fatiga inicial permite alargar las sesiones de estudio de 30 a 45 minutos sin sobrecargar las muñecas, manteniendo una respuesta dinámica más que suficiente para aprender a controlar el volumen con el peso del brazo."
+      ],
+      "bullets": [
+        "Tres curvas de sensibilidad táctil (Light, Normal, Heavy) para adaptar la respuesta a tu fuerza.",
+        "88 teclas de tamaño estándar con buena estabilidad lateral sin holguras molestas.",
+        "Panel de control minimalista con botón dedicado de Metrónomo y selector de sonido Piano Play."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si notas que el Korg B2 suena demasiado brillante o fuerte al principio, cambia la curva de toque de Normal a Heavy durante tus escalas para trabajar la firmeza de los dedos."
+      }
+    },
+    {
+      "id": "sonidos-alemanes-italianos-y-altavoces-30w",
+      "heading": "Pianos alemanes, italianos y la ventaja de sus altavoces de 30 W",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos fuertes del Korg B2 está en la variedad y carácter de sus 12 sonidos internos. En lugar de ofrecer variaciones casi idénticas, Korg incluye cinco pianos acústicos con personalidades muy distintas: un piano de concierto alemán (inspirado en Steinway, redondo y equilibrado), un piano alemán clásico más oscuro, un piano de cola italiano brillante y rico en armónicos (estilo Fazioli), además de pianos para jazz y baladas.",
+        "Todo ese muestreo cobra vida gracias a sus dos altavoces de 15 W por canal (30 W en total) con diseño MFB servoasistido. Mientras muchos portátiles de 400 euros suenan algo enlatados cuando subes el volumen, el Korg B2 mantiene unos graves profundos y unos agudos claros sin vibraciones en la carcasa. Además, sus 120 voces de polifonía superan holgadamente a las 64 del Yamaha P-145."
+      ]
+    },
+    {
+      "id": "conectividad-usb-audio-y-paquete-software",
+      "heading": "Conectividad USB Audio/MIDI, entrada auxiliar y software incluido",
+      "level": 2,
+      "paragraphs": [
+        "En la parte trasera del Korg B2 encontramos todo lo necesario para estudiar en la actualidad sin complicaciones: un puerto USB tipo B que transmite tanto MIDI como audio estéreo hacia ordenador, tablet o smartphone, y una entrada Audio In en minijack de 3,5 mm. Esta entrada auxiliar es muy práctica si quieres conectar un reproductor o teléfono por cable para escuchar pistas de acompañamiento a través de los 30 W del piano.",
+        "La compra del Korg B2 suele incluir licencias promocionales de software como Skoove (tres meses de clases interactivas de piano), Korg Module (ampliación de sonidos para iPad/iPhone) y Korg Gadget 2 Le para empezar a grabar arreglos. Aunque no tiene Bluetooth inalámbrico, un simple adaptador USB de pocos euros resuelve la conexión con tablets modernas."
+      ],
+      "bullets": [
+        "Salida combinada de auriculares y línea en minijack de 3,5 mm en la parte trasera.",
+        "Conector específico para pedal individual incluido o para la unidad triple Korg PU-2 (en versión B2SP)."
+      ]
+    },
+    {
+      "id": "korg-b2-vs-b2sp-vs-b2n",
+      "heading": "Ojo al comprar: diferencias entre Korg B2, Korg B2SP y Korg B2N",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar este modelo en Amazon verás tres variantes con nombres casi idénticos y conviene no confundirlas. El Korg B2 estándar es el piano portátil con teclado contrapesado NH y atril. El Korg B2SP es exactamente el mismo piano, pero vendido en pack con el mueble de madera oficial STB1 y la barra fija de tres pedales (sustain, sostenuto y una corda).",
+        "Por su parte, el Korg B2N es una versión más barata y ligera (9,3 kg) que sustituye el teclado contrapesado NH por un teclado semicontrapesado NT de toque ligero. Si quieres aprender piano en serio o estudiar en escuela de música, evita el B2N y elige siempre el Korg B2 o el B2SP."
+      ]
+    },
+    {
+      "id": "para-quien-es-y-accesorios-clave",
+      "heading": "¿Para quién es ideal el Korg B2 y qué accesorios necesita?",
+      "level": 2,
+      "paragraphs": [
+        "El Korg B2 es la compra más inteligente si vas a tocar principalmente sin auriculares en el salón o en una habitación mediana y quieres sentir potencia real bajo las manos sin superar los 450 euros o dólares. También brilla para quienes prefieren tener un pedal de sustain metálico decente desde el primer día, ya que el incluido en la caja supera con creces a los pequeños interruptores cuadrados de Yamaha y Roland.",
+        "Solo necesitarás añadir un soporte estable en doble X (si eliges la versión portátil en lugar de la B2SP con mueble), una banqueta regulable en altura y unos auriculares cerrados con adaptador minijack de 3,5 mm para las sesiones nocturnas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo acertar al elegir tu Korg B2 en Amazon",
+    "paragraphs": [
+      "Lo primero es comprobar el título exacto de la ficha de producto para asegurarte de que estás comprando el Korg B2 (o B2SP con mueble) y no el Korg B2N semicontrapesado. Si el espacio en casa lo permite y la diferencia de precio respecto al B2 suelto es moderada, el pack Korg B2SP con mueble y tres pedales ofrece una relación calidad-precio difícil de igualar.",
+      "Ten en cuenta también que la salida de auriculares del Korg B2 es minijack de 3,5 mm ubicada en la parte trasera y que tiene un acabado en negro o blanco satinado muy limpio. Si vives en un piso donde tocas el 90 % del tiempo sin cascos, sus 30 W de sonido marcarán la diferencia frente a cualquier rival de este rango."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Korg B2 tiene teclas contrapesadas reales de piano?",
+      "answer": "Sí, el Korg B2 y el Korg B2SP montan el teclado contrapesado NH (Natural Weighted Hammer Action) con 88 teclas de tamaño estándar y peso graduado de graves a agudos. En cambio, la versión económica Korg B2N lleva teclas semicontrapesadas ligeras."
+    },
+    {
+      "question": "¿Qué pedal viene incluido en la caja del Korg B2?",
+      "answer": "A diferencia de otros pianos de iniciación que incluyen un interruptor de plástico muy pequeño, el Korg B2 trae un pedal damper metálico con forma de pedal de piano tradicional que no se desliza con facilidad al tocar."
+    },
+    {
+      "question": "¿Se puede conectar el Korg B2 a un iPad o PC para grabar?",
+      "answer": "Sí. Su puerto USB trasero transmite tanto señal MIDI como audio digital estéreo al mismo tiempo, por lo que puedes conectarlo con un cable USB-B al ordenador o tablet para grabar en GarageBand, Audacity o usar apps como Skoove y Flowkey."
+    },
+    {
+      "question": "¿Es mejor el Korg B2 o el Yamaha P-145?",
+      "answer": "El Korg B2 gana claramente en potencia de altavoces (30 W frente a 14 W), polifonía (120 voces frente a 64) y calidad del pedal incluido. El Yamaha P-145 es más estrecho y compacto en profundidad, y cuenta con la app Smart Pianist."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

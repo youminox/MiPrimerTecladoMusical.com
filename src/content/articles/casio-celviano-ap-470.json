@@ -1,0 +1,239 @@
+{
+  "id": 149,
+  "slug": "casio-celviano-ap-470",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-mueble",
+  "title": "Casio Celviano AP-470: Tapa Acústica Abatible y 256 Voces",
+  "metaDescription": "Análisis a fondo de Casio Celviano AP-470: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "casio celviano ap-470 analisis",
+  "secondaryKeywords": [
+    "casio celviano ap-470 analisis amazon",
+    "casio celviano ap-470 analisis precio",
+    "casio celviano ap-470 analisis calidad precio",
+    "casio celviano ap-470",
+    "yamaha arius ydp-165"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"casio celviano ap-470 analisis\" evaluando Casio Celviano AP-470, Yamaha Arius YDP-165, Roland RP701 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Casio Celviano AP-470",
+    "Yamaha Arius YDP-165",
+    "Roland RP701"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "Tri-Sensor II (ébano/marfil)",
+    "polyphony": "256 voces",
+    "idealFor": "Estudiantes de conservatorio y hogar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "9 min de lectura",
+  "wordCount": 1803,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Casio Celviano AP-470 es uno de los pianos digitales con mueble más completos de la gama media gracias a su tapa superior abatible, su potente sistema de 4 altavoces (40 W totales) y sus 256 voces de polifonía. Frente al Yamaha Arius YDP-165 y el Roland RP701, destaca por incluir dos pianos de cola de carácter muy distinto y una proyección sonora abierta que llena el salón sin sonar encajonada.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Casio Celviano AP-470 frente a sus rivales directos de mueble",
+    "headers": [
+      "Modelo",
+      "Polifonía",
+      "Altavoces / Potencia",
+      "Conectividad destacada"
+    ],
+    "rows": [
+      [
+        "Casio Celviano AP-470",
+        "256 voces",
+        "4 altavoces (20 W + 20 W)",
+        "USB-B + USB-A (grabación WAV) + App"
+      ],
+      [
+        "Yamaha Arius YDP-165",
+        "192 voces",
+        "2 altavoces (20 W + 20 W)",
+        "USB-B + Smart Pianist (sin Bluetooth)"
+      ],
+      [
+        "Roland RP701",
+        "256 voces",
+        "2 altavoces (12 W + 12 W)",
+        "Bluetooth Audio y MIDI + USB-A/B"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio Celviano AP-470",
+      "badge": "Protagonista del análisis",
+      "bestFor": "Estudiantes de nivel medio-avanzado y familias que buscan mueble elegante con gran sonido al aire",
+      "priceRange": "950 – 1,150 € / USD",
+      "keySpecs": [
+        "88 teclas Tri-Sensor Scaled Hammer Action II",
+        "Polifonía máxima de 256 notas",
+        "Tapa superior abatible + 4 altavoces (40 W)"
+      ],
+      "pros": [
+        "Tapa abatible con simulador acústico que abre la proyección sonora como un piano de cola",
+        "256 voces de polifonía reales, sobradas para repertorio clásico denso y pedal continuo",
+        "Grabación directa de audio WAV en memoria USB sin necesidad de ordenador",
+        "Dos timbres de piano de cola principales (clásico europeo y moderno brillante)"
+      ],
+      "cons": [
+        "No incluye Bluetooth integrado de serie (requiere cable USB para usar la app Casio Music Space)",
+        "La acción Tri-Sensor II resulta algo más firme o pesada que la de algunos modelos Roland"
+      ],
+      "analysis": "El Casio Celviano AP-470 se ha ganado un sitio fijo en las recomendaciones para casa por una razón muy concreta: su diseño acústico pensado para sonar fuera de los auriculares. Al levantar su tapa superior abatible, los cuatro altavoces (dos graves abajo y dos medios/agudos arriba) proyectan el sonido hacia el intérprete con una sensación de amplitud que cuesta encontrar en este rango de precio. Su motor AiR de Casio ofrece dos pianos de cola bien diferenciados: uno cálido y redondo ideal para repertorio romántico o jazz, y otro más brillante que corta bien en música pop o contemporánea. A esto se suman 256 voces de polifonía, simulación de resonancia de cuerdas y apagadores, y una ranura USB frontal para grabar tus prácticas directamente en formato WAV. Su única ausencia notable frente a lanzamientos más recientes es el Bluetooth inalámbrico, aunque la conexión por cable sigue siendo estable y rápida para tablets.",
+      "queryES": "Casio Celviano AP-470 piano digital",
+      "queryUS": "Casio Celviano AP-470 digital piano"
+    },
+    {
+      "name": "Yamaha Arius YDP-165",
+      "badge": "Rival directo en sonido Yamaha",
+      "bestFor": "Quienes prefieren el timbre del piano de cola Yamaha CFX y tacto GH3",
+      "priceRange": "1,150 – 1,350 € / USD",
+      "keySpecs": [
+        "88 teclas Graded Hammer 3 (GH3)",
+        "Polifonía de 192 voces",
+        "Muestreo Yamaha CFX + 40 W de potencia"
+      ],
+      "pros": [
+        "Sonido de piano de cola Yamaha CFX muy equilibrado y reconocido en conservatorios",
+        "Construcción sólida con tecnología Tone Escapement en la parte trasera",
+        "Excelente integración con la app Smart Pianist por cable"
+      ],
+      "cons": [
+        "Suele costar entre 150 y 250 € / USD más que el AP-470",
+        "No tiene tapa superior abatible ni grabación de audio directa a pendrive"
+      ],
+      "analysis": "El Yamaha Arius YDP-165 es el competidor histórico del Celviano AP-470. Su teclado GH3 ofrece una respuesta clásica muy apreciada por profesores de conservatorio y el muestreo del piano de cola CFX tiene esa claridad característica de la marca japonesa en el registro agudo. Sin embargo, cuesta algo más que el Casio, ofrece 192 voces frente a 256 y prescinde tanto de la tapa abatible como de la grabación WAV directa en USB. Es la alternativa lógica si buscas específicamente el timbre Yamaha.",
+      "queryES": "Yamaha Arius YDP-165 piano digital",
+      "queryUS": "Yamaha Arius YDP-165 digital piano"
+    },
+    {
+      "name": "Roland RP701",
+      "badge": "Alternativa con Bluetooth integrado",
+      "bestFor": "Quienes priorizan conectividad inalámbrica y tacto algo más ágil",
+      "priceRange": "1,050 – 1,250 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard con escape",
+        "Polifonía de 256 voces",
+        "Bluetooth Audio y MIDI integrado"
+      ],
+      "pros": [
+        "Bluetooth Audio para escuchar música o clases desde los altavoces del piano sin cables",
+        "Teclado PHA-4 muy fluido para pasajes rápidos y repetición de notas",
+        "Panel de control con iconos claros y pantalla OLED intuitiva"
+      ],
+      "cons": [
+        "Amplificación de 24 W (12 W x 2), menos potente al aire que los 40 W del Casio",
+        "Estética algo más compacta y sin tapa acústica superior"
+      ],
+      "analysis": "Si tu prioridad es conectar el iPad o el móvil sin cables para usar aplicaciones interactivas o reproducir pistas de acompañamiento por los altavoces del propio mueble, el Roland RP701 resuelve esa carencia del Casio AP-470. Además, su acción PHA-4 resulta ligeramente más ligera y ágil en repeticiones rápidas. A cambio, sus 24 W totales tienen menos cuerpo en salones grandes que el sistema de cuatro altavoces y tapa abatible del Celviano.",
+      "queryES": "Roland RP701 piano digital",
+      "queryUS": "Roland RP701 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-tapa-acustica-y-tacto",
+      "heading": "Diseño del mueble, tapa abatible y sensación real de las teclas",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, el Casio Celviano AP-470 transmite presencia de piano vertical doméstico sin ocupar un espacio desmesurado (141,7 cm de ancho y unos 43 cm de fondo). Su rasgo físico más llamativo es la tapa superior abatible con tres posiciones: cerrada, entreabierta o abierta. No es un simple adorno estético; al abrirla se libera parte de la proyección acústica de los altavoces superiores, haciendo que el sonido respire hacia la habitación.",
+        "Bajo los dedos encontramos el mecanismo Tri-Sensor Scaled Hammer Action II con superficie texturizada en imitación de ébano y marfil. Las teclas graves ofrecen mayor resistencia que las agudas, exactamente como en un piano acústico, y los tres sensores permiten repetir una misma nota antes de que la tecla vuelva por completo arriba. Es un tacto ligeramente firme que ayuda a fortalecer los dedos en estudiantes de grado elemental y profesional."
+      ],
+      "bullets": [
+        "Tapa deslizante para proteger el teclado del polvo cuando no tocas.",
+        "Tres pedales metálicos integrados (Damper con medio pedal, Sostenuto y Soft).",
+        "Acabado mate antideslizante en teclas blancas y negras para sesiones largas."
+      ]
+    },
+    {
+      "id": "motor-sonoro-y-altavoces",
+      "heading": "Motor de sonido AiR, 256 voces y potencia de sus 4 altavoces",
+      "level": 2,
+      "paragraphs": [
+        "Donde el AP-470 marca distancia respecto a pianos portátiles con soporte de madera es en la reserva de polifonía y el sistema de audio. Sus 256 voces aseguran que nunca se corten notas aunque mantengas el pedal derecho pisado en arpegios largos o uses capas (Layer) combinando piano con cuerdas.",
+        "El chip Multi-dimensional Morphing AiR recrea matices acústicos reales como la resonancia simpática entre cuerdas, el ruido sutil del pedal al levantarse y la respuesta según la velocidad de ataque. Al tener 20 W + 20 W repartidos en cuatro altavoces, no necesitas subir el volumen al máximo para sentir cuerpo en los graves ni claridad en la mano derecha."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Los dos sonidos principales de 'Concert Grand' se inspiran en dos escuelas distintas: el Grand Piano 1 ofrece un tono europeo profundo y resonante; el Grand Piano 2 aporta mayor ataque y brillo para pop, rock o jazz."
+      }
+    },
+    {
+      "id": "conectividad-grabacion-y-apps",
+      "heading": "Conectividad, grabación en USB y uso con auriculares",
+      "level": 2,
+      "paragraphs": [
+        "El apartado de conexiones cumple bien para estudiar y grabar maquetas en casa, aunque acusa sus años en el plano inalámbrico. Dispone de dos salidas de auriculares estéreo en el frontal izquierdo (muy práctico para clases a cuatro manos con profesor), puerto USB-B para ordenador o tablet y puerto USB-A para conectar una memoria externa.",
+        "Esa ranura USB-A permite grabar tus interpretaciones directamente en formato WAV de alta calidad sin encender el ordenador ni configurar ningún DAW. Si quieres usar la aplicación Casio Music Space para ver partituras, ajustar la tapa virtual o cambiar sonidos desde la pantalla del iPad, deberás conectarlo mediante cable USB y el adaptador correspondiente."
+      ],
+      "bullets": [
+        "2 salidas de auriculares frontales (jack 6,3 mm) con volumen regulable.",
+        "Grabador MIDI interno de 2 pistas + grabador de audio WAV a USB.",
+        "Compatible con Casio Music Space vía cable USB-B."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién sí vale la pena el Casio AP-470 (y quién debería buscar otro)",
+      "level": 2,
+      "paragraphs": [
+        "Este modelo es una apuesta segura si buscas un piano fijo para el salón o estudio que suene con amplitud al aire sin necesidad de amplificadores externos, y si valoras tener un mueble con estética clásica disponible en negro, blanco o nogal/palisandro.",
+        "Por el contrario, si necesitas mover el instrumento entre habitaciones o llevarlo a ensayos, sus más de 43 kg lo hacen inviable: en ese caso te conviene un portátil como el Roland FP-30X o el Casio PX-S11000. Tampoco es la opción ideal si para ti es imprescindible reproducir música por Bluetooth directamente desde el móvil."
+      ]
+    },
+    {
+      "id": "accesorios-recomendados-para-el-ap470",
+      "heading": "Accesorios que completan el Casio Celviano AP-470",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el mueble incluye los tres pedales y el atril, casi todos los packs básicos se venden sin banqueta ni auriculares adecuados. Invertir en un banco regulable en altura es fundamental para que tus muñecas queden paralelas al suelo y evites tensiones en los hombros.",
+        "Para practicar de noche sin perder el detalle estéreo del motor AiR, evita auriculares intraurales baratos de móvil y elige unos auriculares de estudio cerrados o semiabiertos de impedancia baja-media (32 a 80 ohmios) con conector o adaptador de 6,3 mm."
+      ],
+      "bullets": [
+        "Banqueta de piano regulable en altura con asiento acolchado.",
+        "Auriculares de estudio con cable largo y clavija de 6,3 mm.",
+        "Memoria USB de 8 a 32 GB formateada en FAT32 para guardar tus grabaciones WAV."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida antes de comprar el Casio Celviano AP-470 en Amazon",
+    "paragraphs": [
+      "Antes de cerrar la compra, comprueba las dimensiones del hueco en tu habitación y asegúrate de que el acabado elegido (negro mate, blanco o palisandro) encaja con el envío disponible, ya que la entrega suele realizarse en caja grande paletizada.",
+      "Revisa también si la oferta incluye banqueta a juego o si conviene añadir una por separado. A igualdad de precio frente a modelos más básicos, los 40 W en cuatro altavoces y las 256 voces del AP-470 siguen ofreciendo una relación prestaciones-precio muy difícil de batir en gama media."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Casio Celviano AP-470 sirve para estudiantes de conservatorio?",
+      "answer": "Sí, especialmente para grado elemental y los primeros cursos de grado profesional. Sus 88 teclas contrapesadas Tri-Sensor II, la respuesta gradual de graves a agudos, los tres pedales con medio pedal y las 256 voces de polifonía permiten trabajar técnica clásica y repertorio exigente en casa."
+    },
+    {
+      "question": "¿Tiene Bluetooth para conectar el móvil o la tablet?",
+      "answer": "No, el AP-470 no incorpora Bluetooth integrado de serie. Para conectarlo a un ordenador, iPad o teléfono Android con la app Casio Music Space necesitarás un cable USB tipo B (el de impresora) y, en móviles o tablets, un adaptador OTG o Lightning/USB-C."
+    },
+    {
+      "question": "¿Se nota realmente la diferencia al abrir la tapa superior?",
+      "answer": "Sí se nota al tocar sin auriculares. Con la tapa cerrada el sonido es más contenido e íntimo, útil si no quieres molestar demasiado en casa. Al abrirla, los agudos y armónicos proyectan hacia arriba con mayor sensación de amplitud acústica."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Casio AP-270 y el AP-470?",
+      "answer": "El AP-470 es claramente superior en sonido y mueble: duplica la potencia de amplificación (40 W en 4 altavoces frente a 16 W en 2 altavoces del AP-270), añade la tapa superior abatible, incluye el simulador de apertura de tapa y suma grabación directa de audio WAV en USB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-mueble-casa",
+    "yamaha-arius-ydp-145",
+    "roland-rp107",
+    "donner-ddp-80"
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "id": 86,
+  "slug": "figuras-musicales-y-compases-en-teclado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "Figuras Musicales y Compases (4/4, 3/4, 6/8) Aplicados al Teclado",
+  "metaDescription": "Guía práctica en español sobre figuras musicales y compases piano: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para c",
+  "primaryKeyword": "figuras musicales y compases piano",
+  "secondaryKeywords": [
+    "figuras musicales y compases piano paso a paso",
+    "figuras musicales y compases piano principiantes",
+    "guia figuras musicales y compases piano",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"figuras musicales y compases piano\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 / 88 teclas",
+    "action": "Sensible o contrapesada",
+    "polyphony": "48 / 96 voces",
+    "idealFor": "Estudiantes de lectura rítmica desde cero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "10 min de lectura",
+  "wordCount": 2028,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las figuras musicales indican cuánto dura cada nota o silencio sobre el teclado, mientras que el compás organiza esos pulsos en grupos regulares. En un compás de 4/4 caben cuatro negras, en 3/4 entran tres negras con acento de vals y en 6/8 se agrupan seis corcheas en dos pulsos ternarios. Dominar esta relación te permite mantener el tiempo estable sin depender del oído.",
+  "comparisonTable": {
+    "caption": "Equivalencia de figuras musicales y su duración en compases habituales",
+    "headers": [
+      "Figura musical",
+      "Silencio equivalente",
+      "Valor en 4/4 y 3/4",
+      "Valor en 6/8 (pulso de corchea)"
+    ],
+    "rows": [
+      [
+        "Redonda",
+        "Silencio de redonda",
+        "4 pulsos (compás completo en 4/4)",
+        "No cabe en un compás de 6/8"
+      ],
+      [
+        "Blanca",
+        "Silencio de blanca",
+        "2 pulsos (mitad de 4/4)",
+        "4 corcheas (poco habitual sin puntillo)"
+      ],
+      [
+        "Negra",
+        "Silencio de negra",
+        "1 pulso (unidad de tiempo)",
+        "2 corcheas (un tercio de grupo)"
+      ],
+      [
+        "Corchea",
+        "Silencio de corchea",
+        "1/2 pulso (dos por tiempo)",
+        "1 subdivisión (seis por compás)"
+      ],
+      [
+        "Semicorchea",
+        "Silencio de semicorchea",
+        "1/4 de pulso (cuatro por tiempo)",
+        "1/2 subdivisión (doce por compás)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Ideal para practicar ritmo",
+      "bestFor": "Principiantes que buscan metrónomo claro, estilos de acompañamiento y lecciones integradas",
+      "priceRange": "210 – 260 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles a la pulsación",
+        "Polifonía de 48 voces",
+        "Metrónomo y función Keys to Success"
+      ],
+      "pros": [
+        "Pantalla retroiluminada que muestra el compás y el tiempo actual",
+        "Incluye más de 260 estilos rítmicos en 4/4, 3/4 y 6/8",
+        "Entrada auxiliar y USB-to-Host para apps educativas"
+      ],
+      "cons": [
+        "Teclas sin contrapeso tipo piano acústico",
+        "Requiere adaptador de corriente o pilas AA"
+      ],
+      "analysis": "El Yamaha PSR-E383 es una herramienta muy agradecida cuando empiezas a interiorizar figuras musicales y compases en casa. Su metrónomo integrado permite ajustar tanto la velocidad en BPM como la signatura de compás (4/4, 3/4, 6/8), marcando el primer tiempo con un golpe agudo distinto para que no pierdas la referencia de la barra de compás. Además, su sistema de lecciones paso a paso separa la mano izquierda de la derecha y espera a que pulses la nota correcta, aunque lo más valioso para el ritmo es activar sus acompañamientos de batería y bajo: tocar blancas y negras sobre una base de batería real entrena el pulso interno mucho mejor que estudiar en silencio.",
+      "queryES": "Yamaha PSR-E383 teclado portatil",
+      "queryUS": "Yamaha PSR-E383 portable keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Mejor tacto de piano",
+      "bestFor": "Estudiantes que quieren 88 teclas contrapesadas y metrónomo integrado con Bluetooth",
+      "priceRange": "390 – 450 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard",
+        "Polifonía de 96 voces",
+        "Bluetooth MIDI y metrónomo configurable"
+      ],
+      "pros": [
+        "Teclado contrapesado realista ideal para controlar acentos en compás",
+        "Compatible con la app Roland Piano App para ver partituras y ritmo",
+        "Tamaño compacto para un piano digital de 88 teclas"
+      ],
+      "cons": [
+        "No tiene pantalla numérica en el panel frontal",
+        "Altavoces de 6 W suficientes para habitación pequeña, justos para salón"
+      ],
+      "analysis": "Si tu objetivo es estudiar piano clásico o moderno con partituras reales, el Roland FP-10 ofrece una respuesta mecánica muy superior a la de cualquier teclado ligero. Aprender a diferenciar la fuerza del primer tiempo de un compás de 3/4 frente a los tiempos débiles exige una tecla con peso graduado, y la acción PHA-4 responde con precisión incluso en pasajes de corcheas rápidas. Su metrónomo incorporado cubre compases binarios, ternarios y compuestos, y al conectarlo por Bluetooth MIDI a una tablet puedes usar aplicaciones de lectura rítmica que corrigen en tiempo real si te adelantas o te retrasas respecto al pulso.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funcionan-figuras-musicales",
+      "heading": "Cómo se miden las figuras musicales sin memorizar matemáticas raras",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ves una partitura por primera vez, las bolitas blancas, negras y con corchete pueden parecer un código complejo, pero responden a una lógica de mitades muy sencilla. La redonda es la unidad más larga habitual y se divide en dos blancas; cada blanca se parte en dos negras; cada negra en dos corcheas y cada corchea en dos semicorcheas. No necesitas calcular fracciones mientras tocas: basta con sentir un pulso constante, como el segundero de un reloj, y decidir cuántas notas caben dentro de cada latido.",
+        "En el teclado existe una diferencia clave respecto a instrumentos de percusión: la duración real de la figura depende de cuánto tiempo mantienes hundida la tecla. Si tocas una blanca y levantas el dedo al instante, sonará como una negra corta aunque hayas contado dos tiempos en tu cabeza. Por eso conviene practicar contando en voz alta mientras dejas el peso del brazo apoyado en la tecla hasta que llegue el siguiente pulso, liberando el dedo justo en el ataque de la nota posterior."
+      ],
+      "bullets": [
+        "Redonda: mantén la tecla pulsada durante 4 pulsos completos.",
+        "Blanca: sostén la nota 2 pulsos antes de soltar o cambiar.",
+        "Negra: un ataque limpio por cada pulso del metrónomo.",
+        "Corchea: dos notas iguales dentro de un solo pulso (un-y, dos-y)."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si te cuesta sostener una blanca mientras la otra mano toca negras, practica primero sobre una sola tecla cerrada con la tapa del piano o sobre la mesa para aislar el movimiento."
+      }
+    },
+    {
+      "id": "entender-compases-4-4-3-4-6-8",
+      "heading": "Qué significan los números del compás: 4/4, 3/4 y 6/8",
+      "level": 2,
+      "paragraphs": [
+        "La cifra indicadora de compás aparece al principio del pentagrama, justo después de la clave, en forma de dos números apilados. El número superior indica cuántas figuras caben dentro de cada cajón o compás; el número inferior señala qué figura actúa como unidad de medida. El 4 representa a la negra (porque es un cuarto de redonda) y el 8 representa a la corchea (un octavo de redonda). Así, 4/4 significa cuatro negras por compás, 3/4 equivale a tres negras y 6/8 agrupa seis corcheas.",
+        "Más allá de la suma matemática, cada compás tiene una personalidad rítmica definida por sus acentos naturales. En 4/4 el primer tiempo es fuerte, el tercero es medio fuerte y el segundo y cuarto son débiles, creando la base de la música pop, rock y la mayoría de baladas. En 3/4 solo el primer tiempo lleva peso y los otros dos fluyen ligeros (UN-dos-tres, UN-dos-tres), generando el balanceo típico del vals. Por su parte, el 6/8 no se siente como seis golpes sueltos, sino como dos bloques grandes de tres corcheas cada uno (UN-dos-tres, CUATRO-cinco-seis), muy común en baladas lentas de piano y música celta."
+      ],
+      "bullets": [
+        "Compás 4/4: se cuenta 1 - 2 - 3 - 4; base de pop, rock y jazz estándar.",
+        "Compás 3/4: se cuenta 1 - 2 - 3; ideal para valses y canciones acústicas.",
+        "Compás 6/8: se siente en 2 pulsos largos con subdivisión ternaria (1-2-3, 4-5-6)."
+      ],
+      "callout": null
+    },
+    {
+      "id": "silencios-y-puntillo-en-teclado",
+      "heading": "Silencios y puntillos: los dos detalles que cambian el fraseo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos estudiantes principiantes prestan toda su atención a las notas escritas e ignoran los silencios, pero en el teclado un silencio es tan musical como un acorde. Cada figura tiene un silencio gemelo con la misma duración exacta: cuando aparece un silencio de negra, debes levantar la mano o el dedo correspondiente durante un pulso completo para que la música respire. Si dejas el pedal de sustain pisado por costumbre durante un silencio escrito, emborronarás la armonía y perderás la claridad rítmica.",
+        "Otro símbolo que aparece desde las primeras lecciones es el puntillo, un pequeño punto colocado a la derecha de la cabeza de la figura. Su regla es invariable: añade a la nota la mitad de su propio valor. Una blanca (2 tiempos) con puntillo pasa a durar 3 tiempos, llenando por completo un compás de 3/4. Una negra (1 tiempo) con puntillo dura 1 tiempo y medio, una combinación habitual junto a una corchea suelta que aporta ese empuje rítmico tan característico en melodías conocidas."
+      ],
+      "bullets": [
+        "Silencio de redonda: barra colgando de la cuarta línea del pentagrama.",
+        "Silencio de blanca: barra apoyada sobre la tercera línea.",
+        "Blanca con puntillo: dura 3 pulsos de negra.",
+        "Negra con puntillo: dura 3 corcheas (1 pulso y medio)."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "En compás de 6/8, la negra con puntillo se convierte en el pulso principal: caben exactamente dos negras con puntillo por compás."
+      }
+    },
+    {
+      "id": "ejercicios-practicos-con-metronomo",
+      "heading": "Rutina práctica de 10 minutos para fijar el ritmo en el teclado",
+      "level": 2,
+      "paragraphs": [
+        "Para que la teoría pase a tus dedos, dedica diez minutos al inicio de cada sesión con el metrónomo ajustado a una velocidad cómoda, entre 60 y 70 BPM. Empieza con la mano derecha tocando la escala de Do mayor (Do-Re-Mi-Fa-Sol) en 4/4: una vuelta entera en redondas, luego en blancas, después en negras y finalmente en corcheas. Mantén los hombros relajados y evita acelerar cuando lleguen las corcheas; el truco está en seguir escuchando el clic del metrónomo como si fuera un baterista tocando contigo.",
+        "El segundo paso consiste en combinar ambas manos con figuras distintas para entrenar la independencia. En 3/4, toca con la mano izquierda un acorde de Do mayor en blanca con puntillo (sosteniendo los tres tiempos) mientras la mano derecha toca negras o corcheas en la melodía. Después cambia a 6/8 poniendo el metrónomo a 120 BPM si tu teclado no tiene subdivisión automática, acentuando la nota del pulso 1 y del pulso 4 mientras la izquierda sostiene una quinta abierta en Do y Sol."
+      ],
+      "bullets": [
+        "Empieza siempre a 60 BPM: la velocidad llega sola cuando el cerebro anticipa el cambio.",
+        "Cuenta en voz alta los tiempos antes de pulsar la primera tecla (1, 2, 3, 4 y...).",
+        "Grábate con el móvil 30 segundos y comprueba si apuras los silencios."
+      ],
+      "callout": null
+    },
+    {
+      "id": "errores-frecuentes-al-leer-ritmo",
+      "heading": "Errores habituales al contar compases y cómo corregirlos rápido",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más extendido al empezar con figuras musicales es detener el pulso cuando aparece una nota difícil de leer. Si te paras medio segundo a buscar dónde está el Fa sostenido y luego sigues, estás rompiendo el compás. Es preferible tocar una nota equivocada dentro del tiempo exacto que tocar la nota perfecta fuera de compás, porque la fluidez rítmica es lo que mantiene viva la pieza.",
+        "El segundo error consiste en confundir el 3/4 con el 6/8 cuando ambos suman seis corcheas. La diferencia no es matemática sino de agrupación: en 3/4 agrupas las corcheas de dos en dos (1-y, 2-y, 3-y), mientras que en 6/8 las agrupas de tres en tres (1-2-3, 4-5-6). Si tocas un teclado portátil con ritmos automáticos, prueba seleccionar primero un estilo de vals y luego una balada en 6/8: notarás de inmediato cómo cambia el balanceo corporal."
+      ],
+      "bullets": [
+        "Nunca aceleres en los compases fáciles para frenar en los difíciles.",
+        "Aísla los pasajes de semicorcheas tocándolos primero sin pedal.",
+        "Utiliza un atril firme a la altura de los ojos para no perder la línea del compás."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué teclado facilita más el aprendizaje rítmico en casa",
+    "paragraphs": [
+      "Aunque puedes practicar figuras musicales sobre cualquier instrumento de teclas, contar con un metrónomo integrado que permita elegir la signatura de compás (4/4, 3/4, 6/8) te ahorra depender del teléfono móvil y evita distracciones. Los teclados portátiles de 61 teclas como el Yamaha PSR-E383 destacan por su pantalla clara y sus bases de batería reales, que hacen mucho más ameno estudiar negras, corcheas y síncopas.",
+      "Si buscas una formación pianística más seria o quieres preparar exámenes de conservatorio, merece la pena dar el salto a un piano digital de 88 teclas contrapesadas como el Roland FP-10. La resistencia real del martillo te enseña a dosificar el peso de la mano en los acentos de cada compás desde el primer día, evitando vicios técnicos al pasar luego a un piano acústico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el compás más fácil para empezar a tocar el piano?",
+      "answer": "El compás de 4/4 es el más sencillo e intuitivo porque coincide con la mayoría de canciones pop, infantiles y métodos iniciales. Su estructura de cuatro pulsos simétricos permite dividir fácilmente las blancas en dos tiempos y las negras en un tiempo sin complicaciones."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un compás de 3/4 y uno de 6/8?",
+      "answer": "Aunque ambos contienen el equivalente a seis corcheas, el 3/4 se divide en tres tiempos binarios (UN-y, DOS-y, TRES-y) típicos del vals, mientras que el 6/8 se siente en dos tiempos ternarios (UN-dos-tres, CUATRO-cinco-seis), con un balanceo más fluido."
+    },
+    {
+      "question": "¿Necesito saber leer partituras para usar el metrónomo del teclado?",
+      "answer": "No es obligatorio. Puedes usar el metrónomo ajustando el tempo en BPM para practicar escalas, acordes y cambios de mano izquierda a tiempo constante, incluso si tocas de oído o siguiendo cifrado americano."
+    },
+    {
+      "question": "¿A qué velocidad debo poner el metrónomo al aprender una pieza nueva?",
+      "answer": "Lo recomendable es empezar entre 55 y 70 BPM, o incluso más lento si hay corcheas o saltos amplios en el teclado. Solo debes subir la velocidad de 5 en 5 puntos cuando logres tocar el pasaje tres veces seguidas sin errores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": 18,
+  "slug": "casio-casiotone-ct-s300",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "teclados-portatiles-principiantes",
+  "title": "Casio Casiotone CT-S300: Análisis de 61 Teclas Sensibles y Asa",
+  "metaDescription": "Análisis a fondo de Casio Casiotone CT-S300: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "casio casiotone ct-s300 opiniones",
+  "secondaryKeywords": [
+    "casio casiotone ct-s300 opiniones amazon",
+    "casio casiotone ct-s300 opiniones precio",
+    "casio casiotone ct-s300 opiniones calidad precio",
+    "casio casiotone ct-s300",
+    "yamaha psr-e383"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"casio casiotone ct-s300 opiniones\" evaluando Casio Casiotone CT-S300, Yamaha PSR-E383, Casio CT-S200 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Casio Casiotone CT-S300",
+    "Yamaha PSR-E383",
+    "Casio CT-S200"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 teclas estilo piano",
+    "action": "Sensible al tacto (2 niveles)",
+    "polyphony": "48 voces",
+    "idealFor": "Principiantes móviles, niños y estudiantes"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "10 min de lectura",
+  "wordCount": 1906,
+  "requiresImage": true,
+  "image": "/images/articles/casio-casiotone-ct-s300.webp",
+  "imageAlt": "Teclado portátil Casio Casiotone CT-S300 ultradelgado de 61 teclas con asa de transporte y rueda Pitch Bend sobre mesa de madera",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Casio Casiotone CT-S300 es la mejor opción económica si buscas un teclado de 61 teclas sensibles al tacto extremadamente ligero y fácil de transportar. Con solo 3,3 kg, asa integrada, rueda de Pitch Bend y compatibilidad con la app Chordana Play, supera claramente a los teclados de juguete y ofrece una relación calidad-precio excelente por debajo de los 180 € / USD.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Casio Casiotone CT-S300 frente a sus alternativas directas",
+    "headers": [
+      "Modelo",
+      "Teclas y sensibilidad",
+      "Peso y diseño",
+      "Extras clave"
+    ],
+    "rows": [
+      [
+        "Casio Casiotone CT-S300",
+        "61 sensibles estilo piano",
+        "3,3 kg con asa integrada",
+        "Rueda Pitch Bend, modo Dance Music, USB MIDI"
+      ],
+      [
+        "Yamaha PSR-E383",
+        "61 sensibles (3 niveles)",
+        "4,6 kg chasis estándar",
+        "650 sonidos, interfaz USB Audio + MIDI"
+      ],
+      [
+        "Casio Casiotone CT-S200",
+        "61 SIN sensibilidad",
+        "3,3 kg con asa integrada",
+        "Más barato, pero sin dinámica ni Pitch Bend"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio Casiotone CT-S300",
+      "badge": "Protagonista",
+      "bestFor": "Estudiantes que necesitan transportar el teclado, niños y principiantes con presupuesto ajustado",
+      "priceRange": "155 – 185 € / USD",
+      "keySpecs": [
+        "61 teclas estilo piano con sensibilidad",
+        "400 tonos, 77 ritmos y polifonía de 48 voces",
+        "Asa de transporte integrada y rueda Pitch Bend"
+      ],
+      "pros": [
+        "Ultradelgado y muy ligero (3,3 kg): lo llevas con una mano a cualquier habitación o clase",
+        "Teclas con frontal cerrado estilo piano, mucho más cómodas que las teclas huecas baratas",
+        "Incluye rueda Pitch Bend y entrada para pedal sustain, raro en este rango de precio"
+      ],
+      "cons": [
+        "Solo transmite datos MIDI por USB, no envía audio digital directo como el Yamaha PSR-E383",
+        "Los altavoces integrados (2,5 W x 2) tienen pocos graves a volumen alto",
+        "La salida de auriculares es minijack de 3,5 mm compartida con línea"
+      ],
+      "analysis": "El Casio Casiotone CT-S300 nació para resolver un problema cotidiano: tener un teclado serio para aprender sin cargar con un aparato voluminoso y pesado. Su chasis mide apenas 93 cm de ancho por 25,6 cm de fondo, cabe en cualquier escritorio estrecho y cuenta con una práctica asa moldeada en la parte superior que te permite moverlo por casa o meterlo en el coche sin esfuerzo. A diferencia de su hermano menor, el CT-S200, el CT-S300 sí incorpora sensibilidad al tacto (2 niveles más desactivado) y unas teclas con frente cerrado estilo piano que dan mayor sensación de solidez bajo los dedos. Sus 400 sonidos cubren pianos acústicos brillantes, pianos eléctricos, órganos, cuerdas y sintetizadores modernos, además de 77 ritmos y un modo Dance Music muy entretenido para combinar pistas de batería, bajo y sintetizador en tiempo real. Si buscas un instrumento económico para estudiar con la app Chordana Play, practicar con auriculares y llevarlo contigo a cualquier parte, cumple con creces.",
+      "queryES": "Casio Casiotone CT-S300",
+      "queryUS": "Casio Casiotone CT-S300"
+    },
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Alternativa Superior en Sonido",
+      "bestFor": "Quienes no necesitan asa ni peso mínimo y prefieren mejores sonidos y USB Audio",
+      "priceRange": "205 – 245 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles al tacto",
+        "650 sonidos y 260 ritmos",
+        "Interfaz USB Audio + MIDI"
+      ],
+      "pros": [
+        "Sonidos de piano acústico y orquestales notablemente más ricos y detallados",
+        "Permite grabar el sonido del teclado por USB directamente en el ordenador",
+        "Mayor cantidad de estilos de acompañamiento y lecciones integradas"
+      ],
+      "cons": [
+        "Cuesta entre 45 y 60 € / USD más que el Casio CT-S300",
+        "Más voluminoso y pesado (4,6 kg), sin asa de transporte"
+      ],
+      "analysis": "El Yamaha PSR-E383 es la alternativa lógica si tu presupuesto llega a los 220 € / USD y el teclado se va a quedar fijo en un soporte en casa. Ofrece 250 sonidos más, mejor muestreo en piano de cola y la ventaja decisiva del audio por USB. Aun así, el Casio CT-S300 gana en portabilidad, ocupa mucho menos fondo sobre la mesa y añade la rueda física de Pitch Bend para expresividad en solos.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 keyboard"
+    },
+    {
+      "name": "Casio Casiotone CT-S200",
+      "badge": "Alternativa Económica (Con Matiz)",
+      "bestFor": "Solo si el presupuesto es extremadamente limitado y es para juego infantil ocasional",
+      "priceRange": "120 – 145 € / USD",
+      "keySpecs": [
+        "61 teclas sin sensibilidad",
+        "400 tonos y 77 ritmos",
+        "Disponible en negro, blanco y rojo"
+      ],
+      "pros": [
+        "Mismo chasis ligero con asa integrada que el CT-S300",
+        "Precio muy accesible para presupuestos ajustados"
+      ],
+      "cons": [
+        "Carece de sensibilidad al tacto: todas las notas suenan al mismo volumen",
+        "No incluye rueda de Pitch Bend"
+      ],
+      "analysis": "Aunque estéticamente el Casio CT-S200 es casi idéntico al CT-S300 y suele costar unos 30 € / USD menos, en MiPrimerTecladoMusical.com siempre recomendamos estirar hasta el CT-S300 para aprender música de verdad. La falta de teclas sensibles en el CT-S200 impide trabajar la dinámica y la expresión, algo imprescindible desde el primer mes de práctica.",
+      "queryES": "Casio Casiotone CT-S200",
+      "queryUS": "Casio Casiotone CT-S200"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-portabilidad-y-teclas-estilo-piano",
+      "heading": "Diseño ultradelgado, asa integrada y tacto de sus teclas",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que llama la atención al sacar el Casio Casiotone CT-S300 de la caja es lo delgado y compacto que resulta. Con 25,6 cm de profundidad, cabe perfectamente delante del monitor de un ordenador en un escritorio de estudio o dormitorio juvenil sin invadir toda la mesa. El asa moldeada en la parte trasera está muy bien equilibrada: cuando lo coges, el peso de 3,3 kg se reparte de forma natural y no cabecea.",
+        "Sus 61 teclas tienen diseño box-shape (estilo piano, con el frente cerrado) en lugar del típico borde afilado de los órganos baratos. No están contrapesadas, por lo que su pulsación es blanda y rápida, ideal para dedos jóvenes o principiantes que aún no tienen fuerza. La sensibilidad al tacto cuenta con dos niveles de respuesta (ligera y normal) además de la opción de desactivarla para tocar sonidos de órgano clásico o clavecín."
+      ],
+      "bullets": [
+        "Solo 3,3 kg de peso sin pilas y 7,3 cm de grosor total",
+        "Panel minimalista con rueda giratoria (dial) en lugar de decenas de botones confusos",
+        "Botón dedicado 'My Setup' para guardar tu sonido y ajustes favoritos al instante"
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Aunque el CT-S300 funciona con 6 pilas AA (hasta 19 horas de autonomía), si lo vas a usar a diario en casa conecta siempre el adaptador de corriente incluido para no depender de baterías."
+      }
+    },
+    {
+      "id": "sonidos-ritmos-y-modo-dance-music",
+      "heading": "Calidad de sonido, ritmos y el divertido modo Dance Music",
+      "level": 2,
+      "paragraphs": [
+        "El Casio CT-S300 incluye 400 tonos internos y 48 voces de polifonía. El piano acústico principal (Stereo Grand Piano) tiene un carácter brillante y claro, perfecto para pop, canciones infantiles y ejercicios de lectura. No tiene la profundidad ni la riqueza armónica de un piano digital contrapesado o del Yamaha PSR-E383, pero cumple sobradamente para el estudio diario y suena muy limpio a través de auriculares o audífonos.",
+        "Donde Casio brilla especialmente es en la parte lúdica: sus 77 ritmos de acompañamiento son fáciles de lanzar con un solo dedo o con acordes completos, y el modo Dance Music permite disparar frases de batería, bajo y sintetizador en tiempo real usando las teclas graves como disparadores. Sumado a la rueda física de Pitch Bend en el lado izquierdo, es un teclado muy agradecido para experimentar con solos de sintetizador, guitarras o bajos."
+      ],
+      "bullets": [
+        "400 tonos variados: pianos acústicos, eléctricos, órganos, cuerdas y sintetizadores",
+        "Rueda Pitch Bend integrada para doblar notas de forma expresiva",
+        "Modo Dance Music con 50 patrones de música electrónica y efectos de filtro"
+      ]
+    },
+    {
+      "id": "conectividad-y-app-chordana-play",
+      "heading": "Conectividad, grabación y uso con la app Chordana Play",
+      "level": 2,
+      "paragraphs": [
+        "En la parte trasera del Casio Casiotone CT-S300 encontramos lo esencial para un estudiante moderno: puerto micro-USB para MIDI, entrada de audio Aux In (minijack 3,5 mm), entrada para pedal de sustain estándar (jack 6,3 mm) y salida combinada de auriculares/línea en formato minijack de 3,5 mm. Esta última es una ventaja práctica porque puedes conectar directamente los auriculares de tu celular o computadora sin buscar adaptadores grandes.",
+        "Gracias a la conexión micro-USB MIDI puedes enlazar el teclado con una tablet o smartphone (con el adaptador OTG correspondiente) y utilizar la aplicación gratuita Casio Music Space (evolución de Chordana Play). La app muestra en pantalla las notas que caen estilo videojuego y espera a que pulses la tecla correcta en tu teclado físico, convirtiendo la práctica de lectura en algo mucho más visual y ameno."
+      ],
+      "bullets": [
+        "Compatible con Casio Music Space / Chordana Play en iOS y Android",
+        "Funciona como controlador MIDI Plug & Play en Windows y Mac sin instalar drivers",
+        "Entrada de pedal sustain compatible con pedales universales de polaridad conmutable"
+      ]
+    },
+    {
+      "id": "comparativa-frente-a-yamaha-y-casio-cts200",
+      "heading": "Casio CT-S300 vs Yamaha PSR-E383 y CT-S200: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "La decisión entre el Casio Casiotone CT-S300 y sus dos rivales principales se resume en presupuesto y uso. Frente al Casio CT-S200, el CT-S300 gana por goleada: por una diferencia pequeña obtienes teclas sensibles al tacto, rueda de Pitch Bend y entrada de pedal sustain. Comprar el CT-S200 para estudiar música es un error frecuente que limita el aprendizaje en pocas semanas.",
+        "Frente al Yamaha PSR-E383, el Casio CT-S300 es entre 45 y 60 € / USD más barato, pesa 1,3 kg menos, tiene asa de transporte y trae rueda de Pitch Bend. En cambio, el Yamaha ofrece 250 sonidos extra, un muestreo de piano más realista y la capacidad de grabar audio digital por USB. Si vas a mover mucho el teclado o tienes el presupuesto muy ajustado, ve a por el Casio; si se quedará fijo en casa y quieres el mejor sonido posible en 61 teclas, el Yamaha justifica la diferencia."
+      ]
+    },
+    {
+      "id": "accesorios-para-sacarle-todo-el-partido",
+      "heading": "Accesorios recomendados para el Casio Casiotone CT-S300",
+      "level": 2,
+      "paragraphs": [
+        "La caja del Casio CT-S300 incluye el adaptador de corriente (AD-E95100L) y el atril de plástico para partituras. Aunque puedes apoyarlo en una mesa para empezar, estudiar a la altura correcta es clave para no coger malos hábitos en las muñecas.",
+        "Te recomendamos añadir un soporte en X ligero, una banqueta plegable acolchada y un pedal de sustain universal con interruptor de polaridad (como el M-Audio SP-2 o el Donner DSP-001). Si planeas aprovechar su asa para llevarlo a clases de música o ensayos con amigos, una funda acolchada de 61 teclas protegerá las teclas y la rueda de Pitch Bend de golpes en la mochila o el maletero."
+      ],
+      "bullets": [
+        "Pedal de sustain universal con selector de polaridad N.O./N.C.",
+        "Funda acolchada de 61 teclas (fíjate en que mida al menos 95 cm de largo interior)",
+        "Cable micro-USB a USB-A o USB-C para conectarlo a tu ordenador o tablet"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué comprobar antes de comprar el Casio CT-S300",
+    "paragraphs": [
+      "En Amazon ES y Amazon US encontrarás el Casio Casiotone CT-S300 tanto en formato individual como en packs con soporte, banqueta y auriculares. Comprueba siempre que en el título ponga exactamente 'CT-S300' y no 'CT-S200' o 'CT-S100', ya que comparten estética pero solo el CT-S300 tiene teclas sensibles al tacto.",
+      "Ten en cuenta también que el puerto USB es tipo micro-USB (más pequeño que el USB-B cuadrado tradicional). Si quieres conectarlo a un MacBook moderno o a un iPad con USB-C, necesitarás un cable directo micro-USB a USB-C o un adaptador OTG compatible para datos MIDI."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Casio Casiotone CT-S300 tiene teclas sensibles al tacto?",
+      "answer": "Sí. A diferencia de los modelos CT-S100 y CT-S200, el Casio CT-S300 sí incorpora sensibilidad a la velocidad en sus 61 teclas, permitiéndote tocar más suave o más fuerte según la intensidad con la que presiones cada nota."
+    },
+    {
+      "question": "¿Viene incluido el cargador de pared en la caja?",
+      "answer": "Sí, en las versiones oficiales vendidas en Amazon España y Estados Unidos incluye el adaptador de corriente Casio AD-E95100L de 9,5 V y el atril para partituras. También puede funcionar con 6 pilas AA."
+    },
+    {
+      "question": "¿Puedo conectar auriculares normales de móvil al CT-S300?",
+      "answer": "Sí, sin necesidad de adaptador. Su salida de auriculares trasera utiliza conector minijack estéreo estándar de 3,5 mm, el mismo que usan la mayoría de auriculares domésticos y de estudio portátiles."
+    },
+    {
+      "question": "¿Es mejor el Casio CT-S300 o el Yamaha PSR-E383?",
+      "answer": "Depende de tu prioridad: el Casio CT-S300 es más económico, mucho más ligero (3,3 kg), incluye asa de transporte y rueda Pitch Bend. El Yamaha PSR-E383 cuesta algo más, pero ofrece mejores sonidos de piano, 260 ritmos y grabación de audio directa por USB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-teclados-musicales-principiantes",
+    "mejores-teclados-musicales-ninos",
+    "yamaha-psr-e383",
+    "cuantas-teclas-necesito-49-61-76-88"
+  ]
+}

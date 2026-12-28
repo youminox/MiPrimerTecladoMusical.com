@@ -1,0 +1,278 @@
+{
+  "id": 93,
+  "slug": "korg-liano",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Korg Liano: Análisis del Piano 88 Teclas Ultraligero de 6 kg",
+  "metaDescription": "Análisis a fondo de Korg Liano: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "korg liano opiniones",
+  "secondaryKeywords": [
+    "korg liano opiniones amazon",
+    "korg liano opiniones precio",
+    "korg liano opiniones calidad precio",
+    "korg liano",
+    "yamaha np-35 piaggero"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"korg liano opiniones\" evaluando Korg Liano, Yamaha NP-35 Piaggero, Korg B2 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Korg Liano",
+    "Yamaha NP-35 Piaggero",
+    "Korg B2"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas semicontrapesadas",
+    "action": "LS Light Touch (sin martillo)",
+    "polyphony": "120 voces",
+    "idealFor": "Viajeros, apartamentos y uso portátil"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "10 min de lectura",
+  "wordCount": 2039,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Korg Liano es una opción sobresaliente si buscas un teclado de 88 teclas reales que pese solo 6 kg, funcione con pilas y tenga interfaz de audio USB integrada. Eso sí, sus teclas son semicontrapesadas (no tienen mecanismo de martillo real), por lo que no sustituye a un piano contrapesado para estudios clásicos exigentes, pero supera en rango, polifonía (120 voces) y portabilidad a casi cualquier alternativa ligera.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Korg Liano frente a sus principales rivales en Amazon",
+    "headers": [
+      "Característica",
+      "Korg Liano",
+      "Yamaha NP-35 Piaggero",
+      "Korg B2"
+    ],
+    "rows": [
+      [
+        "Número de teclas",
+        "88 teclas",
+        "76 teclas",
+        "88 teclas"
+      ],
+      [
+        "Tipo de acción",
+        "Semicontrapesada LS",
+        "Semicontrapesada Graded Soft Touch",
+        "Contrapesada NH (martillo)"
+      ],
+      [
+        "Polifonía máxima",
+        "120 voces",
+        "64 voces",
+        "120 voces"
+      ],
+      [
+        "Altavoces",
+        "2x 8 W Bass Reflex",
+        "2x 6 W",
+        "2x 15 W"
+      ],
+      [
+        "Peso aproximado",
+        "6,0 kg (sin pilas)",
+        "6,0 kg",
+        "11,4 kg"
+      ],
+      [
+        "Uso con pilas",
+        "Sí (6 pilas AA)",
+        "Sí (6 pilas AA)",
+        "No"
+      ],
+      [
+        "USB Audio + MIDI",
+        "Sí",
+        "Sí",
+        "Sí"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg Liano",
+      "badge": "Protagonista",
+      "bestFor": "Músicos nómadas, pisos pequeños, ensayos rápidos y tecladistas que necesitan 88 teclas sin cargar peso",
+      "priceRange": "320 – 380 € / USD",
+      "keySpecs": [
+        "88 teclas semicontrapesadas LS de tamaño estándar",
+        "120 voces de polifonía y 8 sonidos esenciales",
+        "Peso de 6 kg, 7 cm de grosor y 6 pilas AA opcionales"
+      ],
+      "pros": [
+        "Rango completo de 88 teclas en un chasis de apenas 6 kg y 7,3 cm de altura",
+        "USB Audio y MIDI integrado para grabar directamente al móvil u ordenador sin interfaz",
+        "120 voces de polifonía que evitan cortes de notas al usar pedal sustain",
+        "Puerto Bass Reflex que mejora notablemente los graves frente a otros teclados finos"
+      ],
+      "cons": [
+        "No tiene acción de martillo contrapesada; el tacto es ligero, tipo semicontrapesado",
+        "Solo incluye 8 sonidos y carece de pantalla o metrónomo avanzado con botones directos",
+        "El pedal incluido (PS-3) es un interruptor plástico básico; conviene comprar uno tipo piano"
+      ],
+      "analysis": "El Korg Liano ocupa un hueco muy inteligente en el mercado: ofrece las 88 teclas de un piano estándar dentro de un cuerpo tan delgado y liviano (6 kg) que puedes llevarlo bajo el brazo o guardarlo bajo la cama en segundos. Su teclado LS (Light Touch) tiene teclas cerradas tipo piano, pero con una resistencia ligera similar a la de un teclado semicontrapesado. Esto permite tocar pasajes rápidos de pop, rock o funk con mucha agilidad y sin fatiga, aunque quienes estudien conservatorio clásico echarán en falta el peso real de un martillo. En el apartado sonoro, destaca su piano de cola italiano, acompañado de 120 voces de polifonía y unos altavoces de 8W con puerto Bass Reflex que sorprenden por su cuerpo en habitaciones medianas. Además, incluye USB Audio y MIDI, lo que te permite conectarlo por un solo cable a tu tablet o portátil para grabar sonido digital limpio al instante.",
+      "queryES": "Korg Liano 88 teclas",
+      "queryUS": "Korg Liano 88 key digital piano"
+    },
+    {
+      "name": "Yamaha NP-35 Piaggero",
+      "badge": "Alternativa 76 teclas",
+      "bestFor": "Quienes prefieren el timbre Yamaha CFIIIS y un chasis ligeramente más corto de 76 teclas",
+      "priceRange": "330 – 390 € / USD",
+      "keySpecs": [
+        "76 teclas semicontrapesadas Graded Soft Touch",
+        "64 voces de polifonía y 15 sonidos",
+        "Compatible con app Smart Pianist y 6 pilas AA"
+      ],
+      "pros": [
+        "Teclado graduado: algo más firme en graves que en agudos pese a no tener martillos",
+        "Sonido de piano de cola Yamaha CFIIIS muy equilibrado y 15 timbres integrados",
+        "Más compacto en longitud al tener 76 teclas en lugar de 88"
+      ],
+      "cons": [
+        "64 voces de polifonía, la mitad que el Korg Liano",
+        "Le faltan 12 teclas en los extremos respecto a un piano completo"
+      ],
+      "analysis": "El Yamaha NP-35 Piaggero es el rival directo del Korg Liano en el terreno de los pianos ultraligeros con pilas. Su mayor diferencia está en las 76 teclas con graduación suave (Graded Soft Touch): ofrecen un punto extra de resistencia en las notas bajas que algunos principiantes agradecen, y al ser más corto cabe mejor en escritorios estrechos. Sin embargo, se queda en 64 voces de polifonía y renuncia a la octava completa de 88 teclas que sí ofrece el Liano por un precio muy similar.",
+      "queryES": "Yamaha NP-35 Piaggero",
+      "queryUS": "Yamaha NP-35 Piaggero"
+    },
+    {
+      "name": "Korg B2",
+      "badge": "Alternativa contrapesada",
+      "bestFor": "Estudiantes que no necesitan mover el piano y priorizan acción de martillo real",
+      "priceRange": "380 – 440 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas NH (Natural Weighted Hammer)",
+        "120 voces de polifonía y 12 sonidos",
+        "Altavoces de 2x 15 W y entrada Audio In"
+      ],
+      "pros": [
+        "Acción contrapesada real para desarrollar técnica pianística tradicional",
+        "Sistema de altavoces mucho más potente (30 W totales)",
+        "Incluye entrada de audio para reproducir pistas desde el móvil"
+      ],
+      "cons": [
+        "Pesa 11,4 kg, casi el doble que el Korg Liano",
+        "No funciona con pilas; requiere toma de corriente siempre"
+      ],
+      "analysis": "Si comparas dentro de la propia marca, el Korg B2 comparte filosofía minimalista y la misma polifonía de 120 voces, pero cambia por completo el enfoque físico. Sus 88 teclas sí cuentan con mecanismo de martillo NH contrapesado y sus altavoces duplican la potencia hasta los 30W totales. A cambio, pierdes la portabilidad extrema de los 6 kg y la posibilidad de tocar al aire libre con pilas.",
+      "queryES": "Korg B2 piano digital",
+      "queryUS": "Korg B2 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tacto-ls-y-construccion-ultraligera",
+      "heading": "Tacto de las teclas LS y construcción: qué esperar de sus 6 kg",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que llama la atención al sacar el Korg Liano de la caja es lo delgado que es: apenas 7,3 centímetros de grosor y 6 kilogramos de peso. Korg ha conseguido encajar un teclado de tamaño completo de 88 teclas sin que el chasis se sienta frágil o cruja al apoyarse. El diseño es limpio, con un panel superior casi despejado donde un selector giratorio elige los sonidos y unos pocos botones controlan el volumen, el metrónomo y la reverberación.",
+        "El teclado utiliza la acción LS (Light Touch) diseñada específicamente por Korg para este modelo. A diferencia de un piano contrapesado con martillos metálicos, aquí las teclas ofrecen una resistencia suave y rápida. No son teclas huecas de juguete; tienen forma de caja cerrada tipo piano y buena respuesta dinámica (puedes elegir entre tres curvas de sensibilidad), pero el retorno es ligero. Esto lo hace comodísimo para tocar durante horas acordes pop, líneas de órgano o pasajes rápidos, aunque no entrena la fuerza de dedos igual que un piano acústico."
+      ],
+      "bullets": [
+        "Ancho y largo de tecla estándar, compatible con partituras de 88 teclas sin adaptaciones.",
+        "Tres niveles de sensibilidad al tacto ajustables mediante combinación de teclas.",
+        "Chasis de 128,2 cm de largo que cabe en fundas blandas ligeras sin esfuerzo."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si buscas exactamente la resistencia de un piano de cola para estudiar en conservatorio, elige un modelo con acción NH o PHA-4. El Korg Liano prioriza ligereza y agilidad."
+      }
+    },
+    {
+      "id": "sonido-italiano-y-altavoces-bass-reflex",
+      "heading": "Sonido del piano italiano, 8 timbres y altavoces Bass Reflex",
+      "level": 2,
+      "paragraphs": [
+        "El corazón sonoro del Korg Liano es su muestra principal de piano de cola italiano, un timbre brillante, claro y con buena definición en el registro medio-agudo que funciona de maravilla para música moderna, acompañamiento vocal y estudio diario. A esto se suman otros siete sonidos esenciales: un segundo piano acústico más íntimo, dos pianos eléctricos (tipo Rhodes y FM), órgano de iglesia, órgano jazz, clave y cuerdas.",
+        "Uno de los puntos débiles habituales en los teclados ultrafinos es que suenan metálicos por falta de caja de resonancia. Korg resolvió este problema incorporando puertos Bass Reflex en los altavoces de 2x 8W, logrando que las notas graves tengan presencia real sin distorsionar a volumen medio. Con auriculares o audífonos conectados, la experiencia mejora aún más gracias a la polifonía de 120 voces, suficiente para mantener acordes largos con pedal sin que se corten notas."
+      ],
+      "bullets": [
+        "8 sonidos directos sin menús complicados: giras la ruleta y tocas.",
+        "Efecto de reverberación y chorus integrados para dar amplitud al sonido.",
+        "120 voces de polifonía reales, muy por encima de las 64 habituales en esta gama ligera."
+      ]
+    },
+    {
+      "id": "conectividad-usb-audio-y-bateria",
+      "heading": "Conectividad USB Audio/MIDI, apps y autonomía con pilas AA",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde el Korg Liano saca ventaja a muchos competidores más caros: su puerto USB-B trasero transmite tanto datos MIDI como señal de audio digital bidireccional. En la práctica, esto significa que puedes conectarlo a un ordenador, iPad o teléfono móvil (con su adaptador correspondiente) y grabar el sonido real del piano dentro de GarageBand, Logic o cualquier app de vídeo sin necesitar una interfaz de audio externa.",
+        "También destaca su autonomía. Con 6 pilas alcalinas AA ofrece alrededor de 8 horas de uso continuo, permitiéndote ensayar en el jardín, en una terraza o en un aula sin enchufes cerca. Además, viene con un paquete de software descargable que incluye Skoove (clases interactivas) y Korg Module, ampliando su paleta sonora si lo conectas a un dispositivo móvil."
+      ],
+      "bullets": [
+        "Salida combinada de auriculares y línea en formato minijack estéreo.",
+        "Entrada de pedal damper (incluye pedal interruptor básico PS-3 en la caja).",
+        "Metrónomo integrado y función de transposición."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién sí vale la pena el Korg Liano (y cuándo elegir otro)",
+      "level": 2,
+      "paragraphs": [
+        "El Korg Liano es una compra brillante para adultos que retoman la música en un piso pequeño y necesitan guardar el teclado en un armario al terminar, para cantautores que ensayan fuera de casa, y para tecladistas de grupo que buscan 88 teclas ligeras para llevar al local de ensayo sin lesionarse la espalda.",
+        "En cambio, no es la mejor elección si estás matriculado en un conservatorio clásico o si buscas cientos de ritmos de acompañamiento automático. En el primer caso, un Korg B2 o Roland FP-10 te dará el contrapeso necesario; en el segundo, te conviene más un piano arranger como el Casio CDP-S360 o un teclado de 61 teclas con estilos."
+      ],
+      "bullets": [
+        "Sí: si la portabilidad y las 88 teclas son tu prioridad número uno.",
+        "Sí: si grabas covers o clases online y quieres USB Audio directo.",
+        "No: si exiges teclas pesadas de martillo para repertorio clásico avanzado."
+      ]
+    },
+    {
+      "id": "accesorios-recomendados-korg-liano",
+      "heading": "Accesorios que realmente mejoran la experiencia con el Liano",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la caja incluye el adaptador de corriente, un atril para partituras y un pequeño pedal interruptor PS-3, hay dos accesorios que transforman por completo la comodidad al tocar. El primero es un pedal de sustain tipo piano (como el Korg DS-1H o un pedal universal con selector de polaridad), ya que el interruptor plano incluido tiende a resbalar por el suelo.",
+        "El segundo es una funda acolchada de 88 teclas ligeras junto con un soporte en X doble o tipo mesa. Al pesar solo 6 kg, cualquier soporte estándar lo aguanta con total firmeza sin vibraciones molestas, y podrás transportarlo al hombro como si llevaras una guitarra eléctrica."
+      ],
+      "bullets": [
+        "Pedal de sustain pesado con base de goma antideslizante.",
+        "Soporte en X reforzado y banqueta o banco regulable en altura.",
+        "Auriculares cerrados de estudio de baja impedancia (32 ohmios)."
+      ],
+      "callout": {
+        "label": "Consejo de compra",
+        "text": "Si compras un pedal sustain universal de otra marca, asegúrate de que tenga interruptor de polaridad para que funcione correctamente con Korg."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión práctica antes de comprar el Korg Liano en Amazon",
+    "paragraphs": [
+      "Dentro de la franja de 320 a 380 € o USD, el Korg Liano resuelve un problema concreto mejor que nadie: darte las 88 teclas completas con buen sonido de piano, 120 voces de polifonía y USB Audio en apenas 6 kilos. Su rival directo, el Yamaha NP-35, se queda en 76 teclas y 64 voces por un precio parecido.",
+      "Antes de hacer clic en comprar, pregúntate únicamente si necesitas acción contrapesada de martillo. Si la respuesta es no y valoras moverlo con una sola mano, usarlo con pilas o guardarlo en segundos, el Korg Liano es difícil de superar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las teclas del Korg Liano son contrapesadas?",
+      "answer": "No. El Korg Liano utiliza un teclado semicontrapesado llamado LS (Light Touch) sin mecanismo de martillos. Tiene tamaño estándar de piano y sensibilidad a la pulsación, pero ofrece un tacto ligero pensado para reducir el peso a 6 kg y facilitar pasajes rápidos."
+    },
+    {
+      "question": "¿El Korg Liano incluye altavoces y pedal en la caja?",
+      "answer": "Sí, integra dos altavoces de 8W con sistema Bass Reflex e incluye en la caja el adaptador de corriente, un atril desmontable para partituras y un pedal interruptor básico Korg PS-3."
+    },
+    {
+      "question": "¿Se puede conectar el Korg Liano al iPad o PC para grabar?",
+      "answer": "Sí. Su puerto USB funciona tanto para MIDI como para USB Audio, por lo que transmite el sonido digital del piano directamente a tu ordenador, tablet o móvil sin necesitar una tarjeta de sonido externa."
+    },
+    {
+      "question": "¿Qué es mejor, Korg Liano o Yamaha NP-35?",
+      "answer": "El Korg Liano gana en rango (88 teclas frente a 76), polifonía (120 voces frente a 64) y graves gracias al Bass Reflex. El Yamaha NP-35 destaca si prefieres el sonido de piano Yamaha CFIIIS y un teclado ligeramente más corto para espacios reducidos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": 15,
+  "slug": "alesis-recital-pro",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Alesis Recital Pro: Análisis del 88 Contrapesadas Económico",
+  "metaDescription": "Análisis a fondo de Alesis Recital Pro: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "alesis recital pro opiniones",
+  "secondaryKeywords": [
+    "alesis recital pro opiniones amazon",
+    "alesis recital pro opiniones precio",
+    "alesis recital pro opiniones calidad precio",
+    "alesis recital pro",
+    "donner dep-20"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"alesis recital pro opiniones\" evaluando Alesis Recital Pro, Donner DEP-20, Casio CDP-S110 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Alesis Recital Pro",
+    "Donner DEP-20",
+    "Casio CDP-S110"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas",
+    "action": "Acción de martillo contrapesada",
+    "polyphony": "128 voces",
+    "idealFor": "Principiantes con presupuesto ajustado y uso con pilas o casa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "9 min de lectura",
+  "wordCount": 1885,
+  "requiresImage": true,
+  "image": "/images/articles/alesis-recital-pro.webp",
+  "imageAlt": "Piano digital Alesis Recital Pro de 88 teclas contrapesadas sobre soporte metálico en un estudio doméstico con guitarra y plantas",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Alesis Recital Pro es uno de los pianos digitales de 88 teclas con acción de martillo más económicos y completos del mercado, situado habitualmente entre 300 y 360 € / USD. Ofrece 128 voces de polifonía, altavoces de 20 W por canal, salidas de línea L/R, modo Split/Layer y la posibilidad de funcionar con pilas tipo D, aunque sus sonidos de piano son más básicos que los de Yamaha o Roland.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Alesis Recital Pro frente a Donner DEP-20 y Casio CDP-S110",
+    "headers": [
+      "Modelo",
+      "Acción de teclado",
+      "Polifonía / Sonidos",
+      "Altavoces y extras"
+    ],
+    "rows": [
+      [
+        "Alesis Recital Pro",
+        "88 teclas Hammer-Action contrapesadas",
+        "128 voces / 12 sonidos",
+        "2 x 20 W / Salidas L/R, pilas 6xD, Split y Layer"
+      ],
+      [
+        "Donner DEP-20",
+        "88 teclas contrapesadas",
+        "128 voces / 238 sonidos",
+        "2 x 25 W / Pantalla LCD, ritmos y MP3 USB"
+      ],
+      [
+        "Casio CDP-S110",
+        "88 teclas Scaled Hammer Action II",
+        "64 voces / 10 sonidos",
+        "2 x 8 W / Chasis ultradelgado, pilas 6xAA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Alesis Recital Pro",
+      "badge": "Protagonista del análisis",
+      "bestFor": "Quienes buscan 88 teclas contrapesadas reales, mucha potencia y salidas L/R por menos de 350 € / USD",
+      "priceRange": "295 – 360 € / USD",
+      "keySpecs": [
+        "88 teclas de tamaño completo con acción de martillo",
+        "Polifonía de 128 voces y 12 sonidos integrados",
+        "Altavoces de 2 x 20 W (40 W totales)",
+        "Salidas estéreo L/R, USB MIDI y entrada Aux In",
+        "Alimentación por adaptador o 6 pilas D"
+      ],
+      "pros": [
+        "Precio muy accesible para un teclado con acción de martillo real y 128 voces de polifonía",
+        "Incluye salidas de línea L/R de 6,3 mm y modos Split, Layer y Lesson desde el panel",
+        "Altavoces potentes de 20 W por canal y opción de usarlo con pilas en exteriores"
+      ],
+      "cons": [
+        "No incluye pedal de sustain en la caja en la mayoría de ediciones estándar",
+        "El muestreo de piano acústico tiene menos matices y resonancia que el de Casio, Yamaha o Roland"
+      ],
+      "analysis": "El Alesis Recital Pro nació con una misión clara: poner 88 teclas contrapesadas de verdad al alcance de quien no quiere superar la barrera psicológica de los 350 euros o dólares. A diferencia del Alesis Recital estándar —que lleva teclas semicontrapesadas sin martillo—, la versión Pro sí monta un mecanismo de acción de martillo con una resistencia firme y un recorrido convincente para empezar a estudiar. Su panel frontal es muy intuitivo, con botones directos para activar el metrónomo, ajustar la reverberación o el chorus, dividir el teclado en dos zonas (Split) o superponer dos sonidos a la vez (Layer). En potencia bruta sorprende con dos altavoces de 20 W orientados hacia el intérprete y salidas independientes L/R, algo poco habitual en esta franja de precio. Donde se nota el ahorro respecto a marcas japonesas es en el realismo del sonido principal de piano acústico, que suena algo más sintético al mantener notas largas, y en un chasis plástico algo más voluminoso y pesado (11,8 kg). Aun así, por prestaciones sobre el papel, posibilidad de funcionar con pilas tipo D y fiabilidad contrastada entre miles de compradores en Amazon, sigue siendo un superventas sólido para empezar sin gastar de más.",
+      "queryES": "Alesis Recital Pro piano digital",
+      "queryUS": "Alesis Recital Pro digital piano"
+    },
+    {
+      "name": "Donner DEP-20",
+      "badge": "Más funciones y ritmos",
+      "bestFor": "Principiantes que quieren acompañamientos automáticos, pantalla LCD y pack completo económico",
+      "priceRange": "280 – 340 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas",
+        "128 voces de polifonía y 238 sonidos",
+        "200 ritmos de acompañamiento y pantalla LCD",
+        "Altavoces de 2 x 25 W"
+      ],
+      "pros": [
+        "Gran variedad de sonidos, ritmos y reproductor MP3 por USB",
+        "Suele venderse en packs económicos con mueble o soporte y pedal incluido",
+        "Altavoces potentes con buena presencia en habitación"
+      ],
+      "cons": [
+        "Control dinámico del timbre menos progresivo en pasajes suaves",
+        "Construcción general más básica en botones y acabados"
+      ],
+      "analysis": "El Donner DEP-20 compite euro a euro con el Alesis Recital Pro apostando por la cantidad de funciones: ofrece más de doscientos sonidos, ritmos de batería y una pantalla retroiluminada. Para tocar por diversión con acompañamientos es muy entretenido, aunque el Alesis Recital Pro mantiene una pulsación ligeramente más consistente y un enfoque más limpio para estudiar piano puro.",
+      "queryES": "Donner DEP-20 piano digital",
+      "queryUS": "Donner DEP-20 digital piano"
+    },
+    {
+      "name": "Casio CDP-S110",
+      "badge": "Mejor timbre y portabilidad",
+      "bestFor": "Estudiantes que prefieren un piano más estilizado y un sonido de piano acústico más natural",
+      "priceRange": "330 – 385 € / USD",
+      "keySpecs": [
+        "88 teclas Scaled Hammer Action II",
+        "Polifonía de 64 voces",
+        "Chasis ultradelgado de 23,2 cm",
+        "Peso de 10,5 kg"
+      ],
+      "pros": [
+        "Sonido de piano de cola más orgánico y natural que el del Alesis",
+        "Diseño muchísimo más delgado y elegante para pisos pequeños",
+        "Incluye pedal de sustain básico en la caja"
+      ],
+      "cons": [
+        "Solo 64 voces de polifonía y altavoces de 2 x 8 W menos potentes",
+        "Carece de salidas de línea L/R dedicadas y de modos Split complejos"
+      ],
+      "analysis": "Por apenas 30 o 50 euros más que el Alesis Recital Pro, el Casio CDP-S110 ofrece un timbre de piano acústico más realista y un mueble mucho más compacto y ligero. Sin embargo, el Alesis le supera en polifonía (128 voces), potencia de altavoces y salidas de línea estéreo.",
+      "queryES": "Casio CDP-S110 piano digital",
+      "queryUS": "Casio CDP-S110 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-recital-pro-vs-recital-normal",
+      "heading": "Alesis Recital Pro vs Recital estándar: por qué la versión Pro es obligatoria para piano",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar en Amazon es confundir el Alesis Recital (a secas) con el Alesis Recital Pro. Aunque por fuera comparten una estética parecida, por dentro son instrumentos completamente distintos: el Recital normal monta teclas semicontrapesadas con muelles, pensadas más para teclado moderno o iniciación muy básica.",
+        "El Alesis Recital Pro, en cambio, incorpora un mecanismo real de acción de martillo (Hammer Action) en sus 88 teclas. Al pulsar una nota sientes el contrapeso físico y el retorno característico del piano, además de contar con el acabado texturizado en negro y una polifonía de 128 voces. Si tu objetivo es aprender piano de verdad y desarrollar fuerza en los dedos, la versión Pro es la única recomendable de la gama."
+      ],
+      "bullets": [
+        "Alesis Recital Pro: acción de martillo real, 128 voces de polifonía, 12 sonidos, 40 W en altavoces.",
+        "Alesis Recital normal: teclas semicontrapesadas con muelle, 128 voces, 5 sonidos, 20 W en altavoces."
+      ],
+      "callout": {
+        "label": "Advertencia de compra",
+        "text": "Comprueba siempre que la caja y la descripción indiquen 'Recital Pro' con Hammer-Action; la diferencia de precio respecto al Recital básico compensa desde el primer acorde."
+      }
+    },
+    {
+      "id": "tacto-martillo-y-construccion",
+      "heading": "Tacto de las teclas y calidad de construcción del Alesis Recital Pro",
+      "level": 2,
+      "paragraphs": [
+        "Bajo los dedos, el teclado del Alesis Recital Pro ofrece una resistencia media-firme bien calibrada para principiantes. El recorrido vertical es completo y permite diferenciar con claridad entre notas suaves y acentuadas, con tres niveles de sensibilidad táctil ajustables desde el panel (más un modo fijo para órgano o clavecín).",
+        "No llega al refinamiento del mecanismo PHA-4 del Roland FP-10 —se nota un ligero ruido mecánico al soltar las teclas rápido y el retorno es un poco más lento en trinos muy exigentes—, pero supera con claridad a cualquier teclado de 61 teclas sin peso. Su carcasa de plástico negro es robusta, aunque sus 11,8 kg y 35 cm de profundidad hacen que requiera una mesa ancha o un soporte en X resistente."
+      ]
+    },
+    {
+      "id": "sonido-12-voces-y-altavoces-40w",
+      "heading": "Los 12 sonidos del Recital Pro y potencia de sus altavoces de 40 W",
+      "level": 2,
+      "paragraphs": [
+        "El Alesis Recital Pro incluye 12 sonidos esenciales: piano acústico, piano brillante, piano eléctrico, vibráfono, órgano de iglesia, órgano rock, clavecín, clavinet, sintetizador, cuerdas, bajo acústico y bajo eléctrico. Además, permite superponer dos sonidos a la vez (Layer) como piano y cuerdas, o dividir el teclado (Split) para tocar bajo con la mano izquierda y piano con la derecha.",
+        "En volumen máximo destaca por sus 20 W por canal (40 W totales), suficientes para llenar una sala grande o ensayar con una guitarra acústica sin distorsionar. Eso sí, al escuchar el piano principal con auriculares de buena calidad se percibe que las muestras son más cortas y tienen menos armónicos naturales que las de un Yamaha P-145 o un Casio CDP-S110."
+      ]
+    },
+    {
+      "id": "conectividad-salidas-lr-y-pilas",
+      "heading": "Conectividad, salidas L/R profesionales y funcionamiento con pilas",
+      "level": 2,
+      "paragraphs": [
+        "En el panel trasero es donde el Alesis Recital Pro sorprende frente a modelos incluso más caros. Dispone de dos salidas de línea independientes (L/Mono y R en jack de 6,3 mm) para conectarlo a monitores de estudio o mesas de sonido en directo, salida de auriculares en jack de 6,3 mm, puerto USB-MIDI para ordenador o tablet y entrada para pedal de sustain estándar.",
+        "Además, en la base cuenta con un compartimento para 6 pilas tipo D (las grandes), lo que permite llevarlo a tocar al aire libre, a un local sin enchufes o a eventos escolares durante varias horas sin depender de la corriente eléctrica."
+      ],
+      "bullets": [
+        "Modo Lesson integrado que divide el teclado en dos zonas con la misma octava para profesor y alumno.",
+        "Grabador interno sencillo de una pista para escuchar tus propios ejercicios."
+      ]
+    },
+    {
+      "id": "para-quien-vale-la-pena-y-que-falta-en-la-caja",
+      "heading": "¿Para quién merece la pena el Alesis Recital Pro y qué falta en la caja?",
+      "level": 2,
+      "paragraphs": [
+        "El Alesis Recital Pro es una gran compra si tienes un presupuesto estricto por debajo de 350 € / USD y necesitas sí o sí 88 teclas contrapesadas reales, mucha polifonía (128 voces) y potencia de altavoces. Si puedes estirar tu presupuesto hacia los 410–450 €, modelos como el Korg B2, el Yamaha P-145 o el Roland FP-10 te darán un sonido de piano más refinado y un tacto superior a largo plazo.",
+        "Ten muy presente un detalle clave antes de hacer el pedido: el Alesis Recital Pro no suele incluir pedal de sustain en la caja básica, solo el adaptador de corriente y el atril. Tendrás que añadir un pedal universal con selector de polaridad (como el M-Audio SP-2 o el Alesis ASP-2) para poder estudiar con normalidad desde el primer día."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para comprar el Alesis Recital Pro sin sorpresas",
+    "paragraphs": [
+      "En Amazon existen dos opciones frecuentes de compra para el Alesis Recital Pro: el teclado suelto o un paquete combinado que añade soporte en tijera, banqueta, auriculares y pedal de sustain. Dado que el instrumento suelto no trae pedal incluido, calcula siempre el coste adicional de un pedal de sustain de unos 20–25 € / USD en tu presupuesto total.",
+      "Si el precio del Alesis Recital Pro con pedal y soporte se acerca demasiado al del Korg B2 o al del Casio CDP-S110 en oferta, compara ambos con calma: el Alesis te dará más potencia de altavoces y salidas L/R, mientras que las marcas japonesas destacan en naturalidad del timbre de piano."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Alesis Recital Pro incluye pedal de sustain en la caja?",
+      "answer": "En la edición estándar individual no viene incluido el pedal de sustain; solo trae el adaptador de corriente y el atril para partituras. Conviene comprar aparte un pedal tipo piano con interruptor de polaridad (por ejemplo, Alesis ASP-2 o M-Audio SP-2) o elegir un pack que lo incluya."
+    },
+    {
+      "question": "¿Sirve el Alesis Recital Pro para aprender piano desde cero?",
+      "answer": "Sí, cumple perfectamente para los primeros años de aprendizaje porque cuenta con 88 teclas de tamaño estándar, acción de martillo contrapesada y 128 voces de polifonía. Te permite desarrollar la técnica básica de dedos antes de necesitar un piano de gama superior."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Alesis Recital Pro y el Donner DEP-20?",
+      "answer": "El Alesis Recital Pro apuesta por una interfaz más limpia orientada a estudiar piano con 12 sonidos esenciales, salidas L/R y opción de pilas. El Donner DEP-20 incluye 238 sonidos, ritmos de batería y pantalla LCD, siendo más parecido a un teclado arreglista con teclas pesadas."
+    },
+    {
+      "question": "¿Puedo conectar el Alesis Recital Pro al ordenador para usar apps o grabar?",
+      "answer": "Sí, mediante su puerto USB-MIDI trasero puedes conectarlo a un ordenador o tablet (con adaptador OTG o Camera Connection Kit) para usar aplicaciones educativas como Flowkey o Simply Piano, o controlar instrumentos virtuales en programas como GarageBand."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": 125,
+  "slug": "casio-casiotone-ct-s200",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "teclados-portatiles-principiantes",
+  "title": "Casio Casiotone CT-S200: Análisis, Pros y Diferencias con el S300",
+  "metaDescription": "Análisis a fondo de Casio Casiotone CT-S200: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "casio casiotone ct-s200 opiniones",
+  "secondaryKeywords": [
+    "casio casiotone ct-s200 opiniones amazon",
+    "casio casiotone ct-s200 opiniones precio",
+    "casio casiotone ct-s200 opiniones calidad precio",
+    "casio casiotone ct-s200",
+    "yamaha psr-f52"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"casio casiotone ct-s200 opiniones\" evaluando Casio Casiotone CT-S200, Yamaha PSR-F52, Casio CT-S300 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Casio Casiotone CT-S200",
+    "Yamaha PSR-F52",
+    "Casio CT-S300"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 teclas tipo piano",
+    "action": "Sin sensibilidad (dinámica fija)",
+    "polyphony": "48 voces",
+    "idealFor": "Niños, viajes y primer contacto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1861,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Casio Casiotone CT-S200 es uno de los teclados portátiles más cómodos y ligeros para principiantes absolutos, niños o músicos que viajan, gracias a su asa integrada, 3,3 kg de peso y 400 sonidos. Su única limitación importante es que carece de sensibilidad a la pulsación; si quieres estudiar dinámicas de piano, conviene pagar un poco más por el Casio CT-S300.",
+  "comparisonTable": {
+    "caption": "Casio Casiotone CT-S200 frente a sus principales alternativas en Amazon",
+    "headers": [
+      "Modelo",
+      "Sensibilidad al tacto",
+      "Sonidos / Ritmos",
+      "Peso y portabilidad",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Casio Casiotone CT-S200",
+        "No (dinámica fija)",
+        "400 sonidos / 77 ritmos",
+        "3,3 kg con asa integrada",
+        "Niños, ocio y viajes ligeros"
+      ],
+      [
+        "Casio Casiotone CT-S300",
+        "Sí (2 niveles)",
+        "400 sonidos / 77 ritmos + rueda pitch",
+        "3,3 kg con asa integrada",
+        "Principiantes que quieren dinámica real"
+      ],
+      [
+        "Yamaha PSR-F52",
+        "No (dinámica fija)",
+        "136 sonidos / 158 ritmos",
+        "2,8 kg sin asa",
+        "Primer contacto básico muy económico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio Casiotone CT-S200",
+      "badge": "Protagonista",
+      "bestFor": "Niños, principiantes de ocio y viajeros que priorizan ligereza y diseño moderno",
+      "priceRange": "115 – 145 € / USD",
+      "keySpecs": [
+        "61 teclas tamaño completo con forma de caja (piano style)",
+        "Polifonía de 48 voces y 400 tonos integrados",
+        "Puerto micro-USB MIDI, entrada auxiliar y modo Dance Music"
+      ],
+      "pros": [
+        "Diseño ultracompacto con asa integrada para llevarlo a cualquier parte",
+        "Funciona hasta 16 horas con 6 pilas AA además de adaptador incluido",
+        "Interfaz muy limpia con rueda giratoria y botón Mi Configuración"
+      ],
+      "cons": [
+        "No tiene sensibilidad a la pulsación (todas las notas suenan al mismo volumen)",
+        "Altavoces de 2,5 W + 2,5 W discretos en graves"
+      ],
+      "analysis": "El Casio Casiotone CT-S200 renovó por completo el concepto del teclado escolar básico. Frente a carcasas antiguas llenas de decenas de botones confusos, ofrece un panel despejado con una pantalla LCD clara, un dial giratorio y un botón de acceso rápido para guardar tu sonido favorito. Sus 61 teclas tienen el frente cerrado estilo piano, lo que resulta mucho más agradable al tacto que las teclas huecas de órgano barato. Con solo 3,3 kg y un asa moldeada en el propio chasis, puedes sacarlo del armario en segundos o llevarlo a clase o de vacaciones funcionando con seis pilas AA. Incluye 400 sonidos variados, 77 ritmos, un divertido modo Dance Music para crear bases electrónicas con facilidad y conectividad micro-USB para usarlo con la app Chordana Play o con tu ordenador. Su gran talón de Aquiles frente al CT-S300 es la ausencia de respuesta táctil: no distingue si tocas suave o fuerte, algo aceptable para niños pequeños o diversión casual, pero limitante para aprender piano con expresión.",
+      "queryES": "Casio Casiotone CT-S200",
+      "queryUS": "Casio Casiotone CT-S200"
+    },
+    {
+      "name": "Casio Casiotone CT-S300",
+      "badge": "Alternativa Recomendada",
+      "bestFor": "Estudiantes que quieren exactamente el mismo diseño pero con teclas sensibles",
+      "priceRange": "150 – 185 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles a la pulsación (2 niveles + off)",
+        "Mismos 400 tonos, 77 ritmos y 48 voces de polifonía",
+        "Rueda física de Pitch Bend en el lateral izquierdo"
+      ],
+      "pros": [
+        "Permite controlar el volumen según la fuerza de los dedos",
+        "Incluye rueda de Pitch Bend para sintetizadores y solos",
+        "Mantiene el peso pluma de 3,3 kg y el asa de transporte"
+      ],
+      "cons": [
+        "Cuesta entre 30 y 45 € / USD más que el CT-S200",
+        "Solo disponible en color negro"
+      ],
+      "analysis": "El Casio CT-S300 comparte el 95% de su electrónica, chasis y sonido con el CT-S200, pero añade dos extras que cambian su vida útil para estudiar: sensibilidad a la pulsación en sus 61 teclas y una rueda de modulación de tono (Pitch Bend). Si el teclado es para un estudiante que quiere aprender canciones pop con matices o tomar clases particulares, esa pequeña diferencia de precio se amortiza desde la primera semana, porque evita tener que cambiar de instrumento a los seis meses.",
+      "queryES": "Casio CT-S300",
+      "queryUS": "Casio CT-S300"
+    },
+    {
+      "name": "Yamaha PSR-F52",
+      "badge": "Alternativa Económica",
+      "bestFor": "Presupuestos muy ajustados que buscan fiabilidad básica sin USB",
+      "priceRange": "95 – 120 € / USD",
+      "keySpecs": [
+        "61 teclas sin sensibilidad",
+        "136 voces y 158 estilos de acompañamiento mundiales",
+        "32 voces de polifonía y función Smart Chord"
+      ],
+      "pros": [
+        "Muy fácil de entender para niños pequeños por su panel de colores",
+        "Función Smart Chord para disparar acordes con un solo dedo",
+        "Precio habitualmente algo inferior al Casio"
+      ],
+      "cons": [
+        "Carece de conexión USB-MIDI para apps o PC",
+        "Menor polifonía (32 voces) y teclas tipo órgano abiertas"
+      ],
+      "analysis": "El Yamaha PSR-F52 compite directamente en precio con el CT-S200 como primer teclado de iniciación absoluta. Su punto fuerte está en los 158 ritmos de acompañamiento muy bien arreglados y en la función Smart Chord, que facilita tocar armonías complejas con un dedo. No obstante, el Casio gana en polifonía (48 frente a 32 voces), en diseño de tecla cerrada tipo piano y, sobre todo, en incluir puerto USB-MIDI para conectarlo al ordenador o a una tablet.",
+      "queryES": "Yamaha PSR-F52",
+      "queryUS": "Yamaha PSR-F52"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-tacto-cts200",
+      "heading": "Construcción, diseño portátil y tacto de sus 61 teclas",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que llama la atención al sacar el Casio Casiotone CT-S200 de la caja es lo delgado que es: apenas 7,3 cm de alto y 25,6 cm de fondo. Puedes apoyarlo en prácticamente cualquier escritorio estrecho sin que estorbe. Está disponible en tres acabados muy vistosos (negro, blanco y rojo), lo que lo hace muy atractivo para habitaciones juveniles.",
+        "Las 61 teclas tienen tamaño estándar y perfil cerrado estilo piano, con una ligera textura mate que evita que los dedos resbalen. Al ser un teclado sin contrapeso, la resistencia es blanda y cómoda para manos pequeñas. Eso sí, al no incorporar sensibilidad a la velocidad, todas las notas suenan exactamente al mismo volumen aunque pulses con suavidad o con fuerza."
+      ],
+      "bullets": [
+        "Asa de transporte integrada en la parte superior del chasis",
+        "Peso pluma de 3,3 kg apto para niños y viajes",
+        "Teclas de tamaño completo para no perder referencias al pasar a un piano mayor"
+      ],
+      "callout": {
+        "label": "Ojo al dato",
+        "text": "Aunque el teclado no tiene sensibilidad al tacto, sí admite un pedal de sustain externo mediante su conector trasero de 6,35 mm."
+      }
+    },
+    {
+      "id": "sonido-altavoces-y-dance-music",
+      "heading": "Calidad de sonido, altavoces y modo Dance Music",
+      "level": 2,
+      "paragraphs": [
+        "En el apartado sonoro, el CT-S200 monta dos altavoces ovalados de 13 x 6 cm con 2,5 W por canal. No esperes un volumen de concierto ni graves profundos, pero para practicar en un dormitorio o tocar en el salón suena limpio y sin distorsiones molestas a volumen medio. Incluye 400 tonos entre pianos acústicos, pianos eléctricos, órganos, cuerdas y sintetizadores.",
+        "Un añadido muy divertido para principiantes y niños es el modo Dance Music. Con solo pulsar un botón, el teclado asigna baterías, bajos y frases electrónicas a distintas teclas para que puedas remezclar bases de EDM, house o hip-hop en tiempo real sin saber teoría musical. Es un recurso estupendo para mantener la motivación entre sesiones de práctica."
+      ],
+      "bullets": [
+        "48 voces de polifonía suficientes para acordes con acompañamiento",
+        "77 ritmos automáticos con variaciones de entrada y final",
+        "Botón 'Mi Configuración' para recuperar al instante tu piano preferido"
+      ],
+      "callout": null
+    },
+    {
+      "id": "conectividad-apps-y-midi",
+      "heading": "Conectividad USB-MIDI, auriculares y app Chordana Play",
+      "level": 2,
+      "paragraphs": [
+        "A pesar de su precio económico, Casio no recortó en conectividad digital. En la parte trasera encontrarás una salida combinada de auriculares/línea en minijack estéreo (3,5 mm), una entrada Audio In para conectar el móvil y tocar encima de tus canciones favoritas, entrada de pedal de sustain y un puerto micro-USB que transmite MIDI.",
+        "Este puerto USB permite dos cosas muy útiles: usar el teclado como controlador MIDI en programas de producción musical en Mac o Windows, y conectarlo a una tablet o smartphone para seguir lecciones visuales con la aplicación gratuita Casio Music Space (sucesora de Chordana Play). En ella verás caer las notas en pantalla estilo videojuego y podrás ralentizar el tempo de las 60 canciones integradas."
+      ],
+      "bullets": [
+        "Compatible con Casio Music Space en iOS y Android",
+        "Funciona como teclado controlador USB-MIDI sin drivers",
+        "Salida de auriculares minijack estándar compatible con audífonos de móvil"
+      ],
+      "callout": null
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "¿Para quién sí vale la pena el CT-S200 y quién debería evitarlo?",
+      "level": 2,
+      "paragraphs": [
+        "El Casio Casiotone CT-S200 es una compra fantástica para niños de entre 5 y 10 años que empiezan por curiosidad, para personas que viajan a menudo y quieren un teclado de 61 teclas que quepa en el maletero, o como regalo navideño económico y fiable. Su autonomía con pilas y su ligereza invitan a tocarlo en el sofá, en el jardín o en casa de amigos.",
+        "Por el contrario, debes evitarlo si eres un adolescente o adulto que quiere aprender piano de verdad, tocar baladas expresivas o asistir a clases semanales. En ese escenario, la falta de sensibilidad a la pulsación se vuelve frustrante en cuestión de semanas. Si te encanta su formato pero quieres aprender con dinámica real, ve directo a por su hermano gemelo, el Casio CT-S300."
+      ],
+      "bullets": [
+        "Sí: regalo infantil, viajes, composición rápida de ideas o uso ocasional",
+        "No: estudio formal de piano, repertorio clásico o control expresivo de volumen"
+      ],
+      "callout": {
+        "label": "Comparativa directa",
+        "text": "Por una diferencia habitual de unos 35 € / USD, el Casio CT-S300 añade teclas sensibles y rueda de Pitch Bend manteniendo exactamente el mismo chasis."
+      }
+    },
+    {
+      "id": "accesorios-recomendados-cts200",
+      "heading": "Accesorios que conviene añadir en el carrito",
+      "level": 2,
+      "paragraphs": [
+        "El Casio CT-S200 incluye en la caja el atril para partituras y el adaptador de corriente (verifica siempre este punto en la oferta de Amazon, aunque en los packs oficiales suele venir incluido). Si no vas a tocar siempre sobre la mesa del escritorio, un soporte en X sencillo y ligero te permitirá colocarlo a la altura adecuada sentado en una silla o banqueta.",
+        "También es muy recomendable añadir un pedal de sustain universal con interruptor de polaridad y unos auriculares cómodos con clavija de 3,5 mm. Si piensas llevarlo fuera de casa, existen fundas acolchadas de 61 teclas muy económicas que protegen las teclas del polvo y los golpes."
+      ],
+      "bullets": [
+        "Soporte en X plegable ligero",
+        "Pedal de sustain con cambio de polaridad",
+        "6 pilas AA recargables si lo vas a usar sin cables"
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué revisar antes de elegir el CT-S200",
+    "paragraphs": [
+      "Al buscar el Casio Casiotone CT-S200 en Amazon verás que se vende en tres colores (negro CT-S200BK, blanco CT-S200WE y rojo CT-S200RD) y en ocasiones acompañado de packs con soporte, auriculares o banqueta. El hardware interno es idéntico en los tres colores.",
+      "Dedica un minuto a comparar su precio con el del Casio CT-S300 el día de tu compra. Si la diferencia es pequeña, el CT-S300 te dará mucho más recorrido educativo gracias a sus teclas sensibles."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Casio Casiotone CT-S200 tiene teclas sensibles a la pulsación?",
+      "answer": "No. El CT-S200 tiene 61 teclas de tamaño completo pero con dinámica fija: suenan siempre al mismo volumen independientemente de la fuerza con la que presiones. Si necesitas sensibilidad al tacto en este mismo formato, debes elegir el modelo Casio CT-S300."
+    },
+    {
+      "question": "¿Viene con el cargador o adaptador de corriente incluido?",
+      "answer": "En la gran mayoría de paquetes oficiales de Casio para Amazon ES y US sí incluye el adaptador de corriente AD-E95100L y el atril. Aun así, conviene comprobar la descripción del vendedor si compras una oferta reacondicionada o de terceros."
+    },
+    {
+      "question": "¿Sirve el Casio CT-S200 como controlador MIDI para FL Studio o Ableton?",
+      "answer": "Sí. Dispone de un puerto micro-USB en la parte trasera que envía notas MIDI directamente a Windows o macOS mediante un cable USB de datos estándar. No envía audio por USB, pero funciona muy bien para disparar instrumentos virtuales básicos."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el CT-S200 y el CT-S1?",
+      "answer": "Son categorías distintas. El CT-S200 es un teclado portátil de iniciación con 400 sonidos, ritmos y teclas sin sensibilidad. El Casio CT-S1 es un piano portátil minimalista de gama superior, con teclas sensibles, altavoces mucho más potentes (Bass Reflex) y sonidos de piano AiX mucho más realistas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-teclados-musicales-principiantes",
+    "mejores-teclados-musicales-ninos",
+    "yamaha-psr-e383",
+    "casio-casiotone-ct-s300"
+  ]
+}

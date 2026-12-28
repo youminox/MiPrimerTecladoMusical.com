@@ -1,0 +1,248 @@
+{
+  "id": 65,
+  "slug": "yamaha-p-525",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Yamaha P-525: Análisis de Teclas de Madera GrandTouch-S",
+  "metaDescription": "Análisis a fondo de Yamaha P-525: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "yamaha p-525 analisis",
+  "secondaryKeywords": [
+    "yamaha p-525 analisis amazon",
+    "yamaha p-525 analisis precio",
+    "yamaha p-525 analisis calidad precio",
+    "yamaha p-525",
+    "roland fp-90x"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"yamaha p-525 analisis\" evaluando Yamaha P-525, Roland FP-90X, Kawai ES520 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Yamaha P-525",
+    "Roland FP-90X",
+    "Kawai ES520"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas de madera",
+    "action": "GrandTouch-S con escape",
+    "polyphony": "256 voces",
+    "idealFor": "Pianistas avanzados y escenario"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "10 min de lectura",
+  "wordCount": 2015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Yamaha P-525 es un piano digital portátil de gama alta que traslada las teclas de madera GrandTouch-S de los muebles Clavinova a un chasis transportable de 22 kg. Con 256 voces de polifonía, muestras binaurales de los pianos de cola Yamaha CFX y Bösendorfer Imperial, y altavoces de 52W en total, compite cara a cara con el Roland FP-90X ofreciendo un sonido más abierto y una interfaz con pantalla LCD mucho más intuitiva.",
+  "comparisonTable": {
+    "caption": "Comparativa de gama alta portátil: Yamaha P-525 frente a Roland FP-90X y Kawai ES520",
+    "headers": [
+      "Modelo",
+      "Acción de teclado",
+      "Potencia de altavoces",
+      "Peso y motor de sonido"
+    ],
+    "rows": [
+      [
+        "Yamaha P-525",
+        "GrandTouch-S (teclas blancas de madera)",
+        "52W totales (20W + 6W por lado)",
+        "22 kg · Yamaha CFX y Bösendorfer Imperial"
+      ],
+      [
+        "Roland FP-90X",
+        "PHA-50 híbrida madera/resina",
+        "60W totales (4 altavoces)",
+        "23,6 kg · PureAcoustic Piano Modeling"
+      ],
+      [
+        "Kawai ES520",
+        "Responsive Hammer Compact II",
+        "40W totales (2 x 20W)",
+        "14,5 kg · Progressive Harmonic Imaging"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha P-525",
+      "badge": "Protagonista",
+      "bestFor": "Pianistas avanzados y profesionales que buscan teclas de madera en formato portátil",
+      "priceRange": "1.550 – 1.790 € / USD",
+      "keySpecs": [
+        "88 teclas GrandTouch-S con madera maciza y marfil/ébano sintético",
+        "Muestreo Yamaha CFX y Bösendorfer Imperial con Grand Expression Modeling",
+        "256 voces, altavoces 52W, USB Audio/MIDI y Bluetooth Audio/MIDI"
+      ],
+      "pros": [
+        "Tacto GrandTouch-S con madera real, escape y gran control en repeticiones rápidas",
+        "Doble personalidad sonora: brillo CFX y calidez vienesa del Bösendorfer Imperial",
+        "Pantalla LCD gráfica con botones claros y memorias de registro instantáneas",
+        "Audio binaural espectacular al conectar auriculares"
+      ],
+      "cons": [
+        "Sus 22 kg exigen un soporte muy sólido y cierto esfuerzo para transportarlo",
+        "El pedal incluido FC3A es bueno pero la pedalera triple LP-1 se vende aparte"
+      ],
+      "analysis": "El Yamaha P-525 sustituye al histórico P-515 corrigiendo su principal punto criticado: la dureza excesiva del teclado NWX. Al heredar la mecánica GrandTouch-S de la serie Clavinova CLP, las teclas blancas siguen fabricándose con madera maciza cubierta de marfil sintético absorbente, pero el punto de pivote y el retorno se sienten ahora mucho más equilibrados, rápidos y fieles a un piano de cola real. Puedes ejecutar trinos y notas repetidas cerca del fondo de la tecla sin notar fatiga ni rebotes artificiales. En el apartado acústico, combina el motor de muestreo del Yamaha CFX con el legendario Bösendorfer Imperial, apoyados por la tecnología Grand Expression Modeling y VRM completo, que recrean con enorme realismo cómo interactúan los apagadores, las cuerdas y la caja de resonancia. Sus cuatro altavoces de dos vías suman 52W de potencia limpia con tecnología Twisted Flare Port para evitar distorsión en los graves, sonando más lleno que cualquier otro portátil de su marca. Además, incluye Bluetooth Audio y MIDI, interfaz de audio USB para grabar directo sin tarjetas externas y una pantalla LCD con 4 memorias de registro para cambiar de sonido en pleno directo.",
+      "queryES": "Yamaha P-525 piano digital",
+      "queryUS": "Yamaha P-525 digital piano"
+    },
+    {
+      "name": "Roland FP-90X",
+      "badge": "Rival en Modelado",
+      "bestFor": "Quienes prefieren modelado físico sin fin de polifonía y entrada de micrófono",
+      "priceRange": "1.750 – 1.990 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-50 con laterales de madera y centro moldeado",
+        "Motor PureAcoustic Piano Modeling (polifonía ilimitada en piano)",
+        "60W en 4 altavoces y entrada de micrófono con efectos"
+      ],
+      "pros": [
+        "Modelado físico puro sin bucles de sampleo en las notas largas",
+        "Entrada de micrófono jack integrada con armonizador y compresor",
+        "Construcción híbrida PHA-50 resistente a cambios de humedad"
+      ],
+      "cons": [
+        "Precio habitualmente 200-250 € / USD superior al Yamaha P-525",
+        "Controles mediante deslizadores sin pantalla gráfica tan clara"
+      ],
+      "analysis": "El Roland FP-90X es el competidor directo por excelencia del Yamaha P-525. En lugar de basar su sonido principal en grabaciones de estudio (muestras), calcula cada nota en tiempo real mediante modelado físico, logrando una continuidad orgánica absoluta entre notas suaves y fortísimos sin límites de polifonía. Su teclado PHA-50 es un referente de estabilidad y resistencia, y su entrada de micrófono lo hace muy atractivo para cantautores. Sin embargo, el Yamaha P-525 ofrece un timbre de piano más realista de fábrica sin tener que editar parámetros, cuesta algo menos y cuenta con un manejo mucho más cómodo gracias a su pantalla LCD.",
+      "queryES": "Roland FP-90X piano digital",
+      "queryUS": "Roland FP-90X digital piano"
+    },
+    {
+      "name": "Kawai ES520",
+      "badge": "Alternativa Ligera",
+      "bestFor": "Músicos que necesitan mover el piano cada semana y no quieren cargar 22 kg",
+      "priceRange": "950 – 1.150 € / USD",
+      "keySpecs": [
+        "88 teclas Responsive Hammer Compact II (plástico con triple sensor)",
+        "Muestras Shigeru Kawai SK-EX y Kawai EX",
+        "40W de potencia y solo 14,5 kg de peso"
+      ],
+      "pros": [
+        "7,5 kg más ligero que el Yamaha P-525 y el Roland FP-90X",
+        "Precio notablemente más contenido manteniendo altavoces de 40W",
+        "Pantalla OLED nítida y Bluetooth Audio/MIDI"
+      ],
+      "cons": [
+        "Teclas de plástico sin madera, un escalón por debajo en realismo",
+        "Sin interfaz de audio por USB integrada"
+      ],
+      "analysis": "Aunque el rival directo por peso de Kawai sería el ES920, muchos compradores que buscan el Yamaha P-525 dudan con el Kawai ES520 por su gran relación entre potencia sonora y portabilidad. Con apenas 14,5 kg y 40W de salida, es infinitamente más fácil de meter en el maletero del coche tras un ensayo. No obstante, sus teclas RHC II no tienen núcleo de madera ni el nivel de control expresivo del GrandTouch-S de Yamaha; si el piano va a estar mayormente fijo en casa o en un estudio, el P-525 juega en una liga superior.",
+      "queryES": "Kawai ES520 piano digital",
+      "queryUS": "Kawai ES520 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "teclado-grandtouch-s-madera-yamaha-p525",
+      "heading": "Acción GrandTouch-S: por qué las teclas de madera marcan la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "El corazón del Yamaha P-525 es su mecánica GrandTouch-S con teclas blancas de madera maciza. A diferencia de los teclados de gama de entrada hechos íntegramente de plástico hueco, la madera aporta una inercia natural, absorbe mejor las vibraciones al golpear con fuerza y ofrece una sensación sólida bajo los dedos. Las superficies están recubiertas de marfil y ébano sintéticos ligeramente porosos que evitan que los dedos resbalen incluso en sesiones largas de verano.",
+        "Frente al anterior P-515 (que montaba el teclado NWX, criticado por algunos pianistas por ser demasiado rígido en la parte trasera de la tecla), el GrandTouch-S ofrece una palanca mejor equilibrada y un mecanismo de escape sutil que se percibe al tocar muy suave (pianissimo). Permite ejecutar pasajes rápidos de repertorio clásico o jazz con total control dinámico."
+      ],
+      "bullets": [
+        "Teclas blancas de madera auténtica con recubrimiento de marfil sintético.",
+        "Simulación de escape (escapement) al pulsar lentamente hasta el fondo.",
+        "Seis curvas de sensibilidad al tacto para personalizar la respuesta desde muy ligera hasta muy dura."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "El P-525 es compatible con la app Smart Pianist y mantiene el punto de equilibrio mejorado de los Clavinova CLP-735/745 pero en formato portátil."
+      }
+    },
+    {
+      "id": "motor-sonoro-cfx-bosendorfer-y-altavoces",
+      "heading": "Sonido CFX, Bösendorfer Imperial y sus altavoces de 52W",
+      "level": 2,
+      "paragraphs": [
+        "Yamaha no ha escatimado en el apartado sonoro. Al encender el P-525 tienes por defecto el muestreo del piano de cola Yamaha CFX —brillante, incisivo y con graves contundentes— y, con solo pulsar un botón, puedes cambiar al Bösendorfer Imperial, mucho más cálido, amaderado y dulce para música romántica o de cámara. Ambos cuentan con VRM completo (Virtual Resonance Modeling) y Grand Expression Modeling para traducir la velocidad y profundidad de tus dedos en armónicos reales.",
+        "Además, incluye 44 sonidos principales (más 480 voces XG de acompañamiento y kits de batería) y 256 voces de polifonía. Su sistema de amplificación de 52W con puertos bass-reflex Twisted Flare proyecta el sonido directamente hacia el intérprete y hacia la sala con una limpieza sorprendente, sin ese zumbido plástico típico de los teclados baratos."
+      ],
+      "bullets": [
+        "Muestreo binaural exclusivo en el CFX al conectar auriculares: parece que el sonido viene de la caja del piano, no de dentro de tu cabeza.",
+        "40 ritmos de batería y bajo integrados con función Sound Boost para destacar en directo.",
+        "Grabadora de audio WAV directa a memoria USB para guardar tus ensayos sin ordenador."
+      ]
+    },
+    {
+      "id": "conectividad-pantalla-y-uso-en-directo",
+      "heading": "Controles físicos, pantalla LCD y conectividad profesional",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de otros pianos portátiles que esconden decenas de funciones bajo combinaciones de teclas imposibles de recordar, el Yamaha P-525 integra una pantalla LCD clara en el centro acompañada de botones físicos dedicados para sonido, metrónomo, ritmos, transposición y memorias de registro. Guardar tus cuatro combinaciones favoritas de piano y cuerdas para un concierto lleva literalmente tres segundos.",
+        "En la parte trasera encontramos salidas de línea estéreo independientes (L/L+R, R), entrada auxiliar estéreo, conectores MIDI DIN tradicionales (In/Out) para controlar módulos externos, puerto USB to Host con audio y MIDI integrados, y puerto USB to Device para pendrives. También dispone de Bluetooth Audio y Bluetooth MIDI bidireccional."
+      ],
+      "bullets": [
+        "4 botones de memoria de registro para cambiar configuraciones complejas al instante.",
+        "Doble salida de auriculares estéreo en el frontal izquierdo.",
+        "Compatible con mueble oficial L-515 y pedalera triple LP-1."
+      ]
+    },
+    {
+      "id": "para-quien-vale-la-pena-yamaha-p525",
+      "heading": "Para quién es el Yamaha P-525 y quién debería mirar otro modelo",
+      "level": 2,
+      "paragraphs": [
+        "El Yamaha P-525 está pensado para estudiantes avanzados de conservatorio que no tienen espacio o presupuesto para un piano acústico vertical pero no quieren renunciar a teclas de madera y un control expresivo real. También es una herramienta soberbia para pianistas de directo, iglesias o estudios de grabación que valoran tener salidas de línea, MIDI DIN y audio USB en un único equipo.",
+        "Sin embargo, no es un piano para llevar todos los días en transporte público: sus 22 kg más la funda rígida rondan los 28-30 kg. Si buscas algo verdaderamente ligero para mover cada semana a ensayos, el Yamaha P-225 (11,5 kg) o el Kawai ES520 (14,5 kg) cuidarán mucho más tu espalda."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si estudias en un piso y tocas principalmente con auriculares de gama alta, la función binaural del Yamaha P-525 es una de las más agradables y menos fatigantes del mercado actual."
+      }
+    },
+    {
+      "id": "accesorios-obligatorios-para-soportar-22-kg",
+      "heading": "Qué soporte y accesorios necesita un piano de 22 kg",
+      "level": 2,
+      "paragraphs": [
+        "Un error peligroso con el P-525 es colocarlo sobre un soporte en X económico. Con 22 kg de peso propio más la presión de tus manos en pasajes fuertes, un soporte en tijera simple oscilará de forma molesta y puede ceder con el tiempo. Necesitas obligatoriamente un soporte tipo Z, una mesa de cuatro patas o el mueble de madera específico Yamaha L-515.",
+        "En la caja ya viene incluido un buen pedal Yamaha FC3A con función de medio pedal, lo cual se agradece mucho frente a gamas inferiores. Si lo vas a dejar fijo en casa, añadir la unidad de tres pedales LP-1 junto al mueble L-515 lo convierte prácticamente en un piano vertical compacto."
+      ],
+      "bullets": [
+        "Soporte imprescindible: mueble oficial Yamaha L-515 o soporte metálico tipo Z de alta carga.",
+        "Pedal incluido: Yamaha FC3A con medio pedal (no hace falta comprar otro suelto).",
+        "Auriculares recomendados: modelos de estudio de 32 a 80 ohmios como Audio-Technica ATH-M40x o Beyerdynamic DT 770 Pro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra antes de elegir el Yamaha P-525",
+    "paragraphs": [
+      "Al tratarse de un instrumento que supera los 1.500 € / USD, compara siempre si necesitas la portabilidad ocasional del P-525 o si un piano digital de mueble fijo (como un Yamaha Clavinova CLP-725 o Arius YDP-165) encaja mejor en tu salón. La ventaja del P-525 frente a un Arius es que monta teclas de madera superiores y puede salir de casa si algún día das un concierto.",
+      "Está disponible en acabado negro (P-525B) y blanco (P-525WH), ambos con laterales estilizados de tacto mate y un elegante fieltro rojo junto a la base de las teclas que recuerda a los pianos de cola clásicos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué cambia del Yamaha P-515 al nuevo Yamaha P-525?",
+      "answer": "El cambio principal es la acción de teclado: pasa del NWX al nuevo GrandTouch-S, algo más ligero, ágil y natural al pulsar. También mejora la potencia de los altavoces a 52W con puertos Twisted Flare, añade Bluetooth MIDI además de Audio y renueva el diseño de botones y registro."
+    },
+    {
+      "question": "¿Todas las teclas del Yamaha P-525 son de madera?",
+      "answer": "Como ocurre en la mecánica GrandTouch-S y en casi todos los híbridos portátiles de esta gama, las 52 teclas blancas tienen núcleo de madera maciza, mientras que las 36 teclas negras están fabricadas en resina fenólica con acabado de ébano sintético."
+    },
+    {
+      "question": "¿Incluye el mueble y los tres pedales en el precio base?",
+      "answer": "No. El Yamaha P-525 viene de serie con el atril para partituras, el adaptador de corriente y un pedal simple de alta calidad con medio pedal (Yamaha FC3A). El mueble L-515 y la pedalera triple LP-1 se compran por separado o en packs específicos."
+    },
+    {
+      "question": "¿Puedo usar el Yamaha P-525 como controlador MIDI en estudio?",
+      "answer": "Sí, y es excelente para ello. Ofrece salidas MIDI DIN clásicas de 5 pines, USB MIDI y Bluetooth MIDI, además de enviar su propio audio digital limpio por el mismo cable USB hacia tu DAW."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

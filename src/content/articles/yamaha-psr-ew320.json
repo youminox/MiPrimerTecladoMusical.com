@@ -1,0 +1,254 @@
+{
+  "id": 91,
+  "slug": "yamaha-psr-ew320",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "teclados-portatiles-principiantes",
+  "title": "Yamaha PSR-EW320: Análisis del Teclado Portátil de 76 Teclas",
+  "metaDescription": "Análisis a fondo de Yamaha PSR-EW320: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "yamaha psr-ew320 opiniones",
+  "secondaryKeywords": [
+    "yamaha psr-ew320 opiniones amazon",
+    "yamaha psr-ew320 opiniones precio",
+    "yamaha psr-ew320 opiniones calidad precio",
+    "yamaha psr-ew320",
+    "yamaha np-35 piaggero"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"yamaha psr-ew320 opiniones\" evaluando Yamaha PSR-EW320, Yamaha NP-35 Piaggero, Yamaha PSR-E383 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-EW320",
+    "Yamaha NP-35 Piaggero",
+    "Yamaha PSR-E383"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "76 teclas sensibles",
+    "action": "Estilo órgano sensible al tacto",
+    "polyphony": "48 voces",
+    "idealFor": "Principiantes que buscan más rango que 61 teclas con ritmos automáticos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "10 min de lectura",
+  "wordCount": 2065,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Yamaha PSR-EW320 es la versión de 76 teclas del popular PSR-E383, pensada para quienes se quedan cortos con 61 teclas al tocar baladas o dividir el teclado pero no quieren cargar con un piano contrapesado de 88 teclas. Ofrece 650 sonidos, 260 estilos de acompañamiento, audio/MIDI por un solo cable USB-C o USB-B y función Auto Chord Play a un precio muy contenido.",
+  "comparisonTable": {
+    "caption": "Yamaha PSR-EW320 frente a sus hermanos de catálogo en Amazon",
+    "headers": [
+      "Modelo",
+      "Número y tipo de teclas",
+      "Sonidos y ritmos",
+      "Peso y enfoque"
+    ],
+    "rows": [
+      [
+        "Yamaha PSR-EW320",
+        "76 teclas sensibles (estilo órgano)",
+        "650 sonidos / 260 estilos",
+        "5,4 kg / Versátil con banda y más rango"
+      ],
+      [
+        "Yamaha PSR-E383",
+        "61 teclas sensibles (estilo órgano)",
+        "650 sonidos / 260 estilos",
+        "4,4 kg / Compacto para empezar desde cero"
+      ],
+      [
+        "Yamaha NP-35 Piaggero",
+        "76 teclas Graded Soft Touch",
+        "15 sonidos / Sin ritmos",
+        "6,0 kg / Minimalista enfocado solo a piano"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-EW320",
+      "badge": "Protagonista",
+      "bestFor": "Estudiantes y adultos que quieren 76 teclas con cientos de sonidos, ritmos y lecciones",
+      "priceRange": "285 – 340 € / USD",
+      "keySpecs": [
+        "76 teclas de tamaño estándar sensibles a la pulsación",
+        "650 voces (incluyendo pianos, órganos, guitarras y Super Articulation Lite)",
+        "USB Audio + MIDI directo a ordenador o tablet"
+      ],
+      "pros": [
+        "Una octava y cuarto extra frente a 61 teclas sin disparar el peso (5,4 kg)",
+        "Función Auto Chord Play y Smart Chord muy útiles para aprender armonía",
+        "Interfaz de audio USB integrada para grabar sonido limpio sin tarjeta externa"
+      ],
+      "cons": [
+        "Teclas ligeras sin acción de martillo contrapesada",
+        "Altavoces de 2,5 W + 2,5 W que cumplen en casa pero justos a volumen alto"
+      ],
+      "analysis": "El Yamaha PSR-EW320 resuelve una de las frustraciones más habituales de quien empieza con un teclado portátil de 61 teclas: quedarse sin notas graves en la mano izquierda o chocar con el límite agudo al dividir el teclado con ritmos automáticos. Al ampliar la extensión a 76 teclas (de Mi1 a Sol7) manteniendo exactamente el mismo peso ligero de poco más de cinco kilos y el motor sonoro renovado del PSR-E383, ofrece una plataforma comodísima para aprender tanto canciones pop como piezas de piano intermedio. Sus 650 sonidos incluyen voces Super Articulation Lite que añaden matices realistas en guitarras, bajos y cuerdas, y la función Auto Chord Play permite practicar improvisación sobre progresiones pregrabadas sin tener que cambiar los acordes manualmente al principio. Además, incorpora interfaz de audio USB en el puerto USB-to-Host: conectas un único cable al portátil o al móvil y grabas el sonido digital directo del teclado con calidad limpia para tus vídeos o maquetas.",
+      "queryES": "Yamaha PSR-EW320 teclado 76 teclas",
+      "queryUS": "Yamaha PSR-EW320 76-key keyboard"
+    },
+    {
+      "name": "Yamaha NP-35 Piaggero",
+      "badge": "Alternativa pianística",
+      "bestFor": "Quienes prefieren 76 teclas con ligera resistencia graduada y estética limpia sin ritmos",
+      "priceRange": "320 – 380 € / USD",
+      "keySpecs": [
+        "76 teclas Graded Soft Touch (más firmes en graves)",
+        "15 sonidos esenciales con 64 voces de polifonía",
+        "Altavoces de 6 W + 6 W más potentes"
+      ],
+      "pros": [
+        "Tacto algo más firme y graduado que el PSR-EW320 para piezas de piano",
+        "Amplificación de 12 W totales con mejor cuerpo que la serie PSR-E",
+        "Panel minimalista libre de distracciones"
+      ],
+      "cons": [
+        "No incluye ritmos de acompañamiento ni pantalla LCD informativa",
+        "Solo 15 sonidos frente a los 650 del PSR-EW320"
+      ],
+      "analysis": "El Yamaha NP-35 Piaggero comparte las 76 teclas y un peso similar al del PSR-EW320, pero está orientado a un perfil distinto. Mientras el EW320 es un teclado arreglador repleto de ritmos, lecciones, pantalla y 650 timbres, el NP-35 prescinde de todo acompañamiento automático para ofrecer 15 sonidos básicos, altavoces elípticos más potentes (6 W por lado) y teclas Graded Soft Touch ligeramente más pesadas en la zona grave. Si buscas tocar solo piano y cantar sin usar ritmos, el NP-35 suena más lleno; si quieres diversión con banda y aprendizaje guiado, el PSR-EW320 es mucho más completo.",
+      "queryES": "Yamaha NP-35 Piaggero teclado",
+      "queryUS": "Yamaha NP-35 Piaggero keyboard"
+    },
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Alternativa compacta",
+      "bestFor": "Niños, escritorios pequeños y presupuestos ajustados que no necesitan 76 teclas",
+      "priceRange": "210 – 260 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles de tamaño estándar",
+        "Exactamente el mismo motor de 650 sonidos y 260 estilos",
+        "Longitud reducida a 94,1 cm y 4,4 kg de peso"
+      ],
+      "pros": [
+        "Ahorro de unos 70-80 € respecto al EW320 con las mismas funciones internas",
+        "Cabe en mesas de estudio pequeñas y mochilas de 61 teclas",
+        "Ideal para niños pequeños que aún no abarcan extremos del teclado"
+      ],
+      "cons": [
+        "Se queda corto si estudias partituras de piano con bajos profundos en Mi o Fa grave",
+        "Menos espacio útil al activar Split o acompañamiento automático"
+      ],
+      "analysis": "Por dentro, el Yamaha PSR-E383 y el PSR-EW320 son prácticamente gemelos: comparten los 650 sonidos, los 260 estilos de acompañamiento, el sistema de lecciones Keys to Success, la polifonía de 48 voces y la conectividad USB Audio/MIDI. La única diferencia real está en el chasis y en las 15 teclas adicionales del EW320. Si el presupuesto es muy ajustado o tienes poco sitio en el escritorio, el PSR-E383 te da exactamente la misma calidad sonora en 94 cm; si puedes permitirte el salto y tienes 115 cm libres, las 76 teclas del EW320 evitan tener que cambiar de teclado tan pronto.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 keyboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tacto-y-ventaja-de-76-teclas",
+      "heading": "Tacto ligero y por qué las 76 teclas marcan la diferencia frente a 61",
+      "level": 2,
+      "paragraphs": [
+        "El Yamaha PSR-EW320 monta teclas de tipo órgano (sin contrapeso de martillo) sensibles a la velocidad de pulsación, lo que permite tocar notas suaves o fuertes según la intensidad de tus dedos. Al no tener martillos pesados, resulta muy rápido para pasajes de órgano, sintetizador o para principiantes y niños que aún están desarrollando fuerza en las manos, manteniendo el peso total del instrumento en unos manejables 5,4 kilos.",
+        "Lo que realmente separa al EW320 de la multitud de teclados económicos son sus 76 teclas (rango de Mi1 a Sol7). En un teclado de 61 teclas, en cuanto activas el acompañamiento automático o tocas una balada con bajos en octava en la mano izquierda, enseguida te topas con el borde físico del teclado. Esas 15 teclas adicionales permiten tocar casi todo el repertorio de piano moderno, música de películas y arreglos pop sin andar transponiendo octavas constantemente."
+      ],
+      "bullets": [
+        "Dimensiones: 114,8 cm de largo x 31,7 cm de fondo x 10,5 cm de alto.",
+        "Sensibilidad ajustable en 3 niveles (Soft, Medium, Hard) más modo fijo.",
+        "Funciona con adaptador de corriente (incluido en muchos packs) o 6 pilas AA."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si vas a estudiar con auriculares o en casa de noche, deja la sensibilidad en modo Medium o Hard para entrenar el control dinámico desde el primer mes."
+      }
+    },
+    {
+      "id": "sonidos-estilos-y-altavoces",
+      "heading": "Calidad de sonido, 650 voces y rendimiento real de sus altavoces",
+      "level": 2,
+      "paragraphs": [
+        "Yamaha ha actualizado respecto al anterior PSR-EW310 la librería de sonidos y estilos, alcanzando 650 voces y 260 acompañamientos completos. El piano principal de cola suena limpio y equilibrado para su categoría de precio, y los pianos eléctricos, órganos y cuerdas funcionan muy bien tanto en solitario como en capas duales. Las voces Super Articulation Lite añaden ruidos de trastes en guitarras o respiraciones en vientos cuando activas el botón de articulación.",
+        "En el apartado de amplificación integra dos altavoces de 12 cm con 2,5 W cada uno (5 W totales). Para practicar en un dormitorio o salón tranquilo el volumen es más que suficiente y no distorsiona si no lo llevas al 100 %. No esperes unos graves profundos de equipo hi-fi, algo normal en un chasis plástico de 5,4 kg; cuando conectas unos buenos auriculares a la toma trasera de 6,35 mm, el sonido estéreo gana mucha más presencia y detalle."
+      ],
+      "bullets": [
+        "Polifonía de 48 voces: suficiente para estudio y estilos, aunque justa con capas + pedal muy denso.",
+        "Efectos integrados: 15 tipos de Reverb, 7 de Chorus y 41 de DSP.",
+        "Modo Duo para dividir el teclado en dos zonas idénticas para alumno y profesor."
+      ],
+      "callout": null
+    },
+    {
+      "id": "conectividad-usb-audio-y-lecciones",
+      "heading": "Conectividad USB Audio/MIDI, apps y sistema de aprendizaje integrado",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los grandes aciertos de esta generación es la inclusión de interfaz de audio y MIDI directa a través del puerto USB-to-Host. Esto significa que con un simple cable USB conectado a tu ordenador, iPad o móvil compatible puedes grabar el audio estéreo real del teclado en programas como GarageBand, Audacity o Logic sin necesidad de comprar una interfaz de audio externa ni cables de línea analógicos.",
+        "Además, incluye el sistema Keys to Success y lecciones de tres pasos que separan mano izquierda y derecha, mostrando en la pantalla LCD retroiluminada qué nota y qué dedo debes pulsar en el pentagrama. Suma también entrada Aux In en minijack de 3,5 mm para conectar un reproductor externo, toma de pedal sustain y compatibilidad con la app gratuita Rec'n'Share de Yamaha para grabar vídeos tocando encima de tus temas."
+      ],
+      "bullets": [
+        "Puerto USB-to-Host (audio + MIDI digital en un solo cable).",
+        "Entrada Aux In de 3,5 mm para reproducir bases desde el móvil.",
+        "125 canciones integradas con libro de partituras descargable en PDF."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Para conectar el PSR-EW320 a un iPhone o iPad con USB-C o Lightning necesitarás el adaptador oficial correspondiente (Camera Adapter en Lightning o cable USB-B a USB-C)."
+      }
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién es el Yamaha PSR-EW320 y quién debería buscar otra cosa",
+      "level": 2,
+      "paragraphs": [
+        "El PSR-EW320 encaja como anillo al dedo para adultos y jóvenes que empiezan desde cero, quieren divertirse con ritmos automáticos, tocar música moderna o cantar acompañándose con acordes, y valoran tener 76 teclas para no quedarse encerrados en un teclado pequeño al cabo de seis meses. También es una opción estupenda para profesores o músicos que necesitan un teclado secundario ultraligero para llevar a ensayos.",
+        "En cambio, si tu objetivo principal es entrar en el conservatorio o estudiar piano clásico con técnica de dedo pesada, las teclas ligeras del EW320 no imitan la resistencia de un piano acústico: en ese caso te conviene saltar directamente a un 88 teclas contrapesado como el Yamaha P-145 o el Roland FP-10. Tampoco trae Bluetooth integrado, por lo que todas las conexiones con apps van por cable."
+      ],
+      "bullets": [
+        "Cómpralo si: buscas 76 teclas ligeras, cientos de sonidos/ritmos y grabación USB sencilla.",
+        "Evítalo si: buscas tacto de martillo contrapesado o conexión Bluetooth inalámbrica."
+      ],
+      "callout": null
+    },
+    {
+      "id": "accesorios-recomendados-ew320",
+      "heading": "Accesorios imprescindibles para completar el Yamaha PSR-EW320",
+      "level": 2,
+      "paragraphs": [
+        "Como ocurre con casi todos los teclados portátiles de esta gama, el PSR-EW320 incluye el atril de partituras plástico y el adaptador de corriente (verifica siempre en la ficha del vendedor de Amazon que esté incluido), pero no trae pedal de sustain ni soporte. Añadir un pedal de sustain universal con interruptor de polaridad —como el Yamaha FC4A o un pedal metálico compatible tipo M-Audio SP-2— es obligatorio desde la primera semana para que las notas no se corten en seco.",
+        "Para apoyarlo, cualquier soporte en X sencillo aguanta sin problemas sus 5,4 kg, aunque un soporte de doble barra o en Z evita balanceos si tocas con energía. Si planeas transportarlo, busca una funda acolchada específica para 76 teclas (unos 118 cm de largo interior), ya que las fundas estándar de 61 teclas se quedan cortas."
+      ],
+      "bullets": [
+        "Pedal sustain tipo piano (Yamaha FC4A o compatible con polaridad conmutable).",
+        "Soporte regulable en altura + banqueta plegable acolchada.",
+        "Funda de 76 teclas (118-120 cm) si vas a sacarlo de casa."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre el PSR-EW320, el PSR-E383 y un 88 teclas contrapesado",
+    "paragraphs": [
+      "La decisión se resume en dos preguntas: espacio y tipo de aprendizaje. Si dispones de unos 115 cm en la habitación y quieres aprender con canciones pop, acordes, ritmos de batería y variedad de instrumentos, el Yamaha PSR-EW320 es mucho más cómodo a medio plazo que el PSR-E383 gracias a su octava adicional.",
+      "Si en cambio sabes con seguridad que solo te interesa el sonido de piano acústico y quieres desarrollar fuerza en los dedos desde el día uno, invertir un poco más en un piano digital de 88 teclas contrapesadas te ahorrará cambiar de instrumento al cabo de un año."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Yamaha PSR-EW320 tiene teclas contrapesadas como un piano?",
+      "answer": "No, tiene teclas ligeras tipo órgano con sensibilidad a la pulsación (Touch Response). Detectan si tocas suave o fuerte para variar el volumen, pero no oponen resistencia de martillo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Yamaha PSR-EW320 y el anterior PSR-EW310?",
+      "answer": "El PSR-EW320 actualiza la librería a 650 sonidos y 260 estilos (frente a los 622 sonidos y 205 estilos del EW310), mejora la interfaz de usuario con botones más directos y añade la nueva función Auto Chord Play."
+    },
+    {
+      "question": "¿Trae Bluetooth para conectarlo sin cables al móvil?",
+      "answer": "No dispone de Bluetooth integrado. Para usar aplicaciones de estudio o grabación con móvil, tablet u ordenador debes conectarlo mediante un cable USB desde su puerto USB-to-Host."
+    },
+    {
+      "question": "¿Se puede usar con pilas si no tengo un enchufe cerca?",
+      "answer": "Sí, funciona con 6 pilas alcalinas o recargables Ni-MH de tamaño AA en el compartimento inferior, lo que permite tocar en exteriores o aulas sin depender de la corriente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-teclados-musicales-principiantes",
+    "mejores-teclados-musicales-ninos",
+    "yamaha-psr-e383",
+    "casio-casiotone-ct-s300"
+  ]
+}

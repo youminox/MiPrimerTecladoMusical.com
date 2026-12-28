@@ -1,0 +1,227 @@
+{
+  "id": 103,
+  "slug": "yamaha-ez-310",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "teclados-portatiles-principiantes",
+  "title": "Yamaha EZ-310: Análisis del Teclado de 61 Teclas Iluminadas",
+  "metaDescription": "Análisis a fondo de Yamaha EZ-310: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "yamaha ez-310 opiniones",
+  "secondaryKeywords": [
+    "yamaha ez-310 opiniones amazon",
+    "yamaha ez-310 opiniones precio",
+    "yamaha ez-310 opiniones calidad precio",
+    "yamaha ez-310",
+    "casio lk-s250"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"yamaha ez-310 opiniones\" evaluando Yamaha EZ-310, Casio LK-S250, Yamaha PSR-E383 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Yamaha EZ-310",
+    "Casio LK-S250",
+    "Yamaha PSR-E383"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 teclas iluminadas",
+    "action": "Sensible a la pulsación",
+    "polyphony": "48 voces",
+    "idealFor": "Niños y autodidactas visuales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1633,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Yamaha EZ-310 es el teclado de 61 teclas iluminadas más completo para principiantes autodidactas y niños, porque a diferencia de otros modelos con luces ofrece sensibilidad a la pulsación, 650 sonidos de calidad, 260 ritmos de acompañamiento y puerto USB Audio/MIDI. Frente al Casio LK-S250 gana por goleada en riqueza sonora y capacidad de aprendizaje progresivo, mientras que frente al Yamaha PSR-E383 comparte el mismo motor pero añade la guía luminosa por un pequeño suplemento.",
+  "comparisonTable": {
+    "caption": "Yamaha EZ-310 frente a Casio LK-S250 y Yamaha PSR-E383",
+    "headers": [
+      "Modelo",
+      "Sistema de teclas",
+      "Sonidos y estilos",
+      "Polifonía y conectividad"
+    ],
+    "rows": [
+      [
+        "Yamaha EZ-310",
+        "61 teclas iluminadas sensibles al tacto",
+        "650 sonidos | 260 estilos | 152 canciones",
+        "48 voces | USB Audio/MIDI + pedal sustain"
+      ],
+      [
+        "Casio LK-S250",
+        "61 teclas iluminadas sensibles al tacto",
+        "400 sonidos | 77 ritmos | 60 canciones",
+        "48 voces | Micro USB MIDI + entrada mic"
+      ],
+      [
+        "Yamaha PSR-E383",
+        "61 teclas estándar (sin luces) sensibles",
+        "650 sonidos | 260 estilos | 125 canciones",
+        "48 voces | USB Audio/MIDI + pedal sustain"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha EZ-310",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Niños desde 6 años y adultos visuales que quieren aprender melodías paso a paso con teclas iluminadas",
+      "priceRange": "240 – 290 € / USD",
+      "keySpecs": [
+        "61 teclas de tamaño estándar iluminadas y sensibles al tacto",
+        "650 voces instrumentales, 260 estilos y 152 canciones internas",
+        "Función Keys to Success y conexión USB Audio/MIDI"
+      ],
+      "pros": [
+        "Combina guía luminosa con teclas sensibles a la pulsación (no es un juguete)",
+        "Excelente banco de 650 sonidos heredado del PSR-E383",
+        "Incluye canciones pop y clásicas muy conocidas para practicar desde el primer día"
+      ],
+      "cons": [
+        "Si te acostumbras demasiado a seguir las luces, puedes descuidar la lectura de partituras",
+        "Altavoces de 2x2,5 W pensados para estudio doméstico, no para salas grandes"
+      ],
+      "analysis": "El Yamaha EZ-310 actualiza al veterano EZ-300 adoptando la plataforma sonora y de conectividad del nuevo PSR-E383. Su gran atractivo es el sistema de iluminación roja integrada dentro de las 61 teclas: al elegir cualquiera de sus 152 canciones internas (o cargar archivos MIDI propios), el teclado ilumina exactamente qué tecla debes pulsar con la mano derecha, la izquierda o ambas. Pero lo que lo separa de los teclados baratos con luces es que sus teclas son de tamaño completo y tienen sensibilidad al tacto real: si tocas suave suena bajo, y si tocas fuerte suena intenso. Además, su modo Keys to Success divide cada tema en frases cortas y espera pacientemente a que aciertes la nota antes de seguir adelante. Con 650 sonidos y USB Audio/MIDI para conectarlo a una tablet o PC, sigue siendo perfectamente válido incluso cuando ya hayas apagado las luces.",
+      "queryES": "Yamaha EZ-310 teclado iluminado",
+      "queryUS": "Yamaha EZ-310 lighted keyboard"
+    },
+    {
+      "name": "Casio LK-S250",
+      "badge": "Alternativa Económica con Luces",
+      "bestFor": "Presupuestos ajustados que priorizan asa de transporte y entrada de micrófono",
+      "priceRange": "175 – 215 € / USD",
+      "keySpecs": [
+        "61 teclas iluminadas tipo piano con sensibilidad",
+        "400 sonidos, 77 ritmos y modo Dance Music",
+        "Asa de transporte integrada y entrada de micrófono"
+      ],
+      "pros": [
+        "Más económico y muy ligero (3,4 kg) con asa para niños",
+        "Incluye entrada de micrófono para cantar mientras tocas",
+        "Compatible con la app Casio Music Space"
+      ],
+      "cons": [
+        "Sonidos de piano acústico y vientos menos realistas que en el Yamaha",
+        "Menos ritmos (77 frente a 260) y conectividad USB solo MIDI (sin audio)"
+      ],
+      "analysis": "El Casio LK-S250 es la alternativa más directa con teclas iluminadas si buscas gastar algo menos o te atrae su diseño con asa integrada para que un niño lo lleve de una habitación a otra. Cumple bien en funciones básicas de aprendizaje y suma una entrada de micrófono divertida para cantar en casa. No obstante, el Yamaha EZ-310 lo supera claramente en calidad de muestreo de piano, variedad de estilos de acompañamiento (260 frente a 77) y facilidad para grabar audio digital por USB.",
+      "queryES": "Casio LK-S250 teclado",
+      "queryUS": "Casio LK-S250 keyboard"
+    },
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Mismo Motor sin Luces (Más Barato)",
+      "bestFor": "Quienes prefieren aprender leyendo partituras, acordes o apps y ahorrar unos euros",
+      "priceRange": "200 – 250 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles sin iluminación",
+        "Mismos 650 sonidos y 260 estilos que el EZ-310",
+        "USB Audio/MIDI y modo de lección Keys to Success"
+      ],
+      "pros": [
+        "Misma calidad sonora y prestaciones musicales por unos 40 € / USD menos",
+        "Acabado negro sobrio más discreto para adultos",
+        "No crea dependencia visual de las luces en las teclas"
+      ],
+      "cons": [
+        "Sin guía luminosa física para niños muy pequeños o autodidactas visuales"
+      ],
+      "analysis": "En la práctica, el Yamaha PSR-E383 y el Yamaha EZ-310 son hermanos gemelos por dentro: comparten exactamente los 650 sonidos, los 260 estilos de acompañamiento, la polifonía de 48 voces y el puerto USB Audio/MIDI. La diferencia es que el PSR-E383 prescinde de los LEDs internos en las teclas y apuesta por un chasis negro clásico, resultando algo más económico. Si ya usas una tablet con apps como Flowkey o estás tomando clases con profesor, el PSR-E383 te ofrece lo mismo por menos dinero; si el empujón visual de las luces es lo que te anima a sentarte a tocar cada tarde, el EZ-310 cumple esa misión a la perfección.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 keyboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-guia-luminosa",
+      "heading": "Cómo funciona realmente el sistema de teclas iluminadas del Yamaha EZ-310",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas dudan de si las teclas iluminadas son un truco pasajero o una herramienta útil. En el Yamaha EZ-310 el sistema está bien resuelto porque se apoya en tres pasos graduales: primero escuchas la frase musical (Listening), después practicas el ritmo correcto aunque pulses cualquier tecla (Timing) y finalmente el teclado espera a que pulses la tecla iluminada exacta para avanzar (Waiting).",
+        "De esta forma, un niño de 7 años o un adulto sin conocimientos previos puede sacar melodías reconocibles en su primera tarde sin frustrarse. Además, puedes activar la guía solo para la mano derecha, solo para la izquierda o para ambas a la vez, y ajustar el tempo más lento hasta que los dedos memoricen el movimiento."
+      ],
+      "bullets": [
+        "Iluminación clara en blanco/rojo sobre las 61 teclas de tamaño estándar",
+        "Tres modos de práctica progresiva (escucha, ritmo y espera)",
+        "Posibilidad de cargar archivos MIDI adicionales desde ordenador por USB"
+      ]
+    },
+    {
+      "id": "tacto-sonidos-altavoces-ez310",
+      "heading": "Tacto sensible, 650 sonidos y rendimiento de altavoces",
+      "level": 2,
+      "paragraphs": [
+        "Al ser un teclado portátil de iniciación, sus 61 teclas son ligeras de tipo synth-action (no contrapesadas), pero incorporan sensibilidad al tacto en tres niveles de respuesta más modo fijo. Esto es crucial: te permite expresar matices suaves o intensos desde el primer día, igual que en un instrumento serio.",
+        "En el apartado sonoro ofrece 650 voces que cubren un piano acústico muy limpio y equilibrado para su gama, pianos eléctricos cálidos, órganos, cuerdas y bajos, junto con 260 ritmos automáticos que abarcan pop, rock, baladas, jazz y música latina. Sus dos altavoces de 2,5 W cumplen con soltura en un dormitorio o sala pequeña, aunque conectar unos auriculares en la toma trasera de 6,3 mm mejora mucho la sensación espacial."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Usa las luces del EZ-310 para memorizar la melodía las dos primeras veces, y luego apaga la función de guía luminosa para intentar tocar la frase mirando tus dedos o la partitura. Así evitarás depender de los LEDs."
+      }
+    },
+    {
+      "id": "conectividad-usb-apps-ez310",
+      "heading": "Conectividad USB Audio/MIDI y compatibilidad con tablets",
+      "level": 2,
+      "paragraphs": [
+        "Una mejora muy práctica frente a generaciones anteriores es que el puerto USB-to-Host del Yamaha EZ-310 transmite tanto datos MIDI como audio digital en un único cable. Si lo conectas a un ordenador o iPad (con el adaptador correspondiente), puedes grabar directamente lo que tocas en programas como GarageBand, Audacity o BandLab sin necesidad de comprar una interfaz de audio externa.",
+        "También incluye entrada auxiliar minijack de 3,5 mm para reproducir música desde el móvil por los altavoces del teclado, salida de auriculares estéreo y conector para pedal de sustain estándar."
+      ],
+      "bullets": [
+        "USB Audio + MIDI integrado en un solo cable",
+        "Entrada Aux In para acompañar tus canciones favoritas",
+        "Funciona con adaptador de corriente o con 6 pilas AA para llevarlo donde quieras"
+      ]
+    },
+    {
+      "id": "para-quien-si-conviene-ez310",
+      "heading": "Para quién es ideal el Yamaha EZ-310 (y cuándo elegir otro)",
+      "level": 2,
+      "paragraphs": [
+        "El Yamaha EZ-310 es una elección acertadísima para niños entre 6 y 12 años que empiezan desde cero en casa, así como para adultos autodidactas que se bloquean con el solfeo tradicional y necesitan un apoyo visual inmediato para ganar confianza y ritmo.",
+        "En cambio, si ya sabes leer partituras básicas o estás apuntado a clases de piano clásico, el Yamaha PSR-E383 te da exactamente el mismo sonido y los mismos ritmos ahorrándote el coste del sistema de luces. Y si tu objetivo único es estudiar piano con tacto pesado de 88 teclas, conviene dar el salto a un Roland FP-10 o Yamaha P-145."
+      ]
+    },
+    {
+      "id": "accesorios-recomendados-ez310",
+      "heading": "Accesorios que completan el Yamaha EZ-310",
+      "level": 2,
+      "paragraphs": [
+        "Para tocar con comodidad desde el primer día, añade un soporte en X sencillo pero estable (regulado a la altura de tus codos) y un pedal de sustain universal con interruptor de polaridad. Unos auriculares cerrados cómodos con adaptador de 6,3 mm te permitirán practicar con las canciones guiadas a cualquier hora sin molestar en casa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar al comprar el Yamaha EZ-310 en Amazon",
+    "paragraphs": [
+      "Verifica en la descripción del producto si incluye el adaptador de corriente Yamaha PA-130 (en Europa suele venir incluido en la caja oficial, mientras que en algunos packs de EE. UU. puede venderse aparte o en kit). También puedes encontrar paquetes que suman soporte, banqueta y auriculares, aunque conviene comparar el precio frente a comprar el teclado suelto.",
+      "Recuerda que su acabado es blanco limpio: un paño de microfibra seco y una funda guardapolvo sencilla lo mantendrán impecable frente al polvo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Yamaha EZ-310 tiene teclas contrapesadas como un piano?",
+      "answer": "No. Tiene 61 teclas ligeras de tamaño estándar con sensibilidad a la pulsación (responden a la fuerza con que tocas), pero no tienen el peso mecánico de martillos de un piano digital de 88 teclas."
+    },
+    {
+      "question": "¿Se pueden apagar las luces de las teclas cuando ya no las necesite?",
+      "answer": "Sí, por supuesto. Las luces solo se encienden cuando activas el modo de lección o reproducción de canciones con guía. Cuando tocas libremente con cualquier sonido o ritmo, funciona exactamente igual que un teclado normal."
+    },
+    {
+      "question": "¿Se pueden añadir canciones nuevas al Yamaha EZ-310?",
+      "answer": "Sí. Puedes transferir archivos MIDI estándar (.mid) desde un ordenador mediante cable USB para ampliar el repertorio interno, o bien conectarlo a apps educativas en tablet y PC."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-teclados-musicales-principiantes",
+    "mejores-teclados-musicales-ninos",
+    "yamaha-psr-e383",
+    "casio-casiotone-ct-s300"
+  ]
+}

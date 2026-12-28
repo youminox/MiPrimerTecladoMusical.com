@@ -1,0 +1,241 @@
+{
+  "id": 178,
+  "slug": "korg-lp-380u",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-mueble",
+  "title": "Korg LP-380U: Piano de Mueble Slim Japonés con Teclado RH3",
+  "metaDescription": "Análisis a fondo de Korg LP-380U: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "korg lp-380u opiniones",
+  "secondaryKeywords": [
+    "korg lp-380u opiniones amazon",
+    "korg lp-380u opiniones precio",
+    "korg lp-380u opiniones calidad precio",
+    "korg lp-380u",
+    "roland f107"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"korg lp-380u opiniones\" evaluando Korg LP-380U, Roland F107, Yamaha Arius YDP-S35 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Korg LP-380U",
+    "Roland F107",
+    "Yamaha Arius YDP-S35"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas RH3",
+    "action": "Real Weighted Hammer Action 3 (Made in Japan)",
+    "polyphony": "120 voces",
+    "idealFor": "Hogares con espacio reducido que buscan mueble elegante y potencia sonora"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "10 min de lectura",
+  "wordCount": 1968,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Korg LP-380U es uno de los pianos digitales de mueble compacto (slim) más sólidos del mercado gracias a su teclado RH3 fabricado en Japón y a una amplificación estéreo de 2 x 22 W que duplica en potencia a la mayoría de sus rivales directos. Con solo 26 cm de fondo y tapa plana abatible, encaja en cualquier salón moderno ofreciendo tres pedales fijos, 120 voces de polifonía y USB Audio/MIDI para estudiar o grabar en casa.",
+  "comparisonTable": {
+    "caption": "Comparativa del Korg LP-380U frente a otros pianos de mueble slim populares",
+    "headers": [
+      "Modelo",
+      "Teclado",
+      "Potencia altavoces",
+      "Fondo del mueble",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Korg LP-380U",
+        "RH3 (Real Weighted Hammer 3)",
+        "2 x 22 W (44 W total)",
+        "26 cm (tapa plana)",
+        "850 – 990 € / USD"
+      ],
+      [
+        "Roland F107",
+        "PHA-4 Standard (triple sensor)",
+        "2 x 8 W (16 W total)",
+        "34,5 cm (tapa abatible)",
+        "890 – 1.050 € / USD"
+      ],
+      [
+        "Yamaha Arius YDP-S35",
+        "GHS (Graded Hammer Standard)",
+        "2 x 8 W (16 W total)",
+        "29,6 cm (tapa plana)",
+        "920 – 1.080 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg LP-380U",
+      "badge": "Protagonista",
+      "bestFor": "Estudiantes de piano y hogares modernos que buscan mueble estrecho, tacto firme japonés y gran volumen",
+      "priceRange": "850 – 990 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas RH3 graduadas en cuatro zonas (fabricado en Kioto, Japón)",
+        "Amplificación de 22 W x 2 con altavoces de 10 cm",
+        "3 pedales metálicos integrados con soporte de medio pedal y USB Audio/MIDI"
+      ],
+      "pros": [
+        "Potencia de altavoces líder en su categoría (44 W reales)",
+        "Mueble ultracompacto de solo 26 cm de profundidad con tapa amortiguada",
+        "Teclado RH3 con respuesta rápida y tacto firme muy valorado"
+      ],
+      "cons": [
+        "No incluye Bluetooth integrado (solo conexión por cable USB-B)",
+        "La interfaz de selección de sonidos mediante botones es algo espartana sin pantalla"
+      ],
+      "analysis": "El Korg LP-380U actualiza al clásico LP-380 añadiendo el puerto USB Audio/MIDI moderno, manteniendo intacto lo que lo convirtió en un superventas: su construcción japonesa y un diseño de mueble que ocupa apenas 26 cm de fondo cuando cierras la tapa. Al sentarte frente a él, la acción RH3 (Real Weighted Hammer Action 3) transmite una sensación sólida y ligeramente más firme que el GHS de Yamaha, graduada en cuatro zonas desde los graves pesados hasta los agudos ligeros. Es un teclado que invita a estudiar técnica clásica y jazz sin rebotes artificiales. Pero donde el LP-380U deja atrás a sus competidores de 900 euros es al tocar sin auriculares: su amplificador de 22 W por canal mueve dos altavoces de 10 cm ubicados en una caja acústica inferior que proyecta graves con cuerpo y agudos cristalinos sin distorsión. Además, incluye salida de línea estéreo (Line Out) independiente para conectarlo a monitores o mesa de mezclas, y dos tomas frontales de auriculares para clases a dúo.",
+      "queryES": "Korg LP-380U piano digital mueble",
+      "queryUS": "Korg LP-380U digital piano"
+    },
+    {
+      "name": "Roland F107",
+      "badge": "Alternativa Tecnológica",
+      "bestFor": "Quienes priorizan Bluetooth integrado, app Roland Piano y tacto con escape PHA-4",
+      "priceRange": "890 – 1.050 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard con triple sensor y escape",
+        "Motor SuperNATURAL Piano con 256 voces de polifonía",
+        "Bluetooth Audio y MIDI nativo + USB"
+      ],
+      "pros": [
+        "Polifonía de 256 voces y excelente modelado SuperNATURAL",
+        "Bluetooth Audio y MIDI para usar apps de Roland sin cables",
+        "Tacto PHA-4 con textura Ivory Feel y mecanismo de escape"
+      ],
+      "cons": [
+        "Altavoces de 2 x 8 W notablemente menos potentes que los del Korg",
+        "Fondo algo mayor (34,5 cm) en el salón"
+      ],
+      "analysis": "El Roland F107 es el rival más directo del LP-380U si buscas un piano de mueble estilizado por debajo de los 1.050 € / USD. Frente al Korg, el F107 gana claramente en conectividad inalámbrica y polifonía: incluye Bluetooth Audio/MIDI de serie para estudiar con la app Roland Piano o reproducir música desde el móvil, y su teclado PHA-4 ofrece textura tipo marfil y simulación de escape. Sin embargo, sus altavoces de 8 W por canal tienen menos pegada que los 22 W x 2 del Korg LP-380U.",
+      "queryES": "Roland F107 piano digital mueble",
+      "queryUS": "Roland F107 digital piano"
+    },
+    {
+      "name": "Yamaha Arius YDP-S35",
+      "badge": "Alternativa Clásica",
+      "bestFor": "Amantes del sonido de piano de cola Yamaha CFX en formato compacto de 29,6 cm",
+      "priceRange": "920 – 1.080 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHS (Graded Hammer Standard)",
+        "Muestreo del piano de cola de concierto Yamaha CFX (192 voces)",
+        "Compatible con app Smart Pianist vía cable USB"
+      ],
+      "pros": [
+        "Sonido de piano de cola Yamaha CFX muy equilibrado y reconocible",
+        "Diseño slim elegante con tapa plana que sirve de atril al abrirse",
+        "192 voces de polifonía y tecnología VRM Lite para resonancia"
+      ],
+      "cons": [
+        "Teclado GHS algo más básico que el RH3 de Korg o el PHA-4 de Roland",
+        "Sin Bluetooth integrado y potencia de 2 x 8 W"
+      ],
+      "analysis": "El Yamaha Arius YDP-S35 compite exactamente en la misma estética minimalista de tapa plana que el Korg LP-380U. Su gran atractivo es el muestreo del famoso piano de concierto Yamaha CFX combinado con la app Smart Pianist (por cable USB), que permite controlar todos los ajustes desde una tablet con interfaz visual muy cómoda. A nivel de tacto y potencia bruta de altavoces, el Korg LP-380U sigue ofreciendo una acción más avanzada (RH3 frente a GHS) y más del doble de vatios.",
+      "queryES": "Yamaha Arius YDP S35 piano digital",
+      "queryUS": "Yamaha Arius YDP S35 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "teclado-rh3-y-construccion-japonesa",
+      "heading": "Teclado RH3 fabricado en Japón: tacto, respuesta y construcción",
+      "level": 2,
+      "paragraphs": [
+        "El corazón físico del Korg LP-380U es su mecanismo RH3 (Real Weighted Hammer Action 3), ensamblado en Kioto, Japón. Se trata de un teclado de acción de martillo graduada en cuatro niveles de peso: las teclas graves ofrecen una resistencia claramente más pesada que las agudas, replicando la física de los martillos y cuerdas de un piano de cola acústico.",
+        "Al tocar escalas rápidas o arpegios, el retorno de la tecla es ágil y preciso, y puedes elegir entre tres curvas de sensibilidad (Light, Normal, Heavy) para adaptar la respuesta a tu fuerza de dedos. El mueble, de apenas 26 cm de profundidad (35 cm contando las patas estabilizadoras), presenta líneas rectas muy limpias y una tapa de cierre suave que queda completamente plana al cerrarse, convirtiendo el piano en una pieza discreta de mobiliario."
+      ],
+      "bullets": [
+        "88 teclas contrapesadas RH3 con cuatro zonas de peso graduado.",
+        "Tapa abatible con amortiguación suave para evitar golpes en los dedos.",
+        "Peso total de 37 kg con unidad de tres pedales firmemente anclada al mueble."
+      ]
+    },
+    {
+      "id": "sonido-y-amplificacion-de-44-vatios",
+      "heading": "Sonido de piano, 30 timbres y una amplificación que sorprende",
+      "level": 2,
+      "paragraphs": [
+        "Mientras la mayoría de pianos slim de menos de 1.000 euros montan altavoces modestos de 6 u 8 vatios por lado, Korg ha equipado el LP-380U con dos amplificadores de 22 W (44 W en total) y altavoces de 10 cm alojados debajo del teclado. En la práctica, esto significa que el sonido llena un salón mediano o grande con presencia real, graves cálidos y sin esa sensación nasal o encajonada habitual en muebles delgados.",
+        "Dispone de 30 sonidos integrados de alta calidad, encabezados por pianos acústicos de concierto estéreo con muestreo por capas de velocidad (cambia el timbre según toques suave o fuerte) y simulación de resonancia de apagadores cuando pisas el pedal. También destacan sus pianos eléctricos clásicos (Rhodes, Wurlitzer), clavecines, órganos de iglesia y cuerdas, que puedes superponer en modo Layer o dividir para tocar a cuatro manos en modo Partner."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Sus 120 voces de polifonía permiten tocar piezas románticas complejas usando el pedal de sustain y capas de cuerdas sin que se corten las notas antiguas."
+      }
+    },
+    {
+      "id": "tres-pedales-y-conectividad-usb-u",
+      "heading": "Los tres pedales integrados y la novedad del puerto USB Audio/MIDI",
+      "level": 2,
+      "paragraphs": [
+        "La letra «U» al final de Korg LP-380U marca la actualización clave respecto al LP-380 original: la sustitución de los antiguos puertos MIDI DIN por un puerto USB tipo B compatible con Audio y MIDI. Esto te permite conectar el piano con un solo cable a tu ordenador Windows, Mac, iPad o iPhone para usar apps de aprendizaje (Skoove, Simply Piano, Flowkey) o grabar el sonido real del piano directamente en GarageBand o Logic Pro sin interfaz externa.",
+        "En la base incorpora la pedalera clásica completa de tres pedales metálicos: Damper (sustain), Sostenuto y Soft (una corda), con soporte de medio pedal tanto en el sustain como en el soft para controlar matices sutiles. Además, cuenta con dos salidas de auriculares estéreo frontales de 3,5 mm y una salida de línea (Line Out) trasera para amplificación externa."
+      ],
+      "bullets": [
+        "Puerto USB Audio/MIDI bidireccional: graba audio digital directo al PC o tablet.",
+        "Tres pedales fijos con medio pedal (half-damper) integrado de serie.",
+        "Dos tomas de auriculares para estudiar a dúo en silencio."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién es el Korg LP-380U (y qué limitaciones debes conocer)",
+      "level": 2,
+      "paragraphs": [
+        "El Korg LP-380U es una elección excelente para estudiantes de conservatorio de grado elemental y medio, adultos que buscan un piano definitivo para el salón sin ocupar medio cuarto y familias que valoran un sonido potente al aire libre sin depender siempre de auriculares. Su combinación de teclado RH3 japonés y 44 W de potencia sigue siendo difícil de batir en su franja de precio.",
+        "Por otro lado, no es el modelo ideal si buscas Bluetooth inalámbrico para conectar tu móvil sin cables, si quieres cientos de ritmos de acompañamiento estilo teclado arreglista o si necesitas una pantalla LCD moderna para navegar por menús visuales. En el LP-380U el panel es minimalista y orientado exclusivamente a sentarse y tocar."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Como el LP-380U incluye dos salidas de auriculares de 3,5 mm y modo Partner (que divide el teclado en dos zonas con el mismo rango de octavas), es fantástico para practicar a dúo con un profesor o entre hermanos."
+      }
+    },
+    {
+      "id": "montaje-y-accesorios-recomendados",
+      "heading": "Montaje en casa y accesorios que completan el conjunto",
+      "level": 2,
+      "paragraphs": [
+        "El Korg LP-380U llega desmontado en una caja alargada bastante pesada (supera los 45 kg con embalaje), por lo que conviene contar con la ayuda de una segunda persona para subirlo y ensamblar los paneles laterales, la barra de pedales y el cuerpo principal del teclado. El montaje lleva unos 30-40 minutos con un destornillador de estrella siguiendo el manual ilustrado.",
+        "Dado que el mueble viene sin banqueta en la mayoría de ofertas de Amazon, necesitarás una banqueta regulable en altura (preferiblemente acolchada en acabado negro o blanco a juego con el piano) y unos auriculares cableados de estudio con conector minijack de 3,5 mm para las sesiones nocturnas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿Korg LP-380U, Roland F107 o Yamaha YDP-S35?",
+    "paragraphs": [
+      "La decisión entre estos tres pianos de mueble compacto se resume fácilmente según lo que más valores en tu día a día. Elige el Korg LP-380U si tocas con frecuencia usando los altavoces del propio piano y quieres la mayor potencia acústica (44 W) y el mueble más estrecho (26 cm) con un teclado firme fabricado en Japón.",
+      "Elige el Roland F107 si el Bluetooth integrado y las apps de aprendizaje en tablet son prioridad para ti, o decídete por el Yamaha Arius YDP-S35 si estás enamorado del timbre característico del piano de cola Yamaha CFX y quieres la integración con Smart Pianist. Comprueba también los colores disponibles en Amazon (negro mate, blanco o palisandro) ya que el precio suele variar ligeramente según el acabado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el Korg LP-380 y el Korg LP-380U?",
+      "answer": "Son prácticamente idénticos en mueble, teclado RH3, sonidos y altavoces de 2 x 22 W. La única diferencia es que el nuevo LP-380U reemplaza los antiguos conectores MIDI de 5 pines por un puerto USB-B compatible con Audio y MIDI, permitiendo conectarlo directo a ordenadores y tablets modernas."
+    },
+    {
+      "question": "¿El Korg LP-380U tiene Bluetooth?",
+      "answer": "No, el Korg LP-380U no cuenta con conectividad Bluetooth ni para audio ni para MIDI. Para usar aplicaciones en tu iPad, iPhone o PC debes conectarlo mediante un cable USB tipo B estándar (de impresora) y el adaptador correspondiente si tu dispositivo es USB-C o Lightning."
+    },
+    {
+      "question": "¿Sirve el Korg LP-380U para estudiar en conservatorio?",
+      "answer": "Sí, es perfectamente válido para los primeros cursos y grado elemental/profesional inicial. Cuenta con 88 teclas contrapesadas graduadas RH3, tres pedales fijos con soporte de medio pedal y una respuesta dinámica muy fiel."
+    },
+    {
+      "question": "¿Viene incluida la banqueta con el Korg LP-380U en Amazon?",
+      "answer": "De serie, la caja oficial de Korg incluye el piano, el soporte mueble, la barra de tres pedales y el adaptador de corriente, pero no incluye banqueta ni auriculares, salvo que compres un pack específico ofertado por la tienda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-mueble-casa",
+    "yamaha-arius-ydp-145",
+    "roland-rp107",
+    "donner-ddp-80"
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": 40,
+  "slug": "que-es-polifonia-piano-digital-64-128-256",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Qué Es la Polifonía en un Piano Digital: ¿Basta con 64 Notas o Necesitas 128?",
+  "metaDescription": "Guía práctica en español sobre qué es la polifonía en un piano digital: diferencia entre 64, 128 y 256 voces, pruebas reales y qué modelo elegir.",
+  "primaryKeyword": "que es la polifonia en piano digital",
+  "secondaryKeywords": [
+    "que es la polifonia en piano digital paso a paso",
+    "que es la polifonia en piano digital principiantes",
+    "guia que es la polifonia en piano digital",
+    "consejos pianos digitales portatiles"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"que es la polifonia en piano digital\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Roland FP-10",
+    "Yamaha P-145"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "Martillo graduado",
+    "polyphony": "64 / 96 / 128 / 256 voces",
+    "idealFor": "Estudiantes que dudan al comparar fichas técnicas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1665,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "La polifonía es el número máximo de notas o voces sonoras que un piano digital puede reproducir de forma simultánea antes de empezar a cortar las más antiguas. Aunque solo tienes diez dedos, el pedal de sustain, los sonidos estéreo (que consumen dos voces por tecla) y los modos Dual o Split multiplican el consumo. Para estudiar piano solo, 64 voces bastan al inicio, pero 96 o 128 garantizan no quedarte corto.",
+  "comparisonTable": {
+    "caption": "Qué permite realmente cada nivel de polifonía en un piano digital",
+    "headers": [
+      "Polifonía máxima",
+      "Notas estéreo reales aprox.",
+      "Uso con pedal y capas (Dual)",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "32 – 48 voces",
+        "16 a 24 teclas simultáneas",
+        "Se producen cortes rápidos en arpegios largos",
+        "Teclados básicos de 61 teclas sin pedal de sustain"
+      ],
+      [
+        "64 voces",
+        "32 teclas simultáneas",
+        "Suficiente para piano solo; justo si mezclas piano + cuerdas",
+        "Principiantes de primeros cursos y estudio diario"
+      ],
+      [
+        "96 – 128 voces",
+        "48 a 64 teclas simultáneas",
+        "Margen amplio para arpegios densos, pedal y capas Dual",
+        "Estudiantes intermedios, música clásica y grabaciones"
+      ],
+      [
+        "192 – 256 voces",
+        "96 a 128 teclas simultáneas",
+        "Virtualmente imposible agotarlas tocando en directo",
+        "Pianistas avanzados, arreglos complejos y pistas MIDI"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland FP-10",
+      "badge": "Polifonía Holgada en Gama Entrada",
+      "bestFor": "Estudiantes que usan pedal de sustain y capas sin preocuparse por cortes",
+      "priceRange": "410 – 475 € / USD",
+      "keySpecs": [
+        "96 voces de polifonía con motor SuperNATURAL",
+        "88 teclas contrapesadas PHA-4 Standard",
+        "Bluetooth MIDI y salida de auriculares"
+      ],
+      "pros": [
+        "96 voces ofrecen un colchón cómodo frente a modelos de 64",
+        "Gestión inteligente de decaimiento de notas al pisar el pedal",
+        "Tacto profesional muy difícil de batir en su precio"
+      ],
+      "cons": [
+        "No tiene salidas de línea L/R independientes (usa la de auriculares)",
+        "Altavoces orientados hacia abajo de potencia moderada"
+      ],
+      "analysis": "Con 96 voces de polifonía, el Roland FP-10 se sitúa un escalón por encima de los pianos de entrada estándar de 64 voces. En la práctica, esto significa que puedes mantener pisado el pedal derecho durante compases enteros de arpegios rápidos o superponer un timbre de piano con cuerdas ambientales en modo Dual sin notar que las notas graves desaparecen de golpe. Su motor SuperNATURAL prioriza además qué notas apagar primero en caso extremo, manteniendo la armonía natural del acorde.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    },
+    {
+      "name": "Yamaha P-145",
+      "badge": "Suficiente para Estudio Puro",
+      "bestFor": "Principiantes centrados en repertorio de piano a una sola voz",
+      "priceRange": "430 – 490 € / USD",
+      "keySpecs": [
+        "64 voces de polifonía",
+        "88 teclas contrapesadas GHC",
+        "Modo Duo y compatibilidad con Smart Pianist"
+      ],
+      "pros": [
+        "64 voces bien optimizadas para tocar piano solo",
+        "Cuerpo muy compacto y ligero (11,1 kg)",
+        "Sonido CFIIIS claro y definido con auriculares"
+      ],
+      "cons": [
+        "Con modo Dual + pedal sostenido prolongado puede quedarse justo",
+        "Sin conectividad Bluetooth integrada"
+      ],
+      "analysis": "El Yamaha P-145 apuesta por 64 voces de polifonía para mantener su precio ajustado y ofrecer el nuevo teclado contrapesado GHC. Si vas a estudiar partituras de iniciación e intermedias usando un único sonido de piano de cola, difícilmente agotarás esas 64 voces en el día a día. Sin embargo, si te gusta tocar con acompañamientos de ritmo, usar pistas MIDI externas o activar capas dobles (piano más cuerdas) con mucho pedal, conviene tener en cuenta ese límite frente a modelos de 96 o 128 voces.",
+      "queryES": "Yamaha P-145 piano digital",
+      "queryUS": "Yamaha P-145 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-bastan-10-voces-si-tienes-10-dedos",
+      "heading": "Si solo tienes 10 dedos, ¿por qué necesitas 64 o 128 notas de polifonía?",
+      "level": 2,
+      "paragraphs": [
+        "La primera duda lógica de cualquier principiante al leer una ficha técnica es pensar que 32 notas sobran porque un pianista solo tiene diez dedos. Sin embargo, en un piano digital las notas no mueren en el instante en que levantas el dedo: siguen consumiendo polifonía mientras dura su cola de reverberación o mientras mantienes pisado el pedal de sustain.",
+        "Cuando pisas el pedal derecho y tocas un arpegio rápido que recorre cuatro octavas, puedes llegar a acumular treinta o cuarenta notas sonando a la vez. Si el procesador del piano alcanza su límite, aplica el llamado 'voice stealing' (robo de voces) y corta abruptamente las primeras notas que tocaste, dejando un vacío artificial en el bajo."
+      ],
+      "bullets": [
+        "El pedal de sustain acumula decenas de notas activas en pocos segundos.",
+        "La resonancia de cuerdas y la caída natural (decay) siguen ocupando canales del chip.",
+        "Tocar a cuatro manos (modo Duo) duplica de inmediato el número de teclas pulsadas."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Un sonido de piano estéreo moderno suele consumir 2 voces de polifonía por cada tecla que pulsas (una para el canal izquierdo y otra para el derecho)."
+      }
+    },
+    {
+      "id": "como-consumen-polifonia-capas-estereo",
+      "heading": "El truco oculto: muestras estéreo, modo Dual y acompañamientos",
+      "level": 2,
+      "paragraphs": [
+        "No todas las teclas consumen una sola voz. Los pianos digitales actuales utilizan muestras en estéreo para recrear la amplitud espacial de un piano de cola, lo que significa que pulsar una sola tecla ya gasta 2 voces de tu presupuesto total. En algunos motores avanzados con capas de velocidad o resonancia de apagadores dedicada, una tecla puede llegar a consumir hasta 3 o 4 voces.",
+        "Si además activas el modo Dual (por ejemplo, piano de cola mezclado con un colchón de cuerdas o pad), cada tecla pulsada multiplica el gasto: 2 voces del piano más 2 voces de las cuerdas equivalen a 4 voces por dedo. En un piano de 64 voces, eso reduce tu margen real a apenas 16 teclas simultáneas contando las colas del pedal."
+      ],
+      "bullets": [
+        "Piano solo en estéreo: 2 voces por tecla (32 teclas reales en un piano de 64 voces).",
+        "Modo Dual (piano + cuerdas): hasta 4 voces por tecla (16 teclas reales en 64 voces).",
+        "Pistas de acompañamiento o batería MIDI: restan entre 10 y 20 voces constantes de la base."
+      ],
+      "callout": null
+    },
+    {
+      "id": "cuando-basta-64-y-cuando-128",
+      "heading": "64, 128 o 256 voces: ¿qué cifra necesitas realmente según tu nivel?",
+      "level": 2,
+      "paragraphs": [
+        "Para los primeros dos o tres años de aprendizaje, 64 voces son perfectamente funcionales si estudias piezas de nivel básico o intermedio con sonido de piano principal. Ejercicios de Hanon, invenciones de Bach, baladas pop o acordes básicos rara vez superan las 20 o 30 voces simultáneas.",
+        "El salto a 96 o 128 voces marca la diferencia cuando empiezas a abordar repertorio romántico o impresionista (Chopin, Debussy, Liszt), donde los pedales largos sostienen cascadas de arpegios sobre bajos profundos. Por encima de 128 voces (192 o 256), la mejora ya no se nota tocando en directo con dos manos; su utilidad real aparece al reproducir secuencias MIDI multipista complejas desde el ordenador."
+      ],
+      "bullets": [
+        "64 voces: válido para principiantes, piano solo y presupuesto ajustado.",
+        "96 a 128 voces: el punto dulce recomendado para no notar cortes jamás.",
+        "256 voces: pensado para arreglistas, reproducción MIDI compleja y gama alta."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "No elijas un teclado mediocre de teclas blandas solo porque anuncie 128 voces. Es mucho mejor un buen teclado contrapesado de 64 o 96 voces que un juguete con 128."
+      }
+    },
+    {
+      "id": "como-saber-si-tu-piano-corta-notas",
+      "heading": "Cómo comprobar si un piano digital se queda sin polifonía",
+      "level": 2,
+      "paragraphs": [
+        "Puedes hacer una prueba muy sencilla en treinta segundos para detectar cómo gestiona un piano su límite de polifonía. Pisa el pedal de sustain a fondo y no lo sueltes. Empieza tocando una nota grave muy fuerte y, sin soltar el pedal, ve subiendo rápidamente por todo el teclado haciendo arpegios o escalas cromáticas rápidas.",
+        "Presta atención con auriculares o audífonos a esa primera nota grave. En un piano con poca polifonía o mala gestión de robo de voces, escucharás un corte seco y repentino en el grave en cuanto llegues a la mitad del teclado. En los modelos bien optimizados, las notas antiguas se desvanecen de forma gradual."
+      ],
+      "bullets": [
+        "Haz la prueba primero con un sonido de piano solo.",
+        "Repítela activando el modo Dual (piano + strings) para simular el peor escenario.",
+        "Comprueba si el corte es brusco o progresivo."
+      ],
+      "callout": null
+    },
+    {
+      "id": "otros-factores-mas-importantes-que-polifonia",
+      "heading": "Qué importa más que inflar la cifra de polifonía en la ficha técnica",
+      "level": 2,
+      "paragraphs": [
+        "Algunas marcas económicas utilizan la polifonía de 128 o 256 notas como gancho comercial porque aumentar ese número en un chip DSP moderno es barato, mientras recortan en lo que realmente cuesta dinero: la mecánica de las teclas y la calidad de las muestras de sonido.",
+        "Antes de dejarte llevar por un número alto de voces, verifica que el instrumento tenga 88 teclas contrapesadas, una respuesta dinámica progresiva en pasajes suaves, entrada para pedal de sustain progresivo (medio pedal) y una calidad de muestreo que no suene artificial al mantener un acorde."
+      ],
+      "bullets": [
+        "Prioridad 1: mecanismo contrapesado fiable y cómodo para tus dedos.",
+        "Prioridad 2: timbre de piano agradable y expresivo con auriculares.",
+        "Prioridad 3: polifonía mínima de 64 voces (idealmente 96 o 128)."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: equilibrar polifonía, tacto y presupuesto",
+    "paragraphs": [
+      "Si estás comparando tu primer piano digital portátil en la franja de 400 a 600 € / USD, toma las 64 voces como el suelo mínimo aceptable y considera las 96 o 128 voces como un extra muy bienvenido si piensas combinar sonidos o tocar piezas clásicas exigentes.",
+      "Modelos como el Roland FP-10 (96 voces) o el Roland FP-30X (256 voces) te quitan cualquier preocupación futura sobre cortes de notas, mientras que opciones como el Yamaha P-145 (64 voces) cumplen con solvencia si tu enfoque es aprender técnica de piano tradicional de forma limpia y directa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se nota la diferencia entre 128 y 256 voces de polifonía?",
+      "answer": "Tocando a dos manos con sonido de piano, prácticamente nadie puede distinguir 128 de 256 voces. La diferencia solo aparece si disparas secuencias MIDI con 10 o 16 pistas simultáneas desde un ordenador o usas capas múltiples con muchísimo pedal sostenido."
+    },
+    {
+      "question": "¿Un piano de 64 voces sirve para tocar música clásica?",
+      "answer": "Sí sirve para repertorio clásico de nivel inicial e intermedio (Bach, Mozart, sonatinas de Clementi o piezas cortas). Solo en obras románticas o impresionistas muy densas con pedal continuo podrías notar algún corte en las notas más antiguas."
+    },
+    {
+      "question": "¿El uso de auriculares afecta a la polifonía del piano?",
+      "answer": "No. La polifonía depende exclusivamente del procesador interno de sonido, no de si escuchas por altavoces o por auriculares. Eso sí, con auriculares de estudio es más fácil detectar cuándo se corta una cola de resonancia antigua."
+    },
+    {
+      "question": "¿Por qué algunos teclados de 61 teclas tienen solo 32 o 48 voces?",
+      "answer": "Porque están diseñados para presupuestos muy económicos y orientados a tocar melodías sencillas o acordes básicos sin pedal de sustain largo. Si planeas estudiar piano con pedal, conviene evitar modelos por debajo de 64 voces."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "id": 46,
+  "slug": "que-es-sensibilidad-teclas-touch-response",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "teclados-portatiles-principiantes",
+  "title": "Qué Es la Sensibilidad al Tacto (Touch Response) y Por Qué Es Vital",
+  "metaDescription": "Guía práctica en español sobre que es sensibilidad teclas teclado musical: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendad",
+  "primaryKeyword": "que es sensibilidad teclas teclado musical",
+  "secondaryKeywords": [
+    "que es sensibilidad teclas teclado musical paso a paso",
+    "que es sensibilidad teclas teclado musical principiantes",
+    "guia que es sensibilidad teclas teclado musical",
+    "consejos teclados portatiles principiantes"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"que es sensibilidad teclas teclado musical\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Casio Casiotone CT-S300"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 teclas sensibles / 88 contrapesadas",
+    "action": "Touch Response (velocidad MIDI)",
+    "polyphony": "48 a 128 voces",
+    "idealFor": "Estudiantes que buscan expresividad real"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "9 min de lectura",
+  "wordCount": 1795,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La sensibilidad al tacto (Touch Response o Velocity Sensitivity) es la capacidad de un teclado para sonar más suave si pulsas la tecla despacio y más fuerte y brillante si la pulsas con energía. Es vital para aprender porque sin ella todas las notas suenan al mismo volumen robótico, impidiendo desarrollar expresión musical y control de dedos.",
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre teclado sin sensibilidad, con Touch Response y contrapesado",
+    "headers": [
+      "Tipo de teclado",
+      "Control de volumen por tecla",
+      "Resistencia física",
+      "Recomendado para aprender"
+    ],
+    "rows": [
+      [
+        "Sin sensibilidad (On/Off)",
+        "Ninguno; todas las notas suenan igual de fuertes",
+        "Muelle muy blando de juguete",
+        "No recomendado; frena la técnica y el oído"
+      ],
+      [
+        "Sensible al tacto (Touch Response)",
+        "Sí; responde a la velocidad de pulsación (1–127)",
+        "Muelle ligero (tecla semi-blanda)",
+        "Sí, ideal para empezar teclado portátil y pop"
+      ],
+      [
+        "Tecla contrapesada (Hammer Action)",
+        "Sí, con mayor precisión dinámica y tímbrica",
+        "Martillo real, más pesada en graves que en agudos",
+        "Sí, imprescindible para piano clásico y conservatorio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Mejor Control Dinámico",
+      "bestFor": "Principiantes que quieren sensibilidad bien calibrada y 4 curvas de respuesta ajustables",
+      "priceRange": "210 – 255 € / USD",
+      "keySpecs": [
+        "61 teclas con Touch Response (Soft, Medium, Hard, Fixed)",
+        "Muestreo de piano estéreo con cambio de timbre según fuerza",
+        "Entrada de pedal sustain y USB Audio/MIDI"
+      ],
+      "pros": [
+        "Curva de sensibilidad muy natural para ser teclado de muelle",
+        "Permite ajustar la dureza según la fuerza de manos de niños o adultos",
+        "Sonido de piano que gana brillo al tocar fuerte, no solo volumen"
+      ],
+      "cons": [
+        "Al no ser contrapesada, la tecla vuelve rápido si no controlas el dedo",
+        "Pedal sustain se compra por separado"
+      ],
+      "analysis": "El Yamaha PSR-E383 es el referente en teclados de iniciación precisamente por cómo implementa su sensibilidad al tacto. A diferencia de modelos muy baratos que apenas distinguen entre suave y fuerte, el PSR-E383 ofrece cuatro niveles de ajuste (Soft, Medium, Hard y Fixed) y combina la velocidad de pulsación con un cambio real en el brillo del sonido de piano. Si un niño de 7 años tiene poca fuerza en el meñique, puedes configurarlo en modo Soft; cuando gane control, pasas a Medium. Esta flexibilidad lo convierte en una herramienta didáctica excelente para empezar con buen pie.",
+      "queryES": "Yamaha PSR-E383 teclado musical",
+      "queryUS": "Yamaha PSR-E383 portable keyboard"
+    },
+    {
+      "name": "Casio Casiotone CT-S300",
+      "badge": "Sensibilidad Económica",
+      "bestFor": "Quienes buscan el teclado sensible más ligero y asequible sin caer en juguetes",
+      "priceRange": "155 – 195 € / USD",
+      "keySpecs": [
+        "61 teclas estilo piano con Touch Response (2 niveles + Off)",
+        "Peso ultraligero de 3,3 kg con asa integrada",
+        "Compatible con app Casio Music Space"
+      ],
+      "pros": [
+        "Precio muy accesible manteniendo sensibilidad real al tacto",
+        "Teclas con frente cerrado más cómodas que las tipo órgano abierto",
+        "Rueda de Pitch Bend para añadir expresión en sintetizadores"
+      ],
+      "cons": [
+        "Solo ofrece dos niveles de sensibilidad activa (Ligero y Normal)",
+        "Altavoces de 2,5 W x 2 pensados para habitaciones pequeñas"
+      ],
+      "analysis": "El Casio Casiotone CT-S300 marca la línea divisoria entre un teclado de juguete y un instrumento válido para estudiar. Por un precio contenido incluye 61 teclas sensibles al tacto con dos curvas de respuesta seleccionables desde su botón de función, permitiendo trabajar matices de piano (suave) y forte (fuerte) desde el primer día. Aunque su mecánica es ligera y orientada a la portabilidad, responde con fiabilidad cuando acompañas una melodía con acordes suaves en la mano izquierda, evitando que el acompañamiento tape la voz principal.",
+      "queryES": "Casio Casiotone CT-S300",
+      "queryUS": "Casio Casiotone CT-S300 keyboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-traduce-fuerza-en-volumen-y-timbre",
+      "heading": "Qué es la sensibilidad al tacto y cómo traduce tu fuerza en volumen y timbre",
+      "level": 2,
+      "paragraphs": [
+        "Debajo de cada tecla de un teclado con Touch Response hay dos pequeños contactos de goma a distinta altura. Cuando presionas la tecla, el microprocesador mide los milisegundos exactos que tarda tu dedo en bajar desde el primer contacto hasta el segundo.",
+        "Cuanto más rápido bajas la tecla (es decir, con más energía), mayor es el valor numérico que genera el teclado en una escala del 1 al 127. En un buen instrumento, ese número no solo sube el volumen: también activa muestras más brillantes y percusivas, imitando lo que ocurre cuando un macillo golpea con fuerza la cuerda de un piano acústico."
+      ],
+      "bullets": [
+        "Pulsación lenta = sonido cálido, suave y dulce (pianissimo / piano).",
+        "Pulsación media = volumen equilibrado para la melodía principal (mezzoforte).",
+        "Pulsación rápida = ataque brillante y potente para clímax musicales (forte / fortissimo)."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "En terminología MIDI y producción musical, la sensibilidad al tacto se conoce como 'Velocity' (velocidad de pulsación), no por la fuerza estática una vez abajo, sino por la rapidez de bajada."
+      }
+    },
+    {
+      "id": "sensibilidad-vs-teclas-contrapesadas",
+      "heading": "Sensibilidad al tacto vs. teclas contrapesadas: no son lo mismo",
+      "level": 2,
+      "paragraphs": [
+        "Esta es la confusión más habitual al comprar un primer teclado. Que un anuncio diga 'teclas sensibles' no significa que pesen como las de un piano tradicional. La sensibilidad al tacto (Touch Response) es electrónica: mide qué tan rápido bajas la tecla, aunque la tecla sea muy blanda y funcione con un muelle sencillo.",
+        "Las teclas contrapesadas (Hammer Action o Graded Hammer) añaden un sistema físico de contrapesos y martillos debajo de cada tecla para replicar la inercia de un piano acústico. Todo piano contrapesado tiene sensibilidad al tacto, pero muchos teclados portátiles de 61 teclas tienen sensibilidad al tacto sin estar contrapesados."
+      ],
+      "bullets": [
+        "Touch Response (muelle): tecla blanda y rápida, ideal para órgano, sintetizador y principiantes con presupuesto ajustado.",
+        "Semicontrapesada: muelle algo más tenso con pequeño peso pegado bajo la tecla.",
+        "Contrapesada (Hammer Action): resistencia mecánica realista, indispensable para técnica pianística clásica."
+      ],
+      "callout": {
+        "label": "Ojo al comprar",
+        "text": "Si ves un teclado de 61 teclas por menos de 130 € / USD que promete 'tacto de piano', comprueba que especifique literalmente 'Touch Response' o 'Sensible al tacto'; muchos modelos baratos no lo traen."
+      }
+    },
+    {
+      "id": "por-que-teclado-sin-sensibilidad-frena",
+      "heading": "Por qué un teclado sin sensibilidad frena tu oído y tu técnica",
+      "level": 2,
+      "paragraphs": [
+        "Tocar un teclado sin sensibilidad es como hablar siempre gritando o siempre susurrando al mismo volumen. Puedes acertar todas las notas y el ritmo, pero la música sonará plana, mecánica y sin emoción porque no puedes destacar la melodía sobre el acompañamiento.",
+        "Además, genera un mal hábito físico difícil de corregir después: como da igual si aporreas la tecla o la acaricias, el estudiante se acostumbra a golpear con dedos rígidos o a rozar las notas de forma descuidada. Cuando pasa a un piano real o a un teclado sensible, las notas se le escapan descontroladas o algunas ni siquiera suenan."
+      ],
+      "bullets": [
+        "Impide equilibrar manos: no puedes tocar acordes suaves en la izquierda mientras cantas la melodía en la derecha.",
+        "Atrofia el control del peso del brazo y de los dedos débiles (anular y meñique).",
+        "Hace que las dinámicas escritas en cualquier partitura (p, mf, f, crescendo) sean imposibles de practicar."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si ya tienes en casa un teclado antiguo sin sensibilidad, úsalo solo para aprender nombres de notas y acordes básicos, pero da el salto a uno sensible en cuanto puedas."
+      }
+    },
+    {
+      "id": "como-ajustar-curvas-sensibilidad",
+      "heading": "Cómo ajustar las curvas de sensibilidad (Soft, Medium, Hard, Fixed)",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los teclados con Touch Response permiten elegir entre distintas curvas de sensibilidad desde el menú de funciones. Esto adapta la respuesta electrónica del instrumento a tu forma de tocar o a tu edad.",
+        "Por defecto vienen en modo Medium (Normal), que ofrece el equilibrio estándar. Sin embargo, cambiar este ajuste de forma temporal puede ayudarte mucho según quién utilice el teclado o qué sonido hayas seleccionado."
+      ],
+      "bullets": [
+        "Soft (Ligera): alcanza volúmenes altos con menos fuerza; muy útil para niños pequeños de 5 a 8 años.",
+        "Medium (Normal): el estándar para estudiar piano y baladas en casa.",
+        "Hard (Dura): exige pulsar con más firmeza para llegar al forte; ideal si tiendes a tocar demasiado fuerte.",
+        "Fixed / Off: desactiva la sensibilidad; útil únicamente cuando seleccionas sonidos de órgano de iglesia o clavecín, instrumentos que por naturaleza no tienen dinámica por pulsación."
+      ],
+      "callout": {
+        "label": "Truco rápido",
+        "text": "Si practicas con sonidos de órgano Hammond o clavecín, desactivar temporalmente el Touch Response hará que suene mucho más auténtico."
+      }
+    },
+    {
+      "id": "tres-ejercicios-diarios-dinamica",
+      "heading": "Tres ejercicios diarios para controlar la dinámica desde la primera semana",
+      "level": 2,
+      "paragraphs": [
+        "Tener sensibilidad al tacto solo sirve si la entrenas de forma consciente. Durante tus primeros minutos de estudio, dedica un breve calentamiento a escuchar cómo responde cada dedo de forma independiente.",
+        "Notarás enseguida que el pulgar suele sonar demasiado fuerte por naturaleza mientras que el cuarto y quinto dedo tienden a quedarse débiles. Estos tres ejercicios rápidos equilibran ambas manos."
+      ],
+      "bullets": [
+        "La escalera de volumen: toca cinco veces la nota Do empezando casi inaudible y subiendo gradualmente hasta fuerte en la quinta repetición, y luego vuelve a bajar.",
+        "Balance entre manos: mantén un acorde de Do mayor muy suave con la mano izquierda mientras tocas una melodía de cinco notas bien clara y presente con la derecha.",
+        "Control del meñique: toca una escala de cinco dedos en pianissimo extremo intentando que todas las notas suenen exactamente igual de suaves sin que el pulgar destaque."
+      ],
+      "callout": {
+        "label": "Uso de auriculares",
+        "text": "Practicar la dinámica con auriculares o audífonos te permite escuchar micro-variaciones de volumen que a veces pasan desapercibidas con los altavoces pequeños de un portátil."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo asegurarte de que tu primer teclado tiene sensibilidad real",
+    "paragraphs": [
+      "Al revisar fichas técnicas en tiendas online, busca siempre los términos 'Touch Response', 'Sensibilidad al tacto', 'Teclas sensitivas' o 'Velocity Sensitive'. Desconfía de descripciones ambiguas como 'teclas tipo piano' si no mencionan explícitamente la respuesta dinámica.",
+      "Hoy en día, modelos muy contrastados como el Casio CT-S300 (alrededor de 160–190 € / USD) o el Yamaha PSR-E383 (alrededor de 220–250 € / USD) garantizan una sensibilidad fiable. Si tu presupuesto permite pasar a 400 € / USD o más, podrás acceder además a pianos digitales de 88 teclas contrapesadas que suman el peso físico del martillo a la respuesta electrónica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La sensibilidad al tacto se puede activar o desactivar en un teclado?",
+      "answer": "Sí, en prácticamente todos los teclados que la incorporan existe un botón o ajuste de función para activar, graduar (Soft, Medium, Hard) o desactivar (Off/Fixed) la sensibilidad. Esto es muy práctico si en algún momento quieres tocar sonidos de órgano o sintetizador clásico que no llevan dinámica."
+    },
+    {
+      "question": "¿Qué pasa si compro un teclado sin sensibilidad para un niño que empieza?",
+      "answer": "Durante las primeras semanas podrá identificar notas, pero muy pronto no podrá hacer los ejercicios de dinámica (tocar suave o fuerte) que piden todos los profesores y métodos actuales. Además, se acostumbrará a golpear las teclas sin control, lo que le dificultará tocar cualquier piano real."
+    },
+    {
+      "question": "¿Un teclado con sensibilidad al tacto sirve para el conservatorio?",
+      "answer": "Sirve para un primer contacto o para solfeo en casa, pero los conservatorios y escuelas de música exigen teclas contrapesadas de 88 notas (Hammer Action). La sensibilidad al tacto por sí sola no entrena la musculatura necesaria para controlar el peso real de los macillos de un piano."
+    },
+    {
+      "question": "¿Por qué algunas marcas llaman 'Aftertouch' a la sensibilidad?",
+      "answer": "En realidad son cosas distintas. El Touch Response (Velocity) mide la velocidad con la que bajas la tecla al inicio. El Aftertouch, presente solo en sintetizadores avanzados, mide la presión extra que haces con el dedo cuando la tecla ya está abajo para añadir vibrato o abrir un filtro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-teclados-musicales-principiantes",
+    "mejores-teclados-musicales-ninos",
+    "yamaha-psr-e383",
+    "casio-casiotone-ct-s300"
+  ]
+}

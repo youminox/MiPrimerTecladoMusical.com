@@ -1,0 +1,227 @@
+{
+  "id": 289,
+  "slug": "como-conectar-dos-sintetizadores-por-midi-sync",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sintetizadores-arrangers",
+  "title": "Cómo Sincronizar Dos Sintetizadores o Cajas de Ritmos por MIDI Clock",
+  "metaDescription": "Guía práctica en español sobre sincronizar sintetizadores midi clock: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado par",
+  "primaryKeyword": "sincronizar sintetizadores midi clock",
+  "secondaryKeywords": [
+    "sincronizar sintetizadores midi clock paso a paso",
+    "sincronizar sintetizadores midi clock principiantes",
+    "guia sincronizar sintetizadores midi clock",
+    "consejos sintetizadores arrangers"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"sincronizar sintetizadores midi clock\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Korg Minilogue XD",
+    "Yamaha Reface CS"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "37 miniteclas / teclas slim",
+    "action": "Sintetizador polifónico",
+    "polyphony": "4 a 8 voces",
+    "idealFor": "Músicos electrónicos y directos sin ordenador"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1684,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sincronizar dos sintetizadores o una caja de ritmos por MIDI Clock, conecta un cable MIDI de 5 pines desde el puerto MIDI OUT del equipo maestro hasta el puerto MIDI IN del equipo esclavo. Configura el maestro en reloj interno (Internal Clock) enviando Clock TX, y ajusta el esclavo en reloj externo (External/MIDI Sync) filtrando notas entrantes si solo quieres compartir el tempo y el arranque.",
+  "comparisonTable": {
+    "caption": "Configuración estándar de roles Maestro y Esclavo en MIDI Sync",
+    "headers": [
+      "Parámetro MIDI",
+      "Equipo Maestro (Master)",
+      "Equipo Esclavo (Slave)",
+      "Efecto en la práctica"
+    ],
+    "rows": [
+      [
+        "Puerto físico usado",
+        "MIDI OUT (5 pines)",
+        "MIDI IN (5 pines)",
+        "Flujo unidireccional de reloj"
+      ],
+      [
+        "Fuente de reloj (Clock)",
+        "Internal (Interno)",
+        "External / MIDI / Auto",
+        "El esclavo adopta el BPM del maestro"
+      ],
+      [
+        "Transporte (Start/Stop)",
+        "Send Transport / TX ON",
+        "Receive Transport / RX ON",
+        "Ambos arrancan al pulsar Play en el maestro"
+      ],
+      [
+        "Canal MIDI de notas",
+        "Canal 1 (o TX Off si solo sync)",
+        "Canal 2 (distinto al maestro)",
+        "Evita que el maestro dispare sonidos del esclavo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg Minilogue XD",
+      "badge": "Maestro ideal con secuenciador",
+      "bestFor": "Productores de hardware que quieren un sinte polifónico con MIDI DIN, USB y Sync In/Out",
+      "priceRange": "560 – 630 € / USD",
+      "keySpecs": [
+        "Sintetizador híbrido analógico-digital de 4 voces y 37 teclas slim",
+        "Secuenciador por pasos de 16 pasos con automatización de movimiento",
+        "Puertos MIDI IN / OUT de 5 pines, USB-MIDI y Sync In/Out analógico"
+      ],
+      "pros": [
+        "Menú clarísimo para activar Clock Source (Internal/Auto MIDI) y filtro de mensajes",
+        "Incluye tanto MIDI tradicional de 5 pines como puertos Sync jack para equipos Korg Volca",
+        "Osciloscopio OLED en tiempo real que facilita diseñar bajos, pads y arpegios"
+      ],
+      "cons": [
+        "Limitado a 4 voces de polifonía para acordes muy extensos",
+        "Teclas slim algo estrechas para pianistas acostumbrados a tamaño estándar"
+      ],
+      "analysis": "El Korg Minilogue XD es uno de los mejores centros de operaciones para montar un set hardware sin ordenador. Cuenta con puertos MIDI IN y OUT físicos de 5 pines, puerto USB-B y además entradas y salidas analógicas de Sync por minijack compatibles con cajas de ritmos y Pocket Operators. Su menú Global Edit permite decidir con total precisión si quieres que actúe como maestro enviando reloj y arranque a otros equipos, o como esclavo siguiendo el pulso de una caja de ritmos externa. Su secuenciador por pasos y arpegiador quedan clavados al instante al tempo maestro, permitiéndote improvisar líneas de bajo o secuencias ácidas sin preocuparte por descuadres rítmicos.",
+      "queryES": "Korg Minilogue XD sintetizador",
+      "queryUS": "Korg Minilogue XD synthesizer"
+    },
+    {
+      "name": "Yamaha Reface CS",
+      "badge": "Portátil y expresivo en directo",
+      "bestFor": "Tecladistas que buscan un sinte polifónico de 8 voces para capas y arpegios sincronizados",
+      "priceRange": "340 – 390 € / USD",
+      "keySpecs": [
+        "Motor de modelado analógico AN de 8 voces y 37 miniteclas HQ",
+        "Looper de frases integrado con sincronización MIDI",
+        "Conector MIDI breakout (mini-DIN a 5 pines incluido) y USB-MIDI"
+      ],
+      "pros": [
+        "8 voces de polifonía reales, muy superiores a la media en sintes compactos",
+        "Tacto de miniteclas sorprendentemente preciso y altavoces integrados para ensayar",
+        "Funciona con pilas y su looper interno se engancha al reloj MIDI externo"
+      ],
+      "cons": [
+        "Necesita el cable adaptador breakout incluido para usar cables MIDI de 5 pines",
+        "No guarda presets internos sin usar la app Soundmondo"
+      ],
+      "analysis": "El Yamaha Reface CS brilla como segundo sintetizador dentro de una cadena MIDI gracias a sus 8 voces de polifonía y su diseño inmediato de un deslizador por función. Mediante el cable adaptador MIDI incluido en la caja obtienes entrada y salida de 5 pines completa, lo que permite recibir el MIDI Clock de tu caja de ritmos principal para que su looper de frases integrado se mantenga perfectamente alineado con el resto del set. Al carecer de menús complejos, resulta rapidísimo de ajustar en vivo mientras otro sintetizador lleva la base rítmica.",
+      "queryES": "Yamaha Reface CS sintetizador",
+      "queryUS": "Yamaha Reface CS synthesizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-midi-clock-y-como-funciona",
+      "heading": "Qué es exactamente el MIDI Clock y por qué no transmite sonido",
+      "level": 2,
+      "paragraphs": [
+        "Antes de conectar ningún cable, conviene tener clara una regla fundamental: el cable MIDI nunca transporta audio, sino únicamente órdenes digitales. Dentro de esas órdenes existe un pulso especial llamado MIDI Clock, que envía exactamente 24 señales por cada negra musical (24 PPQN) junto a mensajes de Start, Stop y Continue.",
+        "Cuando sincronizas dos sintetizadores por MIDI Clock, no estás mezclando sus sonidos; estás haciendo que los arpegiadores, secuenciadores por pasos y LFO sincronizados de ambos compartan el mismo BPM exacto y arranquen en el primer tiempo del compás."
+      ],
+      "bullets": [
+        "Un cable MIDI estándar de 5 pines transmite señal en una sola dirección: siempre de OUT hacia IN.",
+        "Para escuchar ambos sintetizadores a la vez, seguirás necesitando conectar sus salidas de audio a un mezclador o interfaz."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "El MIDI Clock es un mensaje global sin número de canal: afecta a todo el dispositivo receptor aunque esté configurado en un canal MIDI diferente."
+      }
+    },
+    {
+      "id": "elegir-maestro-y-conectar-cables",
+      "heading": "Paso 1: Define el equipo maestro y realiza el cableado físico",
+      "level": 2,
+      "paragraphs": [
+        "Decide qué instrumento llevará el mando del tempo y del botón Play. Lo más habitual y cómodo es elegir como maestro tu caja de ritmos principal (o el secuenciador central), ya que suele ser la base rítmica sobre la que entran los sintetizadores.",
+        "Toma un cable MIDI DIN de 5 pines y conéctalo en el puerto MIDI OUT del equipo maestro. Lleva el otro extremo al puerto MIDI IN del segundo sintetizador (el esclavo). Si quieres añadir un tercer sintetizador en cadena, conéctalo desde el puerto MIDI THRU del segundo equipo hacia el MIDI IN del tercero."
+      ],
+      "bullets": [
+        "Nunca conectes OUT con OUT ni IN con IN: no habrá comunicación.",
+        "Si un equipo no tiene puerto MIDI THRU físico, busca en su menú la opción 'Soft Thru' o usa una caja MIDI Thru Splitter activa."
+      ],
+      "callout": null
+    },
+    {
+      "id": "configurar-reloj-interno-y-externo",
+      "heading": "Paso 2: Ajusta el reloj interno en el maestro y externo en el esclavo",
+      "level": 2,
+      "paragraphs": [
+        "En el sintetizador maestro, entra en su menú de configuración global o MIDI y asegúrate de que el parámetro 'Clock Source' esté en Internal (Interno) y que la opción 'Clock Send' o 'MIDI Clock TX' esté activada. Así el maestro generará el pulso y lo enviará por su salida OUT.",
+        "En el sintetizador esclavo, busca el parámetro 'Clock Source' o 'Sync' y cámbialo de Internal a External o MIDI. Algunos equipos modernos ofrecen un modo 'Auto': funcionan con su reloj interno cuando están solos y cambian automáticamente a esclavo en cuanto detectan pulsos de reloj entrando por el puerto MIDI IN."
+      ],
+      "bullets": [
+        "Activa también 'Transport Receive' o 'RX Start/Stop' en el esclavo si quieres que su secuenciador arranque solo al pulsar Play en el maestro.",
+        "Si prefieres disparar manualmente el segundo sinte pero manteniendo el mismo tempo, desactiva RX Start/Stop y deja solo el Clock."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si usas modo 'Auto' en el esclavo y al pulsar Play en el maestro no arranca, comprueba que el maestro esté enviando realmente mensajes Start/Stop y no solo Clock continuo."
+      }
+    },
+    {
+      "id": "evitar-que-se-disparen-notas-cruzadas",
+      "heading": "Paso 3: Separa los canales MIDI para evitar notas no deseadas",
+      "level": 2,
+      "paragraphs": [
+        "Un susto muy frecuente al sincronizar dos sintetizadores por primera vez es descubrir que, al tocar una melodía en el teclado maestro, el sintetizador esclavo también suena a la vez. Esto sucede porque el cable MIDI transporta tanto el reloj como las notas si ambos equipos comparten el mismo canal MIDI (por defecto suele ser el canal 1).",
+        "La solución es sencilla: asigna el maestro al canal MIDI 1 y cambia el canal de recepción (MIDI RX Channel) del esclavo al canal 2 o superior. Como el MIDI Clock es global, el esclavo seguirá obedeciendo el tempo perfectamente pero ignorará las notas que toques en el teclado maestro."
+      ],
+      "bullets": [
+        "Otra alternativa es activar el filtro 'MIDI Note Filter' o desactivar 'TX Note' en el maestro si tu equipo lo permite.",
+        "Si escuchas notas colgadas o ecos raros, asegúrate de no haber creado un bucle MIDI conectando dos cables de ida y vuelta."
+      ],
+      "callout": null
+    },
+    {
+      "id": "diferencia-con-usb-midi-y-sync-analogico",
+      "heading": "MIDI DIN frente a USB-MIDI y Sync analógico (CV/Pulse)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos músicos intentan conectar dos sintetizadores directamente entre sí usando un cable USB-B a USB-C. Salvo excepciones muy concretas con función USB Host integrada, dos sintetizadores no pueden comunicarse directamente por USB sin un ordenador o un convertidor USB MIDI Host en medio.",
+        "Por otro lado, si tienes equipos compactos como Korg Volca o Arturia MicroFreak, verás puertos minijack etiquetados como 'Sync In/Out'. Ese sistema envía pulsos eléctricos analógicos de reloj (sin notas ni transporte complejo) y funciona de maravilla para sincronizar tempo puro, aunque el MIDI DIN de 5 pines sigue siendo mucho más completo y estándar."
+      ],
+      "bullets": [
+        "Para conectar por USB sin PC necesitas una caja USB MIDI Host independiente.",
+        "Si usas un mezclador o interfaz con MIDI, un DAW como Ableton Live puede actuar como reloj maestro para toda la mesa."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué buscar en un sintetizador si quieres montar un set sincronizado",
+    "paragraphs": [
+      "Si estás ampliando tu equipo para tocar sin ordenador, comprueba siempre que los sintetizadores que compres incluyan puertos MIDI DIN de 5 pines completos (IN y OUT, y si es posible THRU), o al menos adaptadores oficiales incluidos en la caja. Muchos modelos ultracompactos actuales solo traen USB-MIDI, lo que te obligará a gastar dinero extra en un hub USB MIDI Host.",
+      "También es muy práctico elegir al menos un instrumento con secuenciador o arpegiador con ajuste 'Clock: Auto' y una pequeña mesa de mezclas de 4 a 6 canales para sumar las salidas de audio de todos tus equipos en unos mismos monitores o auriculares."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo sincronizar dos sintetizadores solo con un cable USB entre ellos?",
+      "answer": "En la inmensa mayoría de casos no. Los puertos USB de los sintetizadores son dispositivos periféricos (USB Device) que necesitan un ordenador o una caja especial llamada USB MIDI Host para intercambiar datos entre sí. Para unir dos sintes directamente necesitas cables MIDI de 5 pines."
+    },
+    {
+      "question": "¿Qué pasa si el esclavo va un poco adelantado o atrasado respecto al maestro?",
+      "answer": "Con conexión directa por cable MIDI de 5 pines la latencia es prácticamente imperceptible (alrededor de 1 milisegundo). Si notas descuadre, suele deberse a que encadenaste demasiados equipos por MIDI Thru sin caja divisora activa o a un ajuste de Swing distinto en uno de los secuenciadores."
+    },
+    {
+      "question": "¿El MIDI Clock también sincroniza el cambio de sonido o solo el tempo?",
+      "answer": "El MIDI Clock solo sincroniza el tempo y la rejilla rítmica (junto con Start/Stop). Si además quieres que al cambiar de canción en el maestro el esclavo cambie de preset automáticamente, deberás activar el envío y recepción de mensajes Program Change en el mismo canal MIDI."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sintetizadores-principiantes",
+    "korg-minilogue-xd",
+    "pianos-sintetizadores-korg",
+    "sintetizadores-analogicos-economicos"
+  ]
+}

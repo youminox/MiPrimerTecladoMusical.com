@@ -1,0 +1,244 @@
+{
+  "id": 246,
+  "slug": "pedales-triple-pedal-piano-digital",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "pedales-soportes-accesorios",
+  "title": "Unidades de Triple Pedal para Piano Digital: Compatibilidad y Modelos",
+  "metaDescription": "Comparativa actualizada de triple pedal piano digital en Amazon: tabla técnica, pros y contras de Roland KPD-70, Yamaha LP-1, Casio SP-34 y guía de compra.",
+  "primaryKeyword": "triple pedal piano digital",
+  "secondaryKeywords": [
+    "triple pedal piano digital amazon",
+    "triple pedal piano digital precio",
+    "triple pedal piano digital calidad precio",
+    "roland kpd-70",
+    "yamaha lp-1"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en \"triple pedal piano digital\" evaluando Roland KPD-70, Yamaha LP-1, Casio SP-34 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Roland KPD-70",
+    "Yamaha LP-1",
+    "Casio SP-34"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "Accesorio 3 pedales",
+    "action": "Damper / Sostenuto / Soft",
+    "polyphony": "Soporta medio pedal",
+    "idealFor": "Estudiantes de piano clásico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1727,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las unidades de triple pedal para piano digital NO son universales: cada fabricante utiliza un conector multipin propietario. Si tienes un Roland FP-30X necesitas el Roland KPD-70 (junto al mueble KSC-70); si tienes un Yamaha P-125 o P-225 necesitas el Yamaha LP-1 (o LP-5A según modelo); y si usas Casio Privia PX-S1100 o PX-S3100 la unidad compatible es la Casio SP-34 portátil.",
+  "comparisonTable": {
+    "caption": "Tabla de compatibilidad y características de unidades de triple pedal",
+    "headers": [
+      "Modelo de pedalera",
+      "Pianos compatibles",
+      "Tipo de instalación",
+      "Medio pedal (Half-damper)"
+    ],
+    "rows": [
+      [
+        "Roland KPD-70",
+        "Roland FP-30 / FP-30X",
+        "Fija al mueble Roland KSC-70",
+        "Sí (progresivo)"
+      ],
+      [
+        "Yamaha LP-1",
+        "Yamaha P-125 / P-125a / P-515 / DGX-670",
+        "Fija al mueble Yamaha L-125 / L-515",
+        "Sí (progresivo)"
+      ],
+      [
+        "Casio SP-34",
+        "Casio PX-S1000 / PX-S1100 / PX-S3000 / PX-S3100 / CDP-S360",
+        "Portátil independiente (en el suelo)",
+        "Sí (progresivo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland KPD-70",
+      "badge": "Estándar para Roland FP-30X",
+      "bestFor": "Dueños de Roland FP-30 o FP-30X con mueble KSC-70",
+      "priceRange": "105 – 130 € / USD",
+      "keySpecs": [
+        "3 pedales metálicos (Damper, Sostenuto, Soft)",
+        "Detección continua de medio pedal",
+        "Disponible en negro y blanco a juego con el piano"
+      ],
+      "pros": [
+        "Pedales con resistencia progresiva muy cercana a un piano de cola",
+        "No se desliza jamás al quedar atornillada a los laterales del mueble",
+        "Permite funciones extra como pasar páginas de partituras en apps"
+      ],
+      "cons": [
+        "No funciona sin el soporte de madera Roland KSC-70",
+        "No es compatible con el Roland FP-10"
+      ],
+      "analysis": "La Roland KPD-70 transforma el Roland FP-30X portátil en un piano de estudio doméstico completo. Al ir fijada a la base de madera KSC-70, la altura y separación respecto al suelo son exactas, evitando que el conjunto baile cuando aplicas fuerza en pasajes rápidos. Su pedal derecho ofrece detección continua de medio pedal, lo que permite limpiar parcialmente la resonancia sin cortar el sonido de golpe, una técnica fundamental en repertorio romántico e impresionista. Antes de comprarla, verifica que ya tienes el mueble KSC-70, porque esta barra no puede apoyarse suelta en el suelo.",
+      "queryES": "Roland KPD-70 triple pedal",
+      "queryUS": "Roland KPD-70 pedal unit"
+    },
+    {
+      "name": "Yamaha LP-1",
+      "badge": "Referencia para Yamaha Serie P",
+      "bestFor": "Usuarios de Yamaha P-125, P-515 o DGX-670 con soporte de madera",
+      "priceRange": "75 – 95 € / USD",
+      "keySpecs": [
+        "3 pedales estilo piano acústico (Sustain, Sostenuto, Soft)",
+        "Conector propietario Yamaha DIN rectangular",
+        "Soporte de medio pedal en el damper"
+      ],
+      "pros": [
+        "Precio muy competitivo para ser una unidad fija de tres pedales",
+        "Construcción sólida con acabado metálico cromado",
+        "Incluye soporte para medio pedal con buena dosificación"
+      ],
+      "cons": [
+        "Requiere el mueble oficial L-125 o L-515 para instalarse",
+        "Ojo: el nuevo Yamaha P-145 y P-225 usan el LP-5A o LP-1 según versión; revisa el manual"
+      ],
+      "analysis": "El Yamaha LP-1 es la barra de tres pedales diseñada para acoplarse a los soportes de madera de la serie P y DGX compatibles. A diferencia de los pedales sueltos con cable largo, aquí la barra queda rígida entre las dos patas laterales del mueble, ofreciendo la postura ergonómica exacta para estudiar conservatorio o música moderna. Su tacto es firme y silencioso, y el pedal derecho responde con suavidad al medio pedal para lograr transiciones armónicas limpias. Asegúrate siempre de comprobar el código exacto de tu piano Yamaha antes de hacer el pedido.",
+      "queryES": "Yamaha LP-1 unidad 3 pedales",
+      "queryUS": "Yamaha LP-1 3-pedal unit"
+    },
+    {
+      "name": "Casio SP-34",
+      "badge": "Mejor Triple Pedal Portátil",
+      "bestFor": "Estudiantes con Casio Privia PX-S1100 / S3100 que usan soporte en X o Z",
+      "priceRange": "85 – 110 € / USD",
+      "keySpecs": [
+        "Unidad portátil autónoma de 3 pedales",
+        "Base pesada con goma antideslizante",
+        "Compatible con medio pedal"
+      ],
+      "pros": [
+        "No necesitas comprar mueble de madera para tener los 3 pedales",
+        "Peso y base de goma que evitan que se mueva al tocar",
+        "Fácil de transportar si llevas tu Casio Privia a ensayos"
+      ],
+      "cons": [
+        "Conector exclusivo de Casio (no sirve para Roland ni Yamaha)",
+        "Los pedales sobresalen un poco menos que en un piano de mueble"
+      ],
+      "analysis": "La Casio SP-34 resuelve uno de los grandes inconvenientes de los pianos portátiles: tener que comprar un mueble fijo solo para disfrutar de tres pedales. Esta unidad pesada se apoya directamente en el suelo y se conecta mediante un único cable al puerto trasero de los Casio PX-S1000, PX-S1100, PX-S3000, PX-S3100 y CDP-S360. Gracias a su base de goma adherente y su peso equilibrado, se mantiene en su sitio incluso sobre parquet o tarima. Es la opción más versátil si quieres estudiar técnica clásica completa sin renunciar a guardar o transportar tu piano.",
+      "queryES": "Casio SP-34 triple pedal",
+      "queryUS": "Casio SP-34 3-pedal unit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "para-que-sirve-cada-uno-de-los-3-pedales",
+      "heading": "Para qué sirve exactamente cada uno de los tres pedales",
+      "level": 2,
+      "paragraphs": [
+        "Muchos estudiantes compran una unidad de tres pedales sin saber exactamente qué función cumple cada palanca, usando el pedal derecho el 99% del tiempo. Conocer los tres te ayuda a decidir si realmente necesitas la barra completa ahora o si te basta con un buen pedal de sustain individual.",
+        "De derecha a izquierda, el pedal derecho es el Damper o Sustain (mantiene sonando todas las notas que tocas); el pedal central es el Sostenuto (mantiene solo las notas que ya tenías pulsadas al pisarlo, dejando secas las siguientes); y el pedal izquierdo es el Soft o Una Corda (suaviza el timbre y reduce el volumen ligeramente para pasajes muy delicados)."
+      ],
+      "bullets": [
+        "Pedal derecho (Sustain/Damper): imprescindible desde el primer mes en cualquier estilo.",
+        "Pedal izquierdo (Soft/Una Corda): muy útil en música clásica, romántica y baladas íntimas.",
+        "Pedal central (Sostenuto): usado en repertorio clásico avanzado, Debussy, Rachmaninoff o música contemporánea."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "La función más valiosa de estas pedaleras oficiales no es el pedal central, sino el soporte de medio pedal (half-damper) del pedal derecho."
+      }
+    },
+    {
+      "id": "regla-de-oro-de-compatibilidad",
+      "heading": "La regla de oro de compatibilidad: por qué no son universales",
+      "level": 2,
+      "paragraphs": [
+        "Mientras que un pedal de sustain simple usa un conector jack estándar de 6,3 mm (y como mucho tiene un interruptor de polaridad), las unidades de triple pedal utilizan un cable plano o conector DIN multipin propietario que transmite señales continuas independientes para los tres pedales.",
+        "Eso significa que un Yamaha LP-1 nunca encajará en un Roland FP-30X ni en un Casio PX-S1100. Incluso dentro de la misma marca hay diferencias generacionales: por ejemplo, el Yamaha P-145 y P-225 utilizan la unidad LP-5A o LP-1 según el modelo exacto, y el Roland FP-10 no admite triple pedal porque carece de puerto multipin."
+      ],
+      "bullets": [
+        "Revisa la parte trasera o inferior de tu piano: busca un conector rectangular o redondo multipin etiquetado como PEDAL UNIT.",
+        "Si tu piano solo tiene una entrada jack de 6,3 mm llamada SUSTAIN / DAMPER, no admite triple pedalera oficial.",
+        "Verifica si la pedalera requiere el soporte de madera del fabricante (como KPD-70 y LP-1) o si es autónoma de suelo (como Casio SP-34)."
+      ]
+    },
+    {
+      "id": "diferencia-entre-triple-pedal-fijo-y-portatil",
+      "heading": "Triple pedal fijo al mueble vs. triple pedal portátil de suelo",
+      "level": 2,
+      "paragraphs": [
+        "Las unidades fijas como Roland KPD-70 o Yamaha LP-1 se atornillan a los costados del mueble de madera oficial. Su gran ventaja es la ergonomía total: los pedales quedan siempre a la distancia exacta de tus pies, nunca se mueven de sitio y el cableado queda oculto por detrás.",
+        "En cambio, una unidad portátil como la Casio SP-34 (o la Roland RPU-3 para modelos superiores como FP-60X/FP-90X) descansa directamente en el suelo. Es ideal si tienes un soporte en X o Z plegable, si tocas en directo o si no quieres ocupar el espacio permanente de un mueble."
+      ],
+      "bullets": [
+        "Fijo al mueble: máxima estabilidad, estética de piano vertical y altura reglamentaria.",
+        "Portátil de suelo: compatible con soportes plegables, fácil de guardar y transportar.",
+        "Sobre suelos muy lisos, una unidad portátil se beneficia enormemente de una alfombra fina debajo."
+      ]
+    },
+    {
+      "id": "que-es-el-medio-pedal-y-por-que-importa",
+      "heading": "Qué es el medio pedal (half-damper) y cuándo lo notarás",
+      "level": 2,
+      "paragraphs": [
+        "Los pedales baratos de interruptor funcionan como un botón de encendido/apagado: o mantienen el sonido al 100% o lo cortan al 0%. En un piano acústico real, cuando bajas el pedal solo hasta la mitad, los apagadores rozan las cuerdas dejando una resonancia controlada.",
+        "Las tres pedaleras analizadas en esta guía integran potenciómetros continuos en el pedal derecho capaces de leer posiciones intermedias. Al tocar obras de Chopin, Debussy o bandas sonoras modernas, el medio pedal evita que las armonías se embarren sin perder el calor del sustain."
+      ],
+      "bullets": [
+        "Permite sostener notas graves mientras limpias ligeramente la melodía aguda.",
+        "Aporta un control expresivo imposible con un pedal interruptor de plástico.",
+        "Requiere unos días de práctica para educar la sensibilidad del tobillo."
+      ]
+    },
+    {
+      "id": "errores-al-instalar-y-comprar",
+      "heading": "Errores habituales al comprar e instalar tu triple pedalera",
+      "level": 2,
+      "paragraphs": [
+        "El error más caro y frecuente es comprar el Roland KPD-70 o el Yamaha LP-1 pensando que se pueden apoyar en el suelo sin el mueble. Al llegar la caja, descubres que la barra viene con escuadras metálicas pensadas para atornillarse a los laterales de madera y que sin el soporte se vuelca hacia adelante al pisarla.",
+        "Otro fallo habitual al instalarlo es conectar el cable con el piano encendido o no apretar el tornillo estabilizador inferior que toca el suelo. Conecta siempre el cable multipin con el piano apagado para que el procesador calibre correctamente la posición de reposo de los pedales al arrancar."
+      ],
+      "bullets": [
+        "Confirma en el manual de tu piano el código exacto de la pedalera compatible.",
+        "Enchufa el pedal siempre antes de encender el piano digital.",
+        "No pises los pedales durante los 3 segundos de arranque del instrumento."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido según el piano digital que tengas en casa",
+    "paragraphs": [
+      "La elección de una unidad de triple pedal viene dictada al 100% por tu modelo de piano. Si tienes un Roland FP-30 o FP-30X y quieres estudiar con tacto de mueble, compra el conjunto de soporte KSC-70 + pedalera Roland KPD-70.",
+      "Si tu piano es un Yamaha P-125 o DGX-670 con su mueble oficial, el Yamaha LP-1 es la pieza exacta al mejor precio. Y si tienes un Casio Privia PX-S1100 o PX-S3100 y valoras poder mover el piano sin atarte a un mueble de madera, la Casio SP-34 es la solución más práctica del mercado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un triple pedal en el Roland FP-10 o Yamaha P-45?",
+      "answer": "No. Tanto el Roland FP-10 como el Yamaha P-45 únicamente disponen de una entrada jack estándar de 6,3 mm para un solo pedal de sustain (damper). No cuentan con el conector multipin necesario para unidades de tres pedales."
+    },
+    {
+      "question": "¿Existen pedales triples universales que sirvan para cualquier marca?",
+      "answer": "No para conexión directa al piano mediante un solo cable propietario. Existen modelos como el M-Audio SP-Triple o StudioLogic VFP3 que usan conectores jack separados y están pensados para teclados maestros o controladores de escenario con múltiples entradas de pedal configurables, no para pianos domésticos estándar."
+    },
+    {
+      "question": "¿Vale la pena comprar los 3 pedales si soy principiante?",
+      "answer": "Durante el primer año de aprendizaje prácticamente solo usarás el pedal derecho de sustain. Sin embargo, si ya estás comprando el mueble oficial de tu piano o sabes que vas a estudiar repertorio clásico de conservatorio, añadir la triple pedalera desde el inicio te ahorra comprar dos veces y mejora la estabilidad del conjunto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-soportes-teclado-piano-digital",
+    "mejores-pedales-sustain-universales-piano",
+    "mejores-banquetas-piano-teclado",
+    "mejores-auriculares-piano-digital"
+  ]
+}

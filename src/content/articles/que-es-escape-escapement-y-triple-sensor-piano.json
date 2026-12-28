@@ -1,0 +1,233 @@
+{
+  "id": 82,
+  "slug": "que-es-escape-escapement-y-triple-sensor-piano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Qué Son el Escape (Escapement) y el Triple Sensor en un Piano Digital",
+  "metaDescription": "Guía práctica en español sobre que es triple sensor y escape piano: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para ",
+  "primaryKeyword": "que es triple sensor y escape piano",
+  "secondaryKeywords": [
+    "que es triple sensor y escape piano paso a paso",
+    "que es triple sensor y escape piano principiantes",
+    "guia que es triple sensor y escape piano",
+    "consejos pianos digitales portatiles"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"que es triple sensor y escape piano\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Roland FP-10",
+    "Yamaha P-145"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "Doble o Triple Sensor + Escape",
+    "polyphony": "64 a 96 voces",
+    "idealFor": "Compradores de piano digital que comparan fichas técnicas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "9 min de lectura",
+  "wordCount": 1845,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El triple sensor en un piano digital añade un tercer punto de detección bajo cada tecla para permitir repetir notas rápidamente sin esperar a que la tecla suba del todo arriba. El escape (escapement) es una ligera muesca táctil al bajar la tecla suavemente que imita la desconexión mecánica del martillo en un piano de cola acústico, mejorando el control del pianissimo.",
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre doble sensor, triple sensor y escape en pianos digitales",
+    "headers": [
+      "Característica",
+      "Doble sensor sin escape",
+      "Triple sensor con escape",
+      "Impacto real al tocar"
+    ],
+    "rows": [
+      [
+        "Repetición rápida de nota",
+        "La tecla debe subir casi entera para rearmarse",
+        "Reactiva la nota a mitad de recorrido",
+        "Clave en trinos rápidos y notas repetidas"
+      ],
+      [
+        "Sensación mecánica (clic)",
+        "Bajada lisa y continua hasta el fondo",
+        "Pequeño escalón sutil al pulsar muy suave",
+        "Replica el tacto de un piano de cola"
+      ],
+      [
+        "Control del pianissimo (pp)",
+        "Bueno, depende del peso y la curva",
+        "Más preciso al frenar justo antes del fondo",
+        "Ayuda en repertorio clásico expresivo"
+      ],
+      [
+        "Ejemplo popular en Amazon",
+        "Yamaha P-145 (acción GHC)",
+        "Roland FP-10 (acción PHA-4 Standard)",
+        "Ambos válidos, distinta filosofía"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland FP-10",
+      "badge": "Triple Sensor + Escape",
+      "bestFor": "Estudiantes que buscan la mecánica más completa y realista en gama de entrada",
+      "priceRange": "410 – 475 € / USD",
+      "keySpecs": [
+        "Acción PHA-4 Standard de 88 teclas contrapesadas",
+        "Triple sensor de alta resolución y simulación de escape",
+        "Superficie Ivory Feel con textura mate antideslizante"
+      ],
+      "pros": [
+        "Incluye triple sensor y escape en un rango de precio muy accesible",
+        "Excelente respuesta en repeticiones rápidas y pasajes con pedal sostenido",
+        "Tacto firme que prepara bien los dedos si alternas con pianos acústicos"
+      ],
+      "cons": [
+        "Acción algo más pesada que la media; puede cansar al principio a niños muy pequeños",
+        "Altavoces de 2 x 6 W orientados hacia abajo, justos para salas grandes"
+      ],
+      "analysis": "El Roland FP-10 es el modelo más famoso por democratizar el triple sensor y el escape en un piano digital portátil de entrada. Gracias a su acción PHA-4 Standard, puedes repetir una misma tecla sin levantar el dedo por completo y notarás esa sutil muesca mecánica característica cuando tocas muy suave. Para estudiantes de conservatorio o adultos que priorizan fidelidad mecánica frente a altavoces potentes, sigue siendo una apuesta dificilísima de batir.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    },
+    {
+      "name": "Yamaha P-145",
+      "badge": "Doble Sensor Ligero",
+      "bestFor": "Principiantes y aficionados que prefieren pulsación ágil, cuerpo compacto y timbre Yamaha",
+      "priceRange": "430 – 495 € / USD",
+      "keySpecs": [
+        "Acción GHC (Graded Hammer Compact) de 88 teclas",
+        "Doble sensor optimizado para respuesta rápida",
+        "Muestreo de piano de cola Yamaha CFIIIS"
+      ],
+      "pros": [
+        "Bajada de tecla más fluida y menos pesada para sesiones largas",
+        "Chasis muy compacto y ligero (11.1 kg) para transportar",
+        "Sonido de piano brillante y claro nada más encenderlo"
+      ],
+      "cons": [
+        "No incluye tercer sensor ni simulación de escape mecánico",
+        "Polifonía de 64 voces correcta para estudio, aunque inferior a gamas superiores"
+      ],
+      "analysis": "El Yamaha P-145 demuestra que no tener triple sensor ni escape no convierte a un piano en malo ni mucho menos. Su teclado GHC de doble sensor tiene un retorno ágil que responde sin problemas a la inmensa mayoría de piezas pop, rock y repertorio clásico de primeros cursos. Muchos principiantes prefieren esta pulsación más ligera y sin escalón mecánico frente a teclados con escape más duros.",
+      "queryES": "Yamaha P-145 piano digital",
+      "queryUS": "Yamaha P-145 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-triple-sensor-piano-digital",
+      "heading": "Qué es el triple sensor y cómo mide la velocidad de tus dedos",
+      "level": 2,
+      "paragraphs": [
+        "En un piano digital no hay cuerdas ni martillos golpeando metal; hay sensores ópticos o contactos de goma debajo de cada tecla que miden cuánto tarda la tecla en bajar desde arriba hasta abajo. Con esa velocidad, el chip calcula el volumen y el brillo del sonido. Un teclado estándar de doble sensor mide el paso por dos puntos (uno arriba y otro abajo) para calcular esa velocidad.",
+        "El triple sensor añade un tercer punto de lectura intermedio. ¿Para qué sirve en la práctica? En un piano de doble sensor, si quieres repetir la misma nota muy rápido (como en un trino o en un acompañamiento veloz), tienes que dejar que la tecla suba casi por completo para que vuelva a activarse. Con tres sensores, el sistema detecta que estás pulsando de nuevo a mitad del recorrido ascendente y dispara la nota otra vez sin cortar el sonido anterior de forma artificial."
+      ],
+      "bullets": [
+        "Sensor 1 (superior): detecta el inicio del movimiento y el apagado de la nota.",
+        "Sensor 2 (intermedio): permite el redisparo rápido sin soltar la tecla del todo.",
+        "Sensor 3 (inferior): cierra la medición exacta de velocidad para calcular la dinámica."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "El triple sensor no hace que el piano suene más fuerte; su ventaja real es la continuidad en repeticiones rápidas de la misma tecla y en el control del legato con pedal."
+      }
+    },
+    {
+      "id": "que-es-el-escape-escapement",
+      "heading": "Qué es el escape (escapement) y por qué notas un pequeño clic",
+      "level": 2,
+      "paragraphs": [
+        "En un piano acústico de cola real, cuando pulsas una tecla, un mecanismo empuja el martillo hacia la cuerda. Justo unos milímetros antes de que el martillo toque la cuerda, una pieza llamada escape libera el martillo para que golpee libremente y rebote hacia atrás, evitando que se quede pegado ahogando la vibración. Si presionas una tecla de un piano de cola muy despacio, sentirás una ligera resistencia y un pequeño salto justo antes del fondo.",
+        "En los pianos digitales, el escape (también llamado let-off) es una pequeña muesca física en el mecanismo plástico de la tecla que imita esa misma sensación. No produce ningún sonido eléctrico adicional por sí solo, pero le da a tu dedo una referencia táctil física de dónde está el punto de liberación del sonido."
+      ],
+      "bullets": [
+        "Solo se percibe cuando bajas la tecla despacio o tocas en matiz pianissimo.",
+        "En pasajes rápidos o fuertes, el dedo atraviesa ese punto sin apenas notarlo.",
+        "No es un defecto de fabricación: si compras un Roland FP-10 y sientes un escalón suave al fondo, es su sistema de escape."
+      ]
+    },
+    {
+      "id": "cuando-se-nota-de-verdad-al-tocar",
+      "heading": "Cuándo se nota de verdad en la práctica (y cuándo da igual)",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ser honestos: durante los primeros seis a doce meses de aprendizaje, un estudiante principiante rara vez aprovecha el triple sensor en repeticiones ultrarrápidas. Si tocas baladas pop, acordes sencillos o métodos de iniciación, un buen teclado de doble sensor como el Yamaha P-145 o el Casio CDP-S110 responde con total naturalidad.",
+        "Donde sí marca la diferencia el triple sensor es a partir de nivel intermedio, en repertorio clásico (estudios de Czerny, sonatas de Mozart o Beethoven con notas repetidas, Debussy) o en música latina y jazz con figuras rápidas sobre la misma tecla. El escape, por su parte, ayuda a educar el control del peso del brazo para tocar pasajes suaves sin que se queden notas mudas."
+      ],
+      "bullets": [
+        "Música pop, cantautor y acordes básicos: el doble sensor cumple sobradamente.",
+        "Repertorio clásico, conservatorio y técnica avanzada: el triple sensor aporta un plus claro.",
+        "Alternancia con pianos acústicos de escuela: el escape facilita la transición física."
+      ]
+    },
+    {
+      "id": "mitos-comunes-sobre-sensores",
+      "heading": "Tres mitos habituales al leer fichas técnicas de pianos digitales",
+      "level": 2,
+      "paragraphs": [
+        "El marketing de los fabricantes a veces lleva a confusión. El primer mito es creer que cualquier teclado con triple sensor tiene automáticamente mejor tacto que uno de doble sensor. En realidad, la geometría de la tecla (longitud del pivote), el material del contrapeso y la amortiguación al fondo influyen mucho más en la comodidad que el número de sensores.",
+        "El segundo mito es pensar que el doble sensor no permite repetir notas rápido. Los teclados modernos de doble sensor tienen puntos de reactivación muy bien ajustados y permiten tocar con agilidad; simplemente exigen levantar un poco más el dedo que un sistema de tres sensores. El tercer mito es confundir el escape con la tecla contrapesada: puedes tener escape sin que eso signifique que la tecla sea más dura o más blanda."
+      ],
+      "bullets": [
+        "Longitud del pivote y retorno del martillo pesan más en la sensación global que el número de sensores.",
+        "Un doble sensor bien calibrado supera a un triple sensor con mecánica tosca.",
+        "El escape simula un detalle táctil del piano de cola, no aumenta la polifonía ni el volumen."
+      ],
+      "callout": {
+        "label": "Consejo de compra",
+        "text": "Prueba si prefieres la bajada firme con escape de Roland (PHA-4) o la bajada lisa y ágil de Yamaha (GHC). Ambos sistemas son fiables; la comodidad de tus muñecas manda."
+      }
+    },
+    {
+      "id": "como-comprobarlo-en-tienda-o-casa",
+      "heading": "Cómo comprobar en 10 segundos si tu piano tiene escape y triple sensor",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes un piano digital o vas a probar uno en una tienda, puedes verificar ambas tecnologías al instante sin abrir ningún manual. Para comprobar el escape, apaga el piano o baja el volumen a cero y presiona lentamente una tecla blanca hasta el fondo: si notas una micro-resistencia que cede justo antes de llegar abajo, tiene simulación de escape.",
+        "Para comprobar el triple sensor, enciende el piano, pulsa una tecla hasta el fondo y, sin dejar que suba hasta su posición de reposo (mantenla bajada a mitad de recorrido), vuelve a pulsarla repetidamente con el mismo dedo. Si la nota vuelve a sonar con limpieza cada vez que bajas desde esa mitad de camino, estás ante un sistema de triple sensor."
+      ],
+      "bullets": [
+        "Prueba del escape: volumen a cero, bajada lenta buscando la muesca previa al fondo.",
+        "Prueba del triple sensor: repite la nota manteniendo la tecla a medio recorrido sin soltar del todo.",
+        "Si la nota solo suena al dejar subir la tecla casi arriba del todo, es doble sensor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Merece la pena pagar más por triple sensor y escape?",
+    "paragraphs": [
+      "En el mercado actual no siempre tienes que pagar más por estas prestaciones: el Roland FP-10 incluye triple sensor y escape por un precio similar al de competidores de doble sensor como el Yamaha P-145. Por tanto, la decisión no es solo de presupuesto, sino de preferencia táctil y sonido.",
+      "Si estudias piano clásico con profesor o vienes de un acústico, el triple sensor y el escape del Roland FP-10 o del FP-30X te darán una referencia física más fiel. Si buscas un piano portátil ligero, con timbre cálido y pulsación algo más dócil para tocar pop, bandas sonoras o estudiar sin fatiga, el Yamaha P-145 seguirá siendo una elección excelente durante años."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El triple sensor hace que el piano tenga más polifonía?",
+      "answer": "No directamente. La polifonía depende del procesador de sonido (por ejemplo, 64, 96 o 256 voces). Sin embargo, como el triple sensor permite repetir notas muy rápido sin cortar el sonido anterior, se combina muy bien con polifonías amplias para que no desaparezcan notas cuando usas el pedal."
+    },
+    {
+      "question": "¿Un principiante nota la diferencia entre doble y triple sensor?",
+      "answer": "Durante los primeros meses apenas se nota en piezas lentas o acordes básicos. Empiezas a apreciarlo cuando tocas trinos, arpegios rápidos o piezas donde la misma tecla debe repetirse varias veces seguidas manteniendo el legato."
+    },
+    {
+      "question": "¿El clic del escape puede resultar molesto o ruidoso?",
+      "answer": "No hace ruido por sí mismo; es una sensación puramente táctil en la yema del dedo y solo se percibe al bajar la tecla muy despacio. Al tocar a velocidad normal o con auriculares ni siquiera se oye, aunque el golpe general de cualquier tecla contrapesada siempre transmite algo de vibración al suelo."
+    },
+    {
+      "question": "¿Qué modelos económicos incluyen triple sensor y escape en Amazon?",
+      "answer": "El representante más popular en gama de entrada es el Roland FP-10 (y su hermano mayor Roland FP-30X), ambos con acción PHA-4 Standard. En gamas ligeramente superiores también destacan modelos de Kawai como el ES120 por su equilibrio mecánico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

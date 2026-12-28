@@ -1,0 +1,256 @@
+{
+  "id": 111,
+  "slug": "donner-dep-10",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Donner DEP-10: Análisis del 88 Semicontrapesadas para Empezar",
+  "metaDescription": "Análisis a fondo de Donner DEP-10: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "donner dep-10 opiniones",
+  "secondaryKeywords": [
+    "donner dep-10 opiniones amazon",
+    "donner dep-10 opiniones precio",
+    "donner dep-10 opiniones calidad precio",
+    "donner dep-10",
+    "alesis recital"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"donner dep-10 opiniones\" evaluando Donner DEP-10, Alesis Recital, Donner DEP-20 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Donner DEP-10",
+    "Alesis Recital",
+    "Donner DEP-20"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas tamaño estándar",
+    "action": "Semicontrapesada sensible al tacto",
+    "polyphony": "128 voces",
+    "idealFor": "Principiantes con presupuesto ajustado y uso ocasional"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "11 min de lectura",
+  "wordCount": 2106,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Donner DEP-10 es un teclado de 88 teclas semicontrapesadas pensado para quienes buscan el formato completo de piano sin superar los 250 € o dólares. Cumple bien para aprender acordes, lectura básica y práctica doméstica con auriculares, aunque su mecanismo de muelles no sustituye el contrapeso de martillo graduado si tu objetivo es estudiar piano clásico a medio plazo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Donner DEP-10 frente a sus rivales directos de gama económica",
+    "headers": [
+      "Modelo",
+      "Tipo de teclado",
+      "Polifonía",
+      "Altavoces y peso"
+    ],
+    "rows": [
+      [
+        "Donner DEP-10",
+        "88 teclas semicontrapesadas",
+        "128 voces",
+        "2 x 25 W · 8,6 kg"
+      ],
+      [
+        "Alesis Recital",
+        "88 teclas semicontrapesadas",
+        "128 voces",
+        "2 x 20 W · 7,1 kg"
+      ],
+      [
+        "Donner DEP-20",
+        "88 teclas contrapesadas (martillo)",
+        "128 voces",
+        "2 x 25 W · 13,5 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donner DEP-10",
+      "badge": "Protagonista",
+      "bestFor": "Adultos y jóvenes que quieren 88 teclas económicas para probar en casa",
+      "priceRange": "200 – 250 € / USD",
+      "keySpecs": [
+        "88 teclas semicontrapesadas de tamaño completo",
+        "Polifonía de 128 voces y 8 sonidos integrados",
+        "Altavoces estéreo de 25 W + 25 W",
+        "Salida de auriculares, USB-MIDI y pedal de sustain incluido"
+      ],
+      "pros": [
+        "Rango completo de 88 teclas a un precio muy contenido",
+        "Altavoces potentes de 25 W por canal para tocar en salón",
+        "Incluye pedal de sustain básico y atril en la caja"
+      ],
+      "cons": [
+        "Acción semicontrapesada con retorno por muelle, no de martillo",
+        "Solo 8 tonos disponibles y sin pantalla LED informativa",
+        "El pedal incluido es ligero y tiende a deslizarse en suelo liso"
+      ],
+      "analysis": "El Donner DEP-10 destaca por ofrecer 88 teclas de tamaño estándar en una franja de precio donde casi todo lo demás se queda en 61 teclas. Al tocarlo, la respuesta es claramente semicontrapesada: tiene más resistencia que un teclado de iniciación ultraligero, pero sigue usando resortes bajo la tecla, por lo que el retorno es rápido y uniforme en todo el registro. Su polifonía de 128 voces evita cortes molestos al usar el pedal de sustain en arpegios largos o capas de piano con cuerdas. En sonido, los dos altavoces de 25 W sorprenden por volumen y cuerpo en una habitación mediana, aunque el timbre principal de piano acústico pierde algo de naturalidad en las octavas más agudas si se escucha con auriculares o audífonos de estudio. Incorpora USB-MIDI para conectarlo a ordenadores o tabletas con apps de aprendizaje, entrada auxiliar para pistas de acompañamiento y modo Dual o Split. Es una puerta de entrada honesta si el presupuesto manda y quieres comprobar si el hábito de estudiar cuaja antes de invertir en un piano digital con acción de martillo.",
+      "queryES": "Donner DEP 10 piano digital 88 teclas",
+      "queryUS": "Donner DEP 10 88 key semi weighted digital piano"
+    },
+    {
+      "name": "Alesis Recital",
+      "badge": "Alternativa directa",
+      "bestFor": "Quienes priorizan ligereza para moverlo y compatibilidad con apps educativas",
+      "priceRange": "220 – 260 € / USD",
+      "keySpecs": [
+        "88 teclas semicontrapesadas ajustables en sensibilidad",
+        "Polifonía de 128 voces y 5 voces integradas",
+        "Altavoces de 20 W + 20 W y funcionamiento a pilas",
+        "Modo lección para dividir el teclado en dos zonas iguales"
+      ],
+      "pros": [
+        "Muy ligero (7,1 kg) y admite pilas tipo D para tocar sin enchufe",
+        "Modo Lección muy práctico para clases presenciales",
+        "Construcción limpia con controles intuitivos"
+      ],
+      "cons": [
+        "Solo trae 5 sonidos básicos",
+        "No incluye pedal de sustain en el paquete estándar"
+      ],
+      "analysis": "El Alesis Recital es el rival histórico del Donner DEP-10 y comparte prácticamente la misma filosofía: 88 teclas semicontrapesadas de tamaño completo pensadas para no asustar al bolsillo. Su gran ventaja práctica es el peso contenido de poco más de 7 kilos y la posibilidad de alimentarlo con seis pilas D, algo poco habitual en instrumentos de 88 teclas. El tacto resulta ligeramente más blando que el del DEP-10, lo que facilita ejercicios rápidos a principiantes absolutos, aunque ofrece tres niveles de sensibilidad a la pulsación. Sus altavoces de 20 W suenan nítidos a volumen medio, pero hay que tener en cuenta que normalmente tendrás que comprar el pedal de sustain aparte.",
+      "queryES": "Alesis Recital piano digital 88 teclas",
+      "queryUS": "Alesis Recital 88 key digital piano"
+    },
+    {
+      "name": "Donner DEP-20",
+      "badge": "Salto a contrapeso real",
+      "bestFor": "Estudiantes que pueden estirar el presupuesto para tener acción de martillo",
+      "priceRange": "320 – 380 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas con acción de martillo graduada",
+        "Polifonía de 128 voces y 238 sonidos integrados",
+        "Pantalla LCD retroiluminada y 200 ritmos",
+        "Altavoces de 25 W + 25 W"
+      ],
+      "pros": [
+        "Tacto contrapesado real, mucho más cercano a un piano acústico",
+        "Gran variedad de sonidos y ritmos con pantalla clara",
+        "Permite adquirir mueble de madera y triple pedalera"
+      ],
+      "cons": [
+        "Pesa 13,5 kg, bastante menos portátil que el DEP-10",
+        "Cuesta alrededor de un 45 % más que su hermano menor"
+      ],
+      "analysis": "Si estás mirando el Donner DEP-10 pero dudas sobre si las teclas semicontrapesadas se te quedarán cortas en seis meses, el Donner DEP-20 es el escalón lógico dentro de la misma marca. Aquí ya encontramos teclas con acción de martillo graduada: más pesadas en los graves y más ligeras en los agudos, exactamente como un piano acústico. Esa diferencia mecánica transforma por completo el desarrollo de la fuerza en los dedos y el control de la dinámica suave y fuerte. Además añade pantalla LCD, 238 timbres y acompañamientos automáticos, aunque sube a 13,5 kg y requiere un soporte en X reforzado o su mueble dedicado.",
+      "queryES": "Donner DEP 20 piano digital contrapesado",
+      "queryUS": "Donner DEP 20 88 key weighted digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tacto-y-construccion-del-donner-dep-10",
+      "heading": "Tacto semicontrapesado y calidad de construcción: qué esperar al poner las manos",
+      "level": 2,
+      "paragraphs": [
+        "El primer contacto con el Donner DEP-10 deja clara su propuesta: ofrecer un chasis estilizado de plástico ABS mate con acabados sobrios y teclas de tamaño completo de ancho estándar. A diferencia de los teclados baratos de 61 teclas con teclas tipo caja hueca, aquí las teclas tienen el frente cerrado y una ligera resistencia inicial que ayuda a no disparar notas por accidente al apoyar los dedos.",
+        "Conviene entender bien qué significa semicontrapesado. En lugar de pequeños martillos basculantes bajo cada tecla, el DEP-10 emplea un sistema de muelles calibrados. Esto hace que la tecla oponga cierta fuerza al bajar, pero rebote más rápido y con menos inercia que un piano contrapesado real. Para pop, baladas, acordes de acompañamiento o lectura inicial funciona con soltura; en cambio, si vas a estudiar obras de conservatorio con pasajes pianissimo muy controlados, notarás el límite del mecanismo."
+      ],
+      "bullets": [
+        "Dimensiones aproximadas de 133 cm de ancho por 29 cm de fondo: cabe bien en escritorios amplios.",
+        "Peso de 8,6 kg: manejable por una sola persona para guardarlo bajo la cama o en un armario.",
+        "Tres curvas de sensibilidad táctil seleccionables para adaptar la respuesta a tu fuerza."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Un teclado semicontrapesado no tiene pesos graduados: las teclas graves pesan igual que las agudas. Si buscas desarrollar técnica pianística clásica desde el primer día, prioriza un modelo con acción de martillo como el DEP-20 o el Roland FP-10."
+      }
+    },
+    {
+      "id": "sonido-polifonia-y-altavoces",
+      "heading": "Sonido, polifonía de 128 voces y rendimiento de los altavoces",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos donde el Donner DEP-10 suele sorprender en las reseñas de Amazon es en su sistema de amplificación. Monta dos altavoces de 25 W cada uno orientados hacia arriba, una cifra superior a la media de teclados portátiles de iniciación. En un dormitorio o sala de estar no tendrás que pasar del 60 % del volumen para escuchar con claridad y sin distorsión.",
+        "En cuanto al banco de sonidos, incluye 8 timbres esenciales: piano acústico, piano brillante, piano eléctrico, órgano de iglesia, clavecín, vibráfono, cuerdas y guitarra. El sonido de piano principal tiene un ataque agradable en el registro medio, pero con unos auriculares o audífonos cerrados de buena calidad se percibe que la muestra es sencilla y con menos armónicos que modelos de gama media de Yamaha o Roland. Sus 128 voces de polifonía garantizan que ninguna nota se corte al pisar el pedal."
+      ],
+      "bullets": [
+        "Incluye efecto de reverberación (reverb) y chorus ajustables para dar ambiente al piano.",
+        "Función Dual para superponer piano y cuerdas, y modo Split para dividir el teclado.",
+        "Metrónomo integrado con varios compases, imprescindible para estudiar ritmo desde cero."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Aunque los altavoces de 25 W suenan fuerte, practica siempre que puedas con auriculares abiertos o semiabiertos de diadema: apreciarás mejor la dinámica entre notas suaves y fuertes sin molestar en casa."
+      }
+    },
+    {
+      "id": "conectividad-y-aplicaciones",
+      "heading": "Conectividad, USB-MIDI y compatibilidad con apps de aprendizaje",
+      "level": 2,
+      "paragraphs": [
+        "En la parte trasera encontramos todo lo necesario para estudiar en casa sin complicaciones. Dispone de puerto USB tipo B (USB-MIDI) para conectarlo a un ordenador, tableta o teléfono mediante un adaptador OTG. De este modo puedes usar plataformas interactivas como Simply Piano, Flowkey, Skoove o grabar pistas en programas como GarageBand, Reaper o Logic Pro.",
+        "También incluye salida estéreo de audio (jack de 6,35 mm), toma de auriculares frontal o trasera accesible para tocar en silencio y entrada auxiliar para reproducir bases musicales desde el móvil a través de los altavoces del teclado. Lo único que echamos en falta es conectividad Bluetooth MIDI inalámbrica, aunque en este rango de precio el cable USB sigue siendo la norma más estable y sin latencia."
+      ],
+      "bullets": [
+        "Puerto USB-MIDI plug & play sin necesidad de instalar drivers complejos.",
+        "Entrada de pedal de sustain de 6,35 mm compatible con pedales universales con interruptor de polaridad.",
+        "Entrada AUX IN para acompañar canciones directamente desde tu teléfono."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién sí merece la pena el Donner DEP-10 y quién debería evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "La decisión de comprar el Donner DEP-10 depende por completo de tu presupuesto máximo y de tus expectativas a un año vista. Si tienes un límite estricto por debajo de los 250 € o dólares y necesitas obligatoriamente 88 teclas porque quieres tocar canciones completas con ambas manos sin quedarte sin octavas, es una de las compras más lógicas de Amazon.",
+        "Por el contrario, si ya sabes que vas a apuntarte a clases de piano clásico, o si puedes ahorrar un poco más hasta llegar a los 330–400 €, dar el salto a un modelo contrapesado real como el Donner DEP-20, el Yamaha P-145 o el Roland FP-10 te ahorrará tener que cambiar de instrumento al cabo de pocos meses."
+      ],
+      "bullets": [
+        "Sí es para ti si: buscas un primer teclado de 88 teclas económico, tocas pop/acordes o quieres un segundo teclado ligero para llevar de viaje.",
+        "No es para ti si: estudias repertorio clásico exigente, buscas sensación de piano de pared real o necesitas cientos de ritmos de acompañamiento."
+      ]
+    },
+    {
+      "id": "accesorios-recomendados-donner-dep-10",
+      "heading": "Accesorios que realmente mejoran la experiencia con el DEP-10",
+      "level": 2,
+      "paragraphs": [
+        "El Donner DEP-10 viene en la caja con adaptador de corriente, atril para partituras y un pedal de sustain rectangular muy básico. Para evitar malas posturas de muñeca y espalda desde la primera semana, el primer accesorio imprescindible es un soporte en X doble (más estable que el sencillo para sus 133 cm de largo) junto con una banqueta o banco regulable en altura.",
+        "El segundo cambio que marca una diferencia inmediata es sustituir el pedal incluido por un pedal de sustain tipo piano metálico (como el M-Audio SP-2 o el Donner DSP-001). Su base de goma evita que salga volando por el suelo y su recorrido imita el de un piano real, ayudándote a limpiar el sonido al cambiar de acorde."
+      ],
+      "bullets": [
+        "Soporte en X doble reforzado para evitar balanceos al tocar acordes en los extremos.",
+        "Banqueta acolchada regulable para mantener el antebrazo paralelo al teclado.",
+        "Pedal de sustain metálico tipo piano con interruptor de polaridad.",
+        "Funda acolchada de 88 teclas si piensas guardarlo o transportarlo con frecuencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida: cómo saber si el Donner DEP-10 encaja contigo",
+    "paragraphs": [
+      "Antes de añadir el Donner DEP-10 al carrito en Amazon España o Amazon US, mide el espacio disponible: 88 teclas ocupan algo más de 1,30 metros de ancho. Si tu escritorio es pequeño y no tienes sitio para un soporte independiente, quizá te convenga valorar un teclado de 61 o 76 teclas como el Yamaha NP-35.",
+      "Comprueba también las ofertas de packs que suelen incluir soporte, banqueta y auriculares: a menudo el lote completo cuesta poco más que el teclado suelto, aunque asegúrate de que el soporte sea de doble barra para garantizar estabilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Donner DEP-10 tiene teclas contrapesadas de verdad?",
+      "answer": "No. El Donner DEP-10 cuenta con 88 teclas semicontrapesadas con sistema de muelles. Ofrecen mayor resistencia que un teclado de iniciación estándar y son sensibles a la fuerza con la que tocas, pero no incorporan acción de martillo graduada como un piano digital de gama superior."
+    },
+    {
+      "question": "¿Sirve el Donner DEP-10 para conectar a Simply Piano o Flowkey?",
+      "answer": "Sí. Dispone de salida USB-MIDI trasera compatible con ordenadores, iPad y dispositivos Android mediante el cable o adaptador adecuado. Las aplicaciones reconocen cada nota que tocas al instante para corregir tu ritmo y afinación."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Donner DEP-10 y el Donner DEP-20?",
+      "answer": "La diferencia principal está en el mecanismo del teclado y los sonidos. El DEP-10 es semicontrapesado, pesa 8,6 kg y tiene 8 tonos; el DEP-20 incluye teclas contrapesadas con acción de martillo graduada, pesa 13,5 kg, añade pantalla LCD y ofrece 238 sonidos."
+    },
+    {
+      "question": "¿El Donner DEP-10 funciona con pilas o solo enchufado?",
+      "answer": "El Donner DEP-10 funciona únicamente conectado a la corriente eléctrica mediante el adaptador de 12V incluido. Si necesitas un teclado de 88 teclas que funcione con pilas para tocar en exteriores, el Alesis Recital sí admite pilas tipo D."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

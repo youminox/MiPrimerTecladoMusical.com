@@ -1,0 +1,218 @@
+{
+  "id": 176,
+  "slug": "tecla-piano-digital-suena-fuerte-o-no-suena-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Por Qué una Tecla Suena Siempre al Máximo o Deja de Sonar (Soluciones)",
+  "metaDescription": "Guía práctica en español sobre tecla piano suena muy fuerte solucion: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado.",
+  "primaryKeyword": "tecla piano suena muy fuerte solucion",
+  "secondaryKeywords": [
+    "tecla piano suena muy fuerte solucion paso a paso",
+    "tecla piano suena muy fuerte solucion principiantes",
+    "guia tecla piano suena muy fuerte solucion",
+    "consejos pianos digitales portatiles"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"tecla piano suena muy fuerte solucion\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Roland FP-10",
+    "Yamaha P-145"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "Pianos digitales y teclados sensibles",
+    "action": "Diagnóstico de sensores de goma",
+    "polyphony": "Aplica a Roland, Yamaha, Casio y Korg",
+    "idealFor": "Dueños de pianos digitales con fallo en una tecla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1850,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una sola tecla de tu piano digital suena siempre al máximo volumen (velocidad MIDI 127) o deja de sonar por completo, casi nunca está rota la electrónica principal: el 95% de las veces es suciedad, polvo o desgaste en uno de los dos contactos de la tira de goma conductiva bajo esa tecla. Antes de abrir el piano, descarta ajustes de sensibilidad o volumen y, si el fallo persiste en una tecla fija, limpia las pistas de carbono con alcohol isopropílico o sustituye la tira de goma.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el síntoma exacto de tu piano digital",
+    "headers": [
+      "Síntoma observado",
+      "Causa más probable",
+      "Dificultad de solución",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Todas las teclas suenan al máximo sin dinámica",
+        "Curva de sensibilidad en modo Fixed",
+        "Muy fácil (10 segundos)",
+        "Restaurar Touch Sensitivity a Normal"
+      ],
+      [
+        "Una sola tecla suena siempre al 100% (fortísimo)",
+        "Primer contacto de goma sucio o rasgado",
+        "Media (requiere abrir chasis)",
+        "Limpiar pista con alcohol isopropílico"
+      ],
+      [
+        "Una sola tecla no suena nada o falla a veces",
+        "Segundo contacto sucio o goma desplazada",
+        "Media (requiere abrir chasis)",
+        "Limpiar goma y PCB o cambiar tira"
+      ],
+      [
+        "Una octava entera o patrón repetido no suena",
+        "Cable plano (ribbon) flojo o diodo dañado",
+        "Alta (técnico especializado)",
+        "Revisar conectores internos o SAT"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland FP-10",
+      "badge": "Referencia en Durabilidad",
+      "bestFor": "Quienes buscan renovar su piano con un mecanismo de triple sensor muy fiable",
+      "priceRange": "410 – 475 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard con triple sensor",
+        "Motor de sonido SuperNATURAL Piano con 96 voces",
+        "Bluetooth MIDI y puerto USB para ordenador o tablet"
+      ],
+      "pros": [
+        "Triple sensor detecta repeticiones rápidas sin perder notas",
+        "Tacto con escape y acabado Ivory Feel muy resistente",
+        "Excelente disponibilidad de repuestos y servicio técnico"
+      ],
+      "cons": [
+        "Altavoces de 2 x 6W justos si tocas en salones muy grandes",
+        "Sin salida de línea L/R dedicada (solo minijack de auriculares)"
+      ],
+      "analysis": "Si estás sufriendo fallos de sensores en un teclado económico antiguo o buscas un piano portátil construido para aguantar años de estudio diario, el Roland FP-10 es una de las apuestas más seguras del mercado. Su acción PHA-4 Standard incorpora un sistema de triple sensor debajo de cada tecla, lo que no solo mejora la precisión al tocar trinos y notas repetidas sin soltar del todo la tecla, sino que ofrece una construcción mecánica más robusta que los teclados de gama baja con tiras de goma expuestas al polvo. Es el estándar recomendado por muchos profesores para evitar problemas prematuros de respuesta desigual.",
+      "queryES": "Roland FP-10 piano digital 88 teclas",
+      "queryUS": "Roland FP-10 88 key digital piano"
+    },
+    {
+      "name": "Yamaha P-145",
+      "badge": "Alternativa Sólida",
+      "bestFor": "Principiantes que valoran un chasis ligero y la fiabilidad histórica de Yamaha",
+      "priceRange": "420 – 490 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHC (Graded Hammer Compact)",
+        "Motor de piano CFIIIS con 64 voces de polifonía",
+        "USB Audio/MIDI integrado y diseño ultracompacto de 11,1 kg"
+      ],
+      "pros": [
+        "Muy fácil de transportar y guardar si tienes poco espacio",
+        "Sonido de piano de cola Yamaha limpio y brillante",
+        "Red de repuestos oficial Yamaha muy accesible en todo el mundo"
+      ],
+      "cons": [
+        "Mecanismo de doble sensor (suficiente para empezar, menos rápido que PHA-4)",
+        "No incluye Bluetooth integrado"
+      ],
+      "analysis": "El Yamaha P-145 sustituye al legendario P-45 estrenando el teclado compacto GHC y manteniendo la conocida fiabilidad de la marca japonesa. Un punto muy práctico a largo plazo es que Yamaha fabrica sus tiras de goma de contacto con estándares muy consistentes y es fácil conseguir repuestos originales tras muchos años de uso. Si tu teclado actual ya tiene demasiados fallos acumulados y no compensa la reparación, dar el salto al P-145 te garantiza un instrumento estable, ligero y con conexión USB Audio directa.",
+      "queryES": "Yamaha P-145 piano digital 88 teclas",
+      "queryUS": "Yamaha P-145 88 key digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-sensor-de-velocidad",
+      "heading": "Por qué una sola tecla suena al máximo: el secreto de los dos contactos",
+      "level": 2,
+      "paragraphs": [
+        "Para entender por qué una tecla defectuosa suena siempre a todo volumen (como si la golpearas con un martillo) mientras las demás responden suave, hay que saber cómo mide la fuerza un piano digital. Debajo de cada tecla hay una pequeña cúpula de goma con dos contactos internos de carbono colocados a distinta altura, como dos interruptores escalonados.",
+        "Al pulsar la tecla, primero se cierra el contacto superior y milisegundos después se cierra el contacto inferior. El procesador del piano mide el tiempo exacto que tarda la tecla en ir del primer contacto al segundo: si tarda mucho, toca piano (suave); si tarda poquísimo, toca forte (fuerte). Cuando entra una mota de polvo en el primer contacto y deja de registrarse, el piano no sabe cuándo empezó a bajar la tecla; al llegar al segundo contacto calcula un tiempo cercano a cero milisegundos y dispara la nota al máximo volumen (velocidad 127)."
+      ],
+      "bullets": [
+        "Si falla el contacto 1 (superior): la tecla suena siempre al 100% de volumen.",
+        "Si falla el contacto 2 (inferior): la tecla queda completamente muda.",
+        "Si hay suciedad parcial: la nota suena a veces sí y a veces no, o con saltos bruscos."
+      ]
+    },
+    {
+      "id": "comprobaciones-antes-de-abrir-el-piano",
+      "heading": "3 comprobaciones rápidas antes de desmontar nada",
+      "level": 2,
+      "paragraphs": [
+        "Antes de coger un destornillador o llamar al servicio técnico, realiza estas tres pruebas sencillas en dos minutos para asegurarte de que no se trata de un error de configuración o de un bloqueo temporal del software interno.",
+        "Primero, comprueba si el fallo ocurre en una sola tecla o en todas: si todas suenan igual de fuerte, has activado por accidente la sensibilidad fija (Fixed Touch) o estás usando un sonido de órgano o clavecín que por naturaleza no tiene dinámica. Segundo, realiza un Factory Reset (reinicio de fábrica) consultando el manual de tu modelo. Tercero, conecta unos auriculares para descartar que sea una vibración mecánica del altavoz resonando con esa frecuencia concreta."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si tu piano digital está todavía dentro del periodo de garantía legal (2 o 3 años según el país), NO abras el chasis por tu cuenta: contacta con la tienda o el servicio técnico oficial para que sustituyan la tira de sensores sin anular la garantía."
+      }
+    },
+    {
+      "id": "limpieza-paso-a-paso-sin-danar-el-teclado",
+      "heading": "Cómo limpiar las tiras de goma paso a paso (si está fuera de garantía)",
+      "level": 2,
+      "paragraphs": [
+        "Si tu teclado ya está fuera de garantía y te sientes cómodo con un destornillador, la limpieza de las tiras de goma suele resolver el problema en menos de una hora sin gastar apenas dinero. Desenchufa el piano de la corriente, busca un vídeo específico de desmontaje de tu modelo exacto en YouTube y organiza los tornillos por tamaño en cuencos o sobre un cartón etiquetado.",
+        "Una vez llegues a la placa verde (PCB) debajo de las teclas, retira con suavidad la tira de goma de la zona afectada —suelen venir en bloques de 12 notas (una octava)—. Limpia tanto los puntos negros de carbono de la goma como los contactos dorados o negros de la placa usando un bastoncillo de algodón humedecido en alcohol isopropílico al 99%. Muy importante: nunca frotes con fuerza ni uses alcohol común de farmacia con aceites o agua, y nunca apliques sprays limpiacontactos agresivos sobre las pistas de carbono porque pueden disolver la capa conductora."
+      ],
+      "bullets": [
+        "Usa exclusivamente alcohol isopropílico puro y bastoncillos sin pelusa.",
+        "Deja secar completamente al aire durante 10 minutos antes de volver a montar.",
+        "Evita tocar las almohadillas de carbono con los dedos: la grasa natural de la piel aísla el contacto."
+      ]
+    },
+    {
+      "id": "cuando-cambiar-la-tira-de-goma-completa",
+      "heading": "Cuándo limpiar no basta y toca cambiar la tira de contacto",
+      "level": 2,
+      "paragraphs": [
+        "La limpieza con alcohol isopropílico devuelve la vida al 80% de las teclas fallidas por polvo, pelos de mascota o humedad ambiental. Sin embargo, si al levantar la tira de goma ves que una de las pequeñas cúpulas está rajada o aplastada de forma permanente (algo típico tras años tocando con mucha fuerza o en teclas muy usadas como el Do central), limpiar no servirá de nada porque la goma ha perdido su retorno elástico.",
+        "Por suerte, las tiras de goma de recambio (contact strips) para marcas como Yamaha, Roland, Casio o Korg cuestan entre 10 y 25 € / USD en tiendas especializadas de repuestos musicales. Si vas a abrir un piano con más de 6 o 7 años de uso, muchos técnicos recomiendan sustituir directamente la tira de la octava afectada (o incluso todas si tocas a diario) para olvidarte del problema durante otra década."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "La mejor prevención cuesta cero euros: cubre siempre tu piano digital con una funda de tela o guardapolvo cuando termines de estudiar. El 90% de los fallos de sensores empiezan por polvo acumulado entre las rendijas de las teclas."
+      }
+    },
+    {
+      "id": "practicas-para-evitar-que-vuelva-a-ocurrir",
+      "heading": "Hábitos sencillos para proteger los sensores de tu piano en casa",
+      "level": 2,
+      "paragraphs": [
+        "Además de usar un cubreteclado cuando no estés tocando, hay otros tres enemigos silenciosos de los contactos internos: los líquidos, las migas y la humedad extrema. Evita colocar tazas de café o vasos de agua en los extremos del piano o sobre la mesa contigua; una sola gota que se cuele por el hueco lateral puede provocar un cortocircuito en la matriz de diodos de la placa.",
+        "También conviene no golpear las teclas con rabia o con objetos duros, y mantener el instrumento lejos de radiadores directos o ventanas donde le dé el sol de lleno, ya que el calor acelera el endurecimiento y agrietamiento de las tiras de silicona conductiva."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene reparar y cuándo es momento de renovar el teclado",
+    "paragraphs": [
+      "Si tienes un piano digital contrapesado de marca reconocida (como un Roland FP, Yamaha P, Casio Privia o Korg LP) y solo falla una o dos teclas, reparar o limpiar la tira de goma merece totalmente la pena: por menos de 30 € en repuestos (o unos 70-100 € en servicio técnico) recuperas el instrumento al 100%.",
+      "En cambio, si el fallo aparece en un teclado antiguo de gama muy básica sin teclas contrapesadas y además presenta problemas de altavoces o placa base, el coste de la reparación puede acercarse al precio de un instrumento nuevo moderno. En ese caso, modelos actuales como el Roland FP-10 o el Yamaha P-145 ofrecen sensores más avanzados y varios años de garantía por delante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué una tecla de mi piano suena fuerte aunque la toque muy suave?",
+      "answer": "Porque el primer contacto de goma (el superior) bajo esa tecla está sucio, oxidado o dañado y no detecta cuándo empieza a bajar la tecla. Al activarse solo el segundo contacto al final del recorrido, el procesador interpreta que la tecla bajó instantáneamente y reproduce la nota a volumen máximo (velocidad 127)."
+    },
+    {
+      "question": "¿Puedo usar spray WD-40 o limpiacontactos normal en los sensores del piano?",
+      "answer": "Nunca uses WD-40 ni sprays lubricantes multiusos: dejan residuos aceitosos que arruinan las gomas conductoras y atraen el polvo el doble de rápido. Usa únicamente alcohol isopropílico puro al 99% aplicado con un bastoncillo de algodón sobre la placa y las gomitas."
+    },
+    {
+      "question": "¿Cuánto cuesta arreglar una tecla que no suena en un servicio técnico?",
+      "answer": "Si solo requiere desmontaje y limpieza interna, suele costar entre 50 y 90 € / USD dependiendo de la ciudad y la complejidad de desmontaje del modelo. Si hay que pedir una tira de goma nueva al fabricante, el recambio suma entre 15 y 30 € / USD adicionales."
+    },
+    {
+      "question": "¿Por qué solo falla cuando toco suave y sí suena si golpeo fuerte?",
+      "answer": "Es el síntoma clásico de suciedad incipiente en el contacto de goma: cuando presionas suave, la película de polvo impide que el carbono haga puente eléctrico en la placa; cuando golpeas fuerte, la presión extra deforma más la goma y logra atravesar momentáneamente la suciedad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

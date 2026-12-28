@@ -1,0 +1,237 @@
+{
+  "id": 12,
+  "slug": "yamaha-p-145",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Yamaha P-145: Análisis Completo, Teclado GHC y Opiniones",
+  "metaDescription": "Análisis a fondo de Yamaha P-145: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "yamaha p-145 analisis",
+  "secondaryKeywords": [
+    "yamaha p-145 analisis amazon",
+    "yamaha p-145 analisis precio",
+    "yamaha p-145 analisis calidad precio",
+    "yamaha p-145",
+    "roland fp-10"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"yamaha p-145 analisis\" evaluando Yamaha P-145, Roland FP-10, Casio CDP-S110 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Yamaha P-145",
+    "Roland FP-10",
+    "Casio CDP-S110"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas",
+    "action": "Contrapesada GHC (Graded Hammer Compact)",
+    "polyphony": "64 voces",
+    "idealFor": "Estudiantes desde cero y pisos con poco espacio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "10 min de lectura",
+  "wordCount": 2016,
+  "requiresImage": true,
+  "image": "/images/articles/yamaha-p-145.webp",
+  "imageAlt": "Piano digital Yamaha P-145 de 88 teclas contrapesadas en acabado negro sobre soporte de madera en un rincón de estudio doméstico",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Yamaha P-145 es la renovación directa del mítico P-45 y el piano digital portátil de 88 teclas contrapesadas más equilibrado para empezar en casa. Su nuevo teclado GHC reduce la profundidad del chasis sin perder resistencia gradual de graves a agudos, incorpora el muestreo del piano de cola Yamaha CFIIIS y añade USB audio/MIDI integrado para grabar o usar apps sin interfaz externa.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Yamaha P-145 frente a sus dos rivales directos",
+    "headers": [
+      "Modelo",
+      "Acción de teclado",
+      "Polifonía / Sonidos",
+      "Altavoces y conectividad"
+    ],
+    "rows": [
+      [
+        "Yamaha P-145",
+        "88 teclas GHC contrapesadas",
+        "64 voces / 10 sonidos",
+        "2 x 7 W / USB Audio+MIDI, salida auriculares"
+      ],
+      [
+        "Roland FP-10",
+        "88 teclas PHA-4 Standard con escape",
+        "96 voces / 15 sonidos",
+        "2 x 6 W / Bluetooth MIDI, USB MIDI"
+      ],
+      [
+        "Casio CDP-S110",
+        "88 teclas Scaled Hammer Action II",
+        "64 voces / 10 sonidos",
+        "2 x 8 W / USB MIDI, entrada Aux In, pilas AA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha P-145",
+      "badge": "Protagonista del análisis",
+      "bestFor": "Estudiantes de piano clásico o moderno que buscan fiabilidad Yamaha y chasis ultracompacto",
+      "priceRange": "415 – 475 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHC",
+        "Motor de sonido Yamaha CFIIIS",
+        "Polifonía de 64 voces y 10 timbres",
+        "USB to Host con audio y MIDI",
+        "Peso de 11,1 kg"
+      ],
+      "pros": [
+        "Chasis más corto y estilizado que el antiguo P-45, cabe en escritorios estrechos",
+        "Interfaz USB Audio/MIDI directa para grabar en ordenador o tablet sin tarjeta de sonido",
+        "Sonido de piano acústico brillante y definido, ideal para estudiar técnica y repertorio pop"
+      ],
+      "cons": [
+        "No incluye Bluetooth MIDI ni Bluetooth Audio de serie",
+        "El pedal de sustain incluido es un interruptor plástico básico que conviene sustituir pronto"
+      ],
+      "analysis": "El Yamaha P-145 ocupa el puesto que durante años perteneció al P-45, y lo hace resolviendo dos demandas históricas: el tamaño del mueble y la conectividad moderna. Al sustituir el mecanismo GHS por el nuevo GHC (Graded Hammer Compact), Yamaha ha logrado recortar varios centímetros de profundidad y dejar el peso en apenas 11,1 kilos, manteniendo una graduación de peso muy convincente entre el registro grave y el agudo. En la práctica, las teclas blancas tienen un tacto liso y uniforme, mientras que las negras presentan un acabado mate que evita que los dedos resbalen en pasajes rápidos. El timbre principal, heredado del piano de cola Yamaha CFIIIS, ofrece un ataque claro y unos agudos cantarines que ayudan mucho a escuchar errores de articulación desde la primera semana. Además, el puerto USB trasero transmite tanto datos MIDI como señal de audio estéreo digital, de modo que puedes conectarlo por cable a un iPad o portátil para usar Smart Pianist, Flowkey o grabar maquetas limpias sin cables adicionales. Sus altavoces traseros de 7 W por canal proyectan un sonido equilibrado hacia la pared, suficiente para practicar en un dormitorio o salón pequeño sin saturar, consolidándose como una compra segura y duradera para cualquier estudiante.",
+      "queryES": "Yamaha P-145 piano digital",
+      "queryUS": "Yamaha P-145 digital piano"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Mejor tacto de tecla",
+      "bestFor": "Quienes priorizan una pulsación firme y cercana al piano acústico desde el primer día",
+      "priceRange": "390 – 450 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard con escape",
+        "Motor SuperNATURAL Piano",
+        "Polifonía de 96 voces",
+        "Bluetooth MIDI integrado"
+      ],
+      "pros": [
+        "Teclado PHA-4 con textura marfil y mecanismo de escape, referencia absoluta en su precio",
+        "Polifonía de 96 voces y Bluetooth MIDI sin cables para apps educativas",
+        "Respuesta dinámica muy expresiva en pianissimos"
+      ],
+      "cons": [
+        "Altavoces de 6 W algo más apagados en volumen alto",
+        "Botones físicos escasos, exige usar la app para varios ajustes"
+      ],
+      "analysis": "El Roland FP-10 sigue siendo el rival más serio del Yamaha P-145 gracias a su teclado PHA-4 Standard. A diferencia de la acción GHC del Yamaha, el mecanismo de Roland ofrece un ligero clic de escape al bajar la tecla despacio y una superficie texturizada tipo marfil que absorbe mejor la humedad de los dedos. Su polifonía sube a 96 voces frente a las 64 del P-145, un detalle útil si estudias piezas con mucho pedal de resonancia o capas de cuerdas. Eso sí, el FP-10 carece de transmisión de audio por USB y su amplificación de 2 x 6 W suena algo más contenida cuando tocas sin auriculares en una sala amplia.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    },
+    {
+      "name": "Casio CDP-S110",
+      "badge": "Alternativa ultracompacta",
+      "bestFor": "Estudiantes con presupuesto ajustado o que necesitan llevar el teclado a ensayos con pilas",
+      "priceRange": "330 – 385 € / USD",
+      "keySpecs": [
+        "88 teclas Scaled Hammer Action II",
+        "Polifonía de 64 voces",
+        "Funciona con 6 pilas AA o adaptador",
+        "Peso de 10,5 kg"
+      ],
+      "pros": [
+        "Precio notablemente más bajo que Yamaha y Roland",
+        "Solo 23,2 cm de profundidad y opción de alimentación por pilas",
+        "Entrada auxiliar minijack para reproducir música externa por sus altavoces"
+      ],
+      "cons": [
+        "Recorrido de tecla algo más corto y ruidoso al retorno",
+        "El timbre de piano principal tiene menos profundidad armónica"
+      ],
+      "analysis": "El Casio CDP-S110 compite en la franja económica con un argumento difícil de igualar: es el 88 teclas contrapesadas más delgado del mercado y puede funcionar con seis pilas AA durante unas cuatro horas. Sus altavoces de 8 W por canal tienen buena pegada para estudiar, e incluye entrada Aux In para practicar encima de pistas de acompañamiento. Frente al Yamaha P-145, cede terreno en la naturalidad del timbre de piano de cola y en la progresión del contrapeso en la zona alta, pero resulta una puerta de entrada muy digna cuando el presupuesto manda.",
+      "queryES": "Casio CDP-S110 piano digital",
+      "queryUS": "Casio CDP-S110 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "teclado-ghc-y-sensacion-al-tocar",
+      "heading": "El nuevo teclado GHC del Yamaha P-145: cómo se siente bajo los dedos",
+      "level": 2,
+      "paragraphs": [
+        "Durante más de una década, la serie básica de Yamaha montó la acción GHS (Graded Hammer Standard), una mecánica fiable pero que obligaba a fabricar carcasas profundas. Con el P-145 llega el sistema GHC (Graded Hammer Compact), diseñado desde cero para ofrecer la misma respuesta progresiva en un cuerpo bastante más delgado. Al apoyar las manos, las notas graves oponen mayor resistencia que los agudos, replicando el comportamiento físico de los macillos de un piano acústico.",
+        "En sesiones largas de práctica —escalas, arpegios o estudios de Czerny—, el retorno de la tecla resulta ágil y silencioso si se compara con modelos de entrada más económicos. No tiene simulación de escape ni textura rugosa en las teclas blancas, algo que sí ofrece el Roland FP-10, pero la consistencia del rebote permite controlar bien los matices entre piano y forte desde las primeras clases."
+      ],
+      "bullets": [
+        "88 teclas de tamaño completo con sensibilidad ajustable en 4 niveles (Hard, Medium, Soft, Fixed).",
+        "Teclas negras con acabado mate antideslizante para mejorar el agarre.",
+        "Chasis de 26,8 cm de profundidad y 11,1 kg de peso total, fácil de mover entre habitaciones."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si vienes de un teclado de 61 teclas sin peso, ajusta la sensibilidad del P-145 en modo Medium durante la primera semana y evita subir a Soft para que tus dedos ganen fuerza real."
+      }
+    },
+    {
+      "id": "sonido-cfiiis-y-altavoces",
+      "heading": "Calidad de sonido Yamaha CFIIIS y rendimiento de sus altavoces",
+      "level": 2,
+      "paragraphs": [
+        "El corazón sonoro del Yamaha P-145 parte del muestreo de un piano de cola de concierto Yamaha CFIIIS. Frente a generaciones anteriores, el registro medio suena más abierto y la transición entre capas de volumen es más fluida. Incluye diez sonidos en total: dos pianos de cola, dos pianos eléctricos (estilo Rhodes y DX), dos órganos, clavecín, acordeón, cuerdas y un timbre tradicional.",
+        "Para estudiar en casa sin auriculares o audífonos, monta dos altavoces ovalados de 12 x 8 cm alimentados por amplificadores de 7 W por canal. Al estar orientados hacia la parte trasera con salida inferior, conviene colocar el instrumento cerca de una pared para aprovechar el rebote acústico y ganar presencia en los graves. Si tocas de noche, la salida de auriculares trasera en formato jack grande de 6,3 mm ofrece un sonido limpio y sin ruido de fondo."
+      ],
+      "bullets": [
+        "Incluye función Sound Boost para dar más pegada al timbre cuando tocas junto a otros instrumentos.",
+        "Modo Dual para combinar piano y cuerdas, y modo Duo que divide el teclado en dos zonas iguales para profesor y alumno.",
+        "Polifonía de 64 voces: suficiente para el repertorio de iniciación e intermedio, aunque justa en piezas muy densas con pedal."
+      ]
+    },
+    {
+      "id": "conectividad-usb-audio-y-apps",
+      "heading": "Conectividad moderna: USB Audio/MIDI y uso con Smart Pianist",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los grandes aciertos del Yamaha P-145 respecto al P-45 es que su puerto USB to Host transmite audio digital además de MIDI. Esto significa que con un único cable USB-B a USB-C o Lightning puedes grabar el sonido real del piano directamente en tu móvil, tablet u ordenador, sin necesitar una interfaz de audio externa ni cables analógicos ruidosos.",
+        "Al conectarlo a la aplicación gratuita Yamaha Smart Pianist, la pantalla de tu tablet sustituye a las combinaciones de botones del panel y te permite cambiar sonidos, activar el metrónomo o transponer el tono visualmente. También funciona sin problemas con Rec'n'Share para grabar vídeos tocando con audio directo de estudio. La única ausencia reseñable es la falta de Bluetooth integrado, un punto donde Roland FP-10 y Yamaha P-225 sí dan un paso extra."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "¿Para quién merece la pena el Yamaha P-145 y cuándo elegir otro?",
+      "level": 2,
+      "paragraphs": [
+        "El Yamaha P-145 está pensado para estudiantes de conservatorio en grado elemental, adultos que retoman el piano en pisos con espacio limitado y aficionados que quieren un instrumento serio sin gastar más de 500 euros o dólares. Su construcción es sobria, duradera y con un valor de reventa muy alto en el mercado de segunda mano.",
+        "En cambio, si buscas practicar exclusivamente con conexiones inalámbricas sin cables por el medio, o si ya tocas repertorio romántico avanzado con uso intensivo del pedal de resonancia, te conviene mirar un escalón arriba hacia el Roland FP-30X o el Yamaha P-225, ambos con mayor polifonía y conectividad Bluetooth."
+      ]
+    },
+    {
+      "id": "accesorios-recomendados-p145",
+      "heading": "Accesorios imprescindibles para completar el Yamaha P-145",
+      "level": 2,
+      "paragraphs": [
+        "En la caja del Yamaha P-145 vienen el atril para partituras, el adaptador de corriente y un pequeño pedal interruptor cuadrado modelo FC5. Aunque sirve para salir del paso los primeros días, ese pedal tiende a deslizarse por el suelo y no transmite la sensación real de un piano.",
+        "La primera mejora económica que transforma la experiencia es adquirir un pedal de sustain con forma de piano real (como el Yamaha FC4A o el M-Audio SP-2 con selector de polaridad), junto con un soporte estable —ya sea el mueble oficial Yamaha L-100 o un soporte en doble X reforzado— y una banqueta o banco regulable en altura para cuidar la postura de muñecas y espalda."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida antes de comprar el Yamaha P-145 en Amazon",
+    "paragraphs": [
+      "Antes de cerrar la compra, verifica si el anuncio corresponde únicamente al piano con su pedal básico o a un paquete completo con soporte de madera L-100, pedalera de tres pedales LP-5A y banqueta. Si vas a dejar el instrumento fijo en una habitación, el conjunto con mueble L-100 aporta mucha más estabilidad que un soporte en tijera convencional y evita que el teclado vibre en pasajes fuertes.",
+      "Compara también la diferencia de precio puntual frente al Roland FP-10 y el Casio CDP-S110. Cuando el Yamaha P-145 se sitúa alrededor de los 420–450 € o USD, ofrece una combinación muy sólida de sonido, tamaño compacto y grabación directa por USB que lo convierte en una apuesta segura a largo plazo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre el Yamaha P-145 y el antiguo Yamaha P-45?",
+      "answer": "El Yamaha P-145 sustituye al P-45 con un chasis más corto y ligero gracias al nuevo teclado GHC, mejora el muestreo del piano CFIIIS, añade compatibilidad con la app Smart Pianist y suma transmisión de audio digital por USB. El P-45 solo enviaba MIDI por USB y era algo más voluminoso."
+    },
+    {
+      "question": "¿El Yamaha P-145 sirve para estudiar en el conservatorio?",
+      "answer": "Sí, cumple perfectamente para los primeros cursos de lenguaje musical y piano elemental al contar con 88 teclas contrapesadas de tamaño estándar. A partir de grado profesional, los profesores suelen recomendar pasar a un modelo con triple sensor o un piano acústico para trabajar repeticiones rápidas y medio pedal."
+    },
+    {
+      "question": "¿Se puede conectar el Yamaha P-145 por Bluetooth al móvil?",
+      "answer": "No de forma nativa, ya que no incorpora chip Bluetooth MIDI ni Bluetooth Audio. Para usar aplicaciones como Smart Pianist, Simply Piano o Flowkey deberás conectarlo mediante un cable USB tipo B a USB-C o Lightning según tu teléfono o tablet."
+    },
+    {
+      "question": "¿Qué auriculares o audífonos funcionan mejor con el P-145?",
+      "answer": "Cualquier auricular de estudio o doméstico con conector jack de 6,3 mm (o minijack de 3,5 mm usando un adaptador) y una impedancia baja de entre 32 y 80 ohmios funcionará con buen volumen y claridad. Conviene evitar auriculares inalámbricos Bluetooth por la latencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "roland-fp-30x",
+    "korg-b2"
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": 102,
+  "slug": "kawai-es520",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Kawai ES520: Reseña de Gama Media-Alta con Teclado RHC II",
+  "metaDescription": "Análisis a fondo de Kawai ES520: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "kawai es520 analisis",
+  "secondaryKeywords": [
+    "kawai es520 analisis amazon",
+    "kawai es520 analisis precio",
+    "kawai es520 analisis calidad precio",
+    "kawai es520",
+    "roland fp-60x"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"kawai es520 analisis\" evaluando Kawai ES520, Roland FP-60X, Kawai ES120 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Kawai ES520",
+    "Roland FP-60X",
+    "Kawai ES120"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "RHC II (triple sensor)",
+    "polyphony": "192 voces",
+    "idealFor": "Estudiantes intermedios y directo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "9 min de lectura",
+  "wordCount": 1704,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Kawai ES520 ocupa un punto dulce muy atractivo en la gama media-alta portátil: mejora claramente al ES120 al incorporar teclado RHC II con triple sensor, motor Progressive Harmonic Imaging, altavoces potentes de 40 W (2x20 W), pantalla OLED y un peso contenido de 14,5 kg. Frente al Roland FP-60X suena algo más cálido y resulta más ligero y fácil de manejar, mientras que frente al ES120 justifica su precio extra si buscas mayor potencia acústica y repetición de nota más rápida.",
+  "comparisonTable": {
+    "caption": "Kawai ES520 frente a Roland FP-60X y Kawai ES120",
+    "headers": [
+      "Modelo",
+      "Acción y sensores",
+      "Potencia de altavoces",
+      "Peso y pantalla"
+    ],
+    "rows": [
+      [
+        "Kawai ES520",
+        "88 teclas RHC II (triple sensor)",
+        "40 W (2 x 20 W)",
+        "14,5 kg | Pantalla OLED"
+      ],
+      [
+        "Roland FP-60X",
+        "88 teclas PHA-4 Standard (triple sensor)",
+        "26 W (2 x 13 W)",
+        "19,3 kg | Pantalla LCD + faders EQ"
+      ],
+      [
+        "Kawai ES120",
+        "88 teclas RHC (doble sensor)",
+        "20 W (2 x 10 W)",
+        "12,0 kg | Sin pantalla (LEDs)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kawai ES520",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Pianistas intermedios, estudiantes avanzados y músicos que tocan en salas medianas sin amplificador",
+      "priceRange": "890 – 1.050 € / USD",
+      "keySpecs": [
+        "88 teclas RHC II con triple sensor y contrapeso graduado",
+        "Motor Progressive Harmonic Imaging (Shigeru Kawai SK-EX y Kawai EX)",
+        "Altavoces de 40 W (2x20 W), pantalla OLED, Bluetooth MIDI y Audio"
+      ],
+      "pros": [
+        "Triple sensor RHC II que permite trinos y repeticiones rápidas sin soltar del todo la tecla",
+        "40 W de potencia con graves llenos que llenan una sala entera",
+        "Solo 14,5 kg de peso con interfaz OLED muy clara"
+      ],
+      "cons": [
+        "Las teclas son lisas, sin acabado rugoso tipo marfil",
+        "El pedal F-10H incluido es bueno, pero la barra triple GFP-3 requiere mueble HM-5"
+      ],
+      "analysis": "El Kawai ES520 nace para quienes sienten que un modelo de entrada como el ES120 o el FP-10 se queda corto en presencia sonora y respuesta rápida, pero no quieren cargar con los casi 20 kilos de un buque insignia de escenario. Su gran salto técnico está en dos pilares: por un lado, el teclado RHC II añade un tercer sensor que detecta pulsaciones repetidas antes de que la tecla suba por completo, algo clave en repertorio clásico y jazz rápido; por otro, su sistema de altavoces de 40 W desarrollados junto a Onkyo ofrece un sonido amplio, tridimensional y con graves reales sin necesidad de enchufar monitores externos en casa. La pantalla OLED facilita muchísimo navegar entre sus 34 sonidos, dividir el teclado o ajustar el ecualizador en segundos.",
+      "queryES": "Kawai ES520 piano digital",
+      "queryUS": "Kawai ES520 digital piano"
+    },
+    {
+      "name": "Roland FP-60X",
+      "badge": "Rival Directo en Gama",
+      "bestFor": "Músicos de directo que valoran ecualizador físico en faders y tecla PHA-4 con textura marfil",
+      "priceRange": "950 – 1.120 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard con escape y tacto marfil",
+        "256 voces de polifonía y SuperNATURAL Piano",
+        "Ecualizador de 3 bandas por faders físicos y entrada de micrófono"
+      ],
+      "pros": [
+        "Tecla más firme con textura mate antideslizante",
+        "Entrada de micrófono con efectos y faders dedicados de ecualización",
+        "256 voces de polifonía"
+      ],
+      "cons": [
+        "Pesa 19,3 kg: casi cinco kilos más que el Kawai ES520",
+        "Altavoces de 26 W con menor pegada acústica en sala que los 40 W del ES520"
+      ],
+      "analysis": "El Roland FP-60X es el competidor natural del ES520 y brilla especialmente sobre un escenario gracias a sus deslizadores físicos de volumen, ecualizador de tres bandas y entrada de micrófono. Su teclado PHA-4 ofrece una resistencia ligeramente superior y acabado mate en las teclas blancas. Sin embargo, sus 19,3 kg hacen que moverlo con frecuencia sea bastante más pesado que los 14,5 kg del Kawai, y en casa los 40 W del ES520 proyectan un sonido más abierto y envolvente.",
+      "queryES": "Roland FP-60X piano digital",
+      "queryUS": "Roland FP-60X digital piano"
+    },
+    {
+      "name": "Kawai ES120",
+      "badge": "Hermano Pequeño Económico",
+      "bestFor": "Estudiantes iniciales o presupuestos de unos 600 € / USD que priorizan ligereza",
+      "priceRange": "590 – 680 € / USD",
+      "keySpecs": [
+        "88 teclas RHC (doble sensor)",
+        "Motor Harmonic Imaging con muestras SK-EX",
+        "Altavoces de 20 W (2x10 W) y 12 kg de peso"
+      ],
+      "pros": [
+        "Ahorro de unos 300 € / USD manteniendo la esencia del sonido SK-EX",
+        "2,5 kg más ligero y fácil de transportar",
+        "Excelente relación calidad-precio para los primeros años"
+      ],
+      "cons": [
+        "Sin triple sensor ni pantalla OLED",
+        "La mitad de potencia de altavoces y pedal básico F-1SP de serie"
+      ],
+      "analysis": "Si dudas entre el Kawai ES120 y el ES520, la decisión depende de cuánto exijas en volumen acústico, interfaz y velocidad de repetición. El ES120 ya suena muy bien para estudiar en una habitación con auriculares o a volumen moderado, pero el ES520 lo supera con claridad en profundidad de graves, en la precisión del triple sensor RHC II, en la comodidad de la pantalla OLED y en traer de serie el pedal F-10H con medio pedal real.",
+      "queryES": "Kawai ES120 piano digital",
+      "queryUS": "Kawai ES120 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "teclado-rhc-ii-triple-sensor",
+      "heading": "Teclado RHC II con triple sensor: qué cambia al tocar de verdad",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, el teclado RHC II del Kawai ES520 comparte el diseño compacto sin muelles de la serie RHC, pero introduce dos mejoras fundamentales frente al ES120: un sistema de detección de triple sensor y un ajuste de peso y amortiguación más refinado. El tercer sensor permite que una nota vuelva a dispararse aunque la tecla solo haya subido a mitad de recorrido, algo imprescindible en trinos rápidos, notas repetidas de música clásica o pasajes rítmicos de salsa y jazz.",
+        "En tacto puro, la pulsación sigue siendo algo más ágil y amable con las muñecas que la del Roland FP-60X o la serie GHS de Yamaha, manteniendo una graduación muy lógica entre los graves densos y los agudos ligeros. No incluye textura rugosa tipo marfil en las teclas blancas, por lo que su tacto es liso y uniforme."
+      ],
+      "bullets": [
+        "Triple sensor para repeticiones rápidas y mejor control del legato",
+        "Contrapeso graduado por zonas sin muelles mecánicos",
+        "Retorno silencioso pensado para tocar de noche sin golpeteo molesto"
+      ]
+    },
+    {
+      "id": "sonido-phi-altavoces-40w",
+      "heading": "Motor Progressive Harmonic Imaging y altavoces de 40 W",
+      "level": 2,
+      "paragraphs": [
+        "El Kawai ES520 sube un peldaño respecto a la gama de entrada utilizando el motor Progressive Harmonic Imaging (PHI), que procesa con mayor detalle las transiciones dinámicas desde el pianissimo más delicado hasta el fortissimo más rotundo. Sus dos pianos principales —el Shigeru Kawai SK-EX y el Kawai EX de concierto— suenan con una riqueza armónica notable, acompañados por un piano vertical cálido y buenos pianos eléctricos tipo Rhodes y Wurlitzer.",
+        "Lo que termina de redondear la experiencia sin auriculares es el sistema de altavoces estéreo de 40 W (2x20 W). Frente a los 14 o 20 W habituales en pianos portátiles, aquí sí sientes vibrar la caja en los registros graves y puedes tocar en un salón grande o en un ensayo acústico con guitarra y voz sin quedarte corto de volumen."
+      ],
+      "callout": {
+        "label": "Detalle que suma valor",
+        "text": "A diferencia del ES120, el Kawai ES520 incluye en la caja el pedal F-10H de tamaño piano con soporte real de medio pedal (half-damper), ahorrándote unos 50 € / USD desde el primer día."
+      }
+    },
+    {
+      "id": "interfaz-oled-conectividad-bluetooth",
+      "heading": "Pantalla OLED, conectividad profesional y Bluetooth dual",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos más cómodos del ES520 es su pantalla OLED nítida acompañada de botones directos. Olvídate de memorizar combinaciones raras de tecla más botón de función: ves al instante qué dos sonidos estás superponiendo en modo Dual, dónde está el punto de división en Split o qué curva de sensibilidad has elegido.",
+        "En el panel trasero y lateral ofrece exactamente lo que pide un músico versátil: salidas de línea L/R en jack de 6,3 mm para directo o grabación, entrada de línea estéreo (Line In) para mezclar un reproductor externo, puertos DIN MIDI clásicos además de USB-to-Host, doble salida de auriculares frontal y Bluetooth MIDI + Bluetooth Audio."
+      ],
+      "bullets": [
+        "Pantalla OLED de alto contraste fácil de leer en escenarios con poca luz",
+        "Salidas L/R profesionales + entrada auxiliar estéreo + MIDI DIN y USB",
+        "Compatible con la app PianoRemote para editar el Virtual Technician"
+      ]
+    },
+    {
+      "id": "es520-vs-es120-y-es920",
+      "heading": "Dónde se sitúa entre el Kawai ES120 y el Kawai ES920",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del propio catálogo de Kawai, el ES520 es el puente perfecto. Si lo comparas con el ES120, el ES520 ofrece triple sensor, doble potencia de altavoces (40 W frente a 20 W), pantalla OLED, puertos MIDI DIN, entrada Line In y el pedal F-10H incluido. Si tocas sin auriculares en el salón o das bolos pequeños, la diferencia se nota desde el primer acorde.",
+        "Por arriba tiene al Kawai ES920, que ya monta la acción RHIII con superficie Ivory Touch, 256 voces y grabador de audio WAV/MP3 por USB, pero sube bastante de precio y peso (17 kg). Para el 80 % de pianistas domésticos y músicos de directo ocasional, el ES520 ofrece el equilibrio más inteligente."
+      ]
+    },
+    {
+      "id": "para-quien-vale-la-pena",
+      "heading": "Veredicto práctico: para quién es el Kawai ES520",
+      "level": 2,
+      "paragraphs": [
+        "Vale muchísimo la pena si buscas un piano digital portátil de gama media-alta con un sonido acústico cálido y orgánico, altavoces capaces de llenar una estancia grande sin equipos externos y un peso de 14,5 kg que todavía puedes cargar tú solo en una funda acolchada.",
+        "Solo deberías mirar otra opción si necesitas obligatoriamente superficie rugosa tipo marfil y tecla muy dura (en cuyo caso el Roland FP-60X encaja mejor) o si grabas pistas de audio directamente a pendrive USB, función reservada al hermano mayor ES920."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de comprar el Kawai ES520",
+    "paragraphs": [
+      "El ES520 está disponible en acabado negro satinado y blanco, ambos con un diseño elegante que queda muy bien en salón si lo montas sobre el mueble oficial Kawai HM-5 y la barra triple GFP-3. Si vas a moverlo para ensayos o clases, combínalo con un soporte en Z robusto que aguante sin vibrar sus 14,5 kg.",
+      "Comprueba en la ficha de Amazon ES o Amazon US que incluye el pedal F-10H original y el atril de partituras, ya que forman parte de la dotación estándar de fábrica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Kawai ES520 tiene ritmos de acompañamiento automático?",
+      "answer": "No tiene una sección de ritmos arranger estilo teclado portátil; incluye un metrónomo completo con 100 patrones de batería sencillos pensados para estudiar ritmo con más musicalidad que un simple clic."
+    },
+    {
+      "question": "¿Puedo usarlo en directo sin llevar amplificador propio?",
+      "answer": "Para salas pequeñas, bodas íntimas o ensayos acústicos con voz, sus 40 W (2x20 W) suenan sorprendentemente llenos. Para bares ruidosos o escenarios con batería acústica siempre conviene conectarlo por sus salidas L/R a la mesa de PA."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el RHC del ES120 y el RHC II del ES520?",
+      "answer": "La principal diferencia técnica es el triple sensor del RHC II frente al doble sensor del RHC, lo que mejora la respuesta en repeticiones rápidas de una misma nota sin levantar del todo el dedo, además de un ajuste de amortiguación más refinado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

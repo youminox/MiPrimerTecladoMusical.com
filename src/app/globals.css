@@ -1,0 +1,303 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #100d0c;
+  --paper: #ece0d8;
+  --paper-soft: #f5ede7;
+  --stage: #e0d4ce;
+  --line: rgba(16, 13, 12, 0.14);
+  --muted: #4b3f3a;
+  --red: #c8101a;
+  --red-hover: #a90c15;
+  --cobalt: #0a2a9c;
+  --ochre: #7a4a00;
+  --pad: clamp(20px, 2.8vw, 48px);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background: var(--paper);
+    color: var(--ink);
+  }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-hanken), "Hanken Grotesk", Arial, sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.4;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  p {
+    letter-spacing: -0.015em;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-hanken), "Hanken Grotesk", Arial, sans-serif;
+    font-weight: 900;
+    letter-spacing: -0.055em;
+    line-height: 0.92;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--red);
+    outline-offset: 4px;
+    border-radius: 4px;
+  }
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding-inline: var(--pad);
+}
+
+.font-display {
+  font-family: var(--font-hanken), "Hanken Grotesk", Arial, sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.055em;
+  line-height: 0.88;
+}
+
+/* Ravel exact primary pill button */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 56px;
+  padding: 0 32px;
+  border-radius: 99px;
+  background: var(--red);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 20px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.25s ease;
+  will-change: transform;
+}
+
+.btn:hover {
+  background: var(--red-hover);
+  transform: scale(1.04);
+}
+
+.btn-sm {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding: 0 22px;
+  border-radius: 99px;
+  background: var(--red);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: -0.015em;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.2s ease;
+}
+
+.btn-sm:hover {
+  background: var(--red-hover);
+  transform: scale(1.03);
+}
+
+/* Ravel text link with 2px underline */
+.more {
+  display: inline-block;
+  padding: 10px 0 4px;
+  border-bottom: 2px solid currentColor;
+  font-size: clamp(17px, 1.5vw, 22px);
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.more:hover {
+  color: var(--red);
+  border-color: var(--red);
+}
+
+/* Ravel Fixed Nav */
+.ravel-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px var(--pad);
+  background: transparent;
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ravel-nav.solid {
+  background: rgba(236, 224, 216, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+
+.ravel-logo {
+  font-weight: 900;
+  font-size: clamp(24px, 2.3vw, 34px);
+  letter-spacing: -0.06em;
+  line-height: 1;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+/* Ravel Right Progress Rail */
+.ravel-rail {
+  position: fixed;
+  z-index: 25;
+  right: calc(var(--pad) - 14px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 34vh;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+.ravel-rail-line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  transform: translateX(-50%);
+  background: var(--red);
+}
+
+.ravel-rail-ball {
+  position: absolute;
+  left: 50%;
+  top: -11px;
+  width: 22px;
+  height: 22px;
+  margin-left: -11px;
+  will-change: transform;
+}
+
+/* Ravel Pinned Film Stage */
+.ravel-top {
+  position: relative;
+  height: 700svh;
+  background: var(--stage);
+}
+
+.ravel-stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+  background: var(--stage);
+}
+
+.ravel-say {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.ravel-say a,
+.ravel-say button {
+  pointer-events: auto;
+}
+
+.ravel-ln {
+  display: block;
+  overflow: hidden;
+  padding: 0.06em 0.08em 0.14em 0;
+  margin-bottom: -0.14em;
+}
+
+.ravel-ln > span {
+  display: block;
+  will-change: transform;
+}
+
+.ravel-big {
+  font-size: clamp(54px, 11.4vw, 200px);
+  line-height: 0.88;
+  letter-spacing: -0.055em;
+  font-weight: 900;
+}
+
+.ravel-sub {
+  font-size: clamp(18px, 1.75vw, 28px);
+  line-height: 1.25;
+  margin: 0.7em 0 0.5em;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Prunex1-inspired GPU cards & scroll reveals */
+.mptm-card {
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.3s ease, border-color 0.25s ease;
+  will-change: transform;
+}
+
+.mptm-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px -14px rgba(16, 13, 12, 0.18);
+  border-color: rgba(200, 16, 26, 0.45);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Mobile Ravel rules (<= 760px or portrait) */
+@media (max-width: 760px), (orientation: portrait) and (max-width: 900px) {
+  .ravel-logo {
+    font-size: 24px;
+  }
+
+  .ravel-rail {
+    right: 4px;
+    height: 26vh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .btn,
+  .btn-sm,
+  .mptm-card,
+  .reveal {
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "id": 126,
+  "slug": "mejores-vst-de-piano-gratis-para-teclado-midi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladores-midi-usb",
+  "title": "Los 7 Mejores Pianos Virtuales (VST) Gratuitos para tu Teclado MIDI",
+  "metaDescription": "Guía práctica en español sobre mejores vst piano gratis: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa.",
+  "primaryKeyword": "mejores vst piano gratis",
+  "secondaryKeywords": [
+    "mejores vst piano gratis paso a paso",
+    "mejores vst piano gratis principiantes",
+    "guia mejores vst piano gratis",
+    "consejos controladores midi usb"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"mejores vst piano gratis\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Arturia MiniLab 3",
+    "Akai MPK Mini MK3"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "25 a 88 teclas MIDI",
+    "action": "Controlador USB",
+    "polyphony": "Depende del PC/Mac",
+    "idealFor": "Productores y home studio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1705,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores VST de piano gratis para teclado MIDI son LABS Soft Piano de Spitfire Audio (ideal para baladas íntimas), Decent Sampler con librerías comunitarias como Pianobook, y Keyzone Classic para ordenadores con pocos recursos. Solo necesitas conectar tu teclado por USB y cargarlos dentro de un DAW gratuito como Reaper o GarageBand para obtener un sonido de estudio sin gastar un euro.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 7 mejores plugins VST de piano gratuitos",
+    "headers": [
+      "Plugin VST",
+      "Tipo de piano",
+      "Peso aprox.",
+      "Formato",
+      "Punto fuerte"
+    ],
+    "rows": [
+      [
+        "Spitfire LABS Soft Piano",
+        "Vertical con fieltro (felt)",
+        "~400 MB",
+        "VST3 / AU / AAX",
+        "Timbre cálido e íntimo para cine y pop"
+      ],
+      [
+        "Decent Sampler + Pianobook",
+        "Pianos reales variados",
+        "Variable (100 MB - 2 GB)",
+        "VST3 / AU / Standalone",
+        "Cientos de pianos gratis grabados por usuarios"
+      ],
+      [
+        "Keyzone Classic",
+        "Yamaha, Steinway y Rhodes",
+        "~250 MB",
+        "VST / AU",
+        "Ultraligero y directo para cualquier PC"
+      ],
+      [
+        "Native Instruments Komplete Start (Play Series)",
+        "Pianos híbridos y acústicos",
+        "~2 GB (suite)",
+        "VST3 / AU (Kontakt Player)",
+        "Calidad profesional y efectos integrados"
+      ],
+      [
+        "Iowa Piano (Bigcat)",
+        "Steinway Grand clásico",
+        "~600 MB",
+        "VST / AU",
+        "Sonido brillante y natural sin adornos"
+      ],
+      [
+        "Soundpaint 1928 Vintage Grand",
+        "Cola vintage Steinway",
+        "~1,5 GB",
+        "VST3 / AU / Standalone",
+        "Dinámica hiperrealista de 127 capas"
+      ],
+      [
+        "Ivy Audio Piano in 162",
+        "Steinway Model B",
+        "~5 GB (versión SFZ)",
+        "Sforzando / Kontakt",
+        "Muestreo profundo con dos posiciones de micro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arturia MiniLab 3",
+      "badge": "Mejor Controlador + Software",
+      "bestFor": "Productores principiantes que quieren controles de calidad y Analog Lab Intro incluido",
+      "priceRange": "95 – 115 € / USD",
+      "keySpecs": [
+        "25 miniteclas sensibles a la velocidad",
+        "8 pads RGB, 8 encoders y 4 faders",
+        "Incluye Analog Lab Intro y Ableton Live Lite"
+      ],
+      "pros": [
+        "Incluye un paquete de software valorado en más de lo que cuesta el teclado",
+        "Tacto de teclas superior al de la mayoría de teclados mini",
+        "Entrada física para pedal de sustain y salida MIDI DIN"
+      ],
+      "cons": [
+        "25 teclas solo permiten melodías o acordes básicos a una mano",
+        "Teclas estrechas si buscas estudiar piano tradicional"
+      ],
+      "analysis": "Si quieres exprimir VSTs de piano gratuitos en tu ordenador, el Arturia MiniLab 3 es una de las puertas de entrada más inteligentes. Además de ofrecer un teclado compacto robusto con conexión USB-C y entrada para pedal de sustain, trae de serie la licencia de Analog Lab Intro y Ableton Live Lite. Eso significa que nada más enchufarlo ya tienes un DAW donde cargar plugins gratuitos como Spitfire LABS o Soundpaint, además de los pianos eléctricos y sintetizadores propios de Arturia mapeados automáticamente a sus perillas.",
+      "queryES": "Arturia MiniLab 3",
+      "queryUS": "Arturia MiniLab 3"
+    },
+    {
+      "name": "Akai MPK Mini MK3",
+      "badge": "El Más Popular",
+      "bestFor": "Beatmakers y usuarios de FL Studio o Ableton con escritorio pequeño",
+      "priceRange": "90 – 110 € / USD",
+      "keySpecs": [
+        "25 miniteclas Gen 2 sensibles",
+        "8 pads tipo MPC sensibles a la presión",
+        "Pantalla OLED y joystick de 4 direcciones"
+      ],
+      "pros": [
+        "Pads de batería excelentes para combinar con pianos VST",
+        "Integración plug & play en casi cualquier DAW",
+        "Incluye licencia de MPC Beats y AIR Hybrid"
+      ],
+      "cons": [
+        "Rango limitado a 2 octavas sin cambiar con botones",
+        "El teclado es más sintético que el de un piano digital"
+      ],
+      "analysis": "El Akai MPK Mini MK3 es el controlador MIDI más vendido en Amazon para producción doméstica. Su teclado Gen 2 responde bien a la velocidad para disparar pianos virtuales como Keyzone Classic o LABS Soft Piano en progresiones de hip-hop, lo-fi o pop electrónico. Su entrada trasera para pedal de sustain te permite grabar acordes mantenidos, y sus ocho pads MPC facilitan añadir bombos y cajas justo después de grabar tu pista de piano.",
+      "queryES": "Akai MPK Mini MK3",
+      "queryUS": "Akai MPK Mini MK3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-un-vst-de-piano",
+      "heading": "Qué es un VST de piano y qué necesitas para hacerlo sonar",
+      "level": 2,
+      "paragraphs": [
+        "Un controlador MIDI o un teclado conectado por USB no produce sonido por sí solo: únicamente envía órdenes digitales (qué tecla pulsas, con cuánta fuerza y cuándo la sueltas). Un VST (Virtual Studio Technology) es el programa de ordenador que recibe esas órdenes y reproduce grabaciones reales de un piano de cola o vertical.",
+        "Para usarlos en casa necesitas tres piezas básicas: un teclado con salida USB-MIDI, un ordenador Windows o Mac (sirve prácticamente cualquier equipo de los últimos ocho años) y un programa anfitrión llamado DAW —como GarageBand en Mac, Cakewalk o Reaper en Windows— o bien un reproductor autónomo (Standalone) como el que incluyen Decent Sampler o Soundpaint."
+      ],
+      "bullets": [
+        "Cable USB estándar para conectar tu teclado o controlador al ordenador",
+        "Auriculares conectados a la salida del ordenador o interfaz de audio",
+        "Un DAW gratuito o reproductor Standalone para cargar el plugin"
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "En Windows, si notas un retraso molesto entre que pulsas la tecla y escuchas el piano (latencia), instala el driver gratuito ASIO4ALL o usa una interfaz de audio USB."
+      }
+    },
+    {
+      "id": "analisis-de-los-7-vst-gratis",
+      "heading": "Análisis de los 7 mejores pianos VST gratuitos",
+      "level": 2,
+      "paragraphs": [
+        "Spitfire Audio LABS Soft Piano es la recomendación número uno para empezar. Es un piano vertical grabado con un fieltro interpuesto en las cuerdas, lo que produce un timbre suave, íntimo y cálido ideal para bandas sonoras, lo-fi y baladas pop. Por otro lado, si buscas un piano de cola brillante y versátil sin complicaciones de descarga, Keyzone Classic ofrece cinco sonidos listos para usar (incluyendo Steinway, Yamaha y Rhodes) consumiendo poquísima memoria RAM.",
+        "Si te gusta experimentar, descarga Decent Sampler junto con la web Pianobook: tendrás acceso gratuito a cientos de pianos reales grabados por compositores de todo el mundo, desde pianos antiguos desafinados hasta colas de estudio. Para un sonido de concierto hiperrealista, el 1928 Vintage Grand de Soundpaint es asombroso, mientras que Komplete Start de Native Instruments, Iowa Piano y Piano in 162 (cargado en el reproductor gratuito Sforzando) completan un arsenal capaz de competir con librerías de pago."
+      ],
+      "bullets": [
+        "Mejor para lo-fi, cine y baladas: Spitfire LABS Soft Piano",
+        "Mejor para PCs antiguos o portátiles básicos: Keyzone Classic",
+        "Mejor realismo de piano de cola clásico: Soundpaint 1928 Vintage Grand o Piano in 162"
+      ],
+      "callout": null
+    },
+    {
+      "id": "como-instalar-un-vst-paso-a-paso",
+      "heading": "Cómo instalar y configurar tu primer piano VST paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El proceso es más sencillo de lo que parece. Primero descarga el instalador oficial desde la web del fabricante (evita páginas de terceros). La mayoría de plugins modernos como Spitfire LABS, Soundpaint o Decent Sampler instalan una pequeña aplicación gestora que descarga las muestras automáticamente en la carpeta estándar de VST3 de tu sistema.",
+        "A continuación, conecta tu teclado MIDI por USB antes de abrir tu DAW. Entra en los ajustes de preferencias MIDI del programa, activa tu teclado como dispositivo de entrada y crea una pista de instrumento virtual. Selecciona el piano recién instalado, activa la monitorización de la pista y comprueba que al pulsar las teclas los medidores de volumen reaccionan al instante."
+      ],
+      "bullets": [
+        "Conecta el teclado USB antes de abrir el programa de música",
+        "Usa formato VST3 en Windows y Audio Unit (AU) o VST3 en Mac",
+        "Ajusta el tamaño del búfer (Buffer Size) a 128 o 256 muestras para evitar retardos"
+      ],
+      "callout": null
+    },
+    {
+      "id": "ajustar-curva-velocidad-y-reverb",
+      "heading": "Trucos para que un piano virtual gratis suene profesional",
+      "level": 2,
+      "paragraphs": [
+        "Incluso un piano gratuito puede sonar artificial si se toca siempre al máximo volumen MIDI (127). Muchos controladores económicos de 25 o 49 teclas disparan velocidades muy altas al pulsar suave. Entra en la configuración de tu controlador o del propio plugin y ajusta la curva de velocidad (Velocity Curve) a un modo suave o logarítmico para ganar control expresivo.",
+        "El segundo secreto es añadir una pizca de reverberación de sala (Room o Hall Reverb). Los pianos gratuitos como Keyzone Classic o Iowa Piano vienen muy secos; añadir un 15% o 20% de reverb dentro del mismo plugin o con un efecto gratuito del DAW sitúa el instrumento en un espacio acústico creíble al instante."
+      ],
+      "bullets": [
+        "Añade un pedal de sustain al controlador para ligar acordes con naturalidad",
+        "Evita abusar de la compresión si buscas un sonido acústico orgánico",
+        "Graba con un poco de reverb suave para ganar profundidad espacial"
+      ],
+      "callout": null
+    },
+    {
+      "id": "controlador-midi-o-piano-digital",
+      "heading": "¿Controlador MIDI pequeño o piano de 88 teclas para VSTs?",
+      "level": 2,
+      "paragraphs": [
+        "La elección del teclado físico depende de cómo vayas a usar estos pianos virtuales. Si produces beats, música urbana o pop en un escritorio pequeño y solo grabas progresiones de acordes o melodías por capas, un controlador de 25 o 49 teclas como el Arturia MiniLab 3 o el Akai MPK Mini MK3 es más que suficiente y te da perillas para controlar filtros y efectos.",
+        "En cambio, si quieres usar el VST de tu ordenador para estudiar piano a dos manos con toda la extensión del teclado, necesitarás un controlador de 61 u 88 teclas, o incluso conectar por USB un piano digital contrapesado como el Roland FP-10 o Yamaha P-145 y bajar su volumen interno para escuchar únicamente el VST."
+      ],
+      "bullets": [
+        "25 a 49 teclas: producción musical, viajes y escritorios reducidos",
+        "61 a 88 teclas: interpretación pianística a dos manos y estudio"
+      ],
+      "callout": {
+        "label": "Nota práctica",
+        "text": "Casi cualquier piano digital moderno con salida USB-MIDI sirve como controlador para VSTs; no hace falta comprar un controlador específico si ya tienes uno."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué hardware necesitas para disfrutar de tus pianos VST",
+    "paragraphs": [
+      "Los mejores plugins gratuitos del mundo pierden todo su potencial si los tocas con el teclado QWERTY del ordenador o con teclas sin sensibilidad a la velocidad. Para que un VST responda a tu intención musical, asegúrate de usar un controlador o teclado con salida USB-MIDI y teclas sensibles.",
+      "Si estás montando tu primer rincón de estudio en casa, modelos compactos como el Arturia MiniLab 3 o el Akai MPK Mini MK3 te ofrecen todo lo necesario para empezar a producir el mismo día sin ocupar apenas espacio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Son realmente gratis estos VST de piano o tienen límite de tiempo?",
+      "answer": "Los 7 plugins recomendados en esta guía son versiones gratuitas permanentes sin caducidad ni ruido de demostración. En el caso de Decent Sampler o Soundpaint, el reproductor es gratis y ofrecen librerías gratuitas de por vida junto a otras expansiones de pago opcionales."
+    },
+    {
+      "question": "¿Puedo usar estos VST sin tener un programa de pago como FL Studio o Ableton?",
+      "answer": "Sí. Varios de ellos —como Decent Sampler, Soundpaint y Komplete Start— incluyen modo Standalone para abrirlos directamente haciendo doble clic sin necesidad de DAW. Además, puedes usar DAWs gratuitos como GarageBand (Mac), Cakewalk o Waveform Free (Windows)."
+    },
+    {
+      "question": "¿Cuánta memoria RAM necesito para correr un piano VST en el ordenador?",
+      "answer": "Para plugins ligeros como Keyzone Classic o Spitfire LABS Soft Piano basta con 4 u 8 GB de RAM. Para librerías más pesadas como Piano in 162 o varios instrumentos abiertos a la vez, lo recomendable es contar con 8 a 16 GB de RAM y disco SSD."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-midi-principiantes",
+    "akai-mpk-mini-mk3",
+    "arturia-minilab-3",
+    "arturia-keylab-essential-49-mk3"
+  ]
+}

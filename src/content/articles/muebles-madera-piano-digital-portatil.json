@@ -1,0 +1,263 @@
+{
+  "id": 215,
+  "slug": "muebles-madera-piano-digital-portatil",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "pianos-digitales-mueble",
+  "title": "Mejores Muebles y Soportes de Madera para Pianos Portátiles",
+  "metaDescription": "Comparativa actualizada de muebles madera piano digital en Amazon: tabla técnica, pros y contras de Yamaha L-100, Yamaha L-200, Roland KSC-70, Casio CS-46 y guía.",
+  "primaryKeyword": "muebles madera piano digital",
+  "secondaryKeywords": [
+    "muebles madera piano digital amazon",
+    "muebles madera piano digital precio",
+    "muebles madera piano digital calidad precio",
+    "yamaha l-100",
+    "yamaha l-200"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en \"muebles madera piano digital\" evaluando Yamaha L-100, Yamaha L-200, Roland KSC-70, Casio CS-46 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Yamaha L-100",
+    "Yamaha L-200",
+    "Roland KSC-70",
+    "Casio CS-46"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "Compatible con 88 teclas",
+    "action": "Estructura atornillada rígida",
+    "polyphony": "Admite pedalera triple oficial",
+    "idealFor": "Convertir tu piano portátil en mueble de salón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "10 min de lectura",
+  "wordCount": 1951,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los muebles de madera oficiales para pianos portátiles eliminan el balanceo de los soportes en X y permiten instalar pedaleras triples fijas. Elige exactamente el modelo diseñado para tu piano: Yamaha L-100 para el P-145, Yamaha L-200 para el P-225, Roland KSC-70 para el FP-30X y Casio CS-46 para los CDP-S110 y CDP-S360.",
+  "comparisonTable": {
+    "caption": "Compatibilidad exacta de los mejores muebles de madera para pianos portátiles en Amazon",
+    "headers": [
+      "Mueble oficial",
+      "Pianos compatibles",
+      "Pedalera triple compatible",
+      "Colores habituales",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Yamaha L-100",
+        "Yamaha P-145",
+        "Yamaha LP-5A",
+        "Negro mate",
+        "Estabilidad firme en casa para el P-145"
+      ],
+      [
+        "Yamaha L-200",
+        "Yamaha P-225",
+        "Yamaha LP-1",
+        "Negro y Blanco",
+        "Integración estética de salón con el P-225"
+      ],
+      [
+        "Roland KSC-70",
+        "Roland FP-30 / FP-30X",
+        "Roland KPD-70",
+        "Negro y Blanco",
+        "Tocar pasajes fuertes sin vibración en FP-30X"
+      ],
+      [
+        "Casio CS-46",
+        "Casio CDP-S110 / S160 / S360",
+        "No admite triple oficial (solo SP-34)",
+        "Negro",
+        "Ahorrar espacio con diseño ultrafino Casio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha L-100",
+      "badge": "Para Yamaha P-145",
+      "bestFor": "Dueños del Yamaha P-145 que quieren altura ergonómica y cero balanceo",
+      "priceRange": "115 – 145 € / USD",
+      "keySpecs": [
+        "Diseñado a medida para el chasis del Yamaha P-145",
+        "Panel trasero de refuerzo que evita torsión lateral",
+        "Preparado para atornillar la unidad de 3 pedales LP-5A"
+      ],
+      "pros": [
+        "Elimina por completo el rebote de los soportes en tijera al tocar fuerte",
+        "Deja mucho espacio libre debajo para las rodillas y la banqueta",
+        "Montaje sencillo en unos 20 minutos con destornillador estándar"
+      ],
+      "cons": [
+        "No es compatible con el Yamaha P-225 ni con modelos antiguos P-45/P-125",
+        "La pedalera triple LP-5A se vende por separado"
+      ],
+      "analysis": "El Yamaha L-100 es el soporte de madera oficial creado específicamente para el Yamaha P-145. Quienes empiezan con un soporte metálico en X notan enseguida que al tocar acordes enérgicos con ambas manos el piano tiende a vibrar o ceder ligeramente, además de golpearse las rodillas contra las barras cruzadas. Al atornillar el P-145 sobre el L-100, el conjunto se comporta como un mueble compacto y sólido: los tornillos inferiores sujetan el chasis desde la base y el tablero trasero aporta rigidez transversal. Aunque su acabado en melamina negra mate es sobrio y discreto, transforma la presencia del piano en cualquier salón o estudio y te permite añadir más adelante la barra de tres pedales LP-5A para estudiar repertorio clásico completo.",
+      "queryES": "Yamaha L-100 mueble soporte P-145",
+      "queryUS": "Yamaha L-100 wooden stand for P-145"
+    },
+    {
+      "name": "Yamaha L-200",
+      "badge": "Mejor Acabado Salón",
+      "bestFor": "Propietarios del Yamaha P-225 en color negro o blanco",
+      "priceRange": "130 – 160 € / USD",
+      "keySpecs": [
+        "Soporte oficial exclusivo para el Yamaha P-225",
+        "Disponible en acabado negro mate o blanco elegante",
+        "Compatible con la pedalera fija Yamaha LP-1"
+      ],
+      "pros": [
+        "Ajuste milimétrico que oculta los bordes y deja líneas muy limpias",
+        "Disponible en blanco y negro a juego exacto con el P-225",
+        "Estabilidad sobresaliente incluso en trinos rápidos y pasajes fortissimo"
+      ],
+      "cons": [
+        "Precio algo superior frente a soportes universales tipo mesa",
+        "No sirve para el P-145 ni para la generación anterior P-125 (que usaba el L-125)"
+      ],
+      "analysis": "El Yamaha L-200 eleva el Yamaha P-225 a la categoría de piano doméstico de diseño sin perder la opción de desmontarlo si algún día necesitas llevártelo a un bolo. Su estética sigue las líneas estilizadas del P-225, con laterales ligeramente biselados y una altura calibrada exactamente al estándar acústico (alrededor de 73 cm hasta la superficie de las teclas blancas). Si tienes el piano en el salón principal, poder elegir el L-200 en el mismo blanco o negro que el instrumento marca una diferencia visual enorme frente a los herrajes metálicos negros. Junto con la unidad triple LP-1, ofrece una experiencia de estudio indistinguible de un mueble Arius compacto.",
+      "queryES": "Yamaha L-200 soporte madera P-225",
+      "queryUS": "Yamaha L-200 wooden stand for P-225"
+    },
+    {
+      "name": "Roland KSC-70",
+      "badge": "Más Robusto",
+      "bestFor": "Usuarios del Roland FP-30 y FP-30X que buscan máxima firmeza",
+      "priceRange": "110 – 145 € / USD",
+      "keySpecs": [
+        "Compatible con Roland FP-30 y Roland FP-30X",
+        "Construcción gruesa de tablero laminado de alta densidad",
+        "Preparado para montar la pedalera triple KPD-70"
+      ],
+      "pros": [
+        "Sensación de solidez muy alta para aguantar la acción pesada PHA-4",
+        "Disponible en blanco y negro a juego con el acabado del FP-30X",
+        "Incluye soportes antivuelco traseros y guías limpias para el cableado"
+      ],
+      "cons": [
+        "No es compatible con el Roland FP-10 (que usa el soporte KSCFP10)",
+        "Resulta pesado si planeas mover el piano con frecuencia por la habitación"
+      ],
+      "analysis": "La mecánica PHA-4 del Roland FP-30X tiene un tacto firme con peso real de martillo, y eso exige una base a la altura para no perder precisión. El Roland KSC-70 cumple esa función con nota: sus paneles laterales son gruesos, el ensamblaje mediante herrajes metálicos queda completamente rígido y el tablero trasero estabiliza el conjunto frente a cualquier empujón accidental. Además, es imprescindible si quieres instalar la barra de tres pedales KPD-70, que se atornilla directamente entre las dos patas laterales quedando a la altura exacta del suelo sin resbalar jamás. Es la mejora más rentable para convertir un FP-30X portátil en un piano de estudio permanente.",
+      "queryES": "Roland KSC-70 soporte madera FP-30X",
+      "queryUS": "Roland KSC-70 wooden stand for FP-30X"
+    },
+    {
+      "name": "Casio CS-46",
+      "badge": "Mejor Compacto",
+      "bestFor": "Dueños de Casio CDP-S110, CDP-S160 y CDP-S360 en pisos pequeños",
+      "priceRange": "95 – 125 € / USD",
+      "keySpecs": [
+        "Compatible con la serie Casio CDP-S (S100, S110, S160, S350, S360)",
+        "Fondo ultrarreducido que ocupa menos de 30 cm de profundidad",
+        "Montaje rápido con cuatro puntos de anclaje al chasis"
+      ],
+      "pros": [
+        "El mueble de madera que menos espacio ocupa en habitaciones estrechas",
+        "Precio muy accesible comparado con otros soportes oficiales",
+        "Muy ligero para moverlo entre paredes cuando limpias o reordenas"
+      ],
+      "cons": [
+        "Solo se fabrica en color negro y no integra barra de 3 pedales atornillable",
+        "Algo menos masivo que el KSC-70 si tocas con mucha agresividad"
+      ],
+      "analysis": "Los pianos Casio CDP-S destacan por ser los modelos de 88 teclas contrapesadas más estrechos del mercado, y el mueble Casio CS-46 mantiene esa misma filosofía minimalista. Al fijar el teclado mediante los tornillos inferiores incluidos, consigues un conjunto que apenas sobresale de la pared, ideal para dormitorios juveniles, estudios pequeños o pasillos amplios donde un piano mueble tradicional estorbaría el paso. Aunque no lleva su propia barra triple atornillada (en caso de usar el CDP-S160 o S360 puedes apoyar la pedalera suelta SP-34 debajo sin problema), sí aporta una estabilidad muy superior a cualquier soporte en X económico y mejora notablemente la postura de las muñecas.",
+      "queryES": "Casio CS-46 soporte madera CDP-S",
+      "queryUS": "Casio CS-46 wooden stand for CDP-S"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mueble-madera-vs-soporte-x",
+      "heading": "Mueble de madera oficial vs soporte en X o mesa: qué ganas realmente",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores adquieren su primer piano portátil con un soporte metálico en X de 25 € pensando que es suficiente, y descubren en pocas semanas tres problemas: el teclado rebota cuando tocan acordes fuertes, las barras diagonales golpean las rodillas al acercar la banqueta y los pedales de plástico se escapan por el suelo.",
+        "Un mueble de madera oficial resuelve esos tres fallos de golpe. Al atornillarse directamente al chasis del piano, forma un único bloque estable sin vibraciones laterales, deja todo el hueco inferior libre para colocar las piernas y la banqueta a la distancia correcta, y permite fijar la unidad de tres pedales para que nunca se mueva."
+      ],
+      "bullets": [
+        "Altura ergonómica fija: calibrada exactamente para que los antebrazos queden paralelos al suelo.",
+        "Cero vibración: aprovechas mejor la respuesta de las teclas contrapesadas en pasajes rápidos.",
+        "Estética de salón: integra el piano en la decoración de casa ocultando patas metálicas."
+      ]
+    },
+    {
+      "id": "regla-compatibilidad-exacta",
+      "heading": "Atención a la compatibilidad: por qué no vale cualquier mueble para cualquier piano",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los soportes universales en Z o en tijera, los muebles de madera de Yamaha, Roland y Casio no son intercambiables entre modelos ni siquiera dentro de la misma marca. Cada piano tiene sus propios orificios roscados en la base, un ancho específico y conectores distintos para la pedalera triple.",
+        "Por ejemplo, el Yamaha L-100 solo encaja en el P-145, mientras que el L-200 es exclusivo del P-225; intentar poner un P-125 antiguo en el L-200 no funcionará porque cambiaron tanto el grosor del chasis como la separación de los tornillos. Antes de pulsar comprar en Amazon, verifica el código exacto del modelo impreso en tu piano."
+      ],
+      "callout": {
+        "label": "Advertencia importante",
+        "text": "Comprueba siempre si tienes un Roland FP-10 o un FP-30X: el Roland KSC-70 solo vale para el FP-30 y FP-30X. Para el FP-10 necesitas el soporte oficial KSCFP10."
+      }
+    },
+    {
+      "id": "pedaleras-triples-y-altura",
+      "heading": "Cómo añadir la pedalera de tres pedales (Una Corda, Sostenuto y Damper)",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes ventajas de pasarte a un mueble de madera en modelos como Yamaha L-100, L-200 o Roland KSC-70 es poder instalar la barra de tres pedales oficial. A diferencia de los pedales sueltos, estas barras se atornillan a los laterales del mueble y se conectan con un cable multipin propietario que oculta los hilos por detrás.",
+        "Además de ganar los pedales izquierdo (una corda) y central (sostenuto) necesarios a partir de nivel intermedio, el pedal derecho de sustain suele incluir detección continua de medio pedal. Eso te permite controlar cuánta resonancia de cuerdas dejas abierta al tocar obras de Debussy, Chopin o música cinematográfica."
+      ]
+    },
+    {
+      "id": "alternativas-universales-si-cambias-piano",
+      "heading": "Qué hacer si buscas algo rígido pero planeas cambiar de piano pronto",
+      "level": 2,
+      "paragraphs": [
+        "Si tocas con un teclado que no tiene mueble oficial de madera (por ejemplo un teclado de 61 teclas, un controlador MIDI o un piano de escenario como el Nord Stage) o si sabes que cambiarás de marca el año que viene, un soporte universal tipo mesa o en Z de acero grueso es la mejor alternativa.",
+        "Marcas como K&M (König & Meyer), Gravity o Roland KS-10Z ofrecen mesas metálicas regulables en altura y anchura con capacidad para soportar más de 50 kg sin apenas balanceo y mucho espacio para las piernas. No quedan tan estéticos en un salón como la madera, pero te servirán para cualquier teclado futuro."
+      ]
+    },
+    {
+      "id": "montaje-y-cuidado-en-casa",
+      "heading": "Consejos de montaje para que el mueble quede perfectamente nivelado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando montes tu mueble de madera, hazlo entre dos personas para evitar apoyar todo el peso del piano sobre una sola pata mientras pones los tornillos. Deja todos los tornillos presentados sin apretar del todo hasta que hayas encajado las cuatro piezas principales y el tablero trasero; después, apriétalos de forma cruzada para que el marco quede cuadrado.",
+        "Si el suelo de tu habitación es de tarima o baldosa ligeramente irregular, pega unos fieltros adhesivos finos bajo la esquina que cojee antes de subir el piano encima. Y recuerda apretar de nuevo la tornillería pasados seis meses si notas cualquier mínimo crujido por cambios de humedad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué revisar antes de pedir tu mueble en Amazon",
+    "paragraphs": [
+      "Revisa tres puntos clave en la ficha del producto: primero, que el título y la descripción coincidan letra por letra con tu modelo de piano; segundo, si la pedalera triple viene incluida en el pack o debes comprarla por separado (en el 95 % de los anuncios el mueble viene solo); y tercero, el color exacto (negro mate, palisandro o blanco) para que no desentone con el chasis.",
+      "Ten en cuenta también las medidas de tu banqueta o banco de piano: con un mueble oficial de unos 73 cm de altura de teclado, lo ideal es usar una banqueta regulable en torno a los 48–52 cm para mantener una postura saludable sin encoger los hombros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El mueble de madera incluye los pedales en la caja?",
+      "answer": "No, por norma general el mueble incluye únicamente las piezas de madera, los herrajes de montaje y los tornillos para fijar el piano. Las pedaleras triples (como LP-5A, LP-1 o KPD-70) se venden aparte o en paquetes combinados específicos."
+    },
+    {
+      "question": "¿Puedo quitar el piano del mueble si algún día quiero llevármelo a tocar fuera?",
+      "answer": "Sí. El piano se sujeta al mueble mediante cuatro tornillos inferiores de fácil acceso. Si necesitas salir a un concierto o ensayo, basta con desatornillar esos cuatro puntos en dos minutos y levantar el instrumento sin desarmar el mueble de casa."
+    },
+    {
+      "question": "¿Mejora el sonido del piano al ponerlo sobre un mueble de madera?",
+      "answer": "Indirectamente sí. Muchos pianos portátiles tienen los altavoces orientados hacia abajo o hacia atrás; al colocarlos sobre su mueble oficial con tablero trasero, las ondas graves rebotan de forma más uniforme que sobre una mesa sólida o un soporte hueco en X."
+    },
+    {
+      "question": "¿Es difícil montar estos muebles si no tengo experiencia en bricolaje?",
+      "answer": "No, son tan sencillos como una estantería pequeña. Todas las piezas vienen preperforadas con instrucciones ilustradas y solo necesitas un destornillador de estrella mediano y unos 20 minutos de tiempo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-mueble-casa",
+    "yamaha-arius-ydp-145",
+    "roland-rp107",
+    "donner-ddp-80"
+  ]
+}

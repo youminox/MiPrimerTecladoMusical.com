@@ -1,0 +1,252 @@
+{
+  "id": 160,
+  "slug": "casio-privia-px-870",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-mueble",
+  "title": "Casio Privia PX-870: Sistema de 4 Altavoces y Proyección Sonora",
+  "metaDescription": "Análisis a fondo de Casio Privia PX-870: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "casio privia px-870 analisis",
+  "secondaryKeywords": [
+    "casio privia px-870 analisis amazon",
+    "casio privia px-870 analisis precio",
+    "casio privia px-870 analisis calidad precio",
+    "casio privia px-870",
+    "yamaha arius ydp-165"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"casio privia px-870 analisis\" evaluando Casio Privia PX-870, Yamaha Arius YDP-165, Casio Celviano AP-470 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Casio Privia PX-870",
+    "Yamaha Arius YDP-165",
+    "Casio Celviano AP-470"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas",
+    "action": "Contrapesada Tri-Sensor Scaled Hammer Action II",
+    "polyphony": "256 voces",
+    "idealFor": "Estudiantes avanzados y salones sin auriculares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "10 min de lectura",
+  "wordCount": 1989,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Casio Privia PX-870 es el buque insignia de consola compacta de Casio, pensado para quienes buscan potencia y realismo acústico sin ocupar medio salón. Su gran baza frente al PX-770 es un sistema de proyección sonora de 4 altavoces (40 W totales) con tapa superior abatible, 256 voces de polifonía, simulación de resonancia de cuerdas y grabación directa de audio WAV en memoria USB, superando en prestaciones de proyección al Yamaha YDP-165 por un precio habitualmente menor.",
+  "comparisonTable": {
+    "caption": "Comparativa del Casio Privia PX-870 frente a sus principales rivales de consola",
+    "headers": [
+      "Modelo",
+      "Sistema de altavoces",
+      "Polifonía",
+      "Acción de teclado",
+      "Extras destacados"
+    ],
+    "rows": [
+      [
+        "Casio Privia PX-870",
+        "4 altavoces (2 x 20 W = 40 W) + proyección superior",
+        "256 voces",
+        "Tri-Sensor Scaled Hammer Action II",
+        "Grabación WAV a USB, 29,9 cm fondo, tapa acústica"
+      ],
+      [
+        "Yamaha Arius YDP-165",
+        "2 altavoces (2 x 20 W = 40 W) con Tone Escapement",
+        "192 voces",
+        "Graded Hammer 3 (GH3) con 3 sensores",
+        "Muestreo CFX, app Smart Pianist, mueble 42,2 cm"
+      ],
+      [
+        "Casio Celviano AP-470",
+        "4 altavoces (2 x 20 W = 40 W) + tapa abatible",
+        "256 voces",
+        "Tri-Sensor Scaled Hammer Action II",
+        "Mueble tradicional más alto, 22 tonos, 2 pianos cola"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio Privia PX-870",
+      "badge": "Protagonista",
+      "bestFor": "Estudiantes de nivel intermedio/avanzado y hogares donde se toca mucho sin auriculares",
+      "priceRange": "950 – 1.120 € / 999 – 1.149 USD",
+      "keySpecs": [
+        "Sistema Sound Projection de 4 altavoces (40 W totales) con apertura superior simulada",
+        "Motor Multi-dimensional Morphing AiR con 256 voces de polifonía",
+        "Grabación de audio WAV directa a pendrive USB + 88 teclas Tri-Sensor II"
+      ],
+      "pros": [
+        "Proyección sonora envolvente que llena salones medianos y grandes con cuerpo real",
+        "256 voces de polifonía y resonancia simpática de cuerdas y apagadores",
+        "Mantiene solo 29,9 cm de profundidad pese a su potente amplificación"
+      ],
+      "cons": [
+        "Sigue sin incluir Bluetooth Audio/MIDI integrado (requiere cable USB)",
+        "No tiene salidas de línea jack L/R independientes para mesa de mezclas"
+      ],
+      "analysis": "El Casio Privia PX-870 resuelve la mayor limitación de casi todos los pianos digitales compactos: el sonido encajonado que sale únicamente hacia el suelo. Casio diseñó en este modelo el sistema Sound Projection con cuatro transductores —dos woofers dirigidos hacia abajo y dos tweeters que proyectan a través de una rejilla en la parte superior del mueble—, logrando que el sonido envuelva al pianista igual que en un piano vertical o de cola con la tapa abierta. Además, el motor AiR incorpora simulador de tapa (Lid Simulator) con cuatro posiciones virtuales, respuesta de martillo y ruido de liberación de tecla, lo que añade un nivel de realismo muy gratificante al tocar música clásica o jazz. Con 256 voces de polifonía, puedes abusar del pedal de resonancia en pasajes densos sin sufrir cortes. Si a eso sumas la posibilidad de conectar un pendrive USB frontal para grabar tus interpretaciones en formato WAV listas para compartir, el PX-870 se convierte en una de las compras más redondas alrededor de los mil euros.",
+      "queryES": "Casio Privia PX-870 piano digital",
+      "queryUS": "Casio Privia PX-870 digital piano"
+    },
+    {
+      "name": "Yamaha Arius YDP-165",
+      "badge": "Rival Directo",
+      "bestFor": "Quienes prefieren una acción ligeramente más pesada (GH3) y el timbre del piano Yamaha CFX",
+      "priceRange": "1.190 – 1.320 € / 1.349 – 1.499 USD",
+      "keySpecs": [
+        "Teclado Graded Hammer 3 (GH3) de 88 teclas con recubrimiento de marfil y ébano sintéticos",
+        "Muestreo del piano de cola de concierto Yamaha CFX con 192 voces de polifonía",
+        "Amplificación 2 x 20 W con conductos de escape acústico traseros"
+      ],
+      "pros": [
+        "Mecánica GH3 muy sólida y apreciada por profesores de conservatorio",
+        "Timbre brillante y definido del CFX ideal para clásico y pop",
+        "Integración excelente con la app Smart Pianist (partituras y ajustes visuales)"
+      ],
+      "cons": [
+        "Suele costar entre 200 y 250 € más que el Casio PX-870",
+        "Ocupa más espacio (42,2 cm de fondo) y no graba audio WAV a pendrive"
+      ],
+      "analysis": "El Yamaha Arius YDP-165 es el adversario natural cuando subes a la franja de los mil euros. Su punto más fuerte frente al PX-870 está en la mecánica GH3, que tiene un tacto ligeramente más firme y profundo, muy cercano al de un piano acústico vertical de estudio. También ofrece 40 W de potencia con conductos traseros que mejoran la claridad respecto al YDP-145. Sin embargo, el Casio PX-870 le gana en polifonía (256 frente a 192 voces), en profundidad compacta y en relación prestaciones-precio.",
+      "queryES": "Yamaha Arius YDP-165 piano digital",
+      "queryUS": "Yamaha Arius YDP-165 digital piano"
+    },
+    {
+      "name": "Casio Celviano AP-470",
+      "badge": "Alternativa Tradicional",
+      "bestFor": "Quienes desean exactamente la electrónica del PX-870 en un mueble clásico más alto",
+      "priceRange": "1.020 – 1.180 € / 1.199 – 1.349 USD",
+      "keySpecs": [
+        "Mismo motor AiR de 256 voces y teclado Tri-Sensor II que el PX-870",
+        "Mueble Celviano tradicional de 42,7 cm de fondo con tapa superior abatible física",
+        "22 sonidos integrados incluyendo dos pianos de cola diferenciados"
+      ],
+      "pros": [
+        "Estética de piano vertical tradicional con tapa física que se abre de verdad",
+        "Dos timbres de piano de cola bien diferenciados (brillante y cálido)",
+        "Construcción más pesada y robusta (43,4 kg)"
+      ],
+      "cons": [
+        "Mucho más voluminoso que el PX-870",
+        "A nivel de teclado y potencia sonora ofrece prácticamente lo mismo por algo más de dinero"
+      ],
+      "analysis": "El Casio Celviano AP-470 comparte el corazón sonoro, la mecánica Tri-Sensor II y los 40 W en cuatro altavoces del PX-870, pero los envuelve en un mueble tradicional más profundo y alto, con una tapa superior que se levanta físicamente. Si tienes espacio de sobra en el salón y buscas esa presencia visual clásica, es una gran alternativa; si vives en un piso moderno y valoras cada centímetro, el PX-870 te da la misma calidad musical ocupando mucho menos.",
+      "queryES": "Casio Celviano AP-470 piano digital",
+      "queryUS": "Casio Celviano AP-470 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sistema-4-altavoces-sound-projection",
+      "heading": "El sistema de 4 altavoces Sound Projection: por qué suena tan distinto",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia que justifica pagar la diferencia entre un piano digital básico y el Casio Privia PX-870 no se nota tanto con auriculares puestos, sino en el momento en que tocas al aire en tu salón. La mayoría de los modelos de consola económica esconden dos altavoces pequeños apuntando al suelo, lo que produce un sonido algo apagado y falto de presencia en agudos.",
+        "En el PX-870, Casio monta dos altavoces principales de 12 cm dedicados a graves y medios, y dos altavoces superiores de 4 cm orientados hacia el intérprete a través de una salida acústica superior. Con 20 W por lado (40 W totales), el instrumento proyecta las frecuencias altas directamente hacia tus oídos mientras los bajos resuenan en el mueble, creando una escena sonora tridimensional muy natural."
+      ],
+      "bullets": [
+        "Simulador de tapa (Lid Simulator) con 4 ángulos virtuales de apertura de piano de cola.",
+        "Modo Headphone Mode optimizado que ajusta la espacialidad al conectar auriculares.",
+        "Volumen suficiente para tocar en salones grandes o acompañar a otro instrumento acústico."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Para aprovechar al máximo la proyección superior del PX-870, evita colocar libros, jarrones o telas sobre la rejilla acústica situada detrás del atril."
+      }
+    },
+    {
+      "id": "motor-air-256-voces-y-resonancias",
+      "heading": "Motor Multi-dimensional Morphing AiR y 256 voces de polifonía",
+      "level": 2,
+      "paragraphs": [
+        "El procesador de sonido del PX-870 va un paso más allá que el de su hermano menor PX-770. Además de duplicar la polifonía hasta alcanzar las 256 voces —una cifra habitual en pianos profesionales de escenario—, añade modelado detallado de la resonancia simpática de las cuerdas, el ruido mecánico de los apagadores al pisar el pedal y el clic sutil al soltar las teclas (Key Off Simulator).",
+        "Al tocar pasajes lentos de Debussy, Chopin o baladas modernas, estas micro-resonancias hacen que el sonido respire y evolucione en lugar de apagarse de forma artificial. También incluye 19 tonos bien seleccionados entre pianos acústicos, eléctricos, clavecín, órganos y cuerdas para superponer capas."
+      ],
+      "bullets": [
+        "256 voces de polifonía: imposible ahogar el piano incluso con pedal continuo y capas dobles.",
+        "Ecualizador interno adaptable según el volumen de escucha (Volume Sync EQ).",
+        "Respuesta de martillo ajustable para emular el leve retardo acústico de los graves."
+      ]
+    },
+    {
+      "id": "tacto-tri-sensor-ii-y-mueble-compacto",
+      "heading": "Tacto del teclado Tri-Sensor II en un mueble de menos de 30 cm",
+      "level": 2,
+      "paragraphs": [
+        "El Casio PX-870 utiliza la mecánica Tri-Sensor Scaled Hammer Action II con superficie texturizada que imita el ébano y el marfil. Cada tecla cuenta con tres sensores que detectan el movimiento antes de que la tecla regrese a su posición de reposo, permitiendo trinos rápidos y notas repetidas con precisión.",
+        "Aunque su peso es ligeramente más ágil que el de un Yamaha GH3, resulta cómodo y predecible para sesiones largas de estudio sin fatigar las muñecas. Todo ello se aloja en un chasis elegante de apenas 29,9 cm de fondo y 34,3 kg de peso, con tapa deslizante integrada y barra de tres pedales fijos con medio pedal progresivo."
+      ],
+      "bullets": [
+        "Triple pedal integrado: damper con medio pedal, soft y sostenuto.",
+        "Acabado mate en las teclas que mejora el agarre cuando sudan las manos.",
+        "Disponible habitualmente en negro (BK), blanco (WE) y nogal oscuro (BN)."
+      ]
+    },
+    {
+      "id": "grabacion-wav-usb-y-conectividad",
+      "heading": "Grabación directa a USB en WAV y conectividad para estudio",
+      "level": 2,
+      "paragraphs": [
+        "Una función estrella que muchos compradores descubren después de adquirir el PX-870 es su puerto USB-A frontal para memorias flash. Con solo pulsar un botón, puedes grabar tu interpretación directamente en formato de audio WAV (44,1 kHz, 16 bits estéreo) sin necesidad de ordenador ni tarjetas de sonido.",
+        "Esto resulta comodísimo para enviar grabaciones limpias a tu profesor, subir maquetas rápidas o autoevaluarte escuchando tu propia dinámica. En la parte trasera mantiene el puerto USB-B para conectar el ordenador o tablet con la app Casio Music Space, y en el lateral izquierdo ofrece dos tomas de auriculares de 6,35 mm."
+      ],
+      "bullets": [
+        "Grabación de audio WAV real en pendrive USB (hasta 99 canciones).",
+        "Grabador MIDI interno de 2 pistas para practicar una mano mientras suena la otra.",
+        "Puerto USB-to-Host para usar instrumentos virtuales VST o apps educativas."
+      ]
+    },
+    {
+      "id": "para-quien-vale-la-pena-el-px-870",
+      "heading": "Cuándo elegir el PX-870 frente al PX-770 o al Yamaha YDP-165",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a tocar el 90% del tiempo con auriculares porque estudias de noche o compartes piso, el Casio PX-770 te ofrecerá exactamente la misma sensación bajo los dedos por unos 250 € menos. El verdadero salto del PX-870 se disfruta cuando tocas al aire, quieres llenar una habitación con sonido rico y valoras la grabación directa en WAV.",
+        "Frente al Yamaha YDP-165, el PX-870 es la opción ganadora si buscas ahorrar dinero, necesitas un mueble estrecho de menos de 30 cm de fondo o priorizas la polifonía de 256 voces. Solo deberías pagar el extra del Yamaha si prefieres expresamente la mayor resistencia mecánica de su teclado GH3."
+      ],
+      "bullets": [
+        "Elige PX-870 si tocas sin auriculares y quieres máxima proyección en poco espacio.",
+        "Quédate en PX-770 si estudias casi siempre con cascos y tienes presupuesto ajustado.",
+        "Elige YDP-165 si tu profesor recomienda específicamente el tacto más pesado de Yamaha GH3."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: recomendaciones antes de pedir el Casio PX-870",
+    "paragraphs": [
+      "Al revisar ofertas en Amazon España o Amazon Estados Unidos, fíjate si el listado incluye únicamente el piano con su pedalera o un paquete con banqueta regulable y auriculares. Muchas veces comprar el piano suelto y elegir aparte una banqueta sólida hidráulica o de rosca ofrece mejor estabilidad que los packs básicos.",
+      "Ten en cuenta que, al igual que otros modelos Privia de consola, el PX-870 no incluye Bluetooth nativo. Si quieres usar partituras digitales en un iPad, añade un cable USB-B a USB-C (o adaptador Lightning) a tu carrito para tenerlo todo listo desde el primer día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Casio Privia PX-870 tiene el mismo teclado que el PX-770?",
+      "answer": "Sí, ambos modelos comparten la mecánica Tri-Sensor Scaled Hammer Action II de 88 teclas contrapesadas. La diferencia está en el motor de sonido ampliado (256 voces y más resonancias), los 4 altavoces de 40 W y la grabación WAV a USB del PX-870."
+    },
+    {
+      "question": "¿Puedo conectar el Casio PX-870 a unos altavoces externos o mesa de mezclas?",
+      "answer": "No dispone de salidas de línea L/R dedicadas, pero puedes utilizar cualquiera de sus dos salidas frontales de auriculares (jack de 6,35 mm) con un cable estéreo adecuado si necesitas sacarlo a un amplificador externo en un evento puntual."
+    },
+    {
+      "question": "¿Sirve el PX-870 para grado medio o profesional de conservatorio?",
+      "answer": "Cubre con solvencia todo el grado elemental y los primeros cursos de grado medio gracias a sus 256 voces, medio pedal y buena respuesta de repetición. Para repertorio avanzado de grado profesional, muchos estudiantes complementan con un piano acústico o modelos digitales de gama superior con teclas de madera."
+    },
+    {
+      "question": "¿Qué formato de pendrive USB acepta para grabar audio?",
+      "answer": "Acepta memorias USB estándar formateadas en FAT32 (habitualmente hasta 32 GB funcionan sin problemas) y graba archivos WAV estéreo de 44,1 kHz / 16 bits compatibles con cualquier ordenador o móvil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-mueble-casa",
+    "yamaha-arius-ydp-145",
+    "roland-rp107",
+    "donner-ddp-80"
+  ]
+}

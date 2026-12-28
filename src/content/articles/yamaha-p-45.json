@@ -1,0 +1,248 @@
+{
+  "id": 63,
+  "slug": "yamaha-p-45",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Yamaha P-45: ¿Sigue Valiendo la Pena Comprarlo Frente al P-145?",
+  "metaDescription": "Análisis a fondo de Yamaha P-45: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "yamaha p-45 opiniones",
+  "secondaryKeywords": [
+    "yamaha p-45 opiniones amazon",
+    "yamaha p-45 opiniones precio",
+    "yamaha p-45 opiniones calidad precio",
+    "yamaha p-45",
+    "yamaha p-145"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"yamaha p-45 opiniones\" evaluando Yamaha P-45, Yamaha P-145, Roland FP-10 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Yamaha P-45",
+    "Yamaha P-145",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "GHS (Graded Hammer Standard)",
+    "polyphony": "64 voces",
+    "idealFor": "Principiantes con presupuesto ajustado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "10 min de lectura",
+  "wordCount": 1907,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Yamaha P-45 solo sigue valiendo la pena si lo encuentras de oferta por debajo de los 350-380 € / USD o en un pack muy rebajado. Aunque su mecánica GHS sigue siendo fiable para empezar desde cero, su sucesor directo el Yamaha P-145 y el Roland FP-10 ofrecen mejor sonido, chasis más compactos, conectividad moderna con apps y USB Audio por una diferencia de precio muy pequeña.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: Yamaha P-45 frente a su sucesor P-145 y al Roland FP-10",
+    "headers": [
+      "Modelo",
+      "Teclado y acción",
+      "Polifonía máxima",
+      "Conectividad destacada"
+    ],
+    "rows": [
+      [
+        "Yamaha P-45",
+        "88 teclas GHS (acabado mate en negras)",
+        "64 voces",
+        "USB MIDI (sin audio ni Bluetooth)"
+      ],
+      [
+        "Yamaha P-145",
+        "88 teclas GHC (más compacto)",
+        "64 voces",
+        "USB Audio + MIDI y app Smart Pianist"
+      ],
+      [
+        "Roland FP-10",
+        "88 teclas PHA-4 Standard con escape",
+        "96 voces",
+        "Bluetooth MIDI y USB MIDI"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha P-45",
+      "badge": "Protagonista",
+      "bestFor": "Principiantes que encuentran una oferta de liquidación muy por debajo de 400 € / USD",
+      "priceRange": "340 – 430 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHS",
+        "Motor de sonido AWM Stereo Sampling",
+        "64 voces de polifonía y 10 sonidos"
+      ],
+      "pros": [
+        "Fiabilidad contrastada durante años en escuelas de música",
+        "Tacto de teclas graduado cómodo para dar los primeros pasos",
+        "Uso extremadamente sencillo con un único botón de función"
+      ],
+      "cons": [
+        "Polifonía limitada a 64 voces y motor de sonido veterano",
+        "Sin Bluetooth ni grabación de audio directa por USB",
+        "Altavoces de 6W orientados hacia abajo con volumen justo"
+      ],
+      "analysis": "Durante casi una década, el Yamaha P-45 fue el rey indiscutible de los pianos digitales de iniciación en todo el mundo. Hoy sigue siendo un instrumento honesto y resistente, pero el mercado ha avanzado mucho. Su teclado GHS (Graded Hammer Standard) conserva un peso progresivo muy agradable —más firme en los graves y suave en los agudos— que permite adquirir fuerza en los dedos sin sufrir lesiones. Sin embargo, al escucharlo hoy frente a modelos actuales se notan sus años: el motor AWM Stereo Sampling ofrece un timbre de piano correcto pero algo plano y con menos armónicos cuando pisas el pedal de sustain, y sus 64 voces de polifonía pueden quedarse justas en piezas densas con capas duales. Otro punto débil evidente es su conectividad: dispone de puerto USB to Host únicamente para datos MIDI, sin transmisión de audio ni compatibilidad con Bluetooth. Si tienes que pagar su precio habitual cercano a los 430 euros, conviene dar el salto a su reemplazo natural; solo si cazas una liquidación agresiva o un lote completo muy rebajado sigue siendo una compra inteligente.",
+      "queryES": "Yamaha P-45 piano digital",
+      "queryUS": "Yamaha P-45 digital piano"
+    },
+    {
+      "name": "Yamaha P-145",
+      "badge": "Sucesor Directo",
+      "bestFor": "Quienes buscan el mismo enfoque sencillo de Yamaha pero actualizado",
+      "priceRange": "410 – 470 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHC",
+        "Sonido de piano de cola Yamaha CFIIIS",
+        "USB Audio + MIDI y compatibilidad con Smart Pianist"
+      ],
+      "pros": [
+        "Diseño mucho más estilizado y ligero (11,1 kg)",
+        "Sonido de piano CFIIIS más expresivo que el del P-45",
+        "Graba audio estéreo directamente al ordenador o móvil por USB"
+      ],
+      "cons": [
+        "Mantiene 64 voces de polifonía",
+        "Tampoco incluye Bluetooth de serie"
+      ],
+      "analysis": "El Yamaha P-145 es literalmente el sustituto oficial del P-45 y soluciona dos de sus mayores carencias. Primero, reduce el tamaño del chasis para que quepa en escritorios estrechos gracias a la nueva mecánica GHC, manteniendo la graduación de peso característica de la marca. Segundo, actualiza el timbre principal al piano de cola Yamaha CFIIIS, más brillante y definido, e incorpora interfaz de audio por USB junto con soporte nativo para la aplicación Smart Pianist. Por apenas 40 o 60 euros más respecto al precio estándar del P-45, te llevas un modelo recién salido al mercado con mejor reventa y grabación directa.",
+      "queryES": "Yamaha P-145 piano digital",
+      "queryUS": "Yamaha P-145 digital piano"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Mejor Tacto por Precio",
+      "bestFor": "Estudiantes que priorizan la sensación más realista de piano acústico",
+      "priceRange": "390 – 460 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard con escape y textura marfil",
+        "Motor SuperNATURAL Piano con 96 voces",
+        "Bluetooth MIDI y USB MIDI"
+      ],
+      "pros": [
+        "Mejor acción de teclado por debajo de los 500 € / USD",
+        "96 voces de polifonía y sonido rico en matices",
+        "Bluetooth MIDI para usar apps educativas sin cables"
+      ],
+      "cons": [
+        "Una sola salida de auriculares mini-jack de 3,5 mm trasera",
+        "Altavoces de 6W justos si tocas en salones grandes"
+      ],
+      "analysis": "Si comparas el Yamaha P-45 directamente con el Roland FP-10, la diferencia en calidad de pulsación resulta abismal. El Roland monta la misma mecánica PHA-4 Standard que modelos mucho más caros de la marca, incluyendo superficie texturizada antideslizante y doble sensor con simulación de escape. Además, ofrece 96 voces de polifonía frente a las 64 del Yamaha y añade Bluetooth MIDI para conectar tu tablet sin cables a aplicaciones de aprendizaje como Flowkey o Simply Piano. Si encuentras ambos a un precio similar, el Roland FP-10 ofrece más piano por cada euro invertido.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tacto-ghs-del-yamaha-p45",
+      "heading": "Sensación al tocar: la veteranía de la acción GHS",
+      "level": 2,
+      "paragraphs": [
+        "El motivo por el que tantas academias y profesores siguen recomendando el Yamaha P-45 cuando aparece a buen precio es su teclado GHS (Graded Hammer Standard). Sus 88 teclas tienen un tamaño idéntico al de un piano acústico y reproducen la diferencia de peso entre los martillos gruesos de las notas graves y los martillos ligeros de las agudas.",
+        "Al tocar, la tecla devuelve una resistencia media muy cómoda para principiantes y niños, sin resultar tan pesada como para cansar a quien viene de cero ni tan blanda como un teclado de 61 teclas tipo órgano. Las teclas negras tienen un acabado mate que evita que los dedos resbalen, aunque las blancas son completamente lisas y carecen de la textura tipo marfil de la competencia actual."
+      ],
+      "bullets": [
+        "Cuatro niveles de sensibilidad (Hard, Medium, Soft, Fixed) para adaptar la respuesta a tu fuerza.",
+        "Construcción robusta de 11,5 kg que aguanta años de estudio diario sin holguras graves.",
+        "Algo más voluminoso de fondo (29,5 cm) que el nuevo P-145."
+      ]
+    },
+    {
+      "id": "sonido-y-altavoces-p45-hoy",
+      "heading": "Sonido AWM y altavoces: cómo rinde frente a modelos actuales",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde más se nota la fecha de lanzamiento del Yamaha P-45. Utiliza el muestreo estéreo AWM (Advanced Wave Memory) con apenas 10 timbres integrados: dos pianos acústicos, dos pianos eléctricos, dos órganos, dos clavecines, cuerdas y vibráfono. El piano principal suena limpio y reconocible como un Yamaha, pero al compararlo lado a lado con el CFIIIS del P-145 o el motor SuperNATURAL del Roland FP-10, se percibe menos profundidad y un decaimiento de la nota más corto.",
+        "Los dos altavoces integrados de 6W apuntan hacia abajo. En una habitación silenciosa ofrecen volumen suficiente para practicar sin auriculares, pero si colocas el piano sobre una superficie blanda o tocas con alguien al lado, el sonido pierde brillo rápidamente. Con unos buenos audífonos cerrados la experiencia mejora de forma notable."
+      ],
+      "bullets": [
+        "Polifonía de 64 voces: válida para piezas de iniciación y nivel elemental.",
+        "Modo Dual para combinar piano con cuerdas y modo Dúo para dividir el teclado en dos zonas iguales para profesor y alumno.",
+        "Cuatro tipos de reverberación integrada para dar algo de aire al sonido."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si sueles usar mucho el pedal de sustain en baladas o piezas románticas con capas de cuerdas activadas, las 64 voces de polifonía del P-45 pueden empezar a cortar notas antiguas."
+      }
+    },
+    {
+      "id": "conectividad-y-limitaciones-practicas",
+      "heading": "Conectividad básica: lo que echas en falta hoy",
+      "level": 2,
+      "paragraphs": [
+        "El Yamaha P-45 pertenece a una generación anterior a la explosión de las aplicaciones móviles y la grabación doméstica en vídeo. En su panel trasero solo encontrarás la toma de corriente, la entrada para el pedal de sustain, una única salida de auriculares jack de 6,3 mm y un puerto USB to Host.",
+        "Ese puerto USB únicamente transmite datos MIDI. Eso quiere decir que puedes usarlo como controlador para instrumentos virtuales en el ordenador o conectar una tablet con un adaptador adecuado, pero no podrás grabar el sonido propio del piano por el cable USB ni reproducir canciones desde el móvil por Bluetooth. Tampoco dispone de salidas de línea estéreo independientes para conectarlo a un equipo de sonido externo sin usar la toma de auriculares."
+      ],
+      "bullets": [
+        "Sin Bluetooth MIDI ni Bluetooth Audio.",
+        "Sin compatibilidad con la app Yamaha Smart Pianist.",
+        "Compatible solo con pedal de sustain básico (sin soporte para medio pedal continuo)."
+      ]
+    },
+    {
+      "id": "yamaha-p45-vs-p145-cuando-compensa",
+      "heading": "Yamaha P-45 frente a Yamaha P-145: la regla de los 60 euros",
+      "level": 2,
+      "paragraphs": [
+        "La decisión de compra entre el P-45 y el P-145 se resume en una cuenta muy sencilla. Si el Yamaha P-45 está a la venta por su precio habitual de unos 410 a 440 euros o dólares, no tiene sentido comprarlo cuando el P-145 cuesta prácticamente lo mismo o apenas 40-50 euros más.",
+        "En cambio, muchas tiendas y vendedores en Amazon lanzan liquidaciones de stock del P-45 alrededor de los 330-360 euros, o packs completos con soporte y banqueta a precio de derribo. En ese escenario concreto, si tu presupuesto es inamovible y solo quieres 88 teclas contrapesadas fiables para empezar a estudiar partituras y acordes en casa, el P-45 sigue cumpliendo su cometido sin problemas."
+      ],
+      "callout": {
+        "label": "Consejo de compra",
+        "text": "Antes de comprar un P-45 de segunda mano o reacondicionado, revisa que no haya teclas con ruido mecánico excesivo ni diferencias bruscas de volumen al pulsarlas."
+      }
+    },
+    {
+      "id": "accesorios-necesarios-para-empezar",
+      "heading": "Qué necesitas añadir al Yamaha P-45 el primer día",
+      "level": 2,
+      "paragraphs": [
+        "Al abrir la caja del P-45 encontrarás el piano, el atril para partituras, el adaptador de corriente y un pedal cuadrado de plástico muy ligero. Lo primero que conviene sustituir en cuanto puedas es ese pedal por un modelo metálico con base de goma como el M-Audio SP-2 o el Yamaha FC4A, ya que el original se desliza por el suelo a la tercera canción.",
+        "También necesitarás un soporte estable —evita los soportes en X simple y apuesta por un doble X o un soporte tipo Z— y una banqueta regulable en altura. Si vas a practicar de noche, recuerda que la toma de auriculares del P-45 es de tamaño grande (6,3 mm), por lo que necesitarás unos audífonos con ese conector o un adaptador."
+      ],
+      "bullets": [
+        "Soporte recomendado: doble X reforzado o tipo Z.",
+        "Pedal recomendado: Yamaha FC4A o M-Audio SP-2 (el P-45 no admite medio pedal).",
+        "Adaptador de jack 3,5 mm a 6,3 mm si usas auriculares domésticos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida: cómo saber si el Yamaha P-45 es para ti",
+    "paragraphs": [
+      "Compara siempre el precio del día del Yamaha P-45 frente al del Yamaha P-145 y el Roland FP-10 antes de pulsar en comprar. Al ser un modelo en fase de transición en catálogo, su precio oscila mucho según la semana y el país.",
+      "Si encuentras el P-45 al menos 70-100 € / USD más barato que sus dos rivales directos, es una puerta de entrada estupenda al mundo de las 88 teclas contrapesadas. Si la diferencia es menor, da el salto al P-145 o al Roland FP-10 para disfrutar de un instrumento mucho más actual."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Yamaha P-45 sigue fabricándose o está descatalogado?",
+      "answer": "Yamaha lanzó el P-145 como su sustituto oficial, por lo que el P-45 está en retirada progresiva de catálogo. Aun así, sigue habiendo stock nuevo abundante en Amazon y tiendas de música a precios promocionales."
+    },
+    {
+      "question": "¿Sirve el Yamaha P-45 para estudiar en el conservatorio?",
+      "answer": "Sirve perfectamente para los primeros dos o tres años de grado elemental gracias a sus 88 teclas contrapesadas GHS. A partir de nivel intermedio, echarás en falta soporte para medio pedal y una mayor riqueza dinámica."
+    },
+    {
+      "question": "¿Puedo conectar el Yamaha P-45 al iPad o al ordenador?",
+      "answer": "Sí, mediante un cable USB tipo B a USB-A o USB-C para enviar notas MIDI a aplicaciones educativas o programas de música. Sin embargo, no envía sonido por ese cable ni dispone de Bluetooth."
+    },
+    {
+      "question": "¿Qué pedal es mejor comprar para el Yamaha P-45?",
+      "answer": "El Yamaha FC4A o el M-Audio SP-2 son las mejores opciones. El P-45 no soporta medio pedal continuo, así que no merece la pena gastar más en modelos avanzados como el FC3A."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

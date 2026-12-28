@@ -1,0 +1,252 @@
+{
+  "id": 61,
+  "slug": "yamaha-p-225",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Yamaha P-225: Reseña Técnica, Motor CFX y Comparativa",
+  "metaDescription": "Análisis a fondo de Yamaha P-225: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "yamaha p-225 opiniones",
+  "secondaryKeywords": [
+    "yamaha p-225 opiniones amazon",
+    "yamaha p-225 opiniones precio",
+    "yamaha p-225 opiniones calidad precio",
+    "yamaha p-225",
+    "roland fp-30x"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"yamaha p-225 opiniones\" evaluando Yamaha P-225, Roland FP-30X, Kawai ES120 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Yamaha P-225",
+    "Roland FP-30X",
+    "Kawai ES120"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "GHC (Graded Hammer Compact)",
+    "polyphony": "192 voces",
+    "idealFor": "Estudiantes intermedios y hogar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "11 min de lectura",
+  "wordCount": 2145,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Yamaha P-225 destaca como uno de los pianos digitales portátiles más equilibrados de gama media gracias a su motor de sonido Yamaha CFX, su polifonía de 192 voces y un chasis sorprendentemente compacto de apenas 11,5 kg. Su nueva acción GHC resulta algo más ligera que la del Roland FP-30X, por lo que conviene si buscas agilidad, altavoces proyectados hacia el músico y conectividad USB Audio integrada.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Yamaha P-225 frente a sus dos rivales directos en gama media",
+    "headers": [
+      "Modelo",
+      "Acción de teclado",
+      "Polifonía máxima",
+      "Peso y altavoces"
+    ],
+    "rows": [
+      [
+        "Yamaha P-225",
+        "GHC (Graded Hammer Compact)",
+        "192 voces",
+        "11,5 kg · 2 x 7W (traseros + frontales)"
+      ],
+      [
+        "Roland FP-30X",
+        "PHA-4 Standard con escape",
+        "256 voces",
+        "14,8 kg · 2 x 11W (hacia abajo)"
+      ],
+      [
+        "Kawai ES120",
+        "Responsive Hammer Compact",
+        "192 voces",
+        "12,0 kg · 2 x 10W (hacia arriba)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha P-225",
+      "badge": "Protagonista",
+      "bestFor": "Estudiantes y pianistas que buscan el sonido CFX en un cuerpo ligero y moderno",
+      "priceRange": "590 – 690 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHC",
+        "Motor de sonido Yamaha CFX con VRM Lite",
+        "192 voces de polifonía y USB Audio/MIDI"
+      ],
+      "pros": [
+        "Chasis muy compacto y ligero (11,5 kg) fácil de mover por casa",
+        "Sonido de piano de cola CFX brillante con resonancia virtual VRM Lite",
+        "Interfaz de audio USB integrada para grabar directo sin tarjeta externa",
+        "Bluetooth Audio y compatibilidad total con la app Smart Pianist"
+      ],
+      "cons": [
+        "Recorrido de tecla algo más corto que el del Roland FP-30X",
+        "Incluye pedal básico tipo interruptor de plástico en la caja"
+      ],
+      "analysis": "El Yamaha P-225 llega para jubilar al veterano P-125 con un rediseño completo que reduce tanto la profundidad del mueble como el peso total hasta unos cómodos 11,5 kg. Al sentarte frente a él, lo primero que llama la atención es su estética minimalista y la proyección de sus altavoces de dos vías: aunque sobre el papel marcan 7W por canal, la salida trasera inclinada junto con los tweeters frontales consigue que el sonido te envuelva con mucha claridad al tocar en una habitación normal. A nivel sonoro, hereda el muestreo del piano de cola de concierto Yamaha CFX acompañado de la tecnología Virtual Resonance Modeling Lite, que simula las resonancias simpáticas de las cuerdas y de la tabla armónica cuando pisas el pedal de sustain. La mecánica GHC (Graded Hammer Compact) mantiene la graduación de peso —más firme en los graves y más ligera en los agudos— pero con un tacto ligeramente más rápido y menos pesado que el del anterior GHS. Si tocas pop, jazz o música moderna, esa agilidad se agradece; si vienes de un conservatorio exigente con pianos verticales duros, quizá eches en falta un milímetro extra de profundidad en la pulsación. Su guinda práctica es el puerto USB que envía audio y MIDI directamente al ordenador o al móvil, además del Bluetooth Audio para tocar encima de tus pistas favoritas.",
+      "queryES": "Yamaha P-225 piano digital",
+      "queryUS": "Yamaha P-225 digital piano"
+    },
+    {
+      "name": "Roland FP-30X",
+      "badge": "Mejor Tacto Pesado",
+      "bestFor": "Estudiantes de piano clásico que priorizan una pulsación firme con escape",
+      "priceRange": "620 – 720 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard con textura marfil y escape",
+        "Motor SuperNATURAL Piano con 256 voces",
+        "Bluetooth Audio/MIDI y salidas de línea estéreo"
+      ],
+      "pros": [
+        "Pulsación más realista y pesada de su rango de precio",
+        "256 voces de polifonía y 22W totales de potencia",
+        "Salidas de línea jack independientes para conectar a amplificadores"
+      ],
+      "cons": [
+        "Pesa 14,8 kg, bastante más incómodo de transportar que el Yamaha",
+        "Su interfaz mediante combinaciones de teclas es menos intuitiva"
+      ],
+      "analysis": "El Roland FP-30X es el rival natural que todo comprador compara frente al Yamaha P-225. Su gran baza es el teclado PHA-4 Standard: ofrece un recorrido más largo, superficie texturizada que absorbe el sudor de los dedos y simulación de escape al pulsar suavemente. Si tu profesor de conservatorio te pide fortalecer los dedos y controlar matices clásicos muy sutiles, el tacto de Roland suele convencer un punto más. A cambio, es un instrumento más voluminoso y pesado (casi 15 kg) y sus altavoces apuntan hacia el suelo, lo que le resta algo de definición directa si lo colocas sobre una alfombra gruesa frente al sonido más brillante y abierto del Yamaha.",
+      "queryES": "Roland FP-30X piano digital",
+      "queryUS": "Roland FP-30X digital piano"
+    },
+    {
+      "name": "Kawai ES120",
+      "badge": "Sonido Más Cálido",
+      "bestFor": "Quienes prefieren un timbre dulce tipo Shigeru Kawai y tacto equilibrado",
+      "priceRange": "580 – 680 € / USD",
+      "keySpecs": [
+        "88 teclas Responsive Hammer Compact (RHC)",
+        "Muestreo Shigeru Kawai SK-EX y Kawai EX",
+        "192 voces de polifonía y Bluetooth Audio/MIDI"
+      ],
+      "pros": [
+        "Timbre cálido y menos metálico en el registro agudo",
+        "Altavoces de 20W orientados hacia arriba con gran cuerpo",
+        "Peso contenido de 12 kg fácil de manejar"
+      ],
+      "cons": [
+        "No transmite audio por el puerto USB (solo MIDI)",
+        "El acabado plástico superior atrae polvo con facilidad"
+      ],
+      "analysis": "El Kawai ES120 se sitúa justo en medio entre el brillo característico de Yamaha y la contundencia física del teclado Roland. Sus muestras del piano de cola Shigeru Kawai SK-EX tienen un carácter redondo y aterciopelado que resulta muy agradable si pasas horas practicando con auriculares. Al igual que el P-225, pesa apenas 12 kg e incluye Bluetooth Audio para reproducir música desde el teléfono. No obstante, carece de interfaz de audio USB integrada, por lo que si planeas grabarte en vídeo para redes sociales o en un DAW sin comprar una tarjeta de sonido aparte, el Yamaha P-225 te pondrá las cosas mucho más fáciles.",
+      "queryES": "Kawai ES120 piano digital",
+      "queryUS": "Kawai ES120 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-tacto-ghc-yamaha-p225",
+      "heading": "Construcción compacta y sensación real del teclado GHC",
+      "level": 2,
+      "paragraphs": [
+        "Yamaha escuchó la principal queja sobre el antiguo P-125: era algo ancho y voluminoso para escritorios estrechos. En el Yamaha P-225 la profundidad se ha recortado a apenas 27,2 cm, lo que permite encajarlo sin problema en habitaciones pequeñas o mesas de estudio. A pesar de esta dieta de tamaño y de pesar solo 11,5 kg, el chasis transmite solidez sin crujidos molestos al apoyar las manos con fuerza.",
+        "Para lograr ese cuerpo más fino, Yamaha desarrolló la acción GHC (Graded Hammer Compact). Las teclas mantienen el ancho estándar de un piano acústico y una superficie mate en las negras para evitar resbalones, pero el brazo interno del martillo es más corto. Al tocar, la respuesta es ágil, silenciosa y muy agradecida para pasajes rápidos o arpegios continuos, aunque con algo menos de resistencia inicial que una mecánica PHA-4 de Roland."
+      ],
+      "bullets": [
+        "Dimensiones compactas: 132,6 x 27,2 x 12,9 cm.",
+        "Teclas graduadas: más peso en los registros graves y ligereza progresiva en los agudos.",
+        "Cuatro curvas de sensibilidad al tacto (Hard, Medium, Soft, Fixed) ajustables desde el panel."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si vienes de un teclado de 61 teclas sin contrapeso, el salto a la acción GHC del P-225 te parecerá natural en menos de una semana sin causarte sobrecarga en las muñecas."
+      }
+    },
+    {
+      "id": "sonido-cfx-y-sistema-de-altavoces",
+      "heading": "Motor de sonido Yamaha CFX y proyección de sus altavoces",
+      "level": 2,
+      "paragraphs": [
+        "El salto sonoro frente a modelos básicos como el P-45 o el P-145 es evidente desde la primera nota. El P-225 incorpora el muestreo del buque insignia de concierto Yamaha CFX junto con VRM Lite. Esto significa que al mantener pulsado el pedal derecho, las notas no suenan aisladas: el procesador calcula cómo vibrarían entre sí las cuerdas vecinas creando una cola armónica rica y natural.",
+        "Además del piano principal, ofrece 24 sonidos en total (incluyendo pianos eléctricos muy logrados, órganos, clavecín y cuerdas) con 192 voces de polifonía, cifra más que sobrada para no perder notas al usar capas duales y pedal continuo. Su sistema de altavoces combina dos woofers ovalados que proyectan hacia atrás y dos tweeters frontales; al colocarlo cerca de una pared, el rebote acústico llena una sala de 20 metros cuadrados con claridad."
+      ],
+      "bullets": [
+        "24 sonidos integrados con modo Dual (dos timbres a la vez) y Split (división de teclado).",
+        "20 ritmos de acompañamiento básicos (batería y bajo) para practicar el pulso sin metrónomo aburrido.",
+        "Función Sound Boost para dar presencia al piano si tocas acompañado de una guitarra o voz."
+      ]
+    },
+    {
+      "id": "conectividad-usb-audio-y-apps",
+      "heading": "Conectividad moderna: USB Audio, Bluetooth y Smart Pianist",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos fuertes más infravalorados del Yamaha P-225 es su puerto USB to Host con capacidad de audio y MIDI simultáneos. Con un simple cable USB conectado a tu portátil, tablet o teléfono, puedes grabar el sonido estéreo del piano directamente en programas de grabación o vídeos sin sufrir el ruido ambiente de un micrófono ni gastar dinero en una interfaz externa.",
+        "También integra Bluetooth Audio (solo entrada, para escuchar bases musicales o clases desde el móvil por los altavoces del piano) y funciona de maravilla con la app gratuita Smart Pianist de Yamaha. Desde la pantalla de tu tablet puedes cambiar sonidos, ajustar la reverberación de sala, activar el metrónomo o visualizar partituras sin tener que memorizar combinaciones de botones."
+      ],
+      "bullets": [
+        "Doble salida de auriculares estéreo jack de 6,3 mm en el frontal para estudiar a dúo con un profesor.",
+        "Salidas de línea dedicadas (L/L+R, R) para conectarlo a monitores de estudio o mesas de mezclas.",
+        "Entrada específica para la unidad de tres pedales Yamaha LP-1 (cuando se monta en su mueble L-200) o pedal FC3A con medio pedal."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Aunque el P-225 trae Bluetooth Audio para reproducir música, la conexión de datos MIDI con la app Smart Pianist se realiza de forma más estable mediante cable USB."
+      }
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién es el Yamaha P-225 y cuándo mirar otra opción",
+      "level": 2,
+      "paragraphs": [
+        "Este modelo encaja como un guante en tres perfiles muy claros: adultos y jóvenes que quieren un piano definitivo para estudiar en casa sin ocupar medio salón, músicos que tocan en ensayos o locales pequeños y necesitan llevar 11,5 kg bajo el brazo, y creadores de contenido que buscan grabar covers limpios directo al teléfono por USB.",
+        "Por el contrario, si tu prioridad absoluta es preparar pruebas de grado medio o superior de conservatorio clásico donde la dureza del martillo acústico manda, el Roland FP-30X te dará un recorrido de tecla más profundo. Y si tu presupuesto es muy ajustado y solo quieres empezar desde cero para ver si te gusta el instrumento, el Yamaha P-145 o el Roland FP-10 te ahorrarán alrededor de 200 euros."
+      ],
+      "bullets": [
+        "Cómpralo si valoras la ligereza, el sonido brillante CFX y la grabación directa por USB.",
+        "Descártalo si buscas cientos de sonidos de sintetizador o pantalla LCD grande con acompañamiento automático completo."
+      ]
+    },
+    {
+      "id": "accesorios-recomendados-yamaha-p225",
+      "heading": "Accesorios que completan de verdad la experiencia con el P-225",
+      "level": 2,
+      "paragraphs": [
+        "Como ocurre en casi todos los pianos portátiles de esta gama, el pedal de sustain incluido en la caja es un pequeño interruptor cuadrado de plástico que cumple para probar el equipo el primer día, pero se desliza por el suelo enseguida y no permite dosificar el medio pedal. Cambiarlo por un Yamaha FC3A (compatible con medio pedal) o un M-Audio SP-2 transforma el control expresivo.",
+        "Si el piano va a quedarse fijo en tu dormitorio o salón, puedes añadir el mueble oficial Yamaha L-200 junto con la pedalera triple LP-1, o bien optar por un soporte tipo Z robusto que mantenga libre el hueco para las rodillas. Unos auriculares cerrados de estudio de impedancia media completarán el conjunto para practicar a medianoche."
+      ],
+      "bullets": [
+        "Pedal recomendado: Yamaha FC3A (aprovecha la función de medio pedal del P-225).",
+        "Soporte recomendado: mueble Yamaha L-200 para estética de hogar o soporte tipo Z.",
+        "Banqueta regulable acolchada para mantener los codos a la altura exacta del teclado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: en qué fijarte antes de pedir el Yamaha P-225",
+    "paragraphs": [
+      "Al buscar el Yamaha P-225 en Amazon España o Estados Unidos, fíjate bien si el vendedor ofrece el piano suelto o en paquete con soporte y banqueta. A veces los packs económicos incluyen soportes en X simple demasiado endebles para sus 11,5 kg más la fuerza de tus manos, por lo que suele salir mejor comprar el piano suelto y elegir un soporte tipo Z o doble X de calidad por separado.",
+      "También está disponible en acabado negro mate (P-225B) y blanco (P-225WH). El acabado blanco queda espectacular en salones luminosos y disimula mucho mejor el polvo diario que el chasis negro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diferencia real hay entre el Yamaha P-145 y el Yamaha P-225?",
+      "answer": "Ambos comparten la misma mecánica de teclas GHC y el mismo tamaño compacto, pero el P-225 sube el listón en todo lo demás: pasa de 64 a 192 voces de polifonía, mejora el motor de sonido al CFX con resonancia VRM Lite, añade Bluetooth Audio, salidas de línea independientes y unos altavoces más nítidos de dos vías."
+    },
+    {
+      "question": "¿El Yamaha P-225 sirve para grabar audio directamente en el móvil o PC?",
+      "answer": "Sí. Gracias a su interfaz de audio USB integrada, solo necesitas un cable USB tipo B a USB-C o USB-A para enviar la señal estéreo limpia del piano a programas como GarageBand, Logic, Cubase o directamente a la cámara del móvil."
+    },
+    {
+      "question": "¿Soporta medio pedal el Yamaha P-225?",
+      "answer": "Sí, pero no con el pedal de plástico que viene en la caja. Para aprovechar la función de medio pedal y controlar cuánto se apagan las cuerdas, debes conectar el pedal Yamaha FC3A o la unidad triple LP-1."
+    },
+    {
+      "question": "¿Es mejor el Yamaha P-225 o el Roland FP-30X para principiantes?",
+      "answer": "Los dos son excelentes opciones. El Yamaha P-225 resulta más ligero, fácil de manejar con su app y cómodo si vienes de cero; el Roland FP-30X ofrece unas teclas más pesadas y profundas ideales si tienes claro que vas a estudiar repertorio clásico de conservatorio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": 272,
+  "slug": "como-grabar-midi-vs-audio-de-tu-piano-digital",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladores-midi-usb",
+  "title": "Grabar en MIDI vs Grabar Audio Real de tu Piano: Ventajas de Cada Uno",
+  "metaDescription": "Guía práctica en español sobre grabar midi vs audio piano digital: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado.",
+  "primaryKeyword": "grabar midi vs audio piano digital",
+  "secondaryKeywords": [
+    "grabar midi vs audio piano digital paso a paso",
+    "grabar midi vs audio piano digital principiantes",
+    "guia grabar midi vs audio piano digital",
+    "consejos controladores midi usb"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"grabar midi vs audio piano digital\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Arturia MiniLab 3",
+    "Akai MPK Mini MK3"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "25 a 88 teclas",
+    "action": "MIDI USB o Piano Digital",
+    "polyphony": "Depende del DAW / Piano",
+    "idealFor": "Home studio, compositores y alumnos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "10 min de lectura",
+  "wordCount": 2028,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Grabar en MIDI registra únicamente instrucciones digitales (qué tecla pulsaste, cuánto duró, con qué fuerza y el uso del pedal), permitiéndote corregir notas falladas, cambiar el tempo o probar otros sonidos después. Grabar audio real captura la onda sonora exacta que sale de tu piano digital en formato WAV o MP3, conservando intacto su timbre original sin depender de instrumentos virtuales.",
+  "comparisonTable": {
+    "caption": "MIDI vs Audio Real al grabar tu teclado o piano digital",
+    "headers": [
+      "Aspecto",
+      "Grabación MIDI",
+      "Grabación Audio Real (WAV/MP3)",
+      "Cuándo elegirlo"
+    ],
+    "rows": [
+      [
+        "Qué se guarda",
+        "Datos digitales (nota, velocidad, duración, pedal)",
+        "Sonido real capturado en onda acústica/eléctrica",
+        "MIDI para editar; Audio para resultado final"
+      ],
+      [
+        "Editar notas falladas",
+        "Totalmente editable nota a nota (Piano Roll)",
+        "No se pueden mover notas sueltas fácilmente",
+        "MIDI si estás practicando o produciendo"
+      ],
+      [
+        "Cambiar sonido después",
+        "Sí: de piano a órgano, cuerdas o sinte en 1 clic",
+        "No: el timbre queda fijado al grabar",
+        "MIDI para experimentar arreglos"
+      ],
+      [
+        "Cable necesario",
+        "Cable USB-B / USB-C o Bluetooth MIDI",
+        "Cables Jack a interfaz de audio (o USB Audio)",
+        "MIDI es más barato y directo"
+      ],
+      [
+        "Peso del archivo",
+        "Minúsculo (unos pocos KB)",
+        "Grande (decenas de MB en WAV estéreo)",
+        "MIDI para proyectos ligeros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arturia MiniLab 3",
+      "badge": "Controlador MIDI Más Completo",
+      "bestFor": "Quienes quieren grabar pistas MIDI en el ordenador con software de piano profesional incluido",
+      "priceRange": "95 – 115 € / USD",
+      "keySpecs": [
+        "25 miniteclas sensibles a la velocidad y 8 pads RGB",
+        "8 encoders rotativos y 4 faders para controlar efectos en tu DAW",
+        "Incluye Analog Lab Intro, Ableton Live Lite y piano virtual UVI Model D"
+      ],
+      "pros": [
+        "Viene con un piano de cola virtual (UVI Model D) y cientos de presets listos para grabar MIDI",
+        "Conexión USB-C moderna y salida MIDI DIN clásica de 5 pines",
+        "Controles físicos integrados para ajustar volumen, reverb y transporte sin usar el ratón"
+      ],
+      "cons": [
+        "25 teclas quedan cortas para tocar piezas clásicas a dos manos (está pensado para producción)",
+        "No genera sonido por sí mismo: siempre necesita un ordenador, tablet o módulo externo"
+      ],
+      "analysis": "Si quieres experimentar en primera persona lo potente que es grabar en MIDI frente a grabar audio, el Arturia MiniLab 3 es una de las puertas de entrada más recomendables del mercado. Al conectarlo por un único cable USB-C a tu portátil, no solo envías notas con precisión a cualquier programa de grabación (DAW), sino que además incluye licencias oficiales de Ableton Live Lite y del piano de cola virtual UVI Model D. Esto significa que puedes grabar una progresión de acordes en MIDI, cuantizar ligeramente el ritmo si te adelantaste en un compás, corregir una nota equivocada con el ratón y luego probar cómo suena esa misma interpretación con un sintetizador de Analog Lab. Sus cuatro deslizadores y ocho potenciómetros permiten automatizar efectos en vivo de forma muy intuitiva.",
+      "queryES": "Arturia MiniLab 3 controlador MIDI",
+      "queryUS": "Arturia MiniLab 3 MIDI controller"
+    },
+    {
+      "name": "Akai MPK Mini MK3",
+      "badge": "Estándar Compacto para Beats y MIDI",
+      "bestFor": "Productores principiantes de pop, hip-hop y electrónica que graban MIDI por capas",
+      "priceRange": "90 – 110 € / USD",
+      "keySpecs": [
+        "25 miniteclas Gen 2 sensibles con joystick de pitch/modulación",
+        "8 pads MPC retroiluminados con Note Repeat",
+        "Pantalla OLED informativa y software MPC Beats incluido"
+      ],
+      "pros": [
+        "Pads de batería tipo MPC con tacto excelente para grabar ritmos MIDI a mano",
+        "Pantalla OLED que muestra al instante los valores que estás editando",
+        "Muy ligero y resistente para llevar en cualquier funda de portátil"
+      ],
+      "cons": [
+        "Sus 25 teclas tienen un recorrido más corto que un teclado de piano estándar",
+        "El software incluido requiere registro previo para descargar las librerías"
+      ],
+      "analysis": "El Akai MPK Mini MK3 es el controlador MIDI compacto más popular para quienes graban música por pistas en casa. Aunque no sustituye a un piano digital de 88 teclas si quieres estudiar repertorio clásico, es fantástico para grabar MIDI por capas: primero grabas una base rítmica golpeando sus 8 pads estilo MPC, luego grabas una línea de bajo y después añades acordes o melodías sobre las 25 teclas Gen 2. Su joystick de 4 direcciones te permite grabar datos MIDI de Pitch Bend y Modulación de forma muy expresiva. Como toda la información queda registrada en pistas MIDI independientes dentro de tu ordenador, puedes ajustar la velocidad de cada golpe o cambiar de instrumento virtual cuantas veces quieras sin repetir la toma.",
+      "queryES": "Akai MPK Mini MK3 controlador MIDI",
+      "queryUS": "Akai MPK Mini MK3 MIDI controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-exactamente-grabar-en-midi",
+      "heading": "Qué ocurre realmente cuando grabas en MIDI (y por qué no es sonido)",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al empezar en el home studio es pensar que el cable USB de un teclado transmite música igual que un cable de auriculares. En realidad, MIDI (Musical Instrument Digital Interface) es como una partitura digital ultrarrápida: cuando pulsas el Do central con fuerza media, tu piano envía un mensaje de texto numérico que dice 'Nota 60 activada, intensidad 78', y cuando levantas el dedo envía 'Nota 60 desactivada'.",
+        "Esto significa que una pista MIDI por sí sola es completamente muda. Para escucharla necesitas que esos datos disparen un instrumento virtual (VST/AU) dentro de tu ordenador —como un piano de cola muestreado, un Rhodes o una sección de cuerdas— o bien que regresen a tu propio piano digital para que su motor interno reproduzca las notas."
+      ],
+      "bullets": [
+        "Ventaja gigante: si fallaste una nota en una toma perfecta, la arrastras con el ratón en el Piano Roll y listo.",
+        "Puedes ajustar el tiempo (cuantización) o cambiar la tonalidad de toda la canción sin distorsión.",
+        "Un proyecto entero de 5 minutos en MIDI ocupa menos espacio que una foto pequeña."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Si tu piano digital solo tiene USB MIDI (como el Casio CT-S300 o el Casio CDP-S110) y lo conectas al PC, escucharás el sonido de los plugins del ordenador, no el sonido interno de tu teclado."
+      }
+    },
+    {
+      "id": "que-es-grabar-audio-real-de-tu-piano",
+      "heading": "Qué es grabar audio real y cuándo sigue siendo insustituible",
+      "level": 2,
+      "paragraphs": [
+        "Grabar audio real consiste en capturar la señal eléctrica sonora que producen los circuitos o altavoces de tu piano digital y convertirla en un archivo de onda digital (normalmente WAV a 44,1 kHz / 24 bits o MP3). Aquí no hay instrucciones editables: lo que grabas es exactamente lo que escuchabas por tus auriculares en ese momento.",
+        "¿Por qué querrías grabar audio si el MIDI es tan editable? Porque el sonido propio de tu piano digital tiene un carácter único —la resonancia específica de un Yamaha CFX, el modelado SuperNATURAL de Roland o los efectos integrados de tu sintetizador— que quizá te encanta y no quieres recrear en el ordenador. Además, cuando envías una maqueta a un amigo, subes un vídeo a YouTube o masterizas una canción, siempre necesitas un archivo de audio final, nunca un archivo MIDI."
+      ],
+      "bullets": [
+        "Conserva al 100% el timbre, la reverb y la respuesta orgánica de tu instrumento.",
+        "No consume apenas procesador de tu ordenador (a diferencia de cargar librerías pesadas de piano virtual).",
+        "Exige que tu interpretación sea limpia de principio a fin, ya que corregir notas sueltas es mucho más difícil."
+      ]
+    },
+    {
+      "id": "que-cables-necesitas-en-cada-caso",
+      "heading": "Qué cables y equipo necesitas para grabar MIDI vs grabar Audio",
+      "level": 2,
+      "paragraphs": [
+        "Para grabar MIDI en el ordenador, la mayoría de pianos digitales y teclados modernos solo requieren un cable USB tipo B (el cable cuadrado clásico de impresora) o USB-C conectado directamente al portátil, sin comprar nada más. Incluso modelos con Bluetooth MIDI permiten hacerlo sin cables desde una tablet o Mac.",
+        "Para grabar audio real, existen dos caminos. El camino tradicional consiste en conectar dos cables Jack (L/R) desde las salidas de línea (o salida de auriculares con cable adaptador) hacia una interfaz de audio USB (como una Focusrite Scarlett o similar). Sin embargo, algunos modelos recientes —como el Yamaha PSR-E383 o el Yamaha P-145— ya integran una interfaz de audio en su propio puerto USB, permitiéndote grabar tanto MIDI como audio estéreo digital con un solo cable."
+      ],
+      "bullets": [
+        "Nunca grabes el audio de tu piano usando el micrófono del portátil: captarás el golpe plástico de las teclas y ruido de la habitación.",
+        "Para grabar audio estéreo limpio por línea, usa dos cables mono (L + R) hacia dos entradas de tu interfaz.",
+        "Si tu teclado tiene USB Audio integrado, selecciona el teclado como dispositivo de entrada en tu DAW."
+      ]
+    },
+    {
+      "id": "flujo-hibrido-lo-mejor-de-ambos-mundos",
+      "heading": "El truco profesional: el flujo híbrido (graba MIDI primero, pasa a Audio después)",
+      "level": 2,
+      "paragraphs": [
+        "Los productores y teclistas con experiencia casi nunca eligen uno u otro de forma excluyente: utilizan ambos en orden. Primero conectan su piano o controlador por USB y graban toda la composición en una pista MIDI. De esta manera pueden concentrarse en la creatividad, probar distintos tempos, corregir pequeños tropiezos de dedos o experimentar con un piano eléctrico en lugar de uno acústico.",
+        "Una vez que la interpretación MIDI es perfecta, llega el momento de 'congelar' o renderizar a audio (Bounce / Freeze). Si usas un piano virtual en el ordenador, lo exportas a pista WAV para liberar memoria RAM; si prefieres el sonido real de tu piano hardware, envías la pista MIDI corregida de vuelta al piano digital y grabas su salida de audio en una pista nueva. Así consigues una toma con precisión perfecta y el sonido auténtico de tu instrumento."
+      ],
+      "bullets": [
+        "Paso 1: Graba tu interpretación en MIDI con metrónomo.",
+        "Paso 2: Corrige errores puntuales y ajusta la dinámica si hace falta.",
+        "Paso 3: Convierte a pista de audio estéreo para mezclar, añadir voz o exportar a MP3/WAV."
+      ],
+      "callout": {
+        "label": "Consejo de estudio casero",
+        "text": "Si grabas MIDI y notas un ligero retraso entre pulsar la tecla y oír el sonido (latencia), reduce el tamaño del búfer (Buffer Size) a 128 o 64 muestras en los ajustes de audio de tu programa."
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-empezar-a-grabar",
+      "heading": "Tres errores típicos al grabar tu piano por primera vez",
+      "level": 2,
+      "paragraphs": [
+        "El primer tropiezo habitual es grabar audio con el volumen demasiado alto y provocar saturación digital (clipping): si los medidores de tu programa tocan la zona roja, el sonido se escuchará roto en los acordes fuertes y no habrá forma de arreglarlo después. Deja siempre un margen de seguridad apuntando a picos entre -12 dB y -6 dB.",
+        "El segundo error ocurre al grabar MIDI con el pedal de sustain: si empiezas a grabar justo cuando ya tenías el pedal pisado, o paras la grabación antes de soltarlo, la nota puede quedarse sonando infinitamente ('nota colgada'). Por último, recuerda desactivar los altavoces internos de tu piano (modo Local Control Off) si estás disparando un piano virtual del ordenador, para no escuchar dos pianos superpuestos con unos milisegundos de desfase."
+      ],
+      "bullets": [
+        "Vigila los niveles de entrada: mejor grabar un poco bajo que saturado.",
+        "Activa 'Local Off' en tu piano cuando uses sonidos virtuales del PC.",
+        "Guarda siempre una copia de la pista MIDI aunque ya hayas exportado el audio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué necesitas según tu forma de grabar",
+    "paragraphs": [
+      "Si ya tienes un piano digital con puerto USB en casa, no necesitas gastar dinero extra para empezar a grabar MIDI hoy mismo: descarga un DAW gratuito (como GarageBand en Mac, Cakewalk/Waveform o MPC Beats en Windows) y conecta un simple cable USB. Si buscas un equipo compacto dedicado a producir pistas en el escritorio con pads y controles físicos, un controlador como el Arturia MiniLab 3 o el Akai MPK Mini MK3 te dará un flujo de trabajo inmediato.",
+      "En cambio, si quieres grabar el audio real de un piano que solo tiene salidas analógicas (L/R o auriculares), invierte en una interfaz de audio básica de dos entradas para capturar una señal estéreo limpia sin zumbidos ni latencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál suena mejor, grabar por MIDI o grabar el audio de mi piano?",
+      "answer": "El MIDI no tiene sonido propio: sonará tan bien como el instrumento virtual (plugin) que cargues en tu ordenador. Si usas una librería profesional de piano de cola puede sonar incluso mejor que un teclado doméstico; si prefieres el timbre exacto de tu piano hardware, grabar su audio real mantendrá su carácter intacto."
+    },
+    {
+      "question": "¿Puedo conectar mi piano por USB y grabar directamente el sonido que sale de él?",
+      "answer": "Solo si tu piano digital incluye interfaz de audio por USB integrada (como el Yamaha P-145, PSR-E383 o Roland FP-30X). En modelos que solo tienen USB-MIDI (como el Casio CDP-S110 o CT-S300), el cable USB únicamente envía notas MIDI y necesitarás una interfaz de audio aparte para grabar el sonido interno."
+    },
+    {
+      "question": "¿Qué programa gratuito recomiendas para empezar a grabar MIDI y audio?",
+      "answer": "En Mac, GarageBand es gratuito, estable y muy fácil de usar desde el primer minuto. En Windows, opciones gratuitas como Waveform Free, Cakewalk by BandLab o Reaper (con periodo de prueba ilimitado muy accesible) permiten grabar tanto MIDI como audio multipista con calidad profesional."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-midi-principiantes",
+    "akai-mpk-mini-mk3",
+    "arturia-minilab-3",
+    "arturia-keylab-essential-49-mk3"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": 192,
+  "slug": "donde-colocar-piano-digital-en-casa-humedad-sol",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-mueble",
+  "title": "Dónde Colocar tu Piano Digital en Casa: Sol, Calefacción y Acústica",
+  "metaDescription": "Guía práctica en español sobre dónde colocar un piano digital en casa: sol directo, humedad, radiadores, acústica de la sala y modelos de mueble recomendados.",
+  "primaryKeyword": "donde colocar piano digital en casa",
+  "secondaryKeywords": [
+    "donde colocar piano digital en casa paso a paso",
+    "donde colocar piano digital en casa principiantes",
+    "guia donde colocar piano digital en casa",
+    "consejos pianos digitales mueble"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"donde colocar piano digital en casa\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha Arius YDP-145",
+    "Roland RP107"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "Martillo graduado GHS / PHA-4",
+    "polyphony": "192 – 256 voces",
+    "idealFor": "Hogar, estudio diario y salas de estar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "10 min de lectura",
+  "wordCount": 1901,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor lugar para colocar un piano digital en casa es junto a una pared interior, lejos de ventanas con sol directo, radiadores y corrientes de aire. Mantén una distancia mínima de 80 centímetros respecto a fuentes de calor y procura una humedad relativa entre el 40 % y el 60 %. Además, una habitación con alfombra y cortinas mejora notablemente la acústica de los altavoces.",
+  "comparisonTable": {
+    "caption": "Zonas de la casa: dónde conviene colocar el piano digital y dónde evitarlo",
+    "headers": [
+      "Ubicación en casa",
+      "Nivel de riesgo",
+      "Impacto en el instrumento",
+      "Recomendación práctica"
+    ],
+    "rows": [
+      [
+        "Pared interior del salón o estudio",
+        "Bajo (Ideal)",
+        "Temperatura estable y buena proyección sonora",
+        "Deja 5-10 cm entre el mueble y la pared para ventilación"
+      ],
+      [
+        "Frente a ventana con sol directo",
+        "Alto",
+        "Decoloración del mueble y deformación de teclas plásticas",
+        "Usa estores opacos o cambia el piano de pared"
+      ],
+      [
+        "Junto a radiador o estufa",
+        "Muy alto",
+        "Resequedad en juntas, grietas en madera y fallos de placa",
+        "Mantén al menos 1 metro de separación"
+      ],
+      [
+        "Sótano o habitación muy húmeda",
+        "Alto",
+        "Oxidación de contactos bajo las teclas y moho en el mueble",
+        "Coloca deshumidificador para no superar el 60 % HR"
+      ],
+      [
+        "Habitación vacía sin muebles",
+        "Medio (acústico)",
+        "Eco excesivo y sonido metálico en frecuencias agudas",
+        "Añade una alfombra bajo el piano y cortinas gruesas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha Arius YDP-145",
+      "badge": "Referencia en Mueble Compacto",
+      "bestFor": "Estudiantes y familias que buscan un piano de pared elegante y estable",
+      "priceRange": "890 – 990 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHS",
+        "Muestreo de cola Yamaha CFX",
+        "Polifonía de 192 voces",
+        "Mueble con 3 pedales integrados y tapa deslizante"
+      ],
+      "pros": [
+        "Acabado de mueble sólido que se integra bien en salones",
+        "Tapa deslizante que protege las teclas del polvo y la luz",
+        "Salida de sonido optimizada para tocar cerca de una pared"
+      ],
+      "cons": [
+        "Altavoces de 8 W x 2 suficientes para sala, justos en espacios muy grandes",
+        "No incluye conectividad Bluetooth audio de serie"
+      ],
+      "analysis": "El Yamaha Arius YDP-145 es uno de los pianos digitales con mueble más equilibrados para instalar de forma permanente en casa. Su diseño compacto ocupa apenas 135 cm de ancho y 42 cm de fondo, por lo que encaja sin problema en dormitorios medianos o paredes del salón. La tapa deslizante es un detalle muy práctico frente al polvo diario y la luz ambiental, mientras que su sistema Acoustic Optimizer compensa la resonancia cuando se apoya cerca de una pared interior. Ofrece un tacto progresivo fiable para estudiar repertorio clásico o moderno con auriculares o a volumen moderado.",
+      "queryES": "Yamaha Arius YDP-145 piano digital",
+      "queryUS": "Yamaha Arius YDP-145 digital piano"
+    },
+    {
+      "name": "Roland RP107",
+      "badge": "Mejor Conectividad y Tacto",
+      "bestFor": "Quienes quieren tacto expresivo de gama superior y uso con apps en tablet",
+      "priceRange": "890 – 980 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard con escape",
+        "Motor de sonido SuperNATURAL Piano",
+        "Polifonía de 256 voces",
+        "Bluetooth Audio y MIDI integrado"
+      ],
+      "pros": [
+        "Teclado PHA-4 muy preciso con tacto marfil antideslizante",
+        "Bluetooth MIDI y Audio para practicar sin cables en el salón",
+        "Diseño sobrio con pedalera triple completa"
+      ],
+      "cons": [
+        "Acabado único en negro mate, más sensible a huellas",
+        "Los altavoces proyectan hacia abajo, por lo que conviene evitar suelos muy duros sin alfombra"
+      ],
+      "analysis": "El Roland RP107 destaca cuando buscas un piano de mueble que responda con matices finos desde el primer día. Su mecánica PHA-4 Standard incorpora simulación de escape y superficie texturizada que evita que los dedos resbalen en sesiones largas. Gracias al Bluetooth Audio, puedes colocarlo en la sala de estar y usarlo también para escuchar música o seguir lecciones en tablet sin cables atravesando el pasillo. Si lo sitúas sobre una alfombra fina en una pared interior, la proyección de sus altavoces gana cuerpo y calidez al instante.",
+      "queryES": "Roland RP107 piano digital",
+      "queryUS": "Roland RP107 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "luz-solar-y-temperatura-enemigos-silenciosos",
+      "heading": "Luz solar directa y radiadores: los dos enemigos principales",
+      "level": 2,
+      "paragraphs": [
+        "Aunque un piano digital no tiene tabla armónica ni cuerdas que se desafinen como un acústico, sigue siendo un instrumento sensible al calor y a la radiación ultravioleta. Colocar el teclado justo debajo de una ventana orientada al sur o al oeste provoca que el sol caliente el chasis durante horas. Con el tiempo, ese calor amarillea las teclas blancas de plástico ABS, reseca los acabados laminados del mueble y puede ablandar los adhesivos internos de los fieltros amortiguadores.",
+        "Algo muy parecido ocurre con los radiadores, chimeneas o salidas de calefacción. Si el piano recibe aire caliente directo, la diferencia térmica entre la parte trasera y el panel frontal acelera el desgaste de la electrónica y de los sensores de goma situados bajo cada tecla. Lo más recomendable es dejar al menos entre 80 y 100 centímetros respecto a cualquier fuente de calor y nunca apoyar la parte posterior del mueble pegada a una pared exterior fría o mal aislada."
+      ],
+      "bullets": [
+        "Evita orientar el teclado frente a ventanales sin cortinas o persianas.",
+        "Mantén una separación mínima de 1 metro respecto a radiadores y splits de aire acondicionado.",
+        "Usa una funda transpirable o cierra la tapa del mueble cuando no estés tocando."
+      ],
+      "callout": {
+        "label": "Consejo de mantenimiento",
+        "text": "Si tu única opción es colocar el piano cerca de una ventana, instala un estor opaco o con filtro UV y baja la persiana en las horas centrales del día."
+      }
+    },
+    {
+      "id": "humedad-ideal-y-ventilacion",
+      "heading": "Humedad relativa ideal y cómo evitar condensación",
+      "level": 2,
+      "paragraphs": [
+        "La humedad es un factor que suele pasarse por alto en instrumentos electrónicos. En zonas costeras o en sótanos poco ventilados, superar el 70 % de humedad relativa favorece la aparición de condensación interna sobre las placas de circuito y los contactos de goma que registran la velocidad de pulsación. El síntoma más habitual tras varios meses en un ambiente húmedo es que alguna tecla empiece a sonar al volumen máximo sin control de dinámica o deje de responder.",
+        "En el extremo opuesto, un ambiente excesivamente seco (por debajo del 30 %) acumula electricidad estática y reseca las piezas de madera aglomerada o chapada de los pianos de mueble. El rango saludable para tu piano digital coincide prácticamente con el confort humano en casa: entre el 40 % y el 60 % de humedad relativa, con una temperatura estable entre 18 °C y 24 °C."
+      ],
+      "bullets": [
+        "Mide la estancia con un higrómetro digital económico antes de fijar la ubicación definitiva.",
+        "No coloques el piano cerca de cocinas abiertas, baños o tendederos interiores.",
+        "En pisos muy húmedos, un deshumidificador pequeño en la habitación protege tanto el piano como los altavoces."
+      ],
+      "callout": null
+    },
+    {
+      "id": "acustica-de-la-habitacion-y-altavoces",
+      "heading": "Cómo influye la habitación en el sonido de los altavoces",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes piensan que su piano digital suena metálico o demasiado chillón, cuando en realidad el problema es la acústica de la sala. Los altavoces de la mayoría de pianos domésticos apuntan hacia abajo o hacia el frente. Si colocas el instrumento en un cuarto con suelo de cerámica o tarima desnuda, paredes vacías y sin cortinas, las frecuencias medias y agudas rebotan creando un eco incómodo que fatiga el oído.",
+        "Por el contrario, situar el piano sobre una alfombra mediana que cubra también la zona de los pedales y de la banqueta absorbe los rebotes más agresivos del suelo. Unas cortinas de tela gruesa, una estantería con libros en la pared opuesta o un sofá cercano equilibran la reverberación natural de la sala y hacen que los graves del piano suenen mucho más redondos sin necesidad de subir el volumen."
+      ],
+      "bullets": [
+        "Coloca una alfombra bajo el piano y el banco para amortiguar vibraciones hacia el vecino de abajo.",
+        "Deja entre 5 y 10 cm entre la trasera del piano y la pared para que el sonido respire.",
+        "Evita encajonar el piano en esquinas muy cerradas donde se acumulan graves artificiales."
+      ],
+      "callout": {
+        "label": "Truco para pisos",
+        "text": "Si vives en un edificio con vecinos debajo, una alfombra gruesa más unos tacos de goma bajo las patas reducen el ruido mecánico de las teclas al golpear el fondo."
+      }
+    },
+    {
+      "id": "ergonomia-enchufes-y-espacio-para-la-banqueta",
+      "heading": "Espacio real necesario, iluminación y toma de corriente",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al medir el hueco en casa es contar solo los 135 o 140 centímetros de ancho que mide el piano. Para tocar con una postura saludable necesitas al menos 90 centímetros libres hacia atrás desde el borde de las teclas blancas para poder colocar la banqueta, sentarte con los codos a la altura correcta y levantarte sin chocar con una cama o una mesa.",
+        "También conviene revisar dónde está el enchufe más cercano para no cruzar cables por zonas de paso, y pensar en la iluminación superior. Si lees partituras en papel o en tablet, una luz cenital cálida o una lámpara de pinza sobre el atril evita sombras sobre las teclas y reduce el cansancio visual durante las prácticas nocturnas."
+      ],
+      "bullets": [
+        "Reserva un área mínima de 145 cm de ancho por 130 cm de fondo contando la banqueta.",
+        "Conecta el transformador a una regleta con protección contra sobretensiones.",
+        "Coloca el piano en un lugar visible y accesible: si está a mano, practicarás el doble."
+      ],
+      "callout": null
+    },
+    {
+      "id": "salon-o-dormitorio-cual-conviene-mas",
+      "heading": "Salón o dormitorio: qué habitación elegir según tu rutina",
+      "level": 2,
+      "paragraphs": [
+        "La decisión entre el salón y un dormitorio o estudio depende de quién viva en casa y de tu horario de práctica. En el salón el instrumento suele tener mejor temperatura, más espacio acústico y una presencia que invita a sentarse diez minutos cada tarde. Sin embargo, si otra persona ve la televisión a la misma hora, acabarás dependiendo casi siempre de los auriculares.",
+        "Un dormitorio o despacho tranquilo te permite estudiar sin interrupciones, grabar con micrófono o conectar el teclado al ordenador para usar aplicaciones didácticas. En ambos casos, prioriza siempre la pared interior más estable térmicamente y asegúrate de que la banqueta quede firme y nivelada."
+      ],
+      "bullets": [
+        "Salón: ideal para disfrutar del sonido por altavoces y motivar a niños o principiantes.",
+        "Dormitorio o estudio: mejor para concentración, clases online y conexión USB-MIDI al ordenador."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tener en cuenta en el diseño del piano según el lugar elegido",
+    "paragraphs": [
+      "Si vas a ubicar el piano en una zona común como el salón o el comedor, un modelo con mueble completo y tapa deslizante (como el Yamaha Arius YDP-145 o el Roland RP107) protege mejor el teclado del polvo, de golpes accidentales y de la luz ambiental que un teclado portátil sobre soporte en X.",
+      "En cambio, si tu habitación es estrecha o necesitas recoger el instrumento de vez en cuando para ganar espacio, un piano portátil de 88 teclas con soporte fijo de madera o soporte en Z estable te dará mayor flexibilidad sin sacrificar el contrapesado real."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo colocar un piano digital pegado completamente a la pared?",
+      "answer": "Se puede acercar bastante, pero es recomendable dejar entre 5 y 10 centímetros de separación. Ese pequeño margen evita que los cables de alimentación o pedales queden doblados, permite que el aire circule por la parte trasera y mejora la respuesta de los altavoces que proyectan hacia atrás o hacia abajo."
+    },
+    {
+      "question": "¿Le afecta al piano digital estar cerca de una ventana aunque no le dé el sol?",
+      "answer": "Si la ventana está bien aislada y no entra sol directo ni corrientes frías constantes, el riesgo es bajo. Aun así, las paredes con ventanas sufren cambios de temperatura más bruscos entre el día y la noche, por lo que una pared interior siempre es más estable y segura."
+    },
+    {
+      "question": "¿Es malo cubrir el piano digital con una funda o tela?",
+      "answer": "Al contrario, cubrirlo es muy recomendable para evitar que entre polvo entre las teclas y ensucie los sensores internos. Solo asegúrate de usar una funda ligera y transpirable de tela o terciopelo, nunca plásticos cerrados que puedan retener humedad."
+    },
+    {
+      "question": "¿Necesita afinación o mantenimiento especial por cambios de estación?",
+      "answer": "No, los pianos digitales generan el sonido de forma electrónica y nunca se desafinan con los cambios de estación. Su único mantenimiento real consiste en mantenerlos limpios, alejados de humedad extrema, polvo y calor directo, y desenchufarlos o usar regleta con protección ante tormentas eléctricas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-mueble-casa",
+    "yamaha-arius-ydp-145",
+    "roland-rp107",
+    "donner-ddp-80"
+  ]
+}

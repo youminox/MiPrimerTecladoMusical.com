@@ -1,0 +1,262 @@
+{
+  "id": 213,
+  "slug": "controladores-midi-bluetooth-ipad",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "controladores-midi-usb",
+  "title": "Mejores Teclados MIDI Bluetooth sin Cables para iPad y Mac",
+  "metaDescription": "Comparativa actualizada de teclados midi bluetooth ipad en Amazon: tabla técnica, pros y contras de Korg microKEY Air 37, Roland GO:PIANO, Casio CT-S1 con WU-BT10 y más.",
+  "primaryKeyword": "teclados midi bluetooth ipad",
+  "secondaryKeywords": [
+    "teclados midi bluetooth ipad amazon",
+    "teclados midi bluetooth ipad precio",
+    "teclados midi bluetooth ipad calidad precio",
+    "korg microkey air 37",
+    "roland go:piano"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en \"teclados midi bluetooth ipad\" evaluando Korg microKEY Air 37, Roland GO:PIANO, Casio CT-S1 con WU-BT10 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Korg microKEY Air 37",
+    "Roland GO:PIANO",
+    "Casio CT-S1 con WU-BT10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "37 mini teclas / 61 estándar",
+    "action": "Bluetooth LE MIDI + USB",
+    "polyphony": "Depende de la app o hasta 128 voces",
+    "idealFor": "Producción móvil en iPad, iPhone y Mac"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "11 min de lectura",
+  "wordCount": 2174,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor teclado MIDI Bluetooth para iPad y Mac es el Korg microKEY Air 37 si buscas portabilidad extrema, baja latencia y mochila ligera con pilas AA. Si prefieres 61 teclas de tamaño completo con altavoces propios y Bluetooth integrado de serie, elige el Roland GO:PIANO, o apuesta por el Casio CT-S1 con adaptador WU-BT10 si priorizas un sonido de piano superior.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores teclados MIDI Bluetooth para iPad y Mac en Amazon",
+    "headers": [
+      "Modelo",
+      "Teclas y tamaño",
+      "Altavoces / Sonidos",
+      "Alimentación",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Korg microKEY Air 37",
+        "37 mini teclas sensibles",
+        "No (solo controlador MIDI)",
+        "2 pilas AA o USB",
+        "Productores móviles en GarageBand y Logic"
+      ],
+      [
+        "Roland GO:PIANO",
+        "61 teclas estándar estilo piano",
+        "Sí (40 sonidos / 128 voces)",
+        "6 pilas AA o adaptador",
+        "Estudiar con apps y tocar sin ordenador"
+      ],
+      [
+        "Casio CT-S1 + WU-BT10",
+        "61 teclas estándar sensibles",
+        "Sí (61 sonidos AiX / 64 voces)",
+        "6 pilas AA o adaptador",
+        "Sonido de piano AiX y Bluetooth MIDI/Audio"
+      ],
+      [
+        "CME Xkey Air 37",
+        "37 teclas tamaño completo finas",
+        "No (solo controlador MIDI)",
+        "Batería interna recargable USB",
+        "Viajes en avión y aftertouch polifónico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg microKEY Air 37",
+      "badge": "Ganador Portátil",
+      "bestFor": "Productores y beatmakers que trabajan con GarageBand, Korg Gadget o Logic Pro",
+      "priceRange": "135 – 165 € / USD",
+      "keySpecs": [
+        "37 mini teclas Natural Touch sensibles a la velocidad",
+        "Bluetooth MIDI de baja latencia compatible con iOS y macOS",
+        "Ruedas físicas de Pitch y Modulación + entrada de pedal damper"
+      ],
+      "pros": [
+        "Conexión inalámbrica estable con latencia prácticamente imperceptible en iPad",
+        "Funciona hasta 30 horas con solo dos pilas AA normales",
+        "Incluye licencia de software Korg Software Bundle para empezar a producir"
+      ],
+      "cons": [
+        "Mini teclas estrechas que exigen adaptación si vienes de piano clásico",
+        "No genera sonido por sí solo; siempre depende de tu iPad, Mac o iPhone"
+      ],
+      "analysis": "El Korg microKEY Air 37 es el estándar de facto cuando quieres tirar el teclado en la mochila junto al iPad sin cargar adaptadores ni cables OTG. Sus 37 mini teclas Natural Touch mantienen un tacto sorprendente para su tamaño, permitiendo tocar acordes a dos manos con comodidad y activar sus ruedas físicas de Pitch Bend y modulación en directo. En macOS y iPadOS el emparejamiento mediante Bluetooth Low Energy MIDI se realiza en segundos desde GarageBand, Logic Pro for iPad o Korg Module, manteniendo una respuesta muy ágil sin cortes molestos. Además, conserva un puerto USB-B tradicional por si un día quieres conectarlo por cable al ordenador sin gastar pilas, y cuenta con entrada de pedal de sustain asignable. Es la herramienta más práctica para esbozar ideas musicales en cualquier cafetería, sofá o estudio portátil.",
+      "queryES": "Korg microKEY Air 37 bluetooth",
+      "queryUS": "Korg microKEY Air 37 Bluetooth MIDI keyboard"
+    },
+    {
+      "name": "Roland GO:PIANO",
+      "badge": "Mejor 61 Teclas Todo en Uno",
+      "bestFor": "Principiantes y estudiantes de apps como Skoove o Simply Piano en iPad",
+      "priceRange": "280 – 330 € / USD",
+      "keySpecs": [
+        "61 teclas de tamaño completo sensibles (Ivory Feel)",
+        "Bluetooth Audio y MIDI integrado de serie",
+        "128 voces de polifonía y 40 sonidos Roland"
+      ],
+      "pros": [
+        "Incluye Bluetooth Audio además de MIDI para escuchar el iPad por sus altavoces",
+        "Teclas de tamaño estándar cómodas para aprender digitación real",
+        "Atril integrado y diseño compacto de solo 3.9 kg"
+      ],
+      "cons": [
+        "Carece de ruedas de Pitch Bend o modulación para producción avanzada",
+        "Precio más alto que un controlador MIDI puro"
+      ],
+      "analysis": "Si quieres aprender piano con un iPad pero no soportas las mini teclas de los controladores pequeños, el Roland GO:PIANO resuelve dos problemas de golpe: es un teclado autónomo con sonidos propios de gran calidad y, al mismo tiempo, un controlador Bluetooth completo de 61 teclas de tamaño estándar. Al llevar Bluetooth dual (MIDI y Audio), puedes enviar tus notas a apps educativas en el iPad y recibir el audio de las pistas de acompañamiento de vuelta por los altavoces del teclado sin un solo cable por medio. Su polifonía de 128 voces resulta sobresaliente en este tamaño y sus teclas con acabado ligeramente texturizado evitan que resbalen los dedos. Funciona con seis pilas AA o corriente, convirtiéndose en el compañero ideal para estudiar en el salón.",
+      "queryES": "Roland GO:PIANO 61 teclas bluetooth",
+      "queryUS": "Roland GO:PIANO 61-key Bluetooth keyboard"
+    },
+    {
+      "name": "Casio CT-S1 con WU-BT10",
+      "badge": "Mejor Sonido y Estética",
+      "bestFor": "Músicos que buscan gran sonido de piano AiX y Bluetooth ocasional",
+      "priceRange": "275 – 325 € / USD (conjunto)",
+      "keySpecs": [
+        "61 teclas estándar con 3 niveles de sensibilidad",
+        "Motor de sonido AiX con 64 voces de polifonía",
+        "Adaptador inalámbrico WU-BT10 para Bluetooth Audio y MIDI"
+      ],
+      "pros": [
+        "Calidad de pianos acústicos, eléctricos y órganos muy por encima de la media",
+        "Diseño ultracompacto con altavoces bass-reflex potentes y limpios",
+        "El módulo WU-BT10 añade Bluetooth MIDI y reproducción de música inalámbrica"
+      ],
+      "cons": [
+        "El adaptador WU-BT10 suele venderse aparte del teclado base",
+        "Al ocupar el puerto USB-A trasero, sobresale ligeramente del chasis"
+      ],
+      "analysis": "Combinar el Casio CT-S1 con el adaptador oficial WU-BT10 te da uno de los teclados de 61 teclas más atractivos del mercado para trabajar sin cables con iPad o Mac. A diferencia de un controlador mudo, el CT-S1 brilla por derecho propio con sus 61 sonidos basados en el motor AiX, especialmente sus pianos acústicos y Rhodes vintage que suenan con cuerpo y detalle. Al conectar el pequeño dongle WU-BT10 en la parte trasera, el teclado aparece al instante como dispositivo Bluetooth MIDI en GarageBand, Casio Music Space o cualquier DAW de Mac, y también reproduce música desde tu teléfono por sus altavoces de 2.5 W x 2. Ten en cuenta al comprar en Amazon si estás eligiendo el pack completo con adaptador o si debes añadir el WU-BT10 por separado.",
+      "queryES": "Casio CT-S1 WU-BT10 bluetooth",
+      "queryUS": "Casio CT-S1 WU-BT10 Bluetooth adapter"
+    },
+    {
+      "name": "CME Xkey Air 37",
+      "badge": "Ultra Delgado y Profesional",
+      "bestFor": "Viajeros frecuentes y productores que quieren teclas de tamaño normal",
+      "priceRange": "290 – 340 € / USD",
+      "keySpecs": [
+        "37 teclas de tamaño completo en chasis de aluminio",
+        "Aftertouch polifónico real en cada tecla",
+        "Batería interna recargable por USB (hasta 10 horas)"
+      ],
+      "pros": [
+        "Chasis metálico ultrafino de apenas 16 mm de grosor que cabe con el portátil",
+        "Teclas de ancho estándar pese a ser un controlador compacto",
+        "Incluye aftertouch polifónico para expresividad avanzada en sintetizadores"
+      ],
+      "cons": [
+        "Recorrido de tecla muy corto similar al teclado de un ordenador portátil",
+        "Botones de Pitch y Modulación sensibles a la presión en lugar de ruedas físicas"
+      ],
+      "analysis": "El CME Xkey Air 37 juega en una liga particular dentro de los teclados MIDI Bluetooth: ofrece 37 teclas de ancho completo en un cuerpo de aluminio anodizado tan fino que cabe en la misma funda que un MacBook Pro de 16 pulgadas. Su batería interna se recarga por USB, evitando depender de pilas desechables en viajes largos. El tacto es distinto al de un piano convencional porque las teclas descienden en bloque con un recorrido corto tipo chiclet, pero a cambio incorpora aftertouch polifónico real, una función rarísima en este rango que permite modular filtros o vibrato presionando cada nota de forma individual en apps como Animoog o Alchemy. Si priorizas la máxima delgadez y teclas de tamaño normal para producir en ruta, es imbatible.",
+      "queryES": "CME Xkey Air 37 bluetooth midi",
+      "queryUS": "CME Xkey Air 37 Bluetooth MIDI controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-bluetooth-midi",
+      "heading": "Cómo funciona el MIDI por Bluetooth en iPad y Mac sin latencia molesta",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente desconfía del Bluetooth en música porque está acostumbrada al retraso enorme de los auriculares inalámbricos al ver vídeos o tocar instrumentos. Sin embargo, el protocolo Bluetooth Low Energy MIDI (BLE-MIDI) funciona de manera completamente distinta al audio Bluetooth: solo envía mensajes ligerísimos de texto binario (qué nota pulsas, con qué fuerza y cuándo la sueltas), ocupando un ancho de banda mínimo.",
+        "En iPadOS y macOS, Apple integra compatibilidad nativa con BLE-MIDI desde hace años. Eso significa que el retraso real en un Korg microKEY Air o un Roland GO:PIANO ronda entre 7 y 12 milisegundos, una cifra casi imperceptible al tocar acordes o melodías. El truco está en escuchar el sonido por los altavoces del iPad o con auriculares de cable, nunca con auriculares Bluetooth."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Puedes usar teclado MIDI Bluetooth sin problemas, pero conecta siempre tus auriculares o altavoces por cable (minijack o interfaz) al iPad o Mac. El audio Bluetooth sí introduce un retardo insoportable al tocar."
+      }
+    },
+    {
+      "id": "como-emparejar-ipad-y-mac",
+      "heading": "Cómo emparejar tu teclado Bluetooth paso a paso en iPadOS y macOS",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy habitual la primera vez es buscar el teclado dentro de los ajustes generales de Bluetooth del iPad o del Mac. En la mayoría de controladores BLE-MIDI el emparejamiento no se hace desde el menú del sistema, sino directamente dentro de la aplicación musical que estés usando.",
+        "En GarageBand para iPad, abre un proyecto, toca el icono de la llave inglesa arriba a la derecha, entra en Avanzado y pulsa Dispositivos MIDI Bluetooth; allí aparecerá tu Korg, Roland o Casio listo para conectar con un toque. En Mac, abre la utilidad Configuración de Audio MIDI (en Aplicaciones > Utilidades), ve a Mostrar estudio MIDI y haz clic en el icono de Bluetooth para enlazarlo con todo tu sistema y usarlo en Logic Pro, Ableton o MainStage."
+      ],
+      "bullets": [
+        "iPad / iPhone: conecta desde los ajustes internos de GarageBand, Korg Module o la app midimittr gratuita.",
+        "Mac: utiliza la app nativa Configuración de Audio MIDI una vez y quedará disponible en tu DAW.",
+        "Windows: el soporte BLE-MIDI requiere controladores dedicados como los de Korg o apps puente como MIDIberry."
+      ]
+    },
+    {
+      "id": "controlador-mudo-vs-teclado-con-sonidos",
+      "heading": "Controlador MIDI puro vs teclado autónomo con Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Al elegir entre los modelos de esta lista debes decidir si prefieres un controlador puro como el Korg microKEY Air 37 o un teclado con sonidos propios como el Roland GO:PIANO o el Casio CT-S1. Un controlador puro es más barato, ligero y fácil de meter en una mochila, pero si se apaga el iPad o no tienes ganas de abrir ninguna app, el teclado no emite ni una sola nota.",
+        "Por el contrario, un teclado de 61 teclas con Bluetooth integrado te permite sentarte a practicar escalas o tocar una canción en dos segundos simplemente pulsando el botón de encendido, y dejar el iPad para cuando quieras grabar pistas o seguir partituras interactivas. Si estás aprendiendo a tocar el piano desde cero, tener altavoces propios suele dar mucha más constancia diaria."
+      ]
+    },
+    {
+      "id": "mini-teclas-vs-teclas-estandar",
+      "heading": "Mini teclas vs tamaño estándar: qué elegir según tus manos y tu espacio",
+      "level": 2,
+      "paragraphs": [
+        "Los teclados de 37 mini teclas como el Korg microKEY Air 37 caben en el escritorio junto al portátil y permiten lanzar líneas de bajo, acordes pop y arreglos sin ocupar espacio. No obstante, la anchura reducida de cada tecla blanca hace más fácil rozar notas vecinas si tienes manos grandes o si estás estudiando técnica pianística tradicional.",
+        "Si tu objetivo es aprender a leer música, practicar independencia de manos o tocar repertorio con soltura, las 61 teclas de tamaño estándar del Roland GO:PIANO o el Casio CT-S1 marcan una diferencia enorme en comodidad. Si tu prioridad es producir beats en el sofá, viajar en tren o disparar sintetizadores en GarageBand, las 37 mini teclas ganan por practicidad."
+      ]
+    },
+    {
+      "id": "consejos-bateria-y-estabilidad",
+      "heading": "Autonomía con pilas y cómo evitar desconexiones en directo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la conexión BLE-MIDI consume poquísima energía, cuando las pilas alcalinas están por debajo del 15 % pueden aparecer microcortes o notas que se quedan colgadas. Para sesiones largas o ensayos, utiliza pilas recargables NiMH de buena capacidad (tipo Eneloop) o conecta el teclado mediante un power bank USB en los modelos que lo admiten.",
+        "Si vas a tocar en un escenario lleno de teléfonos móviles, routers Wi-Fi y otros equipos inalámbricos, recuerda que todos estos teclados mantienen su puerto USB tradicional. Llevar un cable USB y un adaptador OTG guardado en la funda te da un plan B inmediato y cableado ante cualquier interferencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué revisar antes de comprar tu teclado MIDI Bluetooth",
+    "paragraphs": [
+      "Lo primero que debes verificar es la compatibilidad con tu sistema operativo: todos los modelos de esta guía brillan en iPad, iPhone y Mac, pero si usas Windows 11 o Android antiguo conviene revisar que tu tableta soporte Bluetooth Low Energy 4.0 o superior. Además, si eliges el Casio CT-S1, comprueba en la ficha de Amazon si el adaptador WU-BT10 viene incluido en el paquete o se vende aparte.",
+      "Por último, piensa en los accesorios mínimos: si usas un iPad sin toma de auriculares tradicional, necesitarás un adaptador USB-C a jack de 3.5 mm (o Lightning a jack) para conectar tus auriculares o altavoces con cable y disfrutar de latencia cero al tocar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un teclado MIDI Bluetooth con auriculares Bluetooth en el iPad?",
+      "answer": "Técnicamente puedes emparejar ambos, pero no es recomendable para tocar en tiempo real. Mientras el MIDI Bluetooth apenas tiene retardo, el audio enviado a auriculares Bluetooth añade entre 150 y 250 ms de latencia, haciendo casi imposible tocar a ritmo. Usa siempre auriculares con cable."
+    },
+    {
+      "question": "¿Cuántas teclas necesito para empezar a producir en GarageBand con iPad?",
+      "answer": "Con 37 teclas tienes rango suficiente para tocar acordes completos con una mano y melodías o bajos con la otra sin estar cambiando de octava todo el tiempo. Es el punto dulce entre los teclados de 25 teclas (muy justos) y los de 49 o 61 teclas."
+    },
+    {
+      "question": "¿Necesito algún cable o adaptador extra para usar el Korg microKEY Air en Mac?",
+      "answer": "No necesitas nada para usarlo por Bluetooth: el Mac lo reconoce desde la utilidad Configuración de Audio MIDI y funciona con sus dos pilas AA incluidas o aparte. Solo necesitarías un cable USB-A a USB-B (y adaptador a USB-C en Macs recientes) si quisieras usarlo sin pilas."
+    },
+    {
+      "question": "¿El Roland GO:PIANO funciona también como teclado normal sin iPad?",
+      "answer": "Sí. Incluye 40 sonidos internos de pianos, órganos y cuerdas, altavoces estéreo integrados, metrónomo y grabadora interna. Puedes tocarlo de forma totalmente autónoma con pilas o corriente, y conectar el iPad por Bluetooth solo cuando quieras usar apps."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-midi-principiantes",
+    "akai-mpk-mini-mk3",
+    "arturia-minilab-3",
+    "arturia-keylab-essential-49-mk3"
+  ]
+}

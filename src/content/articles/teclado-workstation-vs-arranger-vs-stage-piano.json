@@ -1,0 +1,220 @@
+{
+  "id": 226,
+  "slug": "teclado-workstation-vs-arranger-vs-stage-piano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sintetizadores-arrangers",
+  "title": "Workstation vs Arranger vs Stage Piano: Qué Tipo de Teclado Es Cada Uno",
+  "metaDescription": "Guía práctica en español sobre diferencia workstation, arranger y stage piano: explicación clara paso a paso, tabla resumen y equipo recomendado.",
+  "primaryKeyword": "diferencia workstation arranger stage piano",
+  "secondaryKeywords": [
+    "diferencia workstation arranger stage piano paso a paso",
+    "diferencia workstation arranger stage piano principiantes",
+    "guia diferencia workstation arranger stage piano",
+    "consejos sintetizadores arrangers"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"diferencia workstation arranger stage piano\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Korg Minilogue XD",
+    "Yamaha Reface CS"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61, 73, 76 u 88 teclas según categoría",
+    "action": "Sintetizador ligero, semicontrapesada o contrapesada",
+    "polyphony": "64 a 256 voces según motor",
+    "idealFor": "Músicos de directo, compositores y teclistas versátiles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1400,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un Stage Piano prioriza el tacto realista de piano y controles rápidos para tocar en directo sin altavoces ni ritmos; un Arranger es un teclado con acompañamientos automáticos que sigue tus acordes como una banda completa; y una Workstation es una estación de producción autónoma con secuenciador multipista y edición profunda de sonidos para componer canciones enteras sin ordenador.",
+  "comparisonTable": {
+    "caption": "Diferencias principales entre Stage Piano, Arranger y Workstation",
+    "headers": [
+      "Característica",
+      "Stage Piano",
+      "Arranger (Teclado con ritmos)",
+      "Workstation"
+    ],
+    "rows": [
+      [
+        "Objetivo principal",
+        "Tocar piano y teclados clásicos en banda o directo",
+        "Acompañamiento automático para tocar solo o animar",
+        "Composición, diseño sonoro y producción multipista"
+      ],
+      [
+        "Teclado habitual",
+        "73 a 88 teclas contrapesadas",
+        "61 o 76 teclas semicontrapesadas/ligeras",
+        "61, 73 u 88 teclas (según versión)"
+      ],
+      [
+        "Altavoces integrados",
+        "Raramente (se conecta a PA o monitores)",
+        "Casi siempre integrados",
+        "Raramente (enfocado a estudio/escenario)"
+      ],
+      [
+        "Secuenciador multipista",
+        "No o muy básico",
+        "Grabación rápida de arreglos",
+        "Sí, secuenciador completo de 16 pistas o más"
+      ],
+      [
+        "Ejemplos conocidos",
+        "Roland RD-88, Nord Stage, Yamaha CK88",
+        "Yamaha PSR-SX700, Korg Pa700",
+        "Korg Krome EX, Roland Fantom-06, Yamaha MODX+"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg Minilogue XD",
+      "badge": "Sintetizador Polifónico Referencia",
+      "bestFor": "Teclistas de stage piano o workstation que quieren sumar síntesis analógica real",
+      "priceRange": "590 – 660 € / USD",
+      "keySpecs": [
+        "37 teclas slim con sensibilidad",
+        "4 voces analógicas + oscilador digital multi-motor",
+        "Secuenciador polifónico de 16 pasos y efectos estéreo"
+      ],
+      "pros": [
+        "Panel con perillas directas para esculpir sonidos al instante sin menús profundos",
+        "Combina calidez analógica real con síntesis digital FM/Wavetable",
+        "Osciloscopio OLED muy didáctico para entender cómo cambia la onda"
+      ],
+      "cons": [
+        "Polifonía de 4 voces pensada para acordes cortos, bajos y leads",
+        "Teclas más estrechas que un piano estándar"
+      ],
+      "analysis": "Aunque el Korg Minilogue XD no es una workstation ni un arranger, suele ser el compañero favorito de quienes ya tienen un stage piano o un controlador y quieren adentrarse en el diseño sonoro real. Frente a las miles de muestras cerradas de un arranger, aquí cada perilla modifica en tiempo real filtros, envolventes y modulaciones con circuito analógico puro. Su tercer oscilador digital añade texturas modernas que se integran de maravilla junto a un piano eléctrico en una banda. Además, incluye un secuenciador por pasos ideal para crear patrones rítmicos y bajos hipnóticos tanto en estudio como en directo.",
+      "queryES": "Korg Minilogue XD sintetizador",
+      "queryUS": "Korg Minilogue XD synthesizer"
+    },
+    {
+      "name": "Yamaha Reface CS",
+      "badge": "Sintetizador Portátil Intuitivo",
+      "bestFor": "Principiantes en síntesis y teclistas que buscan un sinte ligero con altavoces",
+      "priceRange": "320 – 380 € / USD",
+      "keySpecs": [
+        "37 miniteclas HQ de gran respuesta",
+        "Polifonía de 8 voces",
+        "Altavoces estéreo integrados y funcionamiento a pilas"
+      ],
+      "pros": [
+        "Sin pantallas ni submenús: todo se controla con deslizadores físicos",
+        "8 voces de polifonía que permiten tocar acordes amplios",
+        "Portátil total con altavoces propios y looper integrado"
+      ],
+      "cons": [
+        "No guarda presets internos sin usar la app Soundmondo",
+        "Sin entradas de micrófono ni ritmos de acompañamiento"
+      ],
+      "analysis": "El Yamaha Reface CS demuestra que no necesitas una workstation compleja para disfrutar creando sonidos electrónicos desde cero. Sus deslizadores codificados por colores permiten entender en minutos cómo funcionan un oscilador, un filtro y una envolvente. Al contar con 8 voces de polifonía y altavoces integrados alimentados por pilas, puedes practicar en el sofá o llevarlo encima de un stage piano en ensayos sin cables extra. Su pequeño looper de frases te ayuda a improvisar capas sobre una idea rítmica de forma inmediata y divertida.",
+      "queryES": "Yamaha Reface CS sintetizador",
+      "queryUS": "Yamaha Reface CS synthesizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-un-stage-piano-y-para-quien-es",
+      "heading": "Qué es un Stage Piano y por qué los pianistas lo prefieren en directo",
+      "level": 2,
+      "paragraphs": [
+        "Un Stage Piano (piano de escenario) está diseñado para ofrecer la mejor experiencia pianística posible fuera de casa. Su prioridad absoluta es contar con 73 u 88 teclas contrapesadas de alta precisión y controles físicos inmediatos —ruedas de volumen, ecualizador y división de teclado— para ajustar el sonido en segundos durante un concierto.",
+        "A cambio de esa robustez y calidad de sonido en pianos acústicos, pianos eléctricos Rhodes/Wurlitzer, órganos y cuerdas, suelen prescindir de altavoces integrados y de ritmos automáticos. Se conectan directamente a un amplificador de teclado, monitores de escenario o mesa de mezclas."
+      ],
+      "bullets": [
+        "Pensado para tocar en banda con batería, bajo y guitarras.",
+        "Permite dividir el teclado (Split) o mezclar dos sonidos (Layer) con botones dedicados.",
+        "Chasis resistente pensado para soportar traslados en funda acolchada o flight case."
+      ]
+    },
+    {
+      "id": "que-es-un-teclado-arranger",
+      "heading": "Qué es un teclado Arranger y cómo funciona su acompañamiento",
+      "level": 2,
+      "paragraphs": [
+        "Un Arranger (o teclado con arreglos) está pensado para que una sola persona suene como una orquesta o banda completa en tiempo real. Mientras tocas acordes con la mano izquierda, el motor interno genera automáticamente líneas de bajo, batería, guitarras y metales que siguen tus cambios armónicos.",
+        "La inmensa mayoría de los teclados para principiantes (como los Yamaha PSR o Casio CT-S) son versiones sencillas de arrangers. En gama media y profesional incorporan pantallas táctiles grandes, entradas de micrófono con armonizador vocal y cientos de estilos musicales listos para tocar en eventos, bodas o verbenas."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si tocas solo en casa o amenizas reuniones y quieres bases musicales realistas que sigan tus acordes al instante, un arranger te resultará mucho más gratificante que un stage piano."
+      }
+    },
+    {
+      "id": "que-es-una-workstation-musical",
+      "heading": "Qué es una Workstation y qué la diferencia de un teclado normal",
+      "level": 2,
+      "paragraphs": [
+        "Una Workstation (estación de trabajo) es prácticamente un estudio de grabación completo metido dentro de un teclado. Incluye miles de sonidos editables en profundidad, motores de síntesis, sampler para cargar audio propio y un secuenciador multipista avanzado capaz de grabar 16 pistas o más sin depender de un ordenador.",
+        "Aunque hoy muchos productores prefieren grabar directamente en un ordenador con un controlador MIDI y un programa DAW, las workstations siguen siendo muy valoradas por músicos de giras complejas y compositores que quieren encender el instrumento y producir arreglos completos sin distracciones informáticas."
+      ],
+      "bullets": [
+        "Edición profunda: permite modificar envolventes, filtros, efectos insertados y capas complejas.",
+        "Secuenciador interno: grabas batería, bajo, teclados y solos pista por pista.",
+        "Curva de aprendizaje mayor: requiere tiempo para dominar sus menús y pantallas."
+      ]
+    },
+    {
+      "id": "donde-encajan-los-sintetizadores",
+      "heading": "Y dónde encajan los sintetizadores puros en todo esto",
+      "level": 2,
+      "paragraphs": [
+        "Es frecuente confundir una workstation con un sintetizador puro. Mientras la workstation intenta imitar todos los instrumentos del mundo (pianos, violines, baterías) además de tener sonidos sintéticos, un sintetizador puro como el Korg Minilogue XD o el Yamaha Reface CS se centra en generar sonido desde cero mediante osciladores y filtros.",
+        "No suelen llevar ritmos de acompañamiento ni sonidos de piano acústico realistas, pero ofrecen un control táctil inmediato con perillas y deslizadores para crear bajos electrónicos, colchones atmosféricos y solos expresivos."
+      ]
+    },
+    {
+      "id": "como-saber-cual-necesitas-tu",
+      "heading": "Cómo saber cuál de los tres tipos necesitas realmente",
+      "level": 2,
+      "paragraphs": [
+        "La elección correcta depende de con quién tocas y cómo creas música. Si tu meta es tocar en un grupo de rock, jazz o gospel priorizando un tacto de piano fiel, ve directo a por un Stage Piano. Si tocas en solitario, disfrutas cantando encima o animas eventos con repertorio variado, necesitas un Arranger.",
+        "Por último, si te apasiona programar arreglos completos, diseñar sonidos complejos para directos sin portátil o disparar secuencias sincronizadas con tu banda, una Workstation es tu herramienta natural."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para acertar antes de comprar",
+    "paragraphs": [
+      "Antes de gastar en funciones que quizá nunca uses, hazte una sola pregunta: ¿voy a tocar acompañado por otros músicos, acompañado por el propio teclado o grabando pistas por capas? Responder esto descarta al instante dos de las tres categorías.",
+      "Recuerda también que muchos teclistas combinan dos mundos: por ejemplo, un piano digital o stage piano de 88 teclas debajo para el tacto pianístico, y un sintetizador compacto de 37 teclas encima para bajos, solos y texturas electrónicas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un teclado arranger sirve para aprender a tocar el piano clásico?",
+      "answer": "Sirve para aprender lectura, acordes y ritmo al principio, pero sus teclas suelen ser ligeras sin contrapeso. Si tu objetivo es estudiar piano clásico a medio plazo, te conviene más un piano digital de 88 teclas contrapesadas."
+    },
+    {
+      "question": "¿Tienen altavoces incorporados los stage pianos y las workstations?",
+      "answer": "La mayoría no llevan altavoces para ahorrar peso y evitar vibraciones en escenario, aunque existen excepciones portátiles pensadas para ensayo. Normalmente necesitan conectarse a auriculares o monitores de estudio."
+    },
+    {
+      "question": "¿Vale la pena comprar una workstation si ya tengo un ordenador con DAW?",
+      "answer": "Si ya grabas cómodamente en Ableton, Logic o Cubase en casa, un controlador MIDI o un stage piano conectado al ordenador te dará más potencia por menos dinero. La workstation brilla si quieres producir sin PC o llevar sonidos complejos en directo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un piano digital doméstico y un stage piano?",
+      "answer": "El piano digital doméstico incluye altavoces integrados y busca integrarse en casa con un uso sencillo. El stage piano sacrifica los altavoces a cambio de controles físicos en tiempo real, salidas balanceadas profesionales y bancos de sonidos variados para escenario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sintetizadores-principiantes",
+    "korg-minilogue-xd",
+    "pianos-sintetizadores-korg",
+    "sintetizadores-analogicos-economicos"
+  ]
+}

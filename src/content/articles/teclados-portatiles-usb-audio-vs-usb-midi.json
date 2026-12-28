@@ -1,0 +1,223 @@
+{
+  "id": 156,
+  "slug": "teclados-portatiles-usb-audio-vs-usb-midi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "teclados-portatiles-principiantes",
+  "title": "USB Audio vs USB MIDI en Teclados Portátiles: Diferencia Clave al Grabar",
+  "metaDescription": "Guía práctica en español sobre usb audio vs usb midi teclado: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa.",
+  "primaryKeyword": "usb audio vs usb midi teclado",
+  "secondaryKeywords": [
+    "usb audio vs usb midi teclado paso a paso",
+    "usb audio vs usb midi teclado principiantes",
+    "guia usb audio vs usb midi teclado",
+    "consejos teclados portatiles principiantes"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"usb audio vs usb midi teclado\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Casio Casiotone CT-S300"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 teclas",
+    "action": "Sensible al tacto (portátil)",
+    "polyphony": "48 voces",
+    "idealFor": "Principiantes que graban en PC, móvil o iPad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1631,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "USB MIDI envía únicamente órdenes digitales (qué nota tocaste, con qué fuerza y cuánto duró), por lo que no transmite sonido real y necesita un instrumento virtual en tu ordenador o móvil para sonar. En cambio, USB Audio funciona como una tarjeta de sonido integrada que envía el audio real generado por los altavoces internos del teclado directamente a tu programa de grabación usando un solo cable.",
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre USB Audio y USB MIDI en un teclado portátil",
+    "headers": [
+      "Característica",
+      "USB MIDI",
+      "USB Audio",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Qué transmite por el cable",
+        "Datos de notas, velocidad y pedales",
+        "Sonido estéreo real del teclado",
+        "MIDI para editar; Audio para grabar rápido"
+      ],
+      [
+        "¿Suena por sí solo en el PC?",
+        "No, requiere un VST o app (GarageBand, etc.)",
+        "Sí, entra como pista de audio directa",
+        "Audio evita configurar plugins"
+      ],
+      [
+        "¿Se pueden corregir errores después?",
+        "Sí, nota por nota y cambiar el timbre",
+        "No, queda grabado como audio fijo",
+        "MIDI gana en producción musical"
+      ],
+      [
+        "¿Necesita interfaz de audio externa?",
+        "No",
+        "No (el teclado hace de interfaz)",
+        "Ahorra dinero en ambos casos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Con USB Audio + MIDI",
+      "bestFor": "Principiantes que quieren grabar sus canciones o clases por USB sin comprar interfaz externa",
+      "priceRange": "210 – 250 € / 199 – 239 USD",
+      "keySpecs": [
+        "61 teclas sensibles a la pulsación con 650 sonidos integrados",
+        "Puerto USB-to-Host con transmisión simultánea de USB Audio y USB MIDI",
+        "48 voces de polifonía y funciones educativas Keys to Success"
+      ],
+      "pros": [
+        "Permite grabar el sonido real del teclado en el móvil o PC con un solo cable",
+        "Incluye también MIDI completo para usar apps como Flowkey o Simply Piano",
+        "Muy ligero (4,4 kg) y con entrada auxiliar para practicar sobre pistas"
+      ],
+      "cons": [
+        "El puerto sigue siendo USB tipo B (requiere cable de impresora o adaptador OTG)",
+        "Teclas tipo órgano sin contrapeso para repertorio clásico exigente"
+      ],
+      "analysis": "El Yamaha PSR-E383 es el ejemplo perfecto de por qué conviene revisar la ficha técnica antes de comprar un teclado portátil. A diferencia de muchos modelos económicos que solo envían MIDI por su puerto USB, el PSR-E383 incorpora interfaz de audio USB integrada. Esto significa que puedes conectar un único cable a tu portátil o teléfono (mediante adaptador) y grabar en GarageBand, BandLab o Audacity exactamente los mismos pianos, cuerdas y ritmos que escuchas en el teclado, sin ruido de fondo ni micrófonos externos. Al mismo tiempo, mantiene el protocolo USB MIDI estándar para trabajar con software educativo o librerías virtuales.",
+      "queryES": "Yamaha PSR-E383 teclado portatil",
+      "queryUS": "Yamaha PSR-E383 portable keyboard"
+    },
+    {
+      "name": "Casio Casiotone CT-S300",
+      "badge": "Solo USB MIDI",
+      "bestFor": "Quienes priorizan portabilidad extrema y usar apps de aprendizaje por MIDI",
+      "priceRange": "155 – 190 € / 149 – 179 USD",
+      "keySpecs": [
+        "61 teclas sensibles tipo piano box-style",
+        "Puerto Micro-USB exclusivamente para USB MIDI",
+        "48 voces de polifonía, asa integrada y 3,3 kg de peso"
+      ],
+      "pros": [
+        "Súper ligero y compacto, cabe en cualquier mochila amplia o funda sencilla",
+        "Funciona muy bien con la app Casio Music Space vía cable USB",
+        "Incluye rueda de pitch bend para sonidos de sintetizador o guitarra"
+      ],
+      "cons": [
+        "No envía audio por USB: para grabar su sonido interno necesitas cable de auriculares a una interfaz",
+        "Solo 400 sonidos y sin pantalla retroiluminada"
+      ],
+      "analysis": "El Casio Casiotone CT-S300 destaca por su diseño minimalista con asa de transporte y teclas con perfil plano muy agradable para principiantes, pero ilustra la diferencia clave de esta guía: su puerto Micro-USB solo transmite datos MIDI. Si lo conectas a un ordenador para usar instrumentos virtuales o practicar con aplicaciones interactivas que detectan las notas que pulsas, funciona de maravilla desde el primer segundo. Sin embargo, si pretendes grabar el sonido interno de sus altavoces en un vídeo de móvil o en un programa de audio por el cable USB, verás que no llega señal sonora y necesitarás usar la salida de auriculares junto a una tarjeta de sonido externa.",
+      "queryES": "Casio Casiotone CT-S300 teclado",
+      "queryUS": "Casio Casiotone CT-S300 keyboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-usb-midi-en-un-teclado",
+      "heading": "Qué es USB MIDI y por qué no suena al conectarlo solo",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los sustos más frecuentes al comprar tu primer teclado portátil ocurre al conectarlo por USB al ordenador, abrir un programa de grabación y descubrir que no entra ningún sonido. En la mayoría de los casos no hay ninguna avería: simplemente estás usando una conexión USB MIDI.",
+        "El protocolo MIDI (Musical Instrument Digital Interface) no transporta ondas sonoras, sino partituras digitales en tiempo real. Cada vez que bajas una tecla, el teclado envía mensajes numéricos indicando la nota (por ejemplo, Do central), la fuerza con la que la pulsaste (velocidad) y el momento en que la sueltas. Quien genera el sonido es el programa que tengas abierto en tu ordenador, tableta o teléfono."
+      ],
+      "bullets": [
+        "Ventaja principal: puedes corregir una nota equivocada con el ratón después de grabar.",
+        "Versatilidad: un teclado económico puede sonar como un piano de cola profesional usando un plugin VST.",
+        "Requisito: necesitas abrir un DAW (GarageBand, Reaper, Ableton) o app compatible con instrumentos virtuales."
+      ]
+    },
+    {
+      "id": "que-es-usb-audio-y-sus-ventajas",
+      "heading": "Qué es USB Audio y cuándo te ahorra comprar equipo extra",
+      "level": 2,
+      "paragraphs": [
+        "Algunos teclados modernos —como el Yamaha PSR-E383 o la serie Roland GO:PIANO con ciertas configuraciones— incluyen una pequeña tarjeta de sonido interna. Cuando el fabricante especifica que el puerto es compatible con USB Audio, significa que por el mismo cable USB viaja la señal sonora estéreo ya procesada por el teclado.",
+        "Para un estudiante o creador de contenido que quiere grabar covers para redes sociales o enviar ejercicios a su profesor, esto es una ventaja enorme. No necesitas micrófonos (que captarían ladridos, golpes en las teclas o eco de la habitación) ni gastar dinero en una interfaz de audio externa como una Focusrite Scarlett."
+      ],
+      "bullets": [
+        "Grabación limpia y directa sin ruido ambiente del cuarto.",
+        "Ideal para grabar vídeo y audio sincronizados directamente en el móvil usando un adaptador OTG.",
+        "Permite escuchar el acompañamiento del ordenador a través de los altavoces del propio teclado."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si tu teclado tiene USB Audio, en la configuración de sonido de Windows o macOS aparecerá como dispositivo de entrada y salida de audio con el nombre de la marca, igual que unos auriculares USB."
+      }
+    },
+    {
+      "id": "como-saber-que-tiene-tu-teclado-paso-a-paso",
+      "heading": "Cómo comprobar qué tecnología tiene tu teclado paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar cables o frustrarte con configuraciones, dedica dos minutos a verificar las especificaciones reales del modelo. Muchos vendedores ponen simplemente «Conexión USB» en el título del producto, lo cual casi siempre significa solo USB MIDI.",
+        "Busca el manual en PDF del fabricante y revisa el apartado de especificaciones técnicas o el diagrama de conexión a PC. Si solo menciona «USB TO HOST (MIDI)», no enviará audio. Si indica explícitamente «USB Audio / MIDI (44.1 kHz, 16-bit)», podrás grabar ambos formatos."
+      ],
+      "bullets": [
+        "Paso 1: Conecta el teclado al ordenador con el cable USB correspondiente y enciéndelo.",
+        "Paso 2: En Windows o Mac, abre los ajustes de Sonido y mira la pestaña «Entrada / Micrófono».",
+        "Paso 3: Si aparece el nombre de tu teclado como micrófono o entrada de línea, tiene USB Audio; si solo aparece en software MIDI, es únicamente MIDI."
+      ]
+    },
+    {
+      "id": "ejercicios-practicos-para-aprovechar-ambas-conexiones",
+      "heading": "Dos ejercicios prácticos para empezar a grabar hoy mismo",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta ser productor musical para sacarle partido a estas conexiones desde la primera semana. Si tu teclado solo tiene USB MIDI, abre GarageBand (Mac/iPad) o BandLab (gratis en navegador y móvil), elige un sonido de piano eléctrico y graba una progresión sencilla de cuatro acordes a 80 BPM con el metrónomo activado. Luego entra al editor piano roll y observa cómo se dibujan tus notas; verás visualmente si te adelantaste o atrasaste respecto al pulso.",
+        "Si dispones de USB Audio, prueba a grabar dos pistas distintas: primero graba una base con los ritmos automáticos del teclado en una pista de audio, y después graba la melodía principal encima en una segunda pista. Así aprenderás a escuchar tu propio balance de volumen entre mano izquierda y mano derecha."
+      ],
+      "bullets": [
+        "Ejercicio MIDI: graba 8 compases de escala de Do mayor y revisa la duración exacta de cada barra.",
+        "Ejercicio Audio: graba tu pieza favorita con el sonido de piano del teclado y escúchala con auriculares."
+      ]
+    },
+    {
+      "id": "que-hacer-si-tu-teclado-solo-tiene-usb-midi",
+      "heading": "Soluciones rápidas si tu teclado solo tiene USB MIDI y quieres grabar audio",
+      "level": 2,
+      "paragraphs": [
+        "Tener un teclado con solo USB MIDI no es ningún callejón sin salida. De hecho, en estudios caseros se prefiere grabar por MIDI porque te da libertad total para cambiar el sonido del piano después de haber tocado la toma perfecta.",
+        "Si aun así quieres capturar exactamente los sonidos propios de tu teclado (por ejemplo, sus ritmos de acompañamiento), tienes dos caminos económicos: utilizar una interfaz de audio USB conectada a la salida de auriculares del teclado mediante un cable estéreo, o grabar con el micrófono del ordenador mientras practicas únicamente para autoevaluarte."
+      ],
+      "bullets": [
+        "Opción gratuita: usar instrumentos virtuales gratuitos como Spitfire LABS Soft Piano por USB MIDI.",
+        "Opción hardware: interfaz de audio básica de 2 entradas + cable jack estéreo desde la salida Phones."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido antes de comprar tu próximo teclado portátil",
+    "paragraphs": [
+      "Si tu objetivo principal es aprender con aplicaciones interactivas (Simply Piano, Flowkey, Skoove) o producir en un ordenador con sonidos virtuales, cualquier teclado portátil con USB MIDI como el Casio CT-S300 cubrirá tus necesidades sin problemas.",
+      "Por el contrario, si quieres grabar vídeos tocando con sonido limpio directamente en tu teléfono o PC sin comprar tarjetas de sonido adicionales, prioriza modelos con USB Audio integrado como el Yamaha PSR-E383."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El cable USB Audio es diferente al cable USB MIDI?",
+      "answer": "No, el cable físico es exactamente el mismo (normalmente USB-B a USB-A o Micro-USB/USB-C según el teclado). Lo que cambia es la circuitería interna del teclado que decide qué tipo de datos envía por ese cable."
+    },
+    {
+      "question": "¿Puedo usar un teclado con solo USB MIDI en Simply Piano o Flowkey?",
+      "answer": "Sí, de hecho estas aplicaciones funcionan de maravilla por USB MIDI porque detectan al instante y sin errores acústicos qué tecla exacta estás pulsando, incluso si tocas con auriculares puestos."
+    },
+    {
+      "question": "¿Por qué hay un pequeño retraso (latencia) al usar USB MIDI en Windows?",
+      "answer": "El retraso no lo causa el teclado ni el cable, sino los controladores de audio estándar de Windows. Para eliminarlo, instala el controlador gratuito ASIO4ALL o usa el controlador ASIO oficial si tienes una interfaz de audio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-teclados-musicales-principiantes",
+    "mejores-teclados-musicales-ninos",
+    "yamaha-psr-e383",
+    "casio-casiotone-ct-s300"
+  ]
+}

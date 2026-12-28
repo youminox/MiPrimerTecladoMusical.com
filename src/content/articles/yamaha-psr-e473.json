@@ -1,0 +1,274 @@
+{
+  "id": 97,
+  "slug": "yamaha-psr-e473",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "teclados-portatiles-principiantes",
+  "title": "Yamaha PSR-E473: Análisis Avanzado con Quick Sampling y USB Audio",
+  "metaDescription": "Análisis a fondo de Yamaha PSR-E473: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "yamaha psr-e473 opiniones",
+  "secondaryKeywords": [
+    "yamaha psr-e473 opiniones amazon",
+    "yamaha psr-e473 opiniones precio",
+    "yamaha psr-e473 opiniones calidad precio",
+    "yamaha psr-e473",
+    "roland go:keys 3"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"yamaha psr-e473 opiniones\" evaluando Yamaha PSR-E473, Roland GO:KEYS 3, Casio CT-X3000 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E473",
+    "Roland GO:KEYS 3",
+    "Casio CT-X3000"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 teclas sensibles",
+    "action": "Tipo órgano / sinte (sin contrapeso)",
+    "polyphony": "64 voces",
+    "idealFor": "Tecladistas versátiles, directos y producción"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "10 min de lectura",
+  "wordCount": 1901,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Yamaha PSR-E473 es uno de los teclados portátiles de 61 teclas más completos del mercado por debajo de 400 € / USD. Destaca frente a modelos de iniciación gracias a sus salidas de audio profesionales L/R, entrada de micrófono con efectos, interfaz USB Audio/MIDI integrada, perillas de control en vivo, Groove Creator y Quick Sampling para grabar sonidos propios al instante.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Yamaha PSR-E473 frente a Roland GO:KEYS 3 y Casio CT-X3000",
+    "headers": [
+      "Característica",
+      "Yamaha PSR-E473",
+      "Roland GO:KEYS 3",
+      "Casio CT-X3000"
+    ],
+    "rows": [
+      [
+        "Teclado",
+        "61 teclas sensibles",
+        "61 teclas sensibles",
+        "61 teclas sensibles"
+      ],
+      [
+        "Polifonía / Sonidos",
+        "64 voces / 820 sonidos",
+        "Motor ZEN-Core / 1000+ sonidos",
+        "64 voces / 800 sonidos"
+      ],
+      [
+        "Estilos de acompañamiento",
+        "290 estilos",
+        "200+ estilos",
+        "235 ritmos"
+      ],
+      [
+        "USB Audio + MIDI",
+        "Sí (interfaz integrada)",
+        "Sí (y Bluetooth Audio/MIDI)",
+        "Solo USB MIDI"
+      ],
+      [
+        "Entrada de micrófono",
+        "Sí (con efectos y volumen)",
+        "No",
+        "No"
+      ],
+      [
+        "Salidas de línea L/R",
+        "Sí (jack 1/4\" L/MONO y R)",
+        "Solo salida auriculares",
+        "Solo salida auriculares"
+      ],
+      [
+        "Quick Sampling / Pilas",
+        "Sí / 6 pilas AA",
+        "No / 8 pilas AA",
+        "No / 6 pilas D"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E473",
+      "badge": "Protagonista",
+      "bestFor": "Tecladistas intermedios, músicos de banda/iglesia, creadores de ritmos y principiantes ambiciosos",
+      "priceRange": "330 – 390 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles a la velocidad con 820 sonidos (Super Articulation Lite)",
+        "290 estilos, Quick Sampling, Groove Creator y Motion Effect",
+        "USB Audio/MIDI, entrada de micrófono y salidas L/R dedicadas"
+      ],
+      "pros": [
+        "Salidas estéreo independientes L/MONO y R profesionales para directo o ensayo",
+        "Entrada de micrófono dedicada con control de volumen y efectos vocales",
+        "Interfaz USB Audio integrada para grabar audio digital directo al PC o móvil",
+        "Perillas Live Control, rueda de Pitch Bend y botón Mega Boost de volumen"
+      ],
+      "cons": [
+        "No tiene Bluetooth Audio ni MIDI nativo (requiere adaptador externo o cable)",
+        "Teclas tipo órgano/sintetizador sin contrapeso de piano",
+        "La pantalla monocroma requiere acostumbrarse a algunas categorías"
+      ],
+      "analysis": "El Yamaha PSR-E473 marca el salto claro entre un teclado de principiante (como el PSR-E383) y un instrumento pensado ya para tocar en banda, producir ideas o animar eventos. Conserva las 61 teclas sensibles ligeras, pero multiplica la potencia creativa: ofrece 820 sonidos con tecnología Super Articulation Lite (que añade matices realistas como rasgueos de guitarra o respiraciones de saxo), 290 estilos de acompañamiento y dos perillas físicas Live Control para abrir filtros o modular efectos en tiempo real. Lo que realmente lo separa de casi cualquier rival en su precio es su conectividad profesional: incorpora salidas de línea estéreo L/R de 1/4\", entrada de micrófono con efectos propios y grabación USB Audio directa sin tarjeta de sonido externa. Si sumas la función Quick Sampling para capturar cualquier sonido y tocarlo en el teclado, tienes una estación portátil dificilísima de batir.",
+      "queryES": "Yamaha PSR-E473 teclado",
+      "queryUS": "Yamaha PSR-E473 keyboard"
+    },
+    {
+      "name": "Roland GO:KEYS 3",
+      "badge": "Alternativa moderna con Bluetooth",
+      "bestFor": "Creadores jóvenes y aficionados que priorizan sonidos ZEN-Core y conexión Bluetooth inalámbrica",
+      "priceRange": "340 – 399 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles con motor profesional ZEN-Core",
+        "Más de 1.000 sonidos y 200+ estilos",
+        "Bluetooth Audio/MIDI y peso ultraligero de 4,5 kg"
+      ],
+      "pros": [
+        "Motor sonoro ZEN-Core heredado de los sintetizadores Roland de gama alta",
+        "Bluetooth Audio y MIDI integrado de serie sin cables",
+        "Muy ligero (4,5 kg) y diseño minimalista moderno"
+      ],
+      "cons": [
+        "No tiene entrada de micrófono ni salidas de línea L/R dedicadas",
+        "Menos controles físicos directos en tiempo real que el Yamaha"
+      ],
+      "analysis": "El Roland GO:KEYS 3 es el rival directo más moderno del PSR-E473. Su gran carta de presentación es el motor ZEN-Core con más de 1.000 sonidos de altísimo nivel y el Bluetooth Audio/MIDI integrado, además de pesar solo 4,5 kg. Sin embargo, renuncia a la entrada de micrófono, a las salidas profesionales L/R y al muestreo rápido que sí ofrece el Yamaha PSR-E473 para tocar en directo.",
+      "queryES": "Roland GO:KEYS 3 teclado",
+      "queryUS": "Roland GO:KEYS 3 keyboard"
+    },
+    {
+      "name": "Casio CT-X3000",
+      "badge": "Alternativa arranger clásico",
+      "bestFor": "Quienes buscan secuenciador de 17 pistas integrado y entrada de pedal de expresión",
+      "priceRange": "290 – 350 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles con motor de sonido AiX",
+        "800 sonidos, 235 ritmos y 64 voces de polifonía",
+        "Secuenciador MIDI de 17 pistas y altavoces Bass Reflex 2x 6W"
+      ],
+      "pros": [
+        "Motor AiX muy logrado en pianos eléctricos, metales y bajos",
+        "Secuenciador multipista completo (17 pistas) para componer dentro del propio teclado",
+        "Incluye entrada para pedal de expresión asignable además del sustain"
+      ],
+      "cons": [
+        "No tiene interfaz USB Audio (solo MIDI) ni entrada de micrófono",
+        "Carece de salidas de línea L/R separadas y usa 6 pilas D más pesadas"
+      ],
+      "analysis": "El Casio CT-X3000 compite muy bien en precio y ofrece un secuenciador interno de 17 pistas excelente para arreglistas tradicionales que componen sin ordenador. Su motor AiX suena con cuerpo en los altavoces Bass Reflex, aunque se queda atrás frente al PSR-E473 en conectividad moderna al no tener USB Audio, entrada de micrófono ni salidas de línea dedicadas.",
+      "queryES": "Casio CT-X3000 teclado",
+      "queryUS": "Casio CT-X3000 keyboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "teclado-panel-y-controles-en-vivo",
+      "heading": "Tacto de las teclas y controles físicos para tocar en vivo",
+      "level": 2,
+      "paragraphs": [
+        "El Yamaha PSR-E473 mantiene un teclado de 61 teclas tipo órgano/sintetizador sin contrapesar, con sensibilidad a la velocidad ajustable en tres niveles (Soft, Medium, Hard) más modo fijo. Al no tener peso de martillo, el tacto es rápido y ligero, ideal para ejecutar solos de sintetizador, líneas de órgano con glissandos o cambios ágiles de acordes sin fatiga en los dedos.",
+        "Donde realmente notas la diferencia respecto a modelos básicos es en la ergonomía del panel superior. A la izquierda de las teclas tienes la rueda de Pitch Bend, dos perillas giratorias asignables (Live Control) para modificar el corte de filtro, la resonancia o la reverberación mientras tocas, y un botón de Motion Effect que dispara barridos rítmicos o efectos de filtro con solo mantenerlo pulsado. Todo está pensado para interactuar con el sonido en directo sin bucear en submenús."
+      ],
+      "bullets": [
+        "Botones de acceso directo por categorías para saltar entre 820 voces en segundos.",
+        "Memoria de registro (Registration Memory) para guardar tus combinaciones favoritas.",
+        "Peso de 7,0 kg y opción de funcionar con 6 pilas AA para ensayar en cualquier lugar."
+      ]
+    },
+    {
+      "id": "sonidos-super-articulation-y-altavoces",
+      "heading": "820 sonidos Super Articulation Lite y altavoces con Mega Boost",
+      "level": 2,
+      "paragraphs": [
+        "El motor sonoro del PSR-E473 da un salto notable frente al PSR-E383. Incluye 820 sonidos que cubren pianos acústicos (destacando un piano de cola brillante y definido), pianos eléctricos clásicos, órganos con efecto rotary, metales con pegada y sintetizadores modernos. La tecnología Super Articulation Lite añade detalles orgánicos: por ejemplo, al usar el botón de articulación con una guitarra eléctrica o un saxofón, escuchas armónicos o respiraciones propias del instrumento real.",
+        "Los altavoces integrados son de 2x 6W, suficientes para estudiar y ensayar en casa, pero Yamaha ha añadido un botón muy práctico llamado Mega Boost. Al activarlo, el teclado aplica una ecualización dinámica que eleva el volumen general aproximadamente +6 dB sin distorsionar de inmediato, algo muy útil cuando tocas junto a una guitarra acústica o en una habitación ruidosa."
+      ],
+      "bullets": [
+        "290 estilos de acompañamiento que abarcan pop, rock, latinos, EDM y baladas.",
+        "Polifonía de 64 voces bien gestionada para capas dobles y estilos activos."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si buscas 76 teclas en lugar de 61 manteniendo exactamente el mismo motor y funciones del PSR-E473, Yamaha ofrece el hermano mayor PSR-EW425."
+      }
+    },
+    {
+      "id": "quick-sampling-y-groove-creator",
+      "heading": "Quick Sampling y Groove Creator: creatividad sin ordenador",
+      "level": 2,
+      "paragraphs": [
+        "Dos funciones convierten al PSR-E473 en un laboratorio musical muy divertido. La primera es Quick Sampling: puedes conectar un micrófono o reproducir un audio por la entrada Aux In, grabar un fragmento corto (por ejemplo tu voz, un golpe de percusión o un acorde de guitarra) y asignarlo al instante a una tecla o dispararlo en bucle sobre tu ritmo.",
+        "La segunda es Groove Creator, un modo orientado a música electrónica, hip-hop, house y pop moderno. En lugar de tocar acordes tradicionales de piano, activas y desactivas pistas de batería, bajo, sintes y efectos desde el panel, cambiando de sección (A, B, C, D y clímax) como si manejaras una caja de ritmos profesional."
+      ],
+      "bullets": [
+        "Quick Sampling admite modos Normal (escala cromática), Loop y One-Shot.",
+        "35 grooves de fábrica listos para remezclar en vivo."
+      ]
+    },
+    {
+      "id": "conectividad-pro-salidas-lr-micro-usb-audio",
+      "heading": "Conectividad profesional: salidas L/R, entrada de micro y USB Audio",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde el Yamaha PSR-E473 gana por goleada en su rango de precio. En la parte trasera incluye dos salidas de línea independientes (L/MONO y R) en formato jack grande de 1/4\", exactamente lo que piden los técnicos de sonido cuando conectas un teclado a una mesa de mezclas o a una interfaz de estudio, sin depender de adaptadores frágiles desde la salida de auriculares.",
+        "Además integra una entrada de micrófono de 1/4\" con perilla de ganancia física y efectos vocales integrados (reverb, chorus, delay) que salen mezclados por los altavoces o por las salidas principales. Por último, su puerto USB-to-Host transmite audio digital estéreo y MIDI simultáneamente hacia tu PC, Mac o móvil, permitiéndote grabar canciones o vídeos con calidad de estudio usando un único cable USB."
+      ],
+      "bullets": [
+        "Puerto USB-to-Device frontal para guardar grabaciones WAV/MIDI en un pendrive.",
+        "Entrada Aux In minijack para ensayar sobre canciones desde el teléfono."
+      ]
+    },
+    {
+      "id": "para-quien-conviene-el-psr-e473",
+      "heading": "Para quién es el Yamaha PSR-E473 (y cuándo elegir otro teclado)",
+      "level": 2,
+      "paragraphs": [
+        "El Yamaha PSR-E473 es perfecto para músicos que tocan en grupos, iglesias o eventos pequeños y necesitan salidas L/R y entrada de micro; para estudiantes que ya dominan lo básico en un teclado económico y quieren dar el salto a controles en vivo, muestreo y grabación directa; y para creadores de contenido que graban covers en vídeo gracias a su USB Audio limpio.",
+        "Por el contrario, si tu objetivo único es estudiar piano clásico con tacto pesado, este no es tu instrumento: necesitas un piano digital de 88 teclas contrapesadas como el Roland FP-10 o el Yamaha P-145. Y si para ti es imprescindible reproducir música sin cables por Bluetooth, el Roland GO:KEYS 3 te resultará más cómodo."
+      ],
+      "bullets": [
+        "El mejor teclado todo-terreno de 61 teclas si conectas micrófono o equipo de sonido.",
+        "Acompañalo con un pedal sustain tipo piano (Yamaha FC4A o FC5) y soporte estable."
+      ],
+      "callout": {
+        "label": "Consejo de compra",
+        "text": "El PSR-E473 incluye atril y adaptador de corriente, pero no incluye pedal sustain. Añade un pedal Yamaha FC4A o universal con selector de polaridad a tu carrito."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión práctica antes de comprar el Yamaha PSR-E473",
+    "paragraphs": [
+      "Por entre 330 y 390 € o USD, el Yamaha PSR-E473 ofrece un conjunto de conexiones y herramientas en directo que normalmente solo ves en teclados mucho más caros. Poder enchufar un micrófono, salir en estéreo L/R a un amplificador, samplear un sonido rápido y grabar por USB Audio en el ordenador lo convierten en una navaja suiza musical.",
+      "Solo asegúrate de que tus prioridades encajan con sus 61 teclas sensibles sin contrapeso y la ausencia de Bluetooth nativo. Si buscas versatilidad, potencia en vivo y facilidad de grabación por cable, el PSR-E473 es la compra más redonda de su categoría."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Yamaha PSR-E473 tiene teclas contrapesadas?",
+      "answer": "No. Sus 61 teclas son sensibles a la velocidad (Touch Response), pero tienen acción ligera tipo órgano/sintetizador sin martillos contrapesados. Es ideal para tocar rápido, hacer arreglos y usar sonidos de sinte, aunque distinto a un piano acústico."
+    },
+    {
+      "question": "¿Se puede conectar un micrófono para cantar mientras toco en el PSR-E473?",
+      "answer": "Sí. Dispone de una entrada física de micrófono en jack de 1/4\" con control de volumen independiente y efectos integrados para la voz, por lo que no necesitas un mezclador externo para ensayar o cantar en salas pequeñas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Yamaha PSR-E383 y el PSR-E473?",
+      "answer": "El PSR-E473 está un escalón por encima: añade más sonidos (820 frente a 650), perillas de control en vivo, rueda de Pitch Bend, Quick Sampling, Groove Creator, entrada de micrófono, salidas de línea L/R y botón Mega Boost."
+    },
+    {
+      "question": "¿El Yamaha PSR-E473 incluye Bluetooth?",
+      "answer": "No incluye Bluetooth Audio ni MIDI integrado. Puedes conectar tu móvil mediante cable por la entrada Aux In o por USB-to-Host con un adaptador OTG/Lightning para transmitir audio y MIDI digitales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-teclados-musicales-principiantes",
+    "mejores-teclados-musicales-ninos",
+    "yamaha-psr-e383",
+    "casio-casiotone-ct-s300"
+  ]
+}

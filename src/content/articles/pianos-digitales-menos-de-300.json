@@ -1,0 +1,283 @@
+{
+  "id": 147,
+  "slug": "pianos-digitales-menos-de-300",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Mejores Pianos de 88 Teclas Baratos por Menos de 350 € / USD",
+  "metaDescription": "Comparativa actualizada de pianos digitales baratos menos de 350 en Amazon: tabla técnica, pros y contras de Donner DEP-20, Alesis Recital Pro, Alesis Recital",
+  "primaryKeyword": "pianos digitales baratos menos de 350",
+  "secondaryKeywords": [
+    "pianos digitales baratos menos de 350 amazon",
+    "pianos digitales baratos menos de 350 precio",
+    "pianos digitales baratos menos de 350 calidad precio",
+    "donner dep-20",
+    "alesis recital pro"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en \"pianos digitales baratos menos de 350\" evaluando Donner DEP-20, Alesis Recital Pro, Alesis Recital, Donner DEP-10 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Donner DEP-20",
+    "Alesis Recital Pro",
+    "Alesis Recital",
+    "Donner DEP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas",
+    "action": "Contrapesada o semicontrapesada",
+    "polyphony": "128 voces",
+    "idealFor": "Presupuestos ajustados desde cero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "10 min de lectura",
+  "wordCount": 1980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Por menos de 350 € / USD, los mejores pianos digitales de 88 teclas son el Donner DEP-20 y el Alesis Recital Pro porque ofrecen acción contrapesada real con efecto martillo y 128 voces de polifonía, algo poco común en este rango. Si tu presupuesto baja hacia los 220 € / USD, el Alesis Recital y el Donner DEP-10 cumplen para empezar, aunque montan teclas semicontrapesadas más ligeras.",
+  "comparisonTable": {
+    "caption": "Comparativa de pianos digitales de 88 teclas por menos de 350 € / USD en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo de tecla",
+      "Polifonía",
+      "Altavoces",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Donner DEP-20",
+        "88 contrapesadas (Hammer Action)",
+        "128 voces",
+        "2 x 25 W",
+        "280 – 340 € / USD"
+      ],
+      [
+        "Alesis Recital Pro",
+        "88 contrapesadas (Hammer Action)",
+        "128 voces",
+        "2 x 20 W + 2 x 10 W",
+        "290 – 350 € / USD"
+      ],
+      [
+        "Alesis Recital",
+        "88 semicontrapesadas",
+        "128 voces",
+        "2 x 20 W",
+        "210 – 250 € / USD"
+      ],
+      [
+        "Donner DEP-10",
+        "88 semicontrapesadas",
+        "128 voces",
+        "2 x 25 W",
+        "190 – 240 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donner DEP-20",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Principiantes que quieren 88 teclas contrapesadas reales sin pasar de 340 € / USD",
+      "priceRange": "280 – 340 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas con acción de martillo",
+        "128 voces de polifonía y 238 timbres",
+        "Altavoces de 2 x 25 W y salida de auriculares"
+      ],
+      "pros": [
+        "Acción contrapesada real a un precio difícil de igualar",
+        "Altavoces muy potentes (50 W totales) para tocar en salón sin amplificador",
+        "Incluye reproducción MP3 por USB y 200 ritmos de acompañamiento"
+      ],
+      "cons": [
+        "El timbre de piano principal es correcto pero menos refinado que en Roland o Yamaha",
+        "Pesa unos 12 kg y su chasis es voluminoso para transportar a menudo"
+      ],
+      "analysis": "El Donner DEP-20 es uno de los pocos instrumentos por debajo de 350 € / USD que ofrece 88 teclas contrapesadas con mecánica de martillo real y no simples muelles tensados. Al tocar, las teclas tienen un peso consistente que ayuda a desarrollar fuerza en los dedos desde el primer día. Sus dos altavoces de 25 W entregan un volumen sorprendentemente alto para ensayar en casa, y sus 128 voces de polifonía evitan cortes de notas al usar el pedal de sustain incluido. Aunque sus 238 sonidos secundarios suenan algo básicos frente a marcas japonesas de gama superior, como piano económico para estudiar en casa cumple con creces.",
+      "queryES": "Donner DEP-20 piano digital",
+      "queryUS": "Donner DEP-20 digital piano"
+    },
+    {
+      "name": "Alesis Recital Pro",
+      "badge": "Mejor Construcción y Modos de Estudio",
+      "bestFor": "Estudiantes que valoran modos Split/Lesson y conectividad clara",
+      "priceRange": "290 – 350 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas ajustables (3 curvas)",
+        "128 voces de polifonía y 12 sonidos esenciales",
+        "Sistema de altavoces de 20 W (woofers) + 10 W (tweeters)"
+      ],
+      "pros": [
+        "Interfaz limpia con 12 sonidos bien seleccionados sin menús confusos",
+        "Modo Lesson que divide el teclado en dos zonas iguales para profesor y alumno",
+        "Funciona con corriente o 6 pilas D si necesitas tocar fuera de casa"
+      ],
+      "cons": [
+        "Incluye pedal básico tipo interruptor que conviene cambiar pronto",
+        "Cuando sube de 350 € / USD se acerca demasiado al precio del Roland FP-10"
+      ],
+      "analysis": "El Alesis Recital Pro apuesta por la sencillez frente a la cantidad de sonidos: en lugar de cientos de timbres de relleno, se concentra en 12 voces prácticas (piano acústico, brillante, eléctrico, órgano, cuerdas y bajo) accesibles desde botones directos. Su acción contrapesada de martillo se siente firme y permite ajustar la sensibilidad en tres niveles. Destaca también su sistema de altavoces de dos vías y sus salidas estéreo jack de 6,3 mm independientes, útiles si alguna vez lo conectas a una mesa de mezclas.",
+      "queryES": "Alesis Recital Pro 88",
+      "queryUS": "Alesis Recital Pro 88"
+    },
+    {
+      "name": "Alesis Recital",
+      "badge": "Opción Ligera Semicontrapesada",
+      "bestFor": "Quienes buscan 88 teclas por unos 230 € / USD y poco peso",
+      "priceRange": "210 – 250 € / USD",
+      "keySpecs": [
+        "88 teclas tamaño completo semicontrapesadas",
+        "128 voces de polifonía y 5 sonidos básicos",
+        "Peso ligero de 7,1 kg y funcionamiento a pilas"
+      ],
+      "pros": [
+        "Muy fácil de mover y guardar gracias a sus 7,1 kg",
+        "Altavoces de 2 x 20 W con buena pegada para su precio",
+        "88 teclas completas para no quedarte sin octavas en partituras modernas"
+      ],
+      "cons": [
+        "Teclas semicontrapesadas (por muelle), no imitan el martillo de un piano acústico",
+        "Solo trae 5 sonidos y no incluye pedal de sustain en muchos paquetes"
+      ],
+      "analysis": "El Alesis Recital estándar no debe confundirse con la versión Pro: aquí las 88 teclas son semicontrapesadas, es decir, tienen el tamaño completo de un piano pero utilizan muelles en lugar de martillos. Eso reduce el peso a solo 7,1 kg y rebaja el precio por debajo de 250 € / USD. Es una alternativa sensata para adultos que quieren tocar pop o acompañamiento ligero sin exigir un tacto de conservatorio.",
+      "queryES": "Alesis Recital 88",
+      "queryUS": "Alesis Recital 88"
+    },
+    {
+      "name": "Donner DEP-10",
+      "badge": "Más Económico para Empezar",
+      "bestFor": "Presupuestos muy ajustados por debajo de 230 € / USD",
+      "priceRange": "190 – 240 € / USD",
+      "keySpecs": [
+        "88 teclas semicontrapesadas sensibles al tacto",
+        "128 voces de polifonía y 8 sonidos integrados",
+        "Altavoces de 2 x 25 W y entrada Aux In"
+      ],
+      "pros": [
+        "Precio de entrada muy bajo con 88 teclas completas",
+        "Incluye entrada auxiliar para mezclar música desde el móvil",
+        "Buena potencia de altavoces y diseño sobrio con atril incluido"
+      ],
+      "cons": [
+        "Pulsación ligera semicontrapesada con retorno algo elástico",
+        "Tacto y acabado plástico inferiores a marcas tradicionales"
+      ],
+      "analysis": "El Donner DEP-10 ocupa el escalón más accesible de esta lista. Con 88 teclas semicontrapesadas, 128 voces de polifonía y 8 timbres esenciales, permite abordar canciones completas sin sufrir el recorte de octavas de un teclado de 61 teclas. Su volumen interno es alto y se conecta por USB-MIDI a cualquier app educativa, aunque si planeas estudiar piano clásico en serio conviene estirar el presupuesto hacia el DEP-20 contrapesado.",
+      "queryES": "Donner DEP-10 piano",
+      "queryUS": "Donner DEP-10 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-contrapesada-vs-semicontrapesada",
+      "heading": "La diferencia crítica por debajo de 350 €: contrapesada vs. semicontrapesada",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas pianos digitales baratos por menos de 350 € / USD, el detalle técnico más importante que debes mirar antes de comprar es el mecanismo de la tecla. En este rango conviven dos mundos muy distintos: las teclas semicontrapesadas (que usan muelles) y las contrapesadas reales (que usan pequeños martillos).",
+        "Las teclas semicontrapesadas de modelos como el Alesis Recital o el Donner DEP-10 son ligeras y rápidas, parecidas a las de un sintetizador o teclado portátil, pero no ofrecen la resistencia progresiva de un piano acústico. En cambio, el Donner DEP-20 y el Alesis Recital Pro sí incorporan acción de martillo, lo que marca una gran diferencia si vas a tomar clases de piano."
+      ],
+      "bullets": [
+        "Contrapesada (Hammer Action): imprescindible si buscas técnica de piano real o clases.",
+        "Semicontrapesada: válida si priorizas bajo peso, presupuesto mínimo o música pop/órgano.",
+        "Evita teclados de 88 teclas sin sensibilidad a la velocidad (donde todas las notas suenan igual)."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si la diferencia de precio entre un modelo semicontrapesado y uno contrapesado es de 60 a 80 € / USD, merece mucho la pena dar el salto al contrapesado."
+      }
+    },
+    {
+      "id": "que-recortan-marcas-para-bajar-precio",
+      "heading": "Qué recortan los fabricantes para lograr estos precios",
+      "level": 2,
+      "paragraphs": [
+        "Para ofrecer 88 teclas y altavoces decentes por debajo de 350 € / USD, marcas como Donner y Alesis ahorran en aspectos concretos respecto a un Roland FP-10 o un Yamaha P-145. El recorte más evidente está en el muestreo del sonido: los pianos baratos tienen menos capas dinámicas entre un toque suave y uno fuerte, por lo que el timbre cambia de forma menos orgánica.",
+        "También utilizan plásticos más ligeros en la carcasa y pedales de sustain incluidos muy básicos tipo interruptor cuadrado que resbalan en el suelo. Aun así, conservan 128 voces de polifonía y conectividad USB-MIDI estándar para que puedas usar sonidos profesionales desde un ordenador o iPad si algún día quieres mejorar el audio."
+      ],
+      "bullets": [
+        "Sonido interno correcto para estudiar, aunque con menos matices armónicos.",
+        "Pedal de plástico ligero de serie (conviene cambiarlo por uno metálico tipo piano).",
+        "Menor valor de reventa a largo plazo que Yamaha, Roland o Casio."
+      ]
+    },
+    {
+      "id": "polifonia-y-altavoces-en-gama-economica",
+      "heading": "Polifonía de 128 voces y potencia de altavoces en casa",
+      "level": 2,
+      "paragraphs": [
+        "Una sorpresa positiva de estos cuatro modelos es que todos alcanzan las 128 voces de polifonía. Hace unos años los pianos económicos se quedaban en 32 o 64 notas y cortaban el sonido al usar capas de piano con cuerdas o pasajes largos con pedal; con 128 voces ese problema desaparece para un principiante.",
+        "En cuanto a la amplificación, tanto Donner como Alesis montan altavoces de entre 20 y 25 W por canal, cifras incluso superiores sobre el papel a las de algunos modelos japoneses de entrada. No tienen la misma definición en medios y agudos, pero llenan sin esfuerzo una habitación o salón para practicar sin auriculares."
+      ],
+      "bullets": [
+        "128 voces bastan para repertorio de iniciación, intermedio y uso habitual del pedal.",
+        "Salida de auriculares frontal o trasera presente en los cuatro modelos.",
+        "Salidas de línea RCA o Jack en Alesis y Donner para conectar altavoces externos."
+      ]
+    },
+    {
+      "id": "cuando-estirar-presupuesto-roland-yamaha",
+      "heading": "Cuándo conviene esperar y estirar el presupuesto a 400 € / USD",
+      "level": 2,
+      "paragraphs": [
+        "Es importante ser honesto con tu horizonte de estudio. Si tienes muy claro que vas a estudiar piano clásico durante años o buscas el tacto más fiel posible en gama de entrada, la diferencia entre 320 € / USD y los 400–430 € / USD que suele costar en oferta un Roland FP-10 o un Casio CDP-S110 es pequeña comparada con la mejora en mecánica y sonido.",
+        "Sin embargo, si tu tope económico es estricto, estás probando si el instrumento te apasiona o buscas un segundo teclado económico para una segunda residencia, el Donner DEP-20 y el Alesis Recital Pro cumplen su función con dignidad y sin obligarte a gastar de más."
+      ],
+      "bullets": [
+        "Presupuesto cerrado < 350 € / USD: Donner DEP-20 o Alesis Recital Pro.",
+        "Presupuesto < 250 € / USD: Alesis Recital o Donner DEP-10.",
+        "Si puedes subir a ~410 € / USD: compara antes el Roland FP-10 o Yamaha P-145."
+      ]
+    },
+    {
+      "id": "accesorios-imprescindibles-en-packs",
+      "heading": "Ojo con los packs: soporte, banqueta y pedal real",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pianos digitales baratos se venden en Amazon en dos formatos: solo el teclado con atril y fuente de alimentación, o en kit con soporte de madera/tijera, banqueta y auriculares. Si no tienes una mesa firme de unos 72 a 75 cm de altura, necesitarás un soporte específico para 88 teclas.",
+        "Asegúrate de que el soporte en tijera sea de doble barra (X doble) si eliges un modelo contrapesado de más de 11 kilos como el DEP-20 o el Recital Pro, ya que los soportes simples de un tubo se tambalean al tocar acordes en los extremos."
+      ],
+      "bullets": [
+        "Soporte en X doble o tipo mesa para aguantar pianos de 11 a 15 kg sin balanceo.",
+        "Pedal de sustain metálico pesado (~18–25 € / USD) para reemplazar el de plástico.",
+        "Banqueta regulable para mantener los antebrazos paralelos al teclado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuál elegir según tu presupuesto exacto",
+    "paragraphs": [
+      "Si puedes acercarte a los 300–340 € / USD, ve directo a por un modelo con acción contrapesada de martillo: el Donner DEP-20 destaca por potencia de altavoces y variedad de ritmos, mientras que el Alesis Recital Pro brilla por su simplicidad de uso y modo Lesson.",
+      "Solo elige el Alesis Recital o el Donner DEP-10 si tu límite máximo ronda los 220 € / USD o si necesitas mover el teclado con frecuencia y agradeces que pese apenas 7 kilos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un piano de menos de 350 € / USD para aprender desde cero?",
+      "answer": "Sí, perfectamente. Modelos de 88 teclas contrapesadas como el Donner DEP-20 o el Alesis Recital Pro permiten aprender lectura, coordinación de ambas manos, dinámica y uso del pedal durante los primeros uno o dos años sin limitaciones graves."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el Alesis Recital y el Alesis Recital Pro?",
+      "answer": "La diferencia fundamental es la mecánica del teclado: el Alesis Recital normal tiene teclas semicontrapesadas (muelles) y 5 sonidos, mientras que el Recital Pro monta teclas contrapesadas con acción de martillo, 12 sonidos y sistema de altavoces mejorado."
+    },
+    {
+      "question": "¿Puedo conectar estos pianos baratos a apps como Simply Piano o Flowkey?",
+      "answer": "Sí. Tanto los modelos de Donner como los de Alesis cuentan con puerto USB-MIDI en la parte trasera. Conectándolos con un cable USB y el adaptador adecuado a tu tablet o móvil funcionan sin problema con las principales apps educativas."
+    },
+    {
+      "question": "¿Traen soporte y pedal incluidos?",
+      "answer": "De serie suelen incluir el adaptador de corriente, el atril para partituras y, en algunos casos, un pedal de sustain básico de plástico. El soporte y la banqueta casi siempre se compran aparte o mediante packs específicos en Amazon."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

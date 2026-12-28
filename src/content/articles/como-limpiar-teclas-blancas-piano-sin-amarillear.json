@@ -1,0 +1,216 @@
+{
+  "id": 170,
+  "slug": "como-limpiar-teclas-blancas-piano-sin-amarillear",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Cómo Limpiar las Teclas de tu Piano Digital y Evitar que Amarilleen",
+  "metaDescription": "Guía práctica en español sobre como limpiar teclas piano digital: explicación clara paso a paso, productos seguros, tabla resumen y equipo recomendado.",
+  "primaryKeyword": "como limpiar teclas piano digital",
+  "secondaryKeywords": [
+    "como limpiar teclas piano digital paso a paso",
+    "como limpiar teclas piano digital principiantes",
+    "guia como limpiar teclas piano digital",
+    "consejos pianos digitales portatiles"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"como limpiar teclas piano digital\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Roland FP-10",
+    "Yamaha P-145"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 a 88 teclas",
+    "action": "Plástico ABS brillante o acabado imitación marfil",
+    "polyphony": "Mantenimiento preventivo sin químicos agresivos",
+    "idealFor": "Pianos digitales portátiles y teclados de casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1605,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar las teclas de un piano digital sin dañarlas ni acelerar su amarilleamiento, utiliza únicamente un paño de microfibra suave ligeramente humedecido en agua tibia (o con una gota mínima de jabón neutro), pasando de atrás hacia delante y secando al instante con otro paño seco. Jamás apliques alcohol, acetona, lejía ni limpiacristales con amoníaco, ya que resecan y agrietan el plástico ABS y eliminan la textura mate imitación marfil.",
+  "comparisonTable": {
+    "caption": "Productos seguros frente a líquidos prohibidos al limpiar teclas de piano digital",
+    "headers": [
+      "Producto o método",
+      "¿Es seguro?",
+      "Efecto sobre el plástico ABS / marfil",
+      "Cuándo usarlo"
+    ],
+    "rows": [
+      [
+        "Paño de microfibra seco",
+        "Sí (100 % seguro)",
+        "Retira polvo superficial sin rayar el acabado",
+        "Limpieza rápida semanal"
+      ],
+      [
+        "Agua tibia + gota de jabón neutro",
+        "Sí (bien escurrido)",
+        "Disuelve grasa de los dedos sin atacar el polímero",
+        "Limpieza mensual o tras manchas de sudor"
+      ],
+      [
+        "Alcohol etílico o isopropílico",
+        "No (evitar)",
+        "Reseca el plástico, borra serigrafías y vuelve mate el brillo",
+        "Nunca en teclas ni en el panel de botones"
+      ],
+      [
+        "Limpiacristales / lejía / acetona",
+        "Peligroso",
+        "Decolora, cuartea las teclas y daña sensores internos",
+        "Prohibido por completo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland FP-10",
+      "badge": "Teclas con acabado marfil",
+      "bestFor": "Pianistas que buscan tacto poroso antideslizante que requiere cuidado suave",
+      "priceRange": "410 – 475 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard con escape",
+        "Superficie Ivory Feel que absorbe mejor la humedad de los dedos",
+        "Polifonía de 96 voces y Bluetooth MIDI",
+        "Altavoces integrados 2 x 6 W"
+      ],
+      "pros": [
+        "El acabado texturizado evita que los dedos resbalen tras sesiones largas",
+        "Construcción compacta fácil de cubrir con una funda antipolvo elástica"
+      ],
+      "cons": [
+        "La textura porosa atrapa antes la suciedad si tocas sin lavarte las manos",
+        "No incluye tapa rígida ni funda de tela en la caja"
+      ],
+      "analysis": "El Roland FP-10 es uno de los pianos digitales más recomendados para estudiar en casa, y su teclado PHA-4 incluye una superficie sintética con tacto de marfil que ofrece un agarre magnífico. Precisamente por tener esa microtextura mate en las teclas blancas, conviene limpiarlo con delicadeza: usar estropajos o productos con alcohol alisaría ese grano antideslizante para siempre. Basta con lavarse las manos antes de practicar y pasar una microfibra húmeda bien escurrida una vez al mes.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 88-key Digital Piano"
+    },
+    {
+      "name": "Yamaha P-145",
+      "badge": "Teclas lisas de fácil limpieza",
+      "bestFor": "Quienes prefieren teclas blancas de acabado liso tradicional muy fáciles de mantener",
+      "priceRange": "420 – 485 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHC (Graded Hammer Compact)",
+        "Superficie blanca lisa brillante y teclas negras mate",
+        "Polifonía de 64 voces y audio/MIDI por USB",
+        "Diseño ultracompacto de 11,1 kg"
+      ],
+      "pros": [
+        "Las teclas lisas se limpian en segundos con una pasada de microfibra",
+        "Teclas negras con acabado mate que disimula muy bien las huellas"
+      ],
+      "cons": [
+        "El plástico brillante muestra antes las marcas de polvo a contraluz",
+        "Tampoco incluye funda protectora de serie"
+      ],
+      "analysis": "A diferencia del Roland FP-10, el Yamaha P-145 apuesta por teclas blancas completamente lisas con acabado brillante y teclas negras mate. En el día a día, este acabado resulta muy agradecido a la hora de limpiar huellas y grasa acumulada, aunque requiere igualmente evitar limpiadores abrasivos que dejarían microarañazos circulares visibles bajo la luz de una lámpara. Guardarlo bajo una funda transpirable tras cada sesión es la mejor forma de mantenerlo impecable.",
+      "queryES": "Yamaha P-145 piano digital",
+      "queryUS": "Yamaha P-145 88-key Digital Piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-amarillean-las-teclas-del-piano",
+      "heading": "¿Por qué amarillean las teclas blancas de un piano digital?",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los teclados y pianos digitales modernos fabrican sus teclas en plástico ABS de alta resistencia. Con el paso de los años, este material puede adquirir un tono amarillento o grisáceo por dos motivos principales: la exposición directa a la radiación ultravioleta del sol y la acumulación de aceites naturales de la piel combinados con polvo ambiental.",
+        "Curiosamente, la falta de luz también puede jugar en contra si el teclado pasa años cerrado en una funda hermética sin ventilación, aunque en el entorno doméstico el gran enemigo suele ser colocar el piano pegado a una ventana donde recibe sol directo cada tarde. Una vez que el polímero se oxida internamente por los rayos UV, ninguna limpieza superficial devolverá el blanco original, por lo que la prevención es infinitamente más efectiva que cualquier remedio casero."
+      ],
+      "bullets": [
+        "Rayos UV del sol: degradan los aditivos del plástico ABS y provocan amarilleamiento uniforme",
+        "Grasa y sudor de los dedos: crean manchas oscuras en la zona donde más apoyas los pulgares",
+        "Humo de tabaco o vapores de cocina: depositan una película pegajosa difícil de retirar"
+      ]
+    },
+    {
+      "id": "metodo-paso-a-paso-para-limpiar-teclas",
+      "heading": "Método paso a paso para limpiar las teclas sin riesgo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de acercar cualquier paño húmedo al instrumento, apaga el piano digital y desenchufa el cable de corriente de la pared. Prepara dos paños de microfibra limpios (como los que se usan para gafas o pantallas) y un pequeño recipiente con agua tibia y una sola gota de jabón líquido neutro para manos o lavavajillas suave.",
+        "Sumerge una esquina del primer paño, escúrrelo con fuerza hasta que esté apenas húmedo al tacto —nunca goteando— y limpia cada tecla con movimientos rectos desde el fondo hacia el borde frontal, nunca de lado a lado para no empujar suciedad entre las rendijas. Inmediatamente después, pasa el segundo paño seco para eliminar cualquier rastro de humedad."
+      ],
+      "callout": {
+        "label": "Precaución fundamental",
+        "text": "Nunca rocíes líquido ni agua directamente sobre el teclado. Pulveriza siempre sobre el paño fuera del piano para evitar que entren gotas entre las teclas hacia los contactos de goma y la placa electrónica."
+      }
+    },
+    {
+      "id": "limpiar-entre-teclas-y-zona-negra",
+      "heading": "Cómo limpiar el polvo entre los huecos de las teclas negras",
+      "level": 2,
+      "paragraphs": [
+        "El espacio estrecho que queda entre las teclas blancas y las teclas negras es un imán para pelusas y polvo fino. Si intentas meter los dedos a la fuerza puedes doblar ligeramente los ejes traseros de las teclas o dejar restos de papel higiénico atrapados en las esquinas.",
+        "La herramienta más práctica y barata para esta zona es una brocha de pintura nueva de cerdas muy suaves (de unos 2 o 3 centímetros de ancho) o un pincel de maquillaje limpio. Pásalo suavemente en diagonal mientras inclinas ligeramente el teclado o mientras aspiras a unos centímetros de distancia con una boquilla de cepillo a baja potencia. Para manchas puntuales en los laterales de las teclas negras, envuelve un bastoncillo de algodón o una tarjeta plástica fina en el paño de microfibra húmedo."
+      ],
+      "bullets": [
+        "Brocha suave seca: ideal para barrer el polvo semanal sin rayar el plástico",
+        "Aire comprimido: úsalo con moderación y siempre en posición vertical para no proyectar líquido frío",
+        "Nunca uses palillos metálicos ni objetos punzantes para sacar pelusas"
+      ]
+    },
+    {
+      "id": "errores-graves-que-arruinan-el-teclado",
+      "heading": "Productos prohibidos que nunca debes acercar a tu teclado",
+      "level": 2,
+      "paragraphs": [
+        "En internet circulan remedios caseros con pasta de dientes, bicarbonato, alcohol o toallitas desinfectantes multiusos. Todos ellos son una mala idea en un piano digital. La pasta de dientes y el bicarbonato actúan como microabrasivos que rayan el brillo del plástico ABS, dejando una superficie opaca donde la suciedad futura se incrustará el doble de rápido.",
+        "Por su parte, el alcohol etílico, los geles hidroalcohólicos y los limpiacristales con amoníaco resecan los plastificantes de las teclas y borran en segundos las letras serigrafiadas de los botones del panel (como 'Volume', 'Metronome' o los nombres de los sonidos). Si tocas con crema de manos recién aplicada o tras usar gel hidroalcohólico, espera unos minutos a que se absorba por completo antes de sentarte al piano."
+      ]
+    },
+    {
+      "id": "habitos-diarios-para-que-no-amarilleen",
+      "heading": "4 hábitos sencillos para mantener las teclas blancas como el primer día",
+      "level": 2,
+      "paragraphs": [
+        "Mantener el teclado limpio requiere menos de dos minutos a la semana si adoptas rutinas preventivas simples. La primera y más efectiva es lavarse y secarse bien las manos justo antes de empezar a estudiar: eliminarás restos de comida, cremas hidratantes y aceites naturales que son los responsables del 80 % de las manchas oscuras.",
+        "La segunda regla de oro es cubrir el piano cuando termines de tocar. Si tienes un piano portátil como el Yamaha P-145 o el Roland FP-10, una funda elástica antipolvo de tela cuesta unos 12–15 € / USD y bloquea tanto el polvo en suspensión como la luz solar directa que entra por la ventana."
+      ],
+      "bullets": [
+        "Lávate las manos con agua y jabón antes de cada sesión de práctica",
+        "Coloca el piano alejado de ventanas con sol directo o usa cortinas filtrantes",
+        "Cubre el teclado con una funda de tela transpirable (o cierra la tapa si es de mueble)",
+        "Evita apoyar vasos, tazas o botellas de agua encima del mueble o cerca del atril"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Accesorios económicos que alargan la vida estética de tu piano",
+    "paragraphs": [
+      "No necesitas kits de limpieza caros específicos de marcas de música para cuidar un piano digital: un paquete de tres paños de microfibra de buena densidad, una brocha suave de papelería y una funda antipolvo ajustada a 61 u 88 teclas cubren todo el mantenimiento durante años.",
+      "Si el teclado ya tiene marcas de grasa persistentes en teclas con acabado poroso imitación marfil, puedes encontrar líquidos limpiadores neutros formulados específicamente para teclas sintéticas (sin alcohol ni siliconas), aplicándolos siempre en cantidades mínimas sobre el paño."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar alcohol para desinfectar las teclas del piano?",
+      "answer": "No es recomendable. El alcohol reseca el plástico ABS de las teclas, elimina la capa protectora de fábrica, puede volver pegajoso o opaco el acabado imitación marfil y borra las letras impresas del panel de control. Usa agua tibia con una gota mínima de jabón neutro."
+    },
+    {
+      "question": "¿Cómo blanquear teclas de teclado ya amarilleadas por el sol?",
+      "answer": "Si el plástico ya amarilleó por radiación ultravioleta, la limpieza normal no lo revertirá porque el cambio es químico dentro del propio polímero. Existen tratamientos profesionales con peróxido de hidrógeno desmontando cada tecla, pero en pianos digitales domésticos es un proceso arriesgado que no compensa frente a prevenirlo con una funda."
+    },
+    {
+      "question": "¿Las toallitas de bebé sirven para limpiar el piano digital?",
+      "answer": "Conviene evitarlas. Aunque parecen suaves, muchas toallitas de bebé contienen lociones hidratantes, aceites o perfumes que dejan una película resbaladiza sobre las teclas. Es mucho mejor un paño de microfibra apenas humedecido en agua y secado al instante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

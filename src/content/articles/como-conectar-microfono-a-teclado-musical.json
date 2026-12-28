@@ -1,0 +1,230 @@
+{
+  "id": 140,
+  "slug": "como-conectar-microfono-a-teclado-musical",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "teclados-portatiles-principiantes",
+  "title": "Cómo Conectar un Micrófono al Teclado para Cantar Mientras Tocas",
+  "metaDescription": "Guía práctica en español sobre conectar microfono a teclado musical: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado.",
+  "primaryKeyword": "conectar microfono a teclado musical",
+  "secondaryKeywords": [
+    "conectar microfono a teclado musical paso a paso",
+    "conectar microfono a teclado musical principiantes",
+    "guia conectar microfono a teclado musical",
+    "consejos teclados portatiles principiantes"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"conectar microfono a teclado musical\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Casio Casiotone CT-S300"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 teclas",
+    "action": "Teclado portátil o arranger",
+    "polyphony": "48 a 64 voces",
+    "idealFor": "Cantantes que se acompañan en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "9 min de lectura",
+  "wordCount": 1822,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Solo puedes conectar un micrófono directamente a un teclado musical si el instrumento dispone de una entrada específica etiquetada como 'MIC IN' (como ocurre en algunos arrangers avanzados o modelos Casio LK con función karaoke). Si tu teclado solo tiene entrada 'AUX IN' o carece de entrada de micrófono, necesitarás un pequeño mezclador externo o una interfaz de audio para unir voz y teclado sin pérdida de volumen ni distorsión.",
+  "comparisonTable": {
+    "caption": "Opciones reales para conectar un micrófono y cantar mientras tocas el teclado",
+    "headers": [
+      "Puerto en tu teclado",
+      "¿Se puede conectar directo?",
+      "Qué cable o equipo necesitas",
+      "Calidad de voz esperada"
+    ],
+    "rows": [
+      [
+        "Entrada MIC IN (Jack 6,3 mm)",
+        "Sí, directamente",
+        "Micrófono dinámico + cable XLR a Jack TS 6,3 mm",
+        "Buena para practicar en casa; suele incluir control de volumen"
+      ],
+      [
+        "Solo entrada AUX IN (3,5 mm)",
+        "No (señal muy débil)",
+        "Mini mezclador de 2 canales o preamplificador de micro",
+        "Muy buena si mezclas voz y teclado en un altavoz externo"
+      ],
+      [
+        "Sin entrada de micro ni Aux",
+        "No directamente",
+        "Mezclador compacto (ej. Behringer Xenyx) + altavoz o cascos",
+        "Profesional: puedes añadir reverb a la voz y grabar todo limpio"
+      ],
+      [
+        "Conexión a ordenador (USB)",
+        "Sí, vía software",
+        "Interfaz de audio USB (2 entradas) + micrófono XLR",
+        "Calidad de estudio para grabar covers y YouTube"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Mejor Base para Acompañar Voz",
+      "bestFor": "Quienes quieren acompañarse cantando en casa con gran sonido de piano y ritmos",
+      "priceRange": "190 – 230 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles a la velocidad",
+        "Entrada AUX IN estéreo de 3,5 mm y USB Audio/MIDI",
+        "Altavoces de 2 x 2,5 W y 650 sonidos integrados"
+      ],
+      "pros": [
+        "Transmite audio digital por USB al ordenador para mezclarlo con tu micro",
+        "Excelentes sonidos de piano acústico, cuerdas y acompañamientos",
+        "Función de transposición rápida para adaptar canciones a tu tono de voz"
+      ],
+      "cons": [
+        "No tiene entrada dedicada MIC IN para enchufar el micro directo",
+        "Altavoces pensados para habitación, no para cantar en directo fuerte"
+      ],
+      "analysis": "El Yamaha PSR-E383 es uno de los teclados favoritos para quienes empiezan a cantar mientras tocan acordes, principalmente por dos funciones muy prácticas: su botón de transposición instantánea (que te permite subir o bajar el tono de la canción con un toque si te queda muy alta o muy baja para tu voz) y su conectividad USB Audio/MIDI. Aunque no trae una entrada MIC IN física dedicada, puedes conectar el teclado por USB al ordenador o combinar su salida de auriculares con un mini mezclador junto a tu micrófono para ensayar y grabarte con total limpieza.",
+      "queryES": "Yamaha PSR-E383 teclado musical",
+      "queryUS": "Yamaha PSR-E383 keyboard"
+    },
+    {
+      "name": "Casio Casiotone CT-S300",
+      "badge": "Portátil Ligero para Ensayar",
+      "bestFor": "Cantautores principiantes que buscan un teclado ultracompacto con asa para llevar a ensayos",
+      "priceRange": "155 – 185 € / USD",
+      "keySpecs": [
+        "61 teclas tipo piano sensibles al tacto",
+        "Entrada Audio In minijack 3,5 mm y salida de auriculares",
+        "Solo 3,3 kg de peso y funcionamiento con pilas"
+      ],
+      "pros": [
+        "Asa de transporte integrada y muy fácil de mover",
+        "Salida estéreo limpia para conectar a un mezclador con micrófono",
+        "Precio muy económico para empezar a acompañarte"
+      ],
+      "cons": [
+        "Sin entrada MIC IN integrada en el chasis",
+        "Polifonía de 48 voces algo justa en arreglos densos"
+      ],
+      "analysis": "Si tu objetivo es practicar canciones pop o acústicas cantando en el dormitorio o llevar tu teclado a casa de un amigo para ensayar a dúo, el Casio Casiotone CT-S300 destaca por su ligereza extrema y su sencillez de uso. Al igual que el Yamaha, carece de entrada directa para micrófono, pero su salida de auriculares/línea funciona sin problemas al conectarla a un pequeño mezclador de mesa o a un amplificador portátil de voz e instrumento (tipo Roland Street Cube o altavoz Bluetooth con entrada de micro y línea).",
+      "queryES": "Casio Casiotone CT-S300",
+      "queryUS": "Casio Casiotone CT-S300"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-funciona-en-aux-in",
+      "heading": "Por qué no debes conectar un micrófono en la entrada AUX IN",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes ven un conector redondo detrás de su teclado etiquetado como 'AUX IN' o 'AUDIO IN' y compran un adaptador para enchufar ahí su micrófono. Al probarlo, se llevan una decepción: no se oye absolutamente nada o se escucha un susurro lejano lleno de zumbido eléctrico.",
+        "La razón técnica es sencilla: un micrófono genera una señal eléctrica minúscula (nivel de micrófono) que necesita multiplicarse por cientos de veces mediante un circuito llamado preamplificador. En cambio, la entrada AUX IN está diseñada para recibir señal fuerte (nivel de línea) procedente de un teléfono móvil o reproductor MP3. Solo los puertos etiquetados explícitamente como 'MIC IN' llevan ese preamplificador integrado."
+      ],
+      "bullets": [
+        "MIC IN: acepta micrófonos dinámicos directamente porque amplifica la señal.",
+        "AUX IN / AUDIO IN: solo sirve para meter música de acompañamiento desde un móvil o tablet.",
+        "PHONES / OUTPUT: son salidas de audio para enviar el sonido del teclado hacia fuera, nunca entradas."
+      ],
+      "callout": {
+        "label": "Regla de compatibilidad",
+        "text": "Si tu teclado tiene entrada MIC IN, usa siempre un micrófono dinámico estándar (como un Shure SM58 o Behringer XM8500) con cable XLR a Jack 6,3 mm TS mono. Los micrófonos de condensador de estudio necesitan alimentación Phantom 48V y no funcionarán."
+      }
+    },
+    {
+      "id": "pasos-si-tu-teclado-tiene-entrada-mic-in",
+      "heading": "Paso a paso: si tu teclado sí tiene puerto MIC IN dedicado",
+      "level": 2,
+      "paragraphs": [
+        "Algunos teclados orientados al aprendizaje vocal o gama intermedia (como los Casio LK-S450, CT-X3000, Yamaha PSR-SX o Korg EK-50) incluyen una toma 'MIC IN' de 6,3 mm en el panel trasero junto a una pequeña rueda física de ganancia o volumen ('MIC VOL' / 'GAIN').",
+        "Conectar tu micrófono en estos modelos lleva menos de un minuto, pero conviene seguir un orden concreto para evitar acoples estridentes (pitidos agudos) cuando el micrófono apunta hacia los altavoces del propio teclado."
+      ],
+      "bullets": [
+        "Paso 1: Con el teclado apagado o el volumen del micro al mínimo, conecta el cable del micrófono al puerto MIC IN.",
+        "Paso 2: Sube primero el volumen principal del teclado al 50 % y luego ve girando poco a poco la rueda de ganancia del micrófono mientras hablas.",
+        "Paso 3: Mantén el micrófono apuntando hacia tu boca y de espaldas a los altavoces del teclado para evitar acoplamientos.",
+        "Paso 4: Si el teclado tiene efectos vocales en el menú (Reverb o Echo), añade un toque muy sutil para que la voz empaste con el piano."
+      ]
+    },
+    {
+      "id": "solucion-si-tu-teclado-no-tiene-entrada-de-micro",
+      "heading": "Qué hacer si tu teclado no tiene entrada de micrófono",
+      "level": 2,
+      "paragraphs": [
+        "La inmensa mayoría de pianos digitales (Roland FP-10, Yamaha P-145) y teclados de iniciación populares (Yamaha PSR-E383, Casio CT-S300) no incluyen entrada de micrófono para no encarecer el circuito interno ni comprometer la limpieza de sus altavoces.",
+        "La solución más económica, versátil y profesional es usar un mini mezclador analógico de 2 o 4 canales (cuestan entre 45 y 70 euros en Amazon). En el canal 1 conectas tu micrófono con cable XLR; en los canales 2/3 conectas la salida de audio de tu teclado. A la salida del mezclador conectas unos auriculares o unos altavoces autoamplificados, escuchando voz y piano perfectamente balanceados."
+      ],
+      "bullets": [
+        "Control independiente: regulas el volumen de tu voz y del teclado con perillas separadas.",
+        "Sin latencia: el sonido llega al instante sin retardos molestos al cantar.",
+        "Portabilidad: un mezclador compacto cabe en la misma mochila que tus cables y partituras."
+      ]
+    },
+    {
+      "id": "grabar-voz-y-teclado-a-la-vez-en-pc-o-movil",
+      "heading": "Cómo conectar micrófono y teclado para grabarte en el ordenador",
+      "level": 2,
+      "paragraphs": [
+        "Si tu intención no es solo escuchar tu voz por un altavoz, sino grabar vídeos cantando y tocando para redes sociales o maquetas en casa, olvídate de usar los altavoces del teclado. Lo ideal es centralizar todo en el ordenador o móvil mediante una interfaz de audio USB de al menos 2 entradas (como Focusrite Scarlett 2i2, Steinberg UR22C o Behringer UMC202HD).",
+        "Conectas el micrófono a la entrada 1 de la interfaz y el teclado a la entrada 2 (o por USB MIDI si prefieres usar pianos virtuales del ordenador). Al grabar en pistas separadas dentro de un programa como GarageBand, Audacity o Reaper, podrás corregir el volumen de la voz después sin volver a grabar el piano."
+      ],
+      "bullets": [
+        "Usa siempre auriculares cerrados al grabar para que el sonido del piano no se cuele por el micrófono.",
+        "Activa la monitorización directa en la interfaz para oírte cantar en tiempo real sin eco.",
+        "Evita conectar micrófonos USB baratos a la vez que un teclado USB si usas Windows, ya que suelen dar conflictos de drivers."
+      ]
+    },
+    {
+      "id": "trucos-practicos-para-cantar-y-tocar-mejor",
+      "heading": "Consejos prácticos de mezcla y postura para cantar tocando",
+      "level": 2,
+      "paragraphs": [
+        "Colocar un micrófono delante de un teclado tiene un reto físico evidente: si pones un pie de micro recto justo delante de ti, chocará con las teclas o tapará la partitura. La mejor inversión adicional es un pie de micrófono tipo jirafa (con brazo articulado) colocado a un lado del soporte del teclado, acercando la cápsula desde el lateral hacia tu boca.",
+        "Además, recuerda que la voz humana compite en frecuencias medias con el registro central del piano. Si notas que tu voz queda tapada al tocar acordes, prueba a tocar con menos notas en la mano derecha o baja ligeramente la intensidad de acompañamiento del teclado respecto a la ganancia de tu micrófono."
+      ],
+      "bullets": [
+        "Pie de micro con brazo tipo jirafa: deja tus manos totalmente libres sobre las teclas.",
+        "Filtro antipop de espuma: reduce golpes de aire en las letras 'P' y 'B' al cantar cerca.",
+        "Usa la función Transpose del teclado para adaptar cualquier canción a tu registro vocal cómodo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo mínimo recomendado para cantar y tocar sin problemas",
+    "paragraphs": [
+      "Si ya tienes un teclado sin entrada MIC IN (como un Yamaha PSR-E383 o un Casio CT-S300) y quieres ensayar en casa escuchándote bien, la combinación ganadora consta de tres piezas económicas: un micrófono dinámico cardioide (tipo Behringer XM8500 o Shure PGA48), un mini mezclador con entrada XLR y un pie de micro tipo jirafa.",
+      "Si prefieres evitar mezcladores sueltos y tu objetivo principal es grabarte en vídeo o audio con calidad profesional, invierte directamente en una interfaz de audio USB de dos canales con alimentación Phantom 48V, que te servirá tanto para micrófonos dinámicos como de condensador."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un micrófono inalámbrico de karaoke al teclado?",
+      "answer": "Sí, pero únicamente si tu teclado tiene una entrada etiquetada como MIC IN de 6,3 mm. En ese caso, enchufas el receptor inalámbrico del micrófono a esa entrada. Si tu teclado solo tiene puerto AUX IN, el receptor inalámbrico sonará muy bajo o distorsionado a menos que pase por un mezclador."
+    },
+    {
+      "question": "¿Qué micrófono es mejor para cantar tocando el teclado en casa?",
+      "answer": "Para practicar en directo o a través de un teclado o mezclador en una habitación normal, un micrófono dinámico cardioide es la mejor opción porque capta solo tu voz de cerca y rechaza el ruido de las teclas golpeadas y el sonido de la habitación. Los de condensador captan demasiado ruido ambiental."
+    },
+    {
+      "question": "¿Se puede usar un micrófono con conector USB conectado directo al puerto USB del teclado?",
+      "answer": "No. El puerto USB de los teclados musicales (USB TO HOST o USB TO DEVICE) está diseñado exclusivamente para comunicarse con ordenadores o leer memorias USB con canciones MIDI/audio. Nunca reconoce micrófonos USB externos ni les suministra el driver necesario para funcionar."
+    },
+    {
+      "question": "¿Por qué pita el altavoz del teclado cuando acerco el micrófono?",
+      "answer": "Ese pitido agudo se llama acople o feedback y ocurre cuando el sonido de tu voz sale por los altavoces del teclado y vuelve a entrar por el micrófono en un bucle infinito. Para eliminarlo, baja un poco la ganancia del micro, aléjate de los altavoces o usa auriculares para escucharte."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-teclados-musicales-principiantes",
+    "mejores-teclados-musicales-ninos",
+    "yamaha-psr-e383",
+    "casio-casiotone-ct-s300"
+  ]
+}

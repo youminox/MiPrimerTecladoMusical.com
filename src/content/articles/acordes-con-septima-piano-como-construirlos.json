@@ -1,0 +1,227 @@
+{
+  "id": 68,
+  "slug": "acordes-con-septima-piano-como-construirlos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "Acordes con Séptima (Maj7, m7, 7) en Piano: Sonido Profesional Fácil",
+  "metaDescription": "Guía práctica en español sobre acordes con septima piano: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa.",
+  "primaryKeyword": "acordes con septima piano",
+  "secondaryKeywords": [
+    "acordes con septima piano paso a paso",
+    "acordes con septima piano principiantes",
+    "guia acordes con septima piano",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"acordes con septima piano\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 u 88 teclas recomendadas",
+    "action": "Sensible a la velocidad o contrapesada",
+    "polyphony": "48 a 96 voces mínimo",
+    "idealFor": "Estudiantes de armonía moderna y pop"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "9 min de lectura",
+  "wordCount": 1757,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los acordes con séptima en piano se construyen añadiendo una cuarta nota a la tríada básica (fundamental, tercera y quinta), situada a distancia de séptima mayor o menor desde la nota raíz. Los tres tipos esenciales son el Maj7 (tríada mayor + séptima mayor, sonido cálido y luminoso), el m7 (tríada menor + séptima menor, toque suave y soul) y el 7 o dominante (tríada mayor + séptima menor, tensión que pide resolver).",
+  "comparisonTable": {
+    "caption": "Fórmula exacta de los acordes con séptima más usados tomando Do (C) como ejemplo",
+    "headers": [
+      "Tipo de acorde",
+      "Fórmula en semitonos",
+      "Notas en Do (C)",
+      "Carácter sonoro"
+    ],
+    "rows": [
+      [
+        "Mayor séptima (Cmaj7)",
+        "0 – 4 – 7 – 11",
+        "Do – Mi – Sol – Si",
+        "Elegante, nostálgico, baladas y bossa nova"
+      ],
+      [
+        "Menor séptima (Cm7)",
+        "0 – 3 – 7 – 10",
+        "Do – Mib – Sol – Sib",
+        "Cálido, urbano, R&B, neo-soul y pop"
+      ],
+      [
+        "Séptima dominante (C7)",
+        "0 – 4 – 7 – 10",
+        "Do – Mi – Sol – Sib",
+        "Tensión bluesy que resuelve hacia Fa"
+      ],
+      [
+        "Semidisminuido (Cm7b5)",
+        "0 – 3 – 6 – 10",
+        "Do – Mib – Solb – Sib",
+        "Dramático, muy usado en progresiones menores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Teclado Didáctico",
+      "bestFor": "Principiantes que quieren escuchar cómo suenan los acordes con séptima junto a ritmos y función de diccionario de acordes",
+      "priceRange": "210 – 250 € / 219 – 249 USD",
+      "keySpecs": [
+        "61 teclas sensibles a la pulsación",
+        "Polifonía de 48 voces y 650 sonidos integrados",
+        "Modo Smart Chord y reconocimiento de acordes en pantalla",
+        "Puerto USB Audio/MIDI para grabar o conectar apps educativas"
+      ],
+      "pros": [
+        "Muestra en pantalla el nombre exacto del acorde que estás tocando",
+        "Muy ligero y fácil de guardar en cualquier habitación",
+        "Precio accesible para empezar a estudiar armonía moderna"
+      ],
+      "cons": [
+        "Teclas tipo órgano sin contrapeso real de piano",
+        "Solo 61 teclas, lo que limita obras clásicas amplias"
+      ],
+      "analysis": "El Yamaha PSR-E383 es una herramienta estupenda cuando estás aprendiendo a construir acordes con séptima porque su pantalla LCD identifica en tiempo real qué cifrado estás pulsando con la mano izquierda. Si dudas entre haber formado un Cmaj7 o un C7, el propio teclado te lo confirma al instante y te permite disparar acompañamientos de pop, jazz o bossa nova para comprobar cómo suena esa armonía en un contexto real de banda. Sus 61 teclas sensibles a la velocidad responden con claridad para practicar digitaciones de cuatro notas.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Mejor Tacto para Estudiar",
+      "bestFor": "Estudiantes que buscan 88 teclas contrapesadas para trabajar voicings e inversiones con dinámica real de piano",
+      "priceRange": "399 – 460 € / 449 – 499 USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard con escape",
+        "Polifonía de 96 voces y motor SuperNATURAL Piano",
+        "Bluetooth MIDI integrado para apps de partituras y teoría",
+        "Diseño compacto de solo 12,6 kg"
+      ],
+      "pros": [
+        "Tacto profesional que permite equilibrar el volumen de cada dedo dentro del acorde",
+        "Rango completo de 88 teclas para separar bajo en mano izquierda y séptimas en la derecha",
+        "Sonido de piano acústico rico y expresivo con auriculares"
+      ],
+      "cons": [
+        "No tiene pantalla ni ritmos de acompañamiento integrados",
+        "Sus altavoces de 6 W x 2 son modestos para salas grandes"
+      ],
+      "analysis": "Cuando das el paso de tocar tríadas simples a acordes con séptima, controlar la dinámica de cada dedo marca la diferencia entre un sonido embarrado y uno profesional. En el Roland FP-10, su mecánica contrapesada PHA-4 permite destacar la nota superior de la mano derecha mientras mantienes suaves las notas centrales del acorde. Además, sus 88 teclas te dan espacio de sobra para colocar bajos profundos en la octava grave sin chocar con la mano derecha.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suenan-mejor-septimas",
+      "heading": "Por qué los acordes con séptima transforman tu sonido al instante",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has tocado los acordes de una canción pop o una balada con tríadas simples de tres notas y has sentido que suena algo infantil o plano, lo que te falta es color armónico. Añadir la séptima convierte un bloque sonoro básico en un acorde con profundidad emocional, movimiento y riqueza tímbrica, propio del jazz, el neo-soul, la bossa nova y los arreglos modernos de piano.",
+        "La buena noticia es que no necesitas memorizar decenas de tablas complicadas. Cualquier acorde con séptima parte de una tríada que ya conoces a la que simplemente sumas una cuarta nota justo por debajo de la octava."
+      ],
+      "bullets": [
+        "Aportan mayor calidez y suavidad a las progresiones repetitivas de cuatro acordes",
+        "Crean un enlace melódico más natural entre un acorde y el siguiente",
+        "Son la puerta de entrada para tocar en estilo lo-fi, gospel, jazz y pop acústico"
+      ]
+    },
+    {
+      "id": "como-construir-maj7-m7-7-paso-a-paso",
+      "heading": "Cómo construir Maj7, m7 y 7 paso a paso sin complicarte",
+      "level": 2,
+      "paragraphs": [
+        "El método más rápido para no equivocarte consiste en mirar la distancia desde la octava (la misma nota fundamental repetida arriba) hacia abajo, en lugar de contar intervalos largos desde abajo. Toma como referencia la nota Do (C):",
+        "Para un acorde Mayor Séptima (Cmaj7), forma primero la tríada mayor (Do – Mi – Sol) y añade la nota que está un semitono por debajo de la octava Do: es decir, Si. Para un acorde Séptima Dominante (C7), mantén la tríada mayor (Do – Mi – Sol) pero baja dos semitonos desde la octava Do: obtendrás Sib. Por último, para un Menor Séptima (Cm7), parte de la tríada menor (Do – Mib – Sol) y añade esa misma nota a un tono por debajo de la octava: Sib."
+      ],
+      "bullets": [
+        "Maj7 = Tríada mayor + nota a 1 semitono debajo de la fundamental aguda",
+        "7 (dominante) = Tríada mayor + nota a 2 semitonos (1 tono) debajo de la fundamental aguda",
+        "m7 = Tríada menor + nota a 2 semitonos (1 tono) debajo de la fundamental aguda"
+      ],
+      "callout": {
+        "label": "Truco visual",
+        "text": "Si ya sabes tocar tríadas, prueba este atajo: en un Cmaj7 (Do-Mi-Sol-Si), las tres notas superiores (Mi-Sol-Si) forman exactamente una tríada de Mi menor. ¡Estás tocando un acorde menor sobre un bajo en Do!"
+      }
+    },
+    {
+      "id": "repartir-acorde-entre-dos-manos",
+      "heading": "Cómo repartir el acorde entre las dos manos (voicings reales)",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al empezar con los acordes con séptima es apilar las cuatro notas juntas con la mano izquierda en la zona grave del teclado. Cuando haces eso por debajo del Do central, las frecuencias graves chocan entre sí y el piano suena sucio y pesado.",
+        "Los pianistas profesionales resuelven esto repartiendo el acorde entre ambas manos. Toca únicamente la nota fundamental (o la fundamental y su octava) con la mano izquierda en el registro grave, y deja que la mano derecha toque las notas de color (tercera, quinta y séptima) alrededor del Do central. Así liberas la mano derecha para hacer arpegios o añadir notas melódicas."
+      ],
+      "bullets": [
+        "Mano izquierda: solo la fundamental (ejemplo: Do2) para dar base limpia",
+        "Mano derecha: tercera, quinta y séptima (ejemplo: Mi – Sol – Si alrededor de Do4)",
+        "Si necesitas simplificar aún más, puedes omitir la quinta (Sol) sin que el acorde pierda su identidad"
+      ]
+    },
+    {
+      "id": "progresion-practica-ii-v-i",
+      "heading": "Ejercicio práctico: la progresión II–V–I en Do mayor",
+      "level": 2,
+      "paragraphs": [
+        "La mejor forma de interiorizar estos tres tipos de acordes es tocarlos juntos en la progresión más famosa de la música moderna: el II–V–I en tonalidad de Do mayor. Aquí usarás exactamente un acorde menor séptima, un dominante y un mayor séptima en secuencia.",
+        "Empieza con Dm7 (Re en izquierda; Fa – La – Do en derecha). Después pasa a G7 sin mover apenas la mano derecha: simplemente baja el Do a Si y mantén el Fa, mientras tu mano izquierda salta a Sol (Sol en izquierda; Fa – Sol – Si o Fa – Si – Re en derecha). Termina resolviendo en Cmaj7: baja el Fa a Mi y mantén el Si, con Do en la mano izquierda (Do en izquierda; Mi – Sol – Si en derecha). Notarás cómo los dedos apenas se desplazan y el sonido fluye con suavidad."
+      ],
+      "bullets": [
+        "Compás 1: Dm7 (Re – Fa – La – Do)",
+        "Compás 2: G7 usando inversión cercana (Sol – Fa – Sol – Si)",
+        "Compás 3 y 4: Cmaj7 (Do – Mi – Sol – Si) manteniendo el pedal de sustain limpio en cada cambio"
+      ]
+    },
+    {
+      "id": "errores-comunes-al-tocar-septimas",
+      "heading": "Tres errores comunes al practicar acordes con séptima",
+      "level": 2,
+      "paragraphs": [
+        "El primer fallo habitual es confundir el símbolo C7 con Cmaj7. En cifrado anglosajón, la letra sola seguida de un 7 (C7, G7, D7) siempre indica séptima menor o dominante, nunca mayor. Solo lleva séptima mayor cuando aparece escrito como Maj7, M7 o un triángulo pequeño.",
+        "El segundo error es no limpiar el pedal de sustain al cambiar de acorde. Como los acordes con séptima ya tienen cuatro notas distintas, si dejas pisado el pedal entre un Dm7 y un G7 mezclarás siete notas simultáneas y perderás claridad. Por último, evita tocar todas las notas con la misma fuerza bruta: procura que el dedo meñique o la nota más aguda cante un poco más suave o definida según la melodía."
+      ],
+      "bullets": [
+        "Recuerda: C7 = Sib (séptima menor); Cmaj7 = Si natural (séptima mayor)",
+        "Levanta y vuelve a pisar el pedal de sustain justo al golpear el nuevo acorde",
+        "Practica primero lento a 60 bpm en metrónomo antes de acelerar el ritmo"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué teclado necesitas para practicar armonía y acordes con séptima",
+    "paragraphs": [
+      "No necesitas un piano de cola para dominar la armonía moderna, pero sí dos requisitos mínimos: teclas sensibles a la velocidad (para regular la intensidad de cada nota del acorde) y al menos 48 voces de polifonía si usas pedal de sustain con frecuencia. Si estás empezando con presupuesto ajustado y te ayuda ver el nombre de cada acorde en pantalla, el Yamaha PSR-E383 cumple de sobra.",
+      "Si prefieres una sensación realista que te permita trabajar voicings amplios a dos manos y preparar un repertorio más exigente de piano, da el salto a 88 teclas contrapesadas como el Roland FP-10. Además, su conectividad Bluetooth MIDI te permite usar aplicaciones en tablet que evalúan tus acordes al instante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre C7 y Cmaj7?",
+      "answer": "Ambos parten de la tríada mayor de Do (Do – Mi – Sol), pero cambia la cuarta nota. Cmaj7 lleva la séptima mayor (Si natural), que suena luminosa y reposada. C7 lleva la séptima menor (Sib), lo que genera una tensión bluesy que pide resolver hacia el acorde de Fa."
+    },
+    {
+      "question": "¿Puedo tocar acordes con séptima en un teclado de 61 teclas?",
+      "answer": "Sí, un teclado de 61 teclas (cinco octavas) es suficiente para tocar prácticamente cualquier progresión de acordes con séptima en pop, rock, jazz o baladas. Solo echarás en falta las 88 teclas si combinas bajos muy graves con registros muy agudos al estilo clásico."
+    },
+    {
+      "question": "¿Se puede quitar alguna nota del acorde si mis dedos no llegan?",
+      "answer": "Sí, la nota que más fácilmente puedes omitir es la quinta justa (por ejemplo, el Sol en un acorde de Do). La fundamental, la tercera y la séptima son las tres notas que definen si el acorde es mayor, menor o dominante; sin la quinta sigue sonando completo y limpio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

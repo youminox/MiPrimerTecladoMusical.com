@@ -1,0 +1,219 @@
+{
+  "id": 62,
+  "slug": "los-4-acordes-magicos-pop-en-piano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "Los 4 Acordes del Pop en Teclado para Tocar Cientos de Canciones",
+  "metaDescription": "Guía práctica en español sobre 4 acordes pop piano teclado: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa.",
+  "primaryKeyword": "4 acordes pop piano teclado",
+  "secondaryKeywords": [
+    "4 acordes pop piano teclado paso a paso",
+    "4 acordes pop piano teclado principiantes",
+    "guia 4 acordes pop piano teclado",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"4 acordes pop piano teclado\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 teclas sensibles / 88 contrapesadas",
+    "action": "Sensible al tacto o contrapesada",
+    "polyphony": "48 a 96 voces",
+    "idealFor": "Acompañamiento pop y cantautores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1526,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los 4 acordes del pop en piano y teclado forman la progresión I – V – vi – IV, que en la tonalidad de Do mayor corresponde a Do mayor (C), Sol mayor (G), La menor (Am) y Fa mayor (F). Usando solo teclas blancas y aplicando inversiones sencillas para no mover apenas la mano, puedes acompañar cientos de éxitos internacionales de pop y rock.",
+  "comparisonTable": {
+    "caption": "Los 4 acordes mágicos del pop en Do mayor (todas teclas blancas)",
+    "headers": [
+      "Grado",
+      "Acorde",
+      "Notas en el teclado",
+      "Función armónica"
+    ],
+    "rows": [
+      [
+        "I (Tónica)",
+        "C (Do mayor)",
+        "Do – Mi – Sol",
+        "Reposo y punto de partida estable"
+      ],
+      [
+        "V (Dominante)",
+        "G (Sol mayor)",
+        "Sol – Si – Re",
+        "Impulso y movimiento hacia adelante"
+      ],
+      [
+        "vi (Relativo menor)",
+        "Am (La menor)",
+        "La – Do – Mi",
+        "Giro melancólico o emotivo"
+      ],
+      [
+        "IV (Subdominante)",
+        "F (Fa mayor)",
+        "Fa – La – Do",
+        "Apertura antes de volver al reposo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Ideal para Acompañamiento Pop",
+      "bestFor": "Teclistas que quieren tocar acordes con ritmos de batería y bajo integrados",
+      "priceRange": "210 – 250 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles a la velocidad",
+        "Reconocimiento inteligente de acordes Smart Chord",
+        "Polifonía de 48 voces y 260 estilos de ritmo"
+      ],
+      "pros": [
+        "Su modo de acompañamiento automático interpreta tus acordes al instante",
+        "Incluye sonidos de piano eléctrico, pad y órgano muy útiles para pop",
+        "Fácil de transportar y conectar por USB a apps de estudio"
+      ],
+      "cons": [
+        "Teclas ligeras sin contrapeso de martillo",
+        "Requiere comprar pedal sustain aparte para ligar los acordes con naturalidad"
+      ],
+      "analysis": "Para practicar progresiones pop en casa, el Yamaha PSR-E383 resulta muy motivador porque te permite activar una base rítmica realista con solo pulsar los acordes en la mano izquierda. Sus teclas sensibles permiten acentuar el pulso fuerte del compás y suavizar las notas de paso, mientras sus sonidos de piano acústico y eléctrico encajan perfectamente en baladas y temas modernos.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 portable keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Sonido y Tacto de Piano Profesional",
+      "bestFor": "Quienes acompañan canciones cantando o buscan baladas con dinámica profunda",
+      "priceRange": "410 – 470 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard",
+        "Polifonía de 96 voces",
+        "Entrada de pedal sustain y Bluetooth MIDI"
+      ],
+      "pros": [
+        "Las 96 voces evitan cortes de notas al usar el pedal sustain en acordes largos",
+        "Teclas contrapesadas con tacto marfil que controlan muy bien los matices",
+        "Excelente respuesta con auriculares o audífonos para ensayar de noche"
+      ],
+      "cons": [
+        "No incluye ritmos automáticos de teclado arreglista",
+        "El pedal incluido de serie es básico; conviene cambiarlo por uno tipo piano"
+      ],
+      "analysis": "Cuando tocas baladas pop con pedal sustain y bajos en octava, la polifonía y el control dinámico del teclado marcan la diferencia. El Roland FP-10 ofrece 96 voces y una acción contrapesada PHA-4 que responde con precisión tanto en arpegios suaves como en estribillos potentes. Es una base muy sólida para cantautores y estudiantes que quieren sonar como en un piano acústico.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-funcionan-los-4-acordes",
+      "heading": "1. Por qué la progresión I – V – vi – IV suena en cientos de canciones",
+      "level": 2,
+      "paragraphs": [
+        "La rueda de cuatro acordes funciona porque recorre todas las sensaciones armónicas que el oído occidental asocia con una historia completa: estabilidad, tensión, emoción y apertura. Al volver del cuarto acorde al primero, el ciclo se reinicia de forma natural sin sonar repetitivo.",
+        "En la tonalidad de Do mayor, esa fórmula equivale a tocar Do mayor (C), Sol mayor (G), La menor (Am) y Fa mayor (F) durante cuatro tiempos cada uno. Si empiezas el bucle por el sexto grado (Am – F – C – G), obtienes la variante nostálgica habitual en baladas modernas."
+      ],
+      "bullets": [
+        "C – G – Am – F: progresión luminosa usada en temas como Let It Be o Someone Like You.",
+        "Am – F – C – G: variante emotiva presente en canciones como Zombie o Despacito (transportada).",
+        "Todas las notas de estos cuatro acordes en Do mayor pertenecen únicamente a teclas blancas."
+      ]
+    },
+    {
+      "id": "como-tocarlos-en-posicion-fundamental",
+      "heading": "2. Cómo formar cada acorde paso a paso en tu teclado",
+      "level": 2,
+      "paragraphs": [
+        "Para construir cualquier tríada básica en posición fundamental sobre teclas blancas, aplica la regla visual de tecla sí, tecla no. Coloca el pulgar de la mano derecha (dedo 1) en la nota que da nombre al acorde, deja una tecla blanca libre, pon el dedo 3 en la siguiente, deja otra libre y apoya el meñique (dedo 5) en la última.",
+        "Mientras tanto, la mano izquierda refuerza la armonía tocando únicamente la nota grave principal (el bajo) una o dos octavas por debajo. Tocar el bajo con un solo dedo o en octava da claridad al sonido y evita que las frecuencias graves suenen embarradas."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si todavía te cuesta coordinar ambas manos, mantén el acorde pulsado cuatro tiempos con la derecha y marca solo el pulso 1 con el bajo en la izquierda."
+      }
+    },
+    {
+      "id": "truco-de-las-inversiones",
+      "heading": "3. El truco de las inversiones para enlazar acordes sin saltar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tocas C, G, Am y F siempre en posición fundamental, tu mano derecha tiene que dar saltos bruscos hacia arriba y hacia abajo por el teclado. Los teclistas profesionales evitan esos desplazamientos usando inversiones, que consisten en tocar exactamente las mismas tres notas pero reordenadas para que queden cerca entre sí.",
+        "Prueba esta secuencia cómoda en la mano derecha: empieza en C fundamental (Do – Mi – Sol). Para pasar a G, baja solo el pulgar a Si y mueve el meñique a Sol o Re, usando Si – Re – Sol. Luego sube un paso a Do – Mi – La para Am y baja solo el meñique a Fa manteniendo Do – Fa – La para F. Tu mano apenas se habrá movido unos centímetros."
+      ],
+      "bullets": [
+        "C (fundamental): Do – Mi – Sol",
+        "G (primera inversión): Si – Re – Sol",
+        "Am (primera inversión): Do – Mi – La",
+        "F (segunda inversión): Do – Fa – La"
+      ]
+    },
+    {
+      "id": "patrones-ritmicos-mano-derecha",
+      "heading": "4. Tres patrones de acompañamiento pop que transforman el sonido",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que cambias entre los cuatro acordes sin pausas, el ritmo es lo que convierte un ejercicio teórico en una canción reconocible. No hace falta tocar notas difíciles; basta con repartir el acorde en el tiempo del compás de cuatro pulsos.",
+        "El patrón más versátil para empezar es el pulso de balada en negras: toca el acorde completo cuatro veces por compás con la mano derecha mientras la izquierda sostiene el bajo en el tiempo 1 y el 3. Cuando lo domines, prueba el arpegio básico (pulgar – medio – meñique – medio) o un ritmo sincopado acentuando la tercera corchea."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Levanta y vuelve a pisar el pedal sustain justo en el cambio de cada acorde para evitar que las armonías anteriores se mezclen y ensucien el sonido."
+      }
+    },
+    {
+      "id": "transportar-a-otras-tonalidades",
+      "heading": "5. Cómo llevar estos 4 acordes a cualquier tonalidad",
+      "level": 2,
+      "paragraphs": [
+        "Muchas canciones pop usan exactamente la misma relación I – V – vi – IV pero en otras tonalidades para adaptarse a la voz del cantante. Si entiendes la fórmula por grados y no solo por nombres fijos, podrás tocar en Sol mayor (G – D – Em – C) o en Fa mayor (F – C – Dm – Bb) en pocos minutos.",
+        "Si acompañas a alguien que canta y necesitas cambiar de tono al instante sin memorizar nuevas teclas negras, casi todos los teclados y pianos digitales incluyen un botón de Transpose. Subir o bajar semitonos desde el panel te permite seguir tocando en Do mayor mientras el instrumento suena en la tonalidad exacta de la canción original."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida: qué necesita tu teclado para sonar bien tocando acordes pop",
+    "paragraphs": [
+      "Para acompañar canciones pop con comodidad necesitas tres prestaciones clave: sensibilidad al tacto para diferenciar estrofas suaves de estribillos intensos, una polifonía mínima de 48 a 64 voces para que el pedal sustain no corte notas sostenidas, y un pedal de resonancia con buen recorrido.",
+      "Si prefieres tocar con acompañamientos automáticos de batería y bajo, un teclado portátil de 61 teclas como el Yamaha PSR-E383 te dará mucha libertad. Si buscas el peso y la respuesta expresiva de un piano acústico para baladas y estudio serio, un piano digital de 88 teclas contrapesadas como el Roland FP-10 es la apuesta más duradera."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuáles son exactamente los 4 acordes del pop en piano?",
+      "answer": "En la tonalidad de Do mayor son Do mayor (C), Sol mayor (G), La menor (Am) y Fa mayor (F), correspondientes a los grados I – V – vi – IV. También es muy frecuente empezar la rueda por el acorde menor: Am – F – C – G."
+    },
+    {
+      "question": "¿Puedo tocar estos 4 acordes con la mano izquierda y la melodía con la derecha?",
+      "answer": "Sí. Es una de las formas más habituales de tocar en teclado solista. Toca los acordes completos en la zona media-grave con la mano izquierda (usando inversiones para evitar choques) y lleva la melodía de la voz con la mano derecha."
+    },
+    {
+      "question": "¿Es necesario usar pedal sustain para tocar progresiones pop?",
+      "answer": "No es obligatorio en tus primeros días, pero el pedal sustain marca un antes y un después en el sonido pop. Permite unir un acorde con el siguiente sin huecos de silencio, logrando una base mucho más envolvente y profesional."
+    },
+    {
+      "question": "¿Qué hago si la canción original está en otra tonalidad más difícil?",
+      "answer": "Tienes dos opciones: aprender la progresión en la nueva tonalidad (por ejemplo G – D – Em – C en Sol mayor) o utilizar la función Transpose de tu teclado digital para tocar las posiciones cómodas de Do mayor mientras el sonido se adapta al tono real."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

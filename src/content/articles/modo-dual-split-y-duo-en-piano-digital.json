@@ -1,0 +1,214 @@
+{
+  "id": 206,
+  "slug": "modo-dual-split-y-duo-en-piano-digital",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Modos Dual, Split y Duo (Twin Piano) en Pianos Digitales: Cómo Usarlos",
+  "metaDescription": "Guía práctica sobre los modos Dual, Split y Duo (Twin Piano) en pianos digitales: qué hace cada función, cómo activarlos paso a paso y ejercicios útiles.",
+  "primaryKeyword": "modo split dual twin piano digital",
+  "secondaryKeywords": [
+    "modo split dual twin piano digital paso a paso",
+    "modo split dual twin piano digital principiantes",
+    "guia modo split dual twin piano digital",
+    "consejos pianos digitales portatiles"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"modo split dual twin piano digital\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Roland FP-10",
+    "Yamaha P-145"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas ideales",
+    "action": "Contrapesada estándar",
+    "polyphony": "64 a 96+ voces",
+    "idealFor": "Clases en pareja y arreglos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "9 min de lectura",
+  "wordCount": 1735,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El modo Dual (Layer) superpone dos sonidos en cada tecla, como piano y cuerdas; el modo Split divide el teclado en dos zonas independientes con un instrumento distinto en cada mano; y el modo Duo (o Twin Piano) parte las 88 teclas en dos pianos idénticos con el mismo rango de octavas para que profesor y alumno toquen a la vez.",
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre los modos Dual, Split y Duo en un piano digital",
+    "headers": [
+      "Modo",
+      "Cómo divide el teclado",
+      "Uso principal",
+      "Consumo de polifonía"
+    ],
+    "rows": [
+      [
+        "Dual / Layer",
+        "Todo el teclado suena con 2 timbres a la vez",
+        "Baladas con piano + cuerdas o pad ambiental",
+        "Doble (2 voces por cada tecla pulsada)"
+      ],
+      [
+        "Split",
+        "Mano izquierda = timbre A / Mano derecha = timbre B",
+        "Bajo eléctrico en graves + piano o órgano en agudos",
+        "Normal (1 voz por tecla según la zona)"
+      ],
+      [
+        "Duo / Twin Piano",
+        "Dos teclados gemelos de 44 teclas con igual octava",
+        "Clases presenciales, dúos o práctica padre e hijo",
+        "Normal, repartida entre ambos intérpretes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland FP-10",
+      "badge": "Mejor para Clases en Duo",
+      "bestFor": "Estudiantes que practican Twin Piano y buscan tacto PHA-4",
+      "priceRange": "390 – 450 € / 450 – 500 USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard",
+        "Modos Twin Piano, Dual y Split desde la app Roland Piano",
+        "Polifonía máxima de 96 voces",
+        "Bluetooth MIDI integrado"
+      ],
+      "pros": [
+        "El modo Twin Piano divide con precisión en dos zonas idénticas",
+        "La app en pantalla facilita cambiar el punto de división visualmente",
+        "Tacto profesional muy superior a su rango de precio"
+      ],
+      "cons": [
+        "Sin pantalla física; requiere combinación de teclas o app",
+        "Altavoces de 2 x 6 W pensados para habitaciones pequeñas"
+      ],
+      "analysis": "El Roland FP-10 es un ejemplo excelente de cómo aprovechar estos tres modos sin gastar de más. Aunque su panel frontal es minimalista, incorpora de fábrica las funciones Dual, Split y Twin Piano. Al conectar tu móvil o tablet por Bluetooth MIDI con la aplicación gratuita Roland Piano, puedes elegir qué sonido va en la capa superior, ajustar el balance de volumen entre piano y cuerdas, o definir exactamente en qué nota se divide el teclado. Su polifonía de 96 voces permite usar capas Dual en acordes sostenidos sin cortes molestos en nivel principiante e intermedio.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    },
+    {
+      "name": "Yamaha P-145",
+      "badge": "Alternativa Sencilla e Intuitiva",
+      "bestFor": "Principiantes que prefieren controles directos y modo Duo rápido",
+      "priceRange": "410 – 470 € / 499 – 550 USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHC compactas",
+        "Modos Dual y Duo integrados en panel",
+        "Polifonía de 64 voces",
+        "Compatible con la app Smart Pianist"
+      ],
+      "pros": [
+        "Activación rápida de Dual y Duo mediante botón Function + tecla",
+        "Sonido de piano CFIIIS muy claro al mezclarlo con cuerdas",
+        "Ligero (11,1 kg) y fácil de transportar a clases"
+      ],
+      "cons": [
+        "No incluye modo Split independiente con bajo en mano izquierda",
+        "Polifonía de 64 voces justa si abusas del modo Dual con pedal"
+      ],
+      "analysis": "El Yamaha P-145 sustituye al clásico P-45 añadiendo compatibilidad con la app Smart Pianist y manteniendo la simplicidad de uso. Incluye modos Dual y Duo listos para usar en segundos: basta mantener pulsado el botón Function y tocar la tecla asignada, o gestionarlo gráficamente desde la tablet por cable USB. Es importante saber que, a diferencia de modelos superiores como el P-225, el P-145 no ofrece modo Split para asignar un bajo eléctrico a la mano izquierda, centrándose en la práctica pianística tradicional y el estudio a cuatro manos en modo Duo.",
+      "queryES": "Yamaha P-145 piano digital",
+      "queryUS": "Yamaha P-145 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-modo-dual-o-layer",
+      "heading": "Modo Dual (Layer): cómo combinar dos sonidos en una misma tecla",
+      "level": 2,
+      "paragraphs": [
+        "El modo Dual —llamado Layer en marcas como Korg o Kurzweil— hace que cada tecla que pulses dispare dos instrumentos al mismo tiempo. La combinación más habitual es piano acústico de cola junto a una sección de cuerdas (Strings) o un colchón sintético suave (Warm Pad). El resultado aporta cuerpo y atmósfera inmediata al tocar baladas pop, bandas sonoras o acompañamientos de iglesia.",
+        "Para que la mezcla suene profesional y no tape tu melodía, el secreto está en equilibrar el volumen relativo de la segunda capa. Casi todos los pianos digitales permiten bajar el volumen del sonido secundario entre un 30 % y un 50 % respecto al piano principal, y en muchos casos también variar la octava del segundo timbre para que las cuerdas suenen más agudas y abiertas."
+      ],
+      "bullets": [
+        "Piano acústico + Cuerdas: ideal para baladas lentas y acordes largos.",
+        "Piano eléctrico Rhodes + Pad suave: perfecto para neo-soul, R&B y lo-fi.",
+        "Piano acústico + Piano eléctrico DX: aporta brillo y ataque percusivo en música pop de los años ochenta y noventa."
+      ],
+      "callout": {
+        "label": "Cuidado con la polifonía",
+        "text": "En modo Dual cada nota consume dos voces de polifonía (cuatro si el sonido es estéreo). Si tu piano tiene 64 voces, evita mantener el pedal de sustain pisado durante demasiados compases seguidos."
+      }
+    },
+    {
+      "id": "que-es-el-modo-split",
+      "heading": "Modo Split: divide el teclado en dos instrumentos independientes",
+      "level": 2,
+      "paragraphs": [
+        "El modo Split parte el teclado en dos zonas separadas por una nota fronteriza llamada punto de división (Split Point). De esa tecla hacia la izquierda suena un instrumento —por ejemplo, un contrabajo o un bajo eléctrico— y de esa tecla hacia la derecha suena otro, como un piano acústico, un órgano o un sintetizador.",
+        "Es una herramienta imprescindible si tocas en bandas sin bajista, si practicas estándares de jazz haciendo líneas de walking bass con la mano izquierda, o si quieres disparar efectos y acordes graves mientras improvisas melodías arriba. En la mayoría de teclados portátiles el punto de división viene fijado por defecto cerca del Fa#3, pero puedes moverlo a cualquier tecla según el rango que necesite tu repertorio."
+      ],
+      "bullets": [
+        "Ajusta la octava de la zona izquierda si el bajo suena demasiado agudo al acercarte al centro del teclado.",
+        "Desactiva el pedal de sustain para la mano izquierda si tu piano lo permite: así el bajo no se emborrona mientras sostienes los acordes con la derecha."
+      ]
+    },
+    {
+      "id": "que-es-el-modo-duo-twin-piano",
+      "heading": "Modo Duo o Twin Piano: dos pianos idénticos para aprender acompañado",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del Split, el modo Duo (llamado Twin Piano en Roland) divide las 88 teclas exactamente por la mitad —normalmente entre Mi3 y Fa3— creando dos teclados gemelos de 44 teclas cada uno, ambos con el mismo sonido de piano y afinados exactamente en las mismas octavas. De este modo, dos personas sentadas hombro con hombro tienen su propio Do central frente a ellas.",
+        "Esta función transforma las clases particulares y el estudio en casa. El profesor puede tocar una frase en la mitad izquierda y el alumno repetirla inmediatamente en la mitad derecha con la misma altura tonal, sin tener que cambiar de octava ni cruzar los brazos. Además, en muchos modelos los tres pedales o las salidas de auriculares se reasignan automáticamente: el pedal izquierdo actúa como sustain para el alumno de la izquierda y el derecho para el de la derecha."
+      ]
+    },
+    {
+      "id": "como-activarlos-paso-a-paso",
+      "heading": "Cómo activar Dual, Split y Duo paso a paso en pianos sin pantalla",
+      "level": 2,
+      "paragraphs": [
+        "En pianos digitales con panel minimalista (como Roland FP-10, Yamaha P-145 o Korg B2), no verás un botón dedicado para cada función. En su lugar, los fabricantes utilizan atajos mediante un botón maestro (Function, Piano/Function o Setting) combinado con teclas concretas del piano.",
+        "El procedimiento estándar sigue siempre la misma lógica: mantén pulsado el botón Function sin soltarlo y presiona la tecla marcada en el diagrama de tu manual para activar Dual, Split o Twin Piano. Si quieres salir del modo, repite la misma combinación o pulsa directamente el botón de sonido de piano principal. Cuando el instrumento cuenta con conexión Bluetooth o USB hacia una app oficial, gestionar estos modos desde la pantalla del móvil resulta mucho más rápido y visual."
+      ],
+      "callout": {
+        "label": "Truco práctico",
+        "text": "Descarga el PDF de referencia rápida (Quick Start) de tu modelo en el móvil o imprime la tabla de combinaciones de teclas; ahorrarás minutos buscando qué tecla activa el balance Dual."
+      }
+    },
+    {
+      "id": "ejercicios-practicos-para-aprovecharlos",
+      "heading": "Tres ejercicios sencillos para sacarle partido desde hoy",
+      "level": 2,
+      "paragraphs": [
+        "Tener estas funciones y no usarlas es desaprovechar la versatilidad del instrumento digital. Dedica diez minutos al final de tu rutina de estudio a probar uno de estos ejercicios: mejorarás la independencia de manos, el control dinámico y el oído armónico sin aburrirte.",
+        "Con el modo Dual aprenderás a dosificar el peso de los dedos para que las cuerdas no saturen; con el Split entrenarás la disociación rítmica entre bajo y armonía; y con el modo Duo podrás hacer juegos de pregunta y respuesta musical con un amigo, pareja o hijo desde la primera semana."
+      ],
+      "bullets": [
+        "Control de pedal en Dual: toca una progresión de cuatro acordes con Piano + Strings cambiando limpiamente el pedal de sustain en cada compás sin que las notas anteriores se mezclen.",
+        "Walking bass en Split: asigna un contrabajo a la izquierda y piano a la derecha; marca negras constantes con el bajo mientras tocas acordes sincopados arriba.",
+        "Eco rítmico en Duo: una persona toca un motivo de cuatro notas en cinco dedos y la otra lo imita de oído en su mitad del teclado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar un piano si necesitas estos modos",
+    "paragraphs": [
+      "No todos los pianos digitales de entrada incluyen los tres modos. Por ejemplo, el Yamaha P-145 y el Korg B2 ofrecen Dual y Duo (Partner Mode), pero prescinden del modo Split tradicional con bajo independiente. Si tocar con bajo en la mano izquierda es importante para ti, asegúrate de que la ficha técnica especifique explícitamente la función Split.",
+      "Asimismo, revisa la polifonía mínima: para usar el modo Dual con comodidad necesitas al menos 64 voces, aunque lo recomendable son 96 voces o más (como en el Roland FP-10 o el FP-30X) para evitar cortes de sonido en pasajes complejos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el modo Split y el modo Duo?",
+      "answer": "En el modo Split cada mitad del teclado tiene un instrumento diferente (por ejemplo, bajo a la izquierda y piano a la derecha) y mantiene la altura original de las teclas. En el modo Duo o Twin Piano ambas mitades suenan como piano y tienen exactamente las mismas octavas, creando dos teclados iguales lado a lado."
+    },
+    {
+      "question": "¿Puedo usar el modo Dual y el modo Split al mismo tiempo?",
+      "answer": "En teclados de gama básica normalmente solo puedes usar uno de los dos a la vez. Sin embargo, modelos de gama media y arreglistas avanzados (como Roland FP-30X o Yamaha DGX-670) sí permiten tener una capa Dual en la mano derecha mientras la izquierda toca un bajo en Split."
+    },
+    {
+      "question": "¿Se necesita una segunda pedalera para usar el modo Duo?",
+      "answer": "No es obligatorio, pero si tu piano tiene entrada para unidad de tres pedales o pedal auxiliar, el modo Duo suele asignar automáticamente el pedal izquierdo al intérprete de la izquierda y el derecho al de la derecha. Con un solo pedal portátil, ambos compartirán el sustain o solo funcionará en una zona."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

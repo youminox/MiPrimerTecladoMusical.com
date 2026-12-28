@@ -1,0 +1,216 @@
+{
+  "id": 100,
+  "slug": "diferencia-organo-electronico-y-teclado-musical",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "teclados-portatiles-principiantes",
+  "title": "Órgano Electrónico vs Teclado Musical vs Piano: Aclarando los Nombres",
+  "metaDescription": "Guía práctica en español sobre diferencia organo electronico y teclado: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado p",
+  "primaryKeyword": "diferencia organo electronico y teclado",
+  "secondaryKeywords": [
+    "diferencia organo electronico y teclado paso a paso",
+    "diferencia organo electronico y teclado principiantes",
+    "guia diferencia organo electronico y teclado",
+    "consejos teclados portatiles principiantes"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"diferencia organo electronico y teclado\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Casio Casiotone CT-S300"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 teclas sensibles",
+    "action": "Tecla ligera (synth-action)",
+    "polyphony": "48 voces",
+    "idealFor": "Principiantes que buscan elegir bien"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1608,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal es que en muchos países de habla hispana se llama popularmente «órgano» u «organeta» a cualquier teclado musical portátil, pero técnicamente un órgano electrónico clásico (de tubos, Hammond o mueble de doble teclado con pedalero) tiene teclas sin sensibilidad al tacto y sonidos continuos mediante tiradores o registros, mientras que un teclado musical portátil actual incluye cientos de sonidos, ritmos automáticos y teclas sensibles a la pulsación, y un piano digital replica las 88 teclas contrapesadas de un piano acústico.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre órgano electrónico, teclado musical portátil y piano digital",
+    "headers": [
+      "Característica",
+      "Órgano electrónico clásico",
+      "Teclado musical portátil",
+      "Piano digital"
+    ],
+    "rows": [
+      [
+        "Número de teclas",
+        "49 a 61 (a menudo doble manual)",
+        "61 teclas (a veces 76)",
+        "88 teclas completas"
+      ],
+      [
+        "Tacto de la tecla",
+        "Ligero sin sensibilidad de volumen",
+        "Ligero con sensibilidad al tacto",
+        "Contrapesado tipo martillo"
+      ],
+      [
+        "Control de volumen",
+        "Pedal de expresión con el pie",
+        "Fuerza de los dedos al pulsar",
+        "Fuerza de los dedos (muy progresiva)"
+      ],
+      [
+        "Sonidos y ritmos",
+        "Registros de órgano y acompañamientos fijos",
+        "400 a 800+ timbres y ritmos automáticos",
+        "Pocos sonidos (pianos, cuerdas, órgano)"
+      ],
+      [
+        "Para quién es ideal",
+        "Música litúrgica, jazz Hammond o retro",
+        "Principiantes, pop, cumbia y niños",
+        "Estudio formal de piano y expresión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Teclado Musical Más Completo",
+      "bestFor": "Quienes buscan un teclado musical de 61 teclas con sensibilidad, cientos de sonidos y ritmos",
+      "priceRange": "200 – 250 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles a la pulsación",
+        "650 sonidos (incluyendo órganos, pianos y vientos)",
+        "260 estilos de acompañamiento automático y USB Audio/MIDI"
+      ],
+      "pros": [
+        "Incluye teclas sensibles para aprender dinámica real desde el inicio",
+        "Sonidos de órgano eléctrico, acordeón y piano acústico muy logrados",
+        "Puerto USB capaz de enviar audio y MIDI a ordenador o tablet"
+      ],
+      "cons": [
+        "No tiene teclas contrapesadas para repertorio de piano clásico avanzado",
+        "El adaptador de corriente se incluye en la mayoría de regiones, pero conviene verificarlo"
+      ],
+      "analysis": "El Yamaha PSR-E383 representa exactamente lo que hoy conviene comprar cuando alguien pide consejo buscando un «órgano electrónico para empezar». A diferencia de los viejos órganos domésticos de teclas duras y planas, este teclado portátil ofrece 61 teclas sensibles al tacto que responden a la intensidad de tus dedos. Además, incorpora excelentes emulaciones de órgano de jazz y órgano de iglesia junto con 260 ritmos automáticos de pop, rock, balada y música latina. Es ligero, robusto y cuenta con modos de lección paso a paso para practicar en casa.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 keyboard"
+    },
+    {
+      "name": "Casio Casiotone CT-S300",
+      "badge": "Mejor Opción Ultraportátil",
+      "bestFor": "Niños y adultos que priorizan ligereza, asa de transporte y uso con pilas",
+      "priceRange": "155 – 190 € / USD",
+      "keySpecs": [
+        "61 teclas tipo piano con sensibilidad al tacto",
+        "400 sonidos y 77 ritmos integrados",
+        "Asa integrada, rueda Pitch Bend y solo 3,3 kg"
+      ],
+      "pros": [
+        "Muy fácil de transportar por toda la casa gracias a su asa",
+        "Funciona con 6 pilas AA además de adaptador de corriente",
+        "Botón My Setup para guardar tu sonido favorito al encender"
+      ],
+      "cons": [
+        "Altavoces de 2x2,5 W pensados para habitaciones pequeñas",
+        "Menos estilos de acompañamiento que el Yamaha PSR-E383"
+      ],
+      "analysis": "Si quieres un teclado musical sencillo, moderno y económico para descubrir si te gusta tocar sin complicarte con menús extensos, el Casio Casiotone CT-S300 acierta de pleno. Pesa apenas 3,3 kilos, tiene un diseño muy limpio con rueda de Pitch Bend en el lateral izquierdo y teclas sensibles a la pulsación con forma cerrada tipo piano. Aunque muchos usuarios lo busquen en tiendas como «órgano Casio», es un teclado portátil completo compatible con la app Casio Music Space vía USB.",
+      "queryES": "Casio Casiotone CT-S300 teclado",
+      "queryUS": "Casio Casiotone CT-S300 keyboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-confunden-los-terminos",
+      "heading": "Por qué en español llamamos «órgano» a casi cualquier teclado",
+      "level": 2,
+      "paragraphs": [
+        "Durante las décadas de 1970, 1980 y 1990, los primeros instrumentos electrónicos domésticos que llegaron a las casas de España y Latinoamérica eran órganos electrónicos con mueble de madera o teclados portátiles básicos (como los primeros Casio Tone o Yamaha PSS) que imitaban el sonido del órgano y carecían de sensibilidad en las teclas. De ahí quedó la costumbre popular de decir «estoy buscando un órgano para aprender» o «una organeta» en países como Colombia, Perú o Argentina.",
+        "Hoy la industria fabrica muy pocos órganos domésticos tradicionales, y el 95 % de los instrumentos portátiles de 61 teclas son en realidad teclados musicales arranger o teclados de iniciación. Entender esta diferencia evita un error frecuente al comprar por internet: buscar «órgano» y acabar comprando un juguete sin sensibilidad creyendo que es igual que un teclado musical moderno."
+      ],
+      "callout": {
+        "label": "Regla rápida de compra",
+        "text": "Si tu objetivo es aprender a tocar canciones modernas, acompañar con acordes o iniciarte en la música, busca siempre un «teclado musical con sensibilidad al tacto» (Touch Response), nunca un órgano de juguete sin respuesta dinámica."
+      }
+    },
+    {
+      "id": "como-funciona-organo-electronico-real",
+      "heading": "Qué es realmente un órgano electrónico y cómo se toca",
+      "level": 2,
+      "paragraphs": [
+        "Un órgano electrónico auténtico —ya sea un órgano litúrgico de iglesia, un clásico Hammond de rock y jazz o un órgano doméstico de dos teclados superpuestos (manuales) con pedalera de bajos— funciona bajo una lógica sonora distinta a la del piano. En un órgano, mientras mantienes pulsada la tecla, la nota suena de forma continua al mismo volumen sin apagarse.",
+        "Por esa razón, las teclas de un órgano real no tienen sensibilidad de velocidad para cambiar el volumen según lo fuerte que golpees: la expresividad se controla con un pedal de expresión (volumen) bajo el pie derecho y combinando tiradores armónicos (drawbars) o registros. Además, la técnica de dedos exige ligar las notas (legato) deslizando los dedos de una tecla a otra, porque el órgano no tiene pedal de sustain que sostenga el sonido al soltar la mano."
+      ],
+      "bullets": [
+        "El sonido se mantiene infinito mientras la tecla sigue abajo",
+        "Control de volumen mediante pedal de expresión, no por fuerza del dedo",
+        "Incluye con frecuencia dos teclados (manuales) y pedalero para los pies"
+      ]
+    },
+    {
+      "id": "que-es-teclado-musical-portatil",
+      "heading": "Qué ofrece un teclado musical portátil moderno (y por qué es más versátil)",
+      "level": 2,
+      "paragraphs": [
+        "Un teclado musical portátil de 61 teclas combina en un solo equipo ligero cientos de instrumentos muestreados: pianos acústicos, pianos eléctricos, órganos de varios tipos, guitarras, trompetas, cuerdas y baterías. Su rasgo estrella es el acompañamiento automático: tocas un acorde con la mano izquierda y el teclado genera al instante una banda completa con bajo, batería y guitarra rítmica que sigue tus cambios de acorde.",
+        "A diferencia del órgano antiguo, los teclados portátiles recomendados para aprender incorporan teclas sensibles a la pulsación (Touch Sensitive). Si pulsas suave, el piano suena dulce; si pulsas con energía, suena brillante y fuerte. Esto te permite tocar tanto sonidos de órgano (donde el propio timbre ignora la fuerza) como sonidos de piano expresivos en el mismo instrumento."
+      ]
+    },
+    {
+      "id": "donde-entra-el-piano-digital",
+      "heading": "Y el piano digital: cuándo necesitas 88 teclas contrapesadas",
+      "level": 2,
+      "paragraphs": [
+        "El tercer protagonista de la confusión es el piano digital. Mientras el teclado musical tiene teclas ligeras de plástico con muelle pensadas para tocar rápido solos de sintetizador, órgano o música tropical, el piano digital imita el mecanismo de martillos de un piano acústico tradicional. Sus 88 teclas son más pesadas en los graves y más ligeras en los agudos.",
+        "Si tu meta es estudiar piano clásico, jazz pianístico o baladas donde la mano izquierda y la derecha dialogan con matices muy finos, ni el órgano ni el teclado portátil de 61 teclas te darán la resistencia muscular necesaria. En ese caso necesitas dar el salto a un piano digital de 88 teclas contrapesadas."
+      ],
+      "bullets": [
+        "Elige teclado musical portátil si buscas variedad de sonidos, ritmos, peso ligero y presupuesto de 150 a 300 € / USD",
+        "Elige piano digital si quieres estudiar piano de verdad con tacto realista y 88 teclas",
+        "Elige órgano electrónico específico solo si tocas música litúrgica o repertorio Hammond especializado"
+      ]
+    },
+    {
+      "id": "errores-tipicos-al-comprar",
+      "heading": "Tres errores habituales al buscar «órgano» en tiendas online",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es dejarse llevar por el número de luces o canciones demo en modelos sin marca de menos de 80 € / USD. Suelen tener teclas más estrechas de lo normal y cero sensibilidad al tacto, lo que obliga a cambiar de instrumento a los dos meses.",
+        "El segundo error es comprar un controlador MIDI pensando que es un teclado musical autónomo: los controladores MIDI no tienen altavoces ni sonidos propios y dependen siempre de un ordenador encendido. El tercero es olvidar la entrada de pedal de sustain; incluso en un teclado portátil, poder conectar un pedal sencillo marca un antes y un después al tocar baladas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar según lo que quieres tocar",
+    "paragraphs": [
+      "Si en casa alguien dice «quiero un órgano para aprender música» y busca versatilidad, canciones pop, música latina o iniciación infantil, ve directo a un teclado musical de 61 teclas sensibles de una marca contrastada como el Yamaha PSR-E383 o el Casio Casiotone CT-S300. Ambos traen sonidos de órgano real integrados, pero además te ofrecen pianos expresivos y lecciones guiadas.",
+      "Solo si el alumno va a matricularse en conservatorio o tiene claro que quiere tocar repertorio pianístico puro, conviene ahorrar un poco más e ir directamente a un piano digital de 88 teclas contrapesadas desde el primer día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es lo mismo un órgano electrónico que un teclado musical?",
+      "answer": "En el habla coloquial de muchos países sí se usan como sinónimos, pero técnicamente no son lo mismo. Un órgano electrónico produce sonidos continuos de órgano sin sensibilidad al golpe en la tecla, mientras que un teclado musical portátil ofrece cientos de instrumentos, ritmos automáticos y teclas sensibles al tacto."
+    },
+    {
+      "question": "¿Puedo aprender a tocar piano en un teclado musical de 61 teclas?",
+      "answer": "Puedes aprender todas las notas, acordes, ritmo y canciones básicas durante el primer año sin problema, siempre que el teclado tenga teclas de tamaño estándar y sensibilidad a la pulsación. Cuando avances hacia piezas de piano intermedias, necesitarás pasar a 88 teclas contrapesadas."
+    },
+    {
+      "question": "¿Un teclado musical portátil tiene sonido de órgano incluido?",
+      "answer": "Sí. Casi todos los teclados portátiles como el Yamaha PSR-E383 o el Casio CT-S300 incluyen entre 15 y 40 sonidos distintos de órgano: órgano de iglesia, órgano Hammond de rock, órgano de jazz y acordeones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-teclados-musicales-principiantes",
+    "mejores-teclados-musicales-ninos",
+    "yamaha-psr-e383",
+    "casio-casiotone-ct-s300"
+  ]
+}

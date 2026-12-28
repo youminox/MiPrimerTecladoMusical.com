@@ -1,0 +1,238 @@
+{
+  "id": 292,
+  "slug": "kawai-es120-vs-roland-fp-30x",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Kawai ES120 vs Roland FP-30X: Timbre Japonés vs Versatilidad Roland",
+  "metaDescription": "Comparativa directa Kawai ES120 vs Roland FP-30X: diferencias en acción de teclas, polifonía, altavoces y cuál comprar en Amazon.",
+  "primaryKeyword": "kawai es120 vs roland fp-30x",
+  "secondaryKeywords": [
+    "kawai es120 vs roland fp-30x amazon",
+    "kawai es120 vs roland fp-30x precio",
+    "kawai es120 vs roland fp-30x calidad precio",
+    "kawai es120",
+    "roland fp-30x"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en \"kawai es120 vs roland fp-30x\" evaluando Kawai ES120, Roland FP-30X en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Kawai ES120",
+    "Roland FP-30X"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "RHC (Kawai) vs PHA-4 (Roland)",
+    "polyphony": "192 voces vs 256 voces",
+    "idealFor": "Estudiantes serios y pianistas intermedios"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "9 min de lectura",
+  "wordCount": 1773,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Kawai ES120 destaca por su peso ultraligero de 12,5 kg, un timbre de piano cálido heredado del Shigeru Kawai SK-EX y salidas estéreo dedicadas para escenario. El Roland FP-30X gana en polifonía de 256 voces, altavoces más potentes de 22 W totales, superficie texturizada tipo marfil y una acción PHA-4 ligeramente más firme para técnica clásica exigente.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Kawai ES120 vs Roland FP-30X",
+    "headers": [
+      "Especificación",
+      "Kawai ES120",
+      "Roland FP-30X",
+      "Ventaja práctica"
+    ],
+    "rows": [
+      [
+        "Mecánica de teclado",
+        "Responsive Hammer Compact (RHC), 88 teclas",
+        "PHA-4 Standard con escape y textura marfil",
+        "Roland (tacto más firme y superficie mate)"
+      ],
+      [
+        "Polifonía máxima",
+        "192 voces",
+        "256 voces",
+        "Roland (margen extra en capas y pedal)"
+      ],
+      [
+        "Motor de sonido",
+        "Harmonic Imaging (SK-EX y EX)",
+        "SuperNATURAL Piano Modeling",
+        "Empate (cálido en Kawai, brillante en Roland)"
+      ],
+      [
+        "Altavoces integrados",
+        "2 x 10 W (20 W totales)",
+        "2 x 11 W (22 W totales)",
+        "Roland (mayor cuerpo en graves)"
+      ],
+      [
+        "Conectividad",
+        "Bluetooth MIDI/Audio, Line Out L/R, USB-MIDI",
+        "Bluetooth MIDI/Audio, Line Out L/R, USB Audio/MIDI",
+        "Roland (envía audio digital por USB)"
+      ],
+      [
+        "Peso del instrumento",
+        "12,5 kg",
+        "14,8 kg",
+        "Kawai (más cómodo para transportar)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kawai ES120",
+      "badge": "Mejor timbre clásico y portabilidad",
+      "bestFor": "Quienes buscan sonido cálido de piano de cola japonés y un chasis ligero",
+      "priceRange": "590 – 680 € / USD",
+      "keySpecs": [
+        "Acción contrapesada Responsive Hammer Compact (RHC)",
+        "Muestreo Harmonic Imaging de Shigeru Kawai SK-EX",
+        "192 voces de polifonía y 25 sonidos seleccionados"
+      ],
+      "pros": [
+        "Peso de solo 12,5 kg muy fácil de mover entre habitaciones o bolos",
+        "Sonido de piano acústico orgánico, dulce y nada estridente con auriculares",
+        "Incluye salidas de línea L/R independientes y Bluetooth Audio/MIDI"
+      ],
+      "cons": [
+        "Superficie de teclas lisa sin textura imitación marfil",
+        "Solo 25 sonidos integrados y sin interfaz de audio USB directa"
+      ],
+      "analysis": "El Kawai ES120 está pensado para quien prioriza sentarse a tocar piano sin perderse entre cientos de menús ni cargar con un mueble pesado. Su acción Responsive Hammer Compact tiene un retorno ágil y una resistencia intermedia que resulta muy cómoda para sesiones largas, especialmente si vienes de un teclado ligero o sufres fatiga en los dedos. El muestreo del gran cola Shigeru Kawai SK-EX ofrece unos medios cálidos y expresivos que brillan tanto por sus altavoces de 20 W como con buenos auriculares de estudio. Con 12,5 kg, salidas jack independientes y Bluetooth de audio, se mueve con soltura entre el dormitorio, el salón y ensayos.",
+      "queryES": "Kawai ES120 piano digital",
+      "queryUS": "Kawai ES120 digital piano"
+    },
+    {
+      "name": "Roland FP-30X",
+      "badge": "Ganador en polifonía y versatilidad",
+      "bestFor": "Estudiantes de conservatorio, productores y uso doméstico exigente",
+      "priceRange": "620 – 720 € / USD",
+      "keySpecs": [
+        "Mecánica PHA-4 Standard con escape y tacto marfil",
+        "256 voces de polifonía con motor SuperNATURAL",
+        "USB Audio/MIDI integrado y 56 sonidos"
+      ],
+      "pros": [
+        "Teclado con textura mate antideslizante y escape realista en notas suaves",
+        "Altavoces de 22 W con mayor pegada y presencia en frecuencias graves",
+        "Graba audio directamente al ordenador o móvil mediante un solo cable USB"
+      ],
+      "cons": [
+        "Pesa 14,8 kg, algo menos manejable para transportarlo a menudo",
+        "El sonido de piano por defecto puede resultar algo brillante en auriculares"
+      ],
+      "analysis": "El Roland FP-30X es una de las apuestas más completas de la gama media portátil porque cubre con nota tanto el estudio clásico como la grabación casera. Su mecánica PHA-4 Standard ofrece un punto extra de resistencia y simulación de escape que ayuda mucho a controlar pasajes en pianissimo y repeticiones rápidas, además de contar con un acabado mate que evita que los dedos resbalen cuando sudan. A nivel sonoro, el motor SuperNATURAL combina modelado y muestreo con 256 voces de polifonía para que nunca se corten notas al usar pedal y capas de cuerdas. Sus 22 W llenan sin apuros un salón mediano y su puerto USB Audio ahorra comprar una interfaz externa.",
+      "queryES": "Roland FP-30X piano digital",
+      "queryUS": "Roland FP-30X digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tacto-y-mecanica-rhc-vs-pha4",
+      "heading": "Tacto y mecánica: RHC de Kawai frente a PHA-4 de Roland",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia que más notarás al apoyar las manos es el carácter de cada mecánica. El Kawai ES120 utiliza la acción Responsive Hammer Compact (RHC), un teclado contrapesado graduado sin muelles que busca rapidez y suavidad en la bajada de la tecla. Es ligeramente más ligero al pulsar que el Roland y resulta muy agradecido para repertorio pop, jazz o estudiantes adultos que pasan horas practicando escalas.",
+        "El Roland FP-30X monta la conocida mecánica PHA-4 Standard, presente también en modelos superiores de la marca. Su sensación es algo más firme y pesada, incorpora el pequeño clic mecánico del escape al bajar despacio la tecla y añade una superficie microtexturizada que imita el marfil y el ébano. Para estudiantes de conservatorio que alternan con un piano acústico vertical o de cola, ese agarre y resistencia extra marcan una ventaja real."
+      ],
+      "bullets": [
+        "Kawai ES120: pulsación más ágil, menor fatiga y acabado brillante estándar en teclas blancas.",
+        "Roland FP-30X: mayor firmeza, simulación de escape y superficie mate antideslizante.",
+        "Ambos ofrecen sensibilidad ajustable en varios niveles para adaptarse a tu fuerza."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Tanto la mecánica RHC como la PHA-4 utilizan triple sensor o detección de alta resolución según la velocidad de retorno, permitiendo repetir notas sin esperar a que la tecla suba por completo."
+      }
+    },
+    {
+      "id": "sonido-polifonia-y-altavoces",
+      "heading": "Sonido, polifonía y rendimiento de los altavoces",
+      "level": 2,
+      "paragraphs": [
+        "En sonido de piano principal representan dos filosofías japonesas muy reconocibles. El Kawai ES120 emplea muestreo Harmonic Imaging del piano de concierto Shigeru Kawai SK-EX, logrando un timbre cálido, redondo y con armónicos suaves en el registro medio. Con 192 voces de polifonía tienes margen sobrado para obras clásicas complejas y capas de piano con cuerdas.",
+        "El Roland FP-30X apuesta por su tecnología SuperNATURAL Piano, que mezcla muestras con modelado físico para generar transiciones muy continuas entre notas suaves y fuertes. Su timbre suele percibirse más brillante y con ataque definido, ideal para destacar en mezclas o música moderna, respaldado por 256 voces de polifonía. En altavoces, los 22 W del Roland proyectan algo más de grave que los 20 W del Kawai, especialmente si apoyas el piano sobre una mesa sólida o su mueble opcional."
+      ],
+      "bullets": [
+        "Kawai ES120: 25 sonidos esenciales muy cuidados (pianos acústicos, eléctricos, órganos y cuerdas).",
+        "Roland FP-30X: 56 sonidos en total, incluyendo más variedad de órganos, sintes y bajos.",
+        "Ambos incluyen resonancia de apagadores y ajustes de brillo desde su aplicación móvil."
+      ]
+    },
+    {
+      "id": "conectividad-apps-y-portabilidad",
+      "heading": "Conectividad, grabación USB y facilidad para moverlo",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Kawai ES120 como el Roland FP-30X resuelven muy bien las conexiones modernas que faltaban en generaciones anteriores. Los dos incorporan salidas de línea estéreo L/R en jack de 6,3 mm para conectarlos a altavoces autoamplificados o mesas de sonido sin depender de la salida de auriculares, además de doble toma frontal de cascos para estudiar a dúo con un profesor.",
+        "La gran diferencia técnica está en el puerto USB. El Roland FP-30X integra interfaz de audio y MIDI por USB, lo que significa que puedes grabar el sonido real del piano directamente en tu ordenador, iPad o móvil sin cables de audio analógicos ni tarjetas externas. El Kawai ES120 transmite MIDI por USB y audio por Bluetooth, pero para grabar su sonido interno en alta calidad necesitarás usar sus salidas de línea. A cambio, el Kawai pesa 2,3 kg menos, una diferencia notable si lo guardas tras tocar."
+      ],
+      "bullets": [
+        "Bluetooth Audio y MIDI bidireccional en ambos para tocar sobre bases de Spotify o YouTube.",
+        "Apps dedicadas: PianoRemote en Kawai y Roland Piano App para editar sonidos y partituras.",
+        "Kawai ES120 (12,5 kg) frente a Roland FP-30X (14,8 kg) en transporte frecuente."
+      ]
+    },
+    {
+      "id": "accesorios-mueble-y-triple-pedal",
+      "heading": "Mueble opcional, soportes y compatibilidad con triple pedal",
+      "level": 2,
+      "paragraphs": [
+        "De serie, ambos modelos llegan en la caja con atril para partituras, adaptador de corriente y un pedal de sustain sencillo tipo interruptor. Conviene saber que ninguno de los dos incluye un pedal con medio pedal de serie, aunque el F-1SP de Kawai o el DP-10 de Roland son mejoras muy recomendables si buscas expresividad real desde el primer mes.",
+        "Si más adelante quieres convertir cualquiera de ellos en un piano fijo de salón, ambas marcas venden su soporte de madera y barra de triple pedal a juego: el conjunto HML-2 + F-351 para el Kawai ES120 y el mueble KSC-70 + pedalera KPD-70 para el Roland FP-30X. Comprar el piano suelto hoy y añadir el mueble dentro de un año es una estrategia muy práctica para repartir el gasto."
+      ],
+      "bullets": [
+        "En soporte portátil en X o Z, prioriza patas dobles reforzadas para soportar 13–15 kg sin vibrar.",
+        "Sustituye el pedal cuadrado básico por un pedal metálico estilo piano (Kawai F-10H o Roland DP-10).",
+        "Asegura una banqueta regulable en altura para mantener los codos a nivel del teclado."
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar-segun-tu-perfil",
+      "heading": "Veredicto final: cuándo elegir el Kawai ES120 y cuándo el Roland FP-30X",
+      "level": 2,
+      "paragraphs": [
+        "Elige el Kawai ES120 si buscas el sonido de piano acústico más cálido y natural de esta franja de precio, valoras una pulsación ligeramente más ágil y cómoda para tocar durante horas o necesitas mover el instrumento con frecuencia gracias a sus 12,5 kg. También suele encontrarse un punto por debajo en precio en ofertas puntuales.",
+        "Elige el Roland FP-30X si prefieres un teclado más firme con superficie tipo marfil para preparar repertorio clásico, quieres unos altavoces con algo más de cuerpo en graves o planeas grabarte en vídeo y audio conectando un único cable USB al ordenador o al teléfono."
+      ],
+      "bullets": [
+        "Kawai ES120: ganador para timbre cálido, ligereza y uso híbrido casa-ensayo.",
+        "Roland FP-30X: ganador para tacto firme con textura, grabación USB Audio y máxima polifonía.",
+        "Ambos son compras seguras a largo plazo que superan con holgura la etapa de iniciación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida antes de cerrar tu compra en Amazon",
+    "paragraphs": [
+      "Antes de decidirte entre el Kawai ES120 y el Roland FP-30X, revisa si el paquete incluye únicamente el piano portátil o un kit con soporte y banqueta. A menudo conviene adquirir el instrumento por separado y elegir un soporte tipo Z estable junto a unos auriculares cerrados de estudio de 32 a 80 ohmios.",
+      "Comprueba también las medidas exactas de tu escritorio o rincón disponible: ambos rondan los 130 cm de ancho por 28 cm de fondo, por lo que entran en prácticamente cualquier habitación sin ocupar el espacio de un piano vertical."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál suena más parecido a un piano acústico real, Kawai ES120 o Roland FP-30X?",
+      "answer": "Ambos ofrecen un nivel sobresaliente, pero con matices distintos. El Kawai ES120 reproduce un timbre más cálido, dulce y amaderado gracias al muestreo del Shigeru Kawai SK-EX, mientras que el Roland FP-30X suena más brillante, definido y dinámico por su motor SuperNATURAL."
+    },
+    {
+      "question": "¿Sirven cualquiera de los dos para empezar desde cero?",
+      "answer": "Sí, tanto el Kawai ES120 como el Roland FP-30X son excelentes para principiantes que quieren invertir una sola vez en un piano de 88 teclas contrapesadas que les sirva durante al menos cinco o seis años de progreso continuo."
+    },
+    {
+      "question": "¿Se puede usar la aplicación móvil por Bluetooth para aprender en ambos?",
+      "answer": "Sí. Tanto Kawai como Roland integran Bluetooth MIDI y Bluetooth Audio, por lo que puedes conectar aplicaciones de partituras y aprendizaje como Flowkey, Simply Piano o Skoove sin necesidad de cables ni adaptadores adicionales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "id": 88,
+  "slug": "como-usar-ritmos-acompanamiento-automatico-teclado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "teclados-portatiles-principiantes",
+  "title": "Cómo Usar los Ritmos y Acordes Automáticos de tu Teclado Portátil",
+  "metaDescription": "Guía práctica en español sobre usar ritmos acompanamiento teclado: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para c",
+  "primaryKeyword": "usar ritmos acompanamiento teclado",
+  "secondaryKeywords": [
+    "usar ritmos acompanamiento teclado paso a paso",
+    "usar ritmos acompanamiento teclado principiantes",
+    "guia usar ritmos acompanamiento teclado",
+    "consejos teclados portatiles principiantes"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"usar ritmos acompanamiento teclado\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Casio Casiotone CT-S300"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 teclas sensibles",
+    "action": "Estilo órgano / semicontrapesada ligera",
+    "polyphony": "48 voces",
+    "idealFor": "Principiantes que quieren sonar con banda completa en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "10 min de lectura",
+  "wordCount": 1929,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar los ritmos automáticos de tu teclado portátil, activa el botón ACMP (Acompañamiento) y Sync Start antes de elegir un estilo de batería y bajo. Al pulsar un acorde en la zona izquierda del teclado, la banda arrancará sincronizada en esa tonalidad, permitiéndote tocar la melodía con la mano derecha mientras cambias de acorde en cada compás y usas los botones de Intro, Fill-in y Ending.",
+  "comparisonTable": {
+    "caption": "Botones esenciales del acompañante automático y su función en directo",
+    "headers": [
+      "Botón en el panel",
+      "Nombre habitual",
+      "Qué hace al pulsarlo",
+      "Cuándo utilizarlo"
+    ],
+    "rows": [
+      [
+        "ACMP ON/OFF",
+        "Accompaniment / Chord",
+        "Divide el teclado para leer acordes con la mano izquierda",
+        "Siempre antes de empezar a tocar con banda"
+      ],
+      [
+        "SYNC START",
+        "Synchro Start",
+        "Deja el ritmo en espera hasta que tocas la primera tecla izquierda",
+        "Para arrancar justo a tiempo con tu primer acorde"
+      ],
+      [
+        "MAIN A / B",
+        "Variation / Main",
+        "Cambia la intensidad del arreglo (estrofa suave vs. estribillo)",
+        "Al pasar de la estrofa al estribillo de la canción"
+      ],
+      [
+        "FILL-IN",
+        "Fill / Redoble",
+        "Inserta un redoble de batería al final del compás actual",
+        "Un tiempo antes de cambiar de sección o subir energía"
+      ],
+      [
+        "INTRO / ENDING",
+        "Intro / Ending",
+        "Genera una introducción o un cierre musical automático",
+        "Al principio y al final del tema para rematar limpio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Referencia en acompañamientos",
+      "bestFor": "Quienes buscan ritmos muy musicales, función Smart Chord y buena librería de estilos",
+      "priceRange": "210 – 260 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles a la pulsación",
+        "260 estilos de acompañamiento automático",
+        "Función Auto Chord Play y Smart Chord"
+      ],
+      "pros": [
+        "Arreglos de bajo, batería y guitarra muy realistas para su precio",
+        "Modo Smart Chord para disparar acordes complejos con un solo dedo",
+        "Botones dedicados de Intro/Ending y Main A/B muy claros"
+      ],
+      "cons": [
+        "No incluye atril robusto ni pedal sustain tipo piano de serie",
+        "Requiere leer bien el manual para dominar el registro de usuario"
+      ],
+      "analysis": "El Yamaha PSR-E383 brilla precisamente en el terreno de los ritmos automáticos gracias a sus 260 estilos programados por ingenieros de la marca. Su función Smart Chord es una salvación para quien está empezando: basta elegir la tonalidad de la canción y pulsar una sola tecla en la mano izquierda para que el teclado construya el acorde completo adecuado (mayor, menor o séptima). Además, permite controlar el volumen independiente del acompañamiento frente al de la mano derecha para que la batería nunca tape tu melodía.",
+      "queryES": "Yamaha PSR-E383 teclado portatil",
+      "queryUS": "Yamaha PSR-E383 portable keyboard"
+    },
+    {
+      "name": "Casio Casiotone CT-S300",
+      "badge": "Mejor portabilidad",
+      "bestFor": "Principiantes que buscan un teclado ligero con asa, rueda de tono y ritmos sencillos",
+      "priceRange": "155 – 195 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles con diseño tipo caja",
+        "77 ritmos integrados + Dance Music Mode",
+        "Rueda Pitch Bend y asa de transporte"
+      ],
+      "pros": [
+        "Muy ligero (3,3 kg) y fácil de usar sin perderse en menús",
+        "Rueda de control intuitiva para ajustar parámetros y navegar",
+        "Compatible con la app Casio Music Space"
+      ],
+      "cons": [
+        "Menor variedad de variaciones por ritmo (sin botones A/B independientes)",
+        "Altavoces de 2,5 W + 2,5 W pensados solo para habitación"
+      ],
+      "analysis": "El Casio Casiotone CT-S300 apuesta por la sencillez directa: enciendes, eliges uno de sus 77 ritmos, pulsas el botón de acompañamiento y empiezas a tocar en segundos. Aunque no tiene tantos botones de variación de arreglo como el Yamaha PSR-E383, incluye funciones divertidas como el modo Dance Music para disparar bases electrónicas por pistas, y su ligereza con asa integrada permite llevarlo del sofá al escritorio o a casa de un amigo sin esfuerzo.",
+      "queryES": "Casio Casiotone CT-S300 teclado",
+      "queryUS": "Casio Casiotone CT-S300 keyboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-acompanamiento-automatico",
+      "heading": "Qué es el acompañamiento automático y cómo divide el teclado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando activas la función de acompañamiento automático (normalmente marcada como ACMP, Chord o Split según la marca), tu teclado deja de comportarse como un piano tradicional y se transforma en una pequeña banda con baterista, bajista, guitarrista y sección de cuerdas. Para lograrlo, el instrumento traza una línea invisible alrededor del Fa#3 (justo por debajo del Do central): todo lo que toques a la izquierda de ese punto de división ya no suena como notas sueltas, sino que funciona como un cerebro lector de armonías.",
+        "Mientras tanto, de ese punto hacia la derecha el teclado conserva el sonido principal que hayas elegido —piano, flauta, saxo o guitarra— para que interpretes la melodía libremente. Lo importante es entender que la banda no toca acordes aleatorios: repite el patrón rítmico del estilo seleccionado (pop, salsa, balada, rock, bossa nova) adaptando en tiempo real las notas del bajo y los teclados al acorde que estás pisando en la zona izquierda."
+      ],
+      "bullets": [
+        "Zona izquierda (acordes): suele cubrir las primeras dos octavas del teclado.",
+        "Zona derecha (melodía): mantiene el timbre principal con sensibilidad al tacto.",
+        "El punto de división (Split Point) se puede mover desde los ajustes si necesitas más espacio."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "No necesitas dejar la mano izquierda hundida todo el compás: una vez el teclado reconoce el acorde, puedes levantar los dedos para descansar o preparar el siguiente cambio; la banda seguirá tocando ese acorde hasta que pulses otro."
+      }
+    },
+    {
+      "id": "paso-a-paso-arrancar-un-ritmo",
+      "heading": "Cómo configurar y arrancar un ritmo paso a paso sin que suene caótico",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno de quien prueba los ritmos por primera vez es darle al botón Start/Stop directamente. Si haces eso, empieza a sonar solo la batería a toda velocidad y luego te cuesta entrar a tiempo con la melodía. La secuencia correcta en casi cualquier teclado portátil sigue cuatro pasos muy limpios que te dan el control absoluto de la entrada.",
+        "Primero, pulsa el botón Style o Rhythm y elige el género musical; ajusta el tempo (BPM) un poco más lento de lo normal si estás practicando la canción por primera vez. Segundo, activa ACMP ON/OFF para habilitar la lectura de acordes en la mano izquierda. Tercero, pulsa SYNC START (verás una luz parpadeando al ritmo del compás). Cuarto, si quieres una entrada elegante, pulsa INTRO y luego toca el primer acorde con la mano izquierda: en ese instante exacto arrancará toda la banda contigo."
+      ],
+      "bullets": [
+        "Paso 1: Elige estilo y ajusta el tempo en BPM a una velocidad cómoda.",
+        "Paso 2: Activa ACMP para que la mano izquierda controle la armonía.",
+        "Paso 3: Pulsa Sync Start para que el ritmo espere tu primera pulsación.",
+        "Paso 4: Toca el acorde inicial en el tiempo 1 del compás."
+      ],
+      "callout": null
+    },
+    {
+      "id": "modos-de-acordes-un-dedo-vs-completo",
+      "heading": "Acordes con un dedo frente a digitación completa (Fingered vs. Single Finger)",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los teclados portátiles ofrecen dos formas de leer tus acordes en la mano izquierda. El modo simplificado (llamado Single Finger o Casio Chord) te permite tocar un acorde mayor pulsando una sola tecla (por ejemplo, Do), un acorde menor añadiendo la tecla negra inmediatamente a su izquierda, y un acorde de séptima añadiendo una tecla blanca a la izquierda. Es un atajo fantástico durante las dos primeras semanas para disfrutar haciendo música desde el minuto uno.",
+        "Sin embargo, en cuanto lleves un mes practicando conviene cambiar al modo Fingered o Full Keyboard. En este modo el teclado exige que toques las tres o cuatro notas reales del acorde (Do-Mi-Sol para Do mayor, La-Do-Mi para La menor), ya sea en posición fundamental o en cualquier inversión. Aprender la digitación real evita que te acostumbres a tocar con un solo dedo y te prepara para pasar sin problemas a un piano digital de 88 teclas en el futuro."
+      ],
+      "bullets": [
+        "Single Finger: ideal el primer día, pero limita tu técnica pianística a medio plazo.",
+        "Fingered / Multi Finger: reconoce acordes reales e inversiones (como Sol-Si-Re o Si-Re-Sol).",
+        "Smart Chord (Yamaha): construye acordes diatónicos según la escala elegida."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si el teclado no reconoce un acorde en modo Fingered y suena solo la batería sin bajo, comprueba que estás pulsando al menos tres notas a la vez dentro de la zona izquierda."
+      }
+    },
+    {
+      "id": "como-usar-intro-fill-in-y-ending",
+      "heading": "Cómo dar dinamismo real con Main A/B, redobles (Fill-in) y finales",
+      "level": 2,
+      "paragraphs": [
+        "Un ritmo automático suena mecánico y repetitivo únicamente cuando lo dejas rodar en bucle sin tocar ningún botón de variación. Para que parezca una canción real, utiliza los controles de estructura que incorporan la mayoría de modelos Yamaha, Casio y Roland. Empieza las estrofas con la variación Main A, que suele tener una batería contenida, bajo sencillo y poco relleno de guitarras o teclados.",
+        "Cuando llegue el momento de pasar al estribillo, pulsa el botón Main B (o Fill-in B) en el tercer o cuarto tiempo del compás anterior. El teclado ejecutará automáticamente un redoble de batería en ese final de compás y entrará en la variación B con más platos, percusión y densidad armónica. Al terminar la canción, en lugar de cortar la música de golpe con Stop, pulsa Ending en el penúltimo compás: el arreglo resolverá con un cierre musical limpio sobre el último acorde."
+      ],
+      "bullets": [
+        "Pulsa Fill-in justo antes de cambiar de sección para anunciar el estribillo.",
+        "Regula el volumen del estilo (Accomp Volume) al 70-80 % para que tu melodía destaque.",
+        "Usa la memoria de registro (Registration Memory) para guardar tempo, estilo y sonido juntos."
+      ],
+      "callout": null
+    },
+    {
+      "id": "ejercicios-para-coordinar-ambas-manos",
+      "heading": "Ejercicio práctico con la progresión Do – Sol – La menor – Fa",
+      "level": 2,
+      "paragraphs": [
+        "Para dominar los ritmos automáticos en quince minutos, selecciona un estilo de balada pop en 4/4 alrededor de 75 BPM. Activa ACMP y Sync Start, y prepara en tu mano izquierda la progresión más famosa de la música moderna: Do mayor, Sol mayor, La menor y Fa mayor. Toca cada acorde durante un compás completo (cuatro tiempos) mientras en la mano derecha mantienes una melodía sencilla usando solo las teclas blancas.",
+        "Cuando consigas encadenar cuatro vueltas seguidas sin mirar los dedos de la mano izquierda, añade el siguiente nivel: en el cuarto tiempo de la última vuelta, pulsa Fill-in para pasar a la variación B y sube la melodía de la mano derecha una octava más aguda. Este pequeño ejercicio entrena el oído armónico, la precisión rítmica del cambio de acorde en el tiempo 1 y la coordinación con los botones del panel."
+      ],
+      "bullets": [
+        "Compás 1: Do mayor (Do-Mi-Sol) en mano izquierda.",
+        "Compás 2: Sol mayor invertido (Si-Re-Sol) para mover poco la mano.",
+        "Compás 3: La menor (La-Do-Mi) subiendo solo un tono.",
+        "Compás 4: Fa mayor invertido (La-Do-Fa) moviendo un único dedo."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué buscar en un teclado si quieres disfrutar de sus ritmos automáticos",
+    "paragraphs": [
+      "Si te atrae la idea de tocar con acompañamiento de banda completa, fíjate sobre todo en que el teclado cuente con sensibilidad a la pulsación (Touch Response) y botones físicos rápidos para alternar entre variaciones y redobles. Algunos teclados muy baratos sin sensibilidad ofrecen ritmos, pero sus altavoces suenan a juguete y obligan a navegar por pantallas confusas para activar un simple Fill-in.",
+      "Modelos como el Yamaha PSR-E383 o el Casio CT-S300 ofrecen un equilibrio estupendo entre precio contenido y calidad de estilos. Si además quieres tener más espacio para dividir el teclado sin quedarte corto de teclas agudas en la mano derecha, valorar un modelo de 76 teclas como el Yamaha PSR-EW320 te dará una octava extra muy cómoda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué cuando pulso teclas en la izquierda no suena el piano con el ritmo activado?",
+      "answer": "Porque al activar ACMP la zona izquierda del teclado deja de emitir notas individuales y pasa a detectar acordes para el acompañamiento. Si quieres volver a tocar el teclado completo como un piano normal, desactiva el botón ACMP."
+    },
+    {
+      "question": "¿Qué hago si el ritmo va demasiado rápido para cambiar de acorde?",
+      "answer": "Pulsa el botón Tempo o Tap Tempo y baja los BPM hasta que te sientas cómodo (por ejemplo, de 110 a 75 BPM). El acompañamiento automático mantiene intacta la afinación y la calidad de los instrumentos aunque bajes mucho la velocidad."
+    },
+    {
+      "question": "¿Sirve aprender con ritmos automáticos si luego quiero tocar un piano acústico?",
+      "answer": "Sí sirve para desarrollar el sentido del ritmo, el oído armónico y el conocimiento de acordes e inversiones. Eso sí, conviene combinarlo con ratos de estudio sin acompañamiento para que la mano izquierda también aprenda a hacer arpegios y bajos por sí misma."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-teclados-musicales-principiantes",
+    "mejores-teclados-musicales-ninos",
+    "yamaha-psr-e383",
+    "casio-casiotone-ct-s300"
+  ]
+}

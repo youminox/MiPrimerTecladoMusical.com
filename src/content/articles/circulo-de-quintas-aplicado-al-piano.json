@@ -1,0 +1,233 @@
+{
+  "id": 72,
+  "slug": "circulo-de-quintas-aplicado-al-piano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "Círculo de Quintas Explicado para Teclado: Cómo Usarlo al Tocar",
+  "metaDescription": "Guía práctica en español sobre circulo de quintas piano: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa.",
+  "primaryKeyword": "circulo de quintas piano",
+  "secondaryKeywords": [
+    "circulo de quintas piano paso a paso",
+    "circulo de quintas piano principiantes",
+    "guia circulo de quintas piano",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"circulo de quintas piano\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 u 88 teclas recomendadas",
+    "action": "Sensible o contrapesada",
+    "polyphony": "48 a 96 voces",
+    "idealFor": "Estudiantes de teoría práctica e improvisación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "9 min de lectura",
+  "wordCount": 1728,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El círculo de quintas es un mapa visual que organiza las 12 tonalidades musicales en intervalos de quinta justa (7 semitonos hacia la derecha) como si fuera un reloj. En el piano sirve para tres tareas prácticas inmediatas: saber cuántos sostenidos o bemoles tiene cualquier escala, encontrar al instante qué acordes combinan bien dentro de una canción y transportar progresiones de un tono a otro sin perderte.",
+  "comparisonTable": {
+    "caption": "Primeras tonalidades del Círculo de Quintas (sentido horario con sostenidos)",
+    "headers": [
+      "Tonalidad Mayor",
+      "Relativa Menor",
+      "Alteraciones (Sostenidos)",
+      "Acordes vecinos (IV y V)"
+    ],
+    "rows": [
+      [
+        "Do (C)",
+        "La menor (Am)",
+        "0 alteraciones",
+        "Fa (IV) y Sol (V)"
+      ],
+      [
+        "Sol (G)",
+        "Mi menor (Em)",
+        "1 sostenido (Fa#)",
+        "Do (IV) y Re (V)"
+      ],
+      [
+        "Re (D)",
+        "Si menor (Bm)",
+        "2 sostenidos (Fa#, Do#)",
+        "Sol (IV) y La (V)"
+      ],
+      [
+        "La (A)",
+        "Fa# menor (F#m)",
+        "3 sostenidos (Fa#, Do#, Sol#)",
+        "Re (IV) y Mi (V)"
+      ],
+      [
+        "Mi (E)",
+        "Do# menor (C#m)",
+        "4 sostenidos (Fa#, Do#, Sol#, Re#)",
+        "La (IV) y Si (V)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Teclado Práctico de Estudio",
+      "bestFor": "Principiantes que quieren practicar escalas, transposición y progresiones por el círculo de quintas con ritmos de batería",
+      "priceRange": "210 – 250 € / 219 – 249 USD",
+      "keySpecs": [
+        "61 teclas sensibles a la pulsación",
+        "Función Transpose y diccionario de acordes",
+        "Metrónomo y 260 estilos de acompañamiento",
+        "Puerto USB Audio/MIDI para conectar apps educativas"
+      ],
+      "pros": [
+        "Pantalla clara que muestra las notas y acordes que estás tocando",
+        "Los acompañamientos ayudan a interiorizar cambios de acorde a tiempo",
+        "Muy ligero y fácil de tener sobre el escritorio de estudio"
+      ],
+      "cons": [
+        "Teclas ligeras sin peso de martillo",
+        "Rango de 5 octavas algo justo para saltos muy amplios"
+      ],
+      "analysis": "Para estudiar el círculo de quintas de forma práctica no necesitas un equipo complejo: lo importante es poder escuchar los enlaces armónicos con claridad y mantener un pulso constante. El Yamaha PSR-E383 te permite poner un ritmo sencillo de pop o jazz lento e ir pasando de Do a Sol, Re y La mientras su pantalla te confirma cada acorde en tiempo real.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Mejor para Repertorio Completo",
+      "bestFor": "Estudiantes que practican escalas en las 12 tonalidades a dos manos y buscan tacto real de piano",
+      "priceRange": "399 – 460 € / 449 – 499 USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard con escape",
+        "Polifonía de 96 voces y sonido SuperNATURAL Piano",
+        "Bluetooth MIDI integrado para tablets",
+        "Diseño compacto y sólido de 12,6 kg"
+      ],
+      "pros": [
+        "Las teclas negras tienen acabado mate antideslizante ideal para tonalidades con muchos sostenidos o bemoles",
+        "Permite estudiar escalas en varias octavas con digitación real de piano",
+        "Conexión inalámbrica con apps de teoría y entrenamiento auditivo"
+      ],
+      "cons": [
+        "Sin pantalla integrada en el panel",
+        "Altavoces modestos si tocas sin auriculares en habitaciones grandes"
+      ],
+      "analysis": "Cuando avanzas por el círculo de quintas hacia tonalidades como Mi mayor, Si mayor o Reb mayor, tus dedos pasan mucho tiempo sobre las teclas negras. En el Roland FP-10, la textura mate antideslizante y el contrapeso PHA-4 hacen que tocar en tonalidades complejas resulte cómodo y preciso, evitando que los dedos resbalen como ocurre en teclados brillantes de gama baja.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-circulo-de-quintas-sin-complicaciones",
+      "heading": "Qué es el círculo de quintas sin fórmulas aburridas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos estudiantes ven el diagrama del círculo de quintas en un libro de solfeo y lo cierran pensando que es teoría abstracta que nunca usarán. En realidad, es todo lo contrario: es la chuleta visual más útil que existe para un tecladista. Imagina la esfera de un reloj con Do (C) arriba a las 12 en punto.",
+        "Si avanzas en el sentido de las agujas del reloj dando saltos de quinta justa (siete teclas hacia la derecha contando teclas blancas y negras), pasas de Do a Sol, de Sol a Re, de Re a La, de La a Mi y así sucesivamente hasta dar la vuelta completa por las 12 notas. Cada paso hacia la derecha añade exactamente un sostenido nuevo a la escala. Si vas hacia la izquierda (en sentido antihorario), avanzas por cuartas y añades un bemol en cada paso (Fa, Sib, Mib, Lab)."
+      ],
+      "bullets": [
+        "Arriba a las 12: Do mayor / La menor (0 sostenidos, 0 bemoles)",
+        "Sentido horario (derecha): C → G → D → A → E → B → F# (suma 1 sostenido por paso)",
+        "Sentido antihorario (izquierda): C → F → Bb → Eb → Ab → Db → Gb (suma 1 bemol por paso)"
+      ]
+    },
+    {
+      "id": "truco-para-encontrar-acordes-que-combinan",
+      "heading": "Truco 1: encuentra al instante los 6 acordes que combinan bien",
+      "level": 2,
+      "paragraphs": [
+        "¿Quieres componer una canción o improvisar sin tocar notas falsas? El círculo de quintas te agrupa automáticamente los acordes de cualquier tonalidad en un mismo vecindario del reloj. Elige cualquier nota del círculo como tu tonalidad principal (por ejemplo, Sol mayor a la 1 en punto).",
+        "Los dos vecinos inmediatos a izquierda y derecha son automáticamente tus otros dos acordes mayores de la tonalidad: Do (a la izquierda, grado IV) y Re (a la derecha, grado V). Y los tres acordes que quedan justo debajo en el anillo interior (sus relativos menores) son tus tres acordes menores: La menor, Mi menor y Si menor. Con esos seis acordes pegados en el diagrama tienes el 95 % de las progresiones pop de la historia."
+      ],
+      "bullets": [
+        "Ejemplo en Do (12 en punto): vecinos mayores son Fa (11 h) y Sol (1 h)",
+        "Relativos menores justo debajo: Re menor, La menor y Mi menor",
+        "Progresión pop instantánea usando el vecindario: C – G – Am – F"
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Cuanto más cerca estén dos acordes en el círculo de quintas, más suave y natural sonará el paso de uno a otro. Los saltos al lado opuesto del reloj suenan más dramáticos o inesperados."
+      }
+    },
+    {
+      "id": "saber-cuantos-sostenidos-tiene-una-escala",
+      "heading": "Truco 2: memoriza el orden de sostenidos y bemoles en 2 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que das un paso a la derecha en el círculo, aparece una tecla negra nueva. Lo mejor es que el orden en que aparecen siempre es el mismo: Fa – Do – Sol – Re – La – Mi – Si. Así, Sol mayor (1 paso) tiene solo Fa#; Re mayor (2 pasos) tiene Fa# y Do#; La mayor (3 pasos) tiene Fa#, Do# y Sol#.",
+        "Para los bemoles a la izquierda ocurre exactamente al revés: el orden es Si – Mi – La – Re – Sol – Do – Fa. Fa mayor (1 paso a la izquierda) tiene Sib; Sib mayor (2 pasos) tiene Sib y Mib. Con esta lógica ya no necesitas adivinar qué teclas negras tocar al leer una partitura nueva."
+      ],
+      "bullets": [
+        "Orden de sostenidos: Fa – Do – Sol – Re – La – Mi – Si",
+        "Orden de bemoles (al revés): Si – Mi – La – Re – Sol – Do – Fa",
+        "Fíjate en la última alteración: en sostenidos, la tonalidad está medio tono arriba del último sostenido"
+      ]
+    },
+    {
+      "id": "ejercicio-practico-en-el-teclado",
+      "heading": "Ejercicio práctico: recorre el círculo con acordes en tu teclado",
+      "level": 2,
+      "paragraphs": [
+        "Para que el círculo de quintas pase de tu cabeza a tus dedos, dedícale cinco minutos al día en el teclado con un ejercicio sencillo. Toca una progresión de acordes mayores moviéndote en sentido antihorario (por cuartas, que es como suelen resolver los acordes en jazz y música moderna) manteniendo las notas comunes lo más cerca posible.",
+        "Empieza en Do mayor (Do – Mi – Sol). Para pasar a Fa mayor, no saltes con toda la mano hacia arriba: mantén el Do abajo y sube solo el Mi a Fa y el Sol a La (Do – Fa – La). Después baja a Sib, luego a Mib, hasta volver a Do. Este ejercicio entrena tu oído, te enseña las inversiones de los 12 acordes mayores y te hace perder el miedo a las teclas negras."
+      ],
+      "bullets": [
+        "Pon el metrónomo a 60–70 bpm y cambia de acorde cada 4 tiempos",
+        "Usa inversiones cercanas para mover la mano derecha lo mínimo posible",
+        "Repite el mismo ejercicio con acordes menores séptima (Cm7 → Fm7 → Bbm7...)"
+      ]
+    },
+    {
+      "id": "como-transportar-canciones-facilmente",
+      "heading": "Cómo usar el círculo para transportar canciones a la voz de alguien",
+      "level": 2,
+      "paragraphs": [
+        "Imagina que te sabes una canción en Do mayor con los acordes C – Am – F – G, pero la persona que canta te dice que le queda muy grave y prefiere cantarla en Re mayor. Si miras el círculo de quintas, verás que has rotado toda la figura dos pasos a la derecha (de Do a Re).",
+        "Solo tienes que girar todos los demás acordes esos mismos dos pasos a la derecha en el reloj: Am pasa a Bm, F pasa a G y G pasa a A. Tu nueva progresión es D – Bm – G – A, manteniendo exactamente la misma relación musical sin tener que usar el botón Transpose digital del teclado."
+      ],
+      "bullets": [
+        "C (12 h) → D (2 h): rotación de +2 posiciones en el reloj",
+        "Am (12 h interior) → Bm (2 h interior)",
+        "F (11 h) → G (1 h) y G (1 h) → A (3 h)"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué teclado conviene para estudiar teoría y escalas cómodamente",
+    "paragraphs": [
+      "Puedes practicar el círculo de quintas en cualquier teclado afinado de al menos 61 teclas. Si estás dando tus primeros pasos y quieres apoyarte en ritmos integrados y confirmación visual de acordes en pantalla, el Yamaha PSR-E383 es una opción económica muy práctica.",
+      "Si en cambio quieres acostumbrar tus manos a la resistencia real del piano acústico mientras trabajas las 12 tonalidades —especialmente aquellas con varias teclas negras donde el agarre importa más—, un piano digital contrapesado de 88 teclas como el Roland FP-10 te ofrecerá un control y un acabado mate mucho más cómodos a medio y largo plazo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué se llama círculo de quintas y no de cuartas?",
+      "answer": "Es el mismo diagrama leído en dos direcciones. Si lo lees en el sentido de las agujas del reloj avanzas por intervalos de quinta justa (Do → Sol → Re); si lo lees en sentido contrario avanzas por cuartas justas (Do → Fa → Sib). Los músicos de jazz suelen usarlo mucho en sentido antihorario porque las resoluciones de acordes suelen moverse por cuartas ascendentes."
+    },
+    {
+      "question": "¿Tengo que memorizar las 12 tonalidades el primer día?",
+      "answer": "No hace falta. Empieza dominando la parte superior del reloj: Do, Sol, Re y La hacia la derecha, más Fa y Sib hacia la izquierda. Con esas seis tonalidades ya podrás tocar la gran mayoría de canciones populares mientras asimilas el resto poco a poco."
+    },
+    {
+      "question": "¿Sirve el botón Transpose del teclado en lugar de aprender el círculo?",
+      "answer": "El botón Transpose es útil en una emergencia en directo, pero depender siempre de él te impide conocer el teclado real y te confunde si algún día tocas un piano acústico o lees partituras con otros músicos. Aprender a mover acordes con el círculo te da libertad total."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

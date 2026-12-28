@@ -1,0 +1,240 @@
+{
+  "id": 151,
+  "slug": "m-audio-keystation-61-mk3",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "controladores-midi-usb",
+  "title": "M-Audio Keystation 61 MK3: Controlador MIDI Limpio de 61 Teclas",
+  "metaDescription": "Análisis a fondo de M-Audio Keystation 61 MK3: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "m-audio keystation 61 mk3 opiniones",
+  "secondaryKeywords": [
+    "m-audio keystation 61 mk3 opiniones amazon",
+    "m-audio keystation 61 mk3 opiniones precio",
+    "m-audio keystation 61 mk3 opiniones calidad precio",
+    "m-audio keystation 61 mk3",
+    "nektar impact gx61"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"m-audio keystation 61 mk3 opiniones\" evaluando M-Audio Keystation 61 MK3, Nektar Impact GX61, Arturia KeyLab Essential 61 MK3 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "M-Audio Keystation 61 MK3",
+    "Nektar Impact GX61",
+    "Arturia KeyLab Essential 61 MK3"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 teclas semicontrapesadas",
+    "action": "Synth-action sensible",
+    "polyphony": "Depende del DAW / VST",
+    "idealFor": "Home studio, composición y directo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "9 min de lectura",
+  "wordCount": 1802,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El M-Audio Keystation 61 MK3 es uno de los controladores MIDI USB de 61 teclas más vendidos para home studio gracias a su diseño limpio, teclas semicontrapesadas sensibles a la velocidad y configuración plug-and-play sin drivers complejos. No tiene sonido propio ni pads de batería, pero frente al Nektar Impact GX61 ofrece mejor presencia física y frente al Arturia KeyLab Essential 61 MK3 cuesta bastante menos si solo quieres tocar y grabar.",
+  "comparisonTable": {
+    "caption": "Comparativa de controladores MIDI USB de 61 teclas: Keystation 61 MK3 vs rivales",
+    "headers": [
+      "Modelo",
+      "Tipo de tecla",
+      "Controles extra",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "M-Audio Keystation 61 MK3",
+        "61 semicontrapesadas",
+        "Ruedas Pitch/Mod, fader volumen, transporte",
+        "120 – 155 € / USD"
+      ],
+      [
+        "Nektar Impact GX61",
+        "61 tipo sintetizador",
+        "Ruedas Pitch/Mod, knob asignable, transporte Nektar",
+        "110 – 140 € / USD"
+      ],
+      [
+        "Arturia KeyLab Essential 61 MK3",
+        "61 híbridas synth/piano",
+        "8 pads RGB, 9 faders, 9 encoders, pantalla",
+        "230 – 270 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "M-Audio Keystation 61 MK3",
+      "badge": "Protagonista del análisis",
+      "bestFor": "Productores, compositores y teclistas que buscan un controlador sobrio con lo esencial y buen rango de 5 octavas",
+      "priceRange": "120 – 155 € / USD",
+      "keySpecs": [
+        "61 teclas tamaño completo sensibles a la velocidad",
+        "Alimentación por bus USB + conexión iOS (con adaptador)",
+        "Botones de transporte DAW, octava, Pitch Bend, Modulación y fader"
+      ],
+      "pros": [
+        "Ocupa muy poco fondo en el escritorio de estudio (menos de 19 cm)",
+        "Plug-and-play real en Windows, macOS e iPad sin necesidad de fuente externa",
+        "Ruedas físicas de Pitch Bend y Modulación más botones direccionales y de transporte",
+        "Incluye un paquete de software inicial con Ableton Live Lite, MPC Beats e instrumentos AIR"
+      ],
+      "cons": [
+        "No produce sonido por sí solo: requiere ordenador, tablet o módulo MIDI",
+        "Sin pads de batería ni banco de perillas (knobs) para automatizar varios parámetros a la vez",
+        "El tacto 'semicontrapesado' es en realidad una tecla ligera con algo más de cuerpo, no un contrapeso de piano"
+      ],
+      "analysis": "El M-Audio Keystation 61 MK3 lleva años siendo la puerta de entrada favorita para quienes ya tienen un ordenador con Ableton, Logic, Cubase o FL Studio y necesitan cinco octavas completas sin llenar la mesa de botones que no van a usar. Su mayor virtud es la sencillez bien ejecutada: enchufas el cable USB, abres tu DAW y ya estás tocando pianos virtuales, cuerdas o sintetizadores con ambas manos. Al tener menos de 19 cm de profundidad, cabe delante del monitor del ordenador sin obligarte a alejar el teclado de escritura ni el ratón. Sus teclas de tamaño completo tienen una respuesta agradable para órganos, sintes, bajos y acompañamientos pop, aunque si vienes de un piano acústico notarás que ofrecen poca resistencia. También suma entrada para pedal de sustain de 6,3 mm y botones básicos de reproducción y grabación que agilizan el flujo de trabajo en solitario.",
+      "queryES": "M-Audio Keystation 61 MK3",
+      "queryUS": "M-Audio Keystation 61 MK3"
+    },
+    {
+      "name": "Nektar Impact GX61",
+      "badge": "Alternativa por integración DAW",
+      "bestFor": "Usuarios de Logic, Cubase, Reaper o Studio One que quieren mapeo automático",
+      "priceRange": "110 – 140 € / USD",
+      "keySpecs": [
+        "61 teclas tamaño completo sensibles",
+        "Integración Nektar DAW Integration",
+        "Botones de transporte con doble función y potenciómetro"
+      ],
+      "pros": [
+        "Mapeo automático muy pulido con la mayoría de DAWs del mercado",
+        "Compacto, ligero y a menudo algo más barato que el M-Audio",
+        "Botones de octava y transposición con código de colores claro"
+      ],
+      "cons": [
+        "Tecla ligeramente más ligera y ruidosa al soltarla en pasajes rápidos",
+        "Estética más espartana y paquete de software incluido más modesto"
+      ],
+      "analysis": "El Nektar Impact GX61 compite euro a euro y dólar a dólar contra el Keystation 61 MK3. Su gran argumento es el sistema de integración Nektar DAW Integration, que permite controlar la mezcla, cambiar pistas y manejar el transporte de programas como Reaper, Cubase o Logic con menos configuración manual. En tacto de teclas ambos están muy parejos en gama económica, aunque muchos usuarios encuentran la superficie del M-Audio algo más sólida en escritorio.",
+      "queryES": "Nektar Impact GX61 controlador MIDI",
+      "queryUS": "Nektar Impact GX61 MIDI controller"
+    },
+    {
+      "name": "Arturia KeyLab Essential 61 MK3",
+      "badge": "Alternativa completa con pads y faders",
+      "bestFor": "Beatmakers y productores que quieren controlar sintetizadores, baterías y mezcla desde el hardware",
+      "priceRange": "230 – 270 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles",
+        "8 pads retroiluminados, 9 faders y 9 encoders",
+        "Pantalla integrada + Analog Lab V incluido"
+      ],
+      "pros": [
+        "Incluye Analog Lab V con miles de sonidos de sintetizadores clásicos listos para tocar",
+        "Controles físicos completos para ritmos, filtros y automatizaciones",
+        "Funciones creativas integradas como acordes, escalas y arpegiador"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el Keystation 61 MK3",
+        "Mucho más profundo en el escritorio y con curva de aprendizaje mayor"
+      ],
+      "analysis": "Si sabes que vas a lanzar baterías con pads, mover faders de mezcla y retocar filtros en directo, el Arturia KeyLab Essential 61 MK3 justifica su mayor precio con creces. Además, viene acompañado de Analog Lab V, una librería excelente para empezar a producir desde el minuto uno. Pero si ya tienes tus propios plugins y simplemente quieres un teclado de 61 teclas limpio, barato y compacto, el M-Audio Keystation 61 MK3 te ahorra más de 100 € / USD.",
+      "queryES": "Arturia KeyLab Essential 61 MK3",
+      "queryUS": "Arturia KeyLab Essential 61 MK3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tacto-y-construccion-del-teclado",
+      "heading": "Tacto real de las teclas y construcción en el escritorio",
+      "level": 2,
+      "paragraphs": [
+        "Conviene aclarar desde el principio qué significa 'teclas semicontrapesadas' en esta gama de precio. El M-Audio Keystation 61 MK3 no tiene martillos mecánicos ni la resistencia de un piano digital de 88 teclas; utiliza muelles con un pequeño peso añadido bajo la tecla para que no se sienta hueca como un juguete. Esto lo hace muy cómodo para tocar líneas de sintetizador, órganos Hammond, cuerdas o acordes pop durante horas sin fatiga.",
+        "El chasis es de plástico negro mate ligero (unos 4,8 kg), lo bastante estable sobre una mesa gracias a sus patas de goma y fácil de transportar en una funda blanda si ensayas fuera. Sus 61 teclas (cinco octavas de Do a Do) permiten tocar con ambas manos piezas modernas y progresiones amplias sin estar pulsando los botones de octava a cada momento."
+      ],
+      "bullets": [
+        "Dimensiones muy contenidas: aprox. 99,5 x 18,9 x 6,8 cm.",
+        "Teclas de tamaño completo estándar (ancho idéntico al de un piano).",
+        "Sensibilidad a la velocidad personalizable desde la curva del DAW."
+      ]
+    },
+    {
+      "id": "sonido-y-software-incluido",
+      "heading": "Cómo suena el Keystation 61 MK3: no tiene altavoces, pero trae software",
+      "level": 2,
+      "paragraphs": [
+        "Es el malentendido número uno entre quienes compran su primer controlador MIDI: el M-Audio Keystation 61 MK3 no tiene altavoces, ni salida de auriculares, ni sonidos internos. Si lo enchufas solo a la corriente sin un ordenador o tablet conectado, no escucharás absolutamente nada.",
+        "A cambio, M-Audio incluye licencias de descarga para empezar sin gastar dinero extra: Ableton Live Lite y MPC Beats como programas de grabación, además de instrumentos virtuales de AIR Music Technology (como Mini Grand para piano acústico, Velvet para pianos eléctricos y Xpand!2 con cientos de sonidos de estudio). Al conectarlo por USB al PC o Mac, el ordenador procesa el audio y lo reproduce por tus altavoces o auriculares."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si notas un pequeño retraso (latencia) entre pulsar la tecla y escuchar el sonido en Windows, instala el driver gratuito ASIO4ALL o utiliza una interfaz de audio USB externa para bajar la latencia por debajo de 10 ms."
+      }
+    },
+    {
+      "id": "conectividad-y-controles-disponibles",
+      "heading": "Conectividad trasera, ruedas de expresión y controles de transporte",
+      "level": 2,
+      "paragraphs": [
+        "En el panel izquierdo encontrarás lo que todo teclista espera en un controlador serio: rueda de Pitch Bend con retorno por muelle, rueda de Modulación, botones de cambio de octava hacia arriba/abajo, un deslizador (fader) asignable al volumen principal y botones de transporte (Play, Stop, Record) junto a flechas direccionales para navegar por pistas o presets.",
+        "En la parte trasera dispone de puerto USB-B (alimentación y datos MIDI), interruptor físico de encendido/apagado (muy práctico para no dejarlo consumiendo batería de un portátil) y entrada de jack de 6,3 mm para conectar un pedal de sustain universal. Al ser Class Compliant, funciona directamente con un iPad usando el adaptador USB adecuado."
+      ],
+      "bullets": [
+        "Sin salida MIDI DIN de 5 pines en el modelo de 61 teclas (solo USB-MIDI).",
+        "Compatible con pedal de sustain estándar (conmutador de polaridad recomendada).",
+        "Botón Advanced para enviar cambios de programa, canales MIDI o curvas rápidas."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién es ideal este controlador (y cuándo elegir otro)",
+      "level": 2,
+      "paragraphs": [
+        "El Keystation 61 MK3 brilla especialmente en escritorios pequeños donde ya tienes un monitor, una interfaz de audio y un ratón, y buscas añadir un teclado de 5 octavas que estorbe lo menos posible. También es perfecto para estudiantes de producción musical o compositores que escriben partituras en MuseScore, Sibelius o Dorico.",
+        "En cambio, si tu objetivo principal es aprender piano clásico desde cero con técnica de dedos pesada, necesitas un piano digital de 88 teclas contrapesadas (como el Roland FP-10 o Yamaha P-145). Y si haces música urbana o electrónica basada en ritmos y necesitas pads físicos para percusión, mira el Arturia KeyLab Essential 61 MK3 o un Akai MPK."
+      ]
+    },
+    {
+      "id": "accesorios-para-sacarle-partido",
+      "heading": "Tres accesorios esenciales para usar el Keystation 61 MK3 en casa",
+      "level": 2,
+      "paragraphs": [
+        "Al venir pensado para estudio, en la caja solo encontrarás el teclado y el cable USB. El primer añadido casi obligatorio si tocas acordes de piano o baladas es un pedal de sustain con interruptor de polaridad (como el M-Audio SP-2 o un pedal universal metálico), ya que sin él las notas se cortan en seco al levantar los dedos.",
+        "Si no vas a dejarlo fijo sobre la mesa, un soporte en X sencillo o una funda acolchada de 61 teclas te permitirán guardarlo vertical en un armario en segundos y mantener libre tu zona de trabajo."
+      ],
+      "bullets": [
+        "Pedal de sustain tipo piano con interruptor de polaridad reversible.",
+        "Auriculares de estudio cerrados conectados a tu ordenador o interfaz de audio.",
+        "Funda acolchada de 61 teclas (mínimo 102 cm de largo interior)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de comprar el M-Audio Keystation 61 MK3 en Amazon",
+    "paragraphs": [
+      "Asegúrate de elegir la versión MK3 (tercera generación), que mejora la estética mate, añade botones de transporte mejor integrados y viene con el paquete de software actualizado frente a las antiguas MK2.",
+      "Antes de comprarlo, mide el ancho libre de tu escritorio (necesita unos 100 cm) y confirma que tienes unos auriculares o altavoces conectados al ordenador, ya que el controlador por sí solo no emite sonido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El M-Audio Keystation 61 MK3 funciona sin ordenador?",
+      "answer": "No de forma autónoma, porque no tiene altavoces ni generador de sonidos internos. Necesita estar conectado por USB a un ordenador (Windows o Mac) o a un iPad/tablet con una aplicación de instrumentos musicales para poder sonar."
+    },
+    {
+      "question": "¿Sirve para aprender a tocar el piano desde cero?",
+      "answer": "Sirve para aprender notas, acordes, escalas y melodías básicas con software educativo en el ordenador, pero sus 61 teclas ligeras no reproducen el peso de un piano acústico. Si tu meta es estudiar piano clásico o de conservatorio, conviene dar el salto a 88 teclas contrapesadas."
+    },
+    {
+      "question": "¿Necesita fuente de alimentación o pilas?",
+      "answer": "No. Se alimenta directamente a través del cable USB conectado al ordenador. Si lo usas con un iPad o teléfono móvil, puede requerir un adaptador con entrada de corriente adicional según la generación de tu dispositivo."
+    },
+    {
+      "question": "¿Qué pedal de sustain es compatible con el Keystation 61 MK3?",
+      "answer": "Cualquier pedal de sustain estándar con conector jack de 6,3 mm (1/4 de pulgada). Es muy recomendable elegir un modelo con interruptor de polaridad en la base, aunque el Keystation también detecta la polaridad automáticamente si mantienes el pedal suelto al encenderlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-midi-principiantes",
+    "akai-mpk-mini-mk3",
+    "arturia-minilab-3",
+    "arturia-keylab-essential-49-mk3"
+  ]
+}

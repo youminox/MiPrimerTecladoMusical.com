@@ -1,0 +1,276 @@
+{
+  "id": 96,
+  "slug": "korg-xe20",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Korg XE20: Piano Digital Contrapesado con Acompañamiento Automático",
+  "metaDescription": "Análisis a fondo de Korg XE20: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "korg xe20 analisis",
+  "secondaryKeywords": [
+    "korg xe20 analisis amazon",
+    "korg xe20 analisis precio",
+    "korg xe20 analisis calidad precio",
+    "korg xe20",
+    "roland fp-e50"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"korg xe20 analisis\" evaluando Korg XE20, Roland FP-E50, Casio CDP-S360 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Korg XE20",
+    "Roland FP-E50",
+    "Casio CDP-S360"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "NH (Natural Weighted Hammer)",
+    "polyphony": "184 voces",
+    "idealFor": "Pianistas que buscan banda de acompañamiento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "10 min de lectura",
+  "wordCount": 1985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Korg XE20 es uno de los mejores pianos digitales híbridos para quienes quieren 88 teclas contrapesadas de tacto serio combinadas con una banda completa de acompañamiento automático (más de 280 estilos y 705 sonidos). Su punto fuerte son sus dos pianos de concierto (alemán e italiano) con 184 voces de polifonía y unos potentes altavoces de 36 W totales (2x 18W), superando en volumen doméstico a casi todos sus rivales directos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Korg XE20 frente a Roland FP-E50 y Casio CDP-S360",
+    "headers": [
+      "Característica",
+      "Korg XE20",
+      "Roland FP-E50",
+      "Casio CDP-S360"
+    ],
+    "rows": [
+      [
+        "Teclado (88 teclas)",
+        "NH contrapesado graduado",
+        "PHA-4 Standard con escape",
+        "Scaled Hammer Action II"
+      ],
+      [
+        "Polifonía máxima",
+        "184 voces",
+        "256 voces",
+        "128 voces"
+      ],
+      [
+        "Sonidos / Estilos",
+        "705+ sonidos / 280+ estilos",
+        "1000+ sonidos / 177 ritmos",
+        "700 sonidos / 200 ritmos"
+      ],
+      [
+        "Altavoces integrados",
+        "2x 18 W (36 W totales)",
+        "2x 11 W (22 W totales)",
+        "2x 8 W (16 W totales)"
+      ],
+      [
+        "Bluetooth",
+        "No",
+        "Sí (Audio y MIDI)",
+        "Opcional (adaptador WU-BT10)"
+      ],
+      [
+        "Peso",
+        "11,4 kg",
+        "17,1 kg",
+        "10,9 kg"
+      ],
+      [
+        "Salidas de línea L/R",
+        "Sí (jack 1/4\")",
+        "Sí (jack 1/4\")",
+        "Solo salida auriculares"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg XE20",
+      "badge": "Protagonista",
+      "bestFor": "Pianistas en casa, solistas y músicos de evento que necesitan piano contrapesado + arranger potente",
+      "priceRange": "580 – 690 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas NH graduadas",
+        "184 voces de polifonía, 705+ sonidos y 280+ estilos",
+        "Altavoces de 2x 18 W, salidas L/R y USB-to-Device"
+      ],
+      "pros": [
+        "Sistema de altavoces de 36 W totales con gran cuerpo y pegada para estilos rítmicos",
+        "Dos pianos acústicos principales muy diferenciados (alemán brillante e italiano cálido)",
+        "Panel con botones directos para variaciones de estilo, intros y finales en vivo",
+        "Peso contenido de 11,4 kg considerando su potencia y funciones de arranger"
+      ],
+      "cons": [
+        "No incluye Bluetooth Audio ni Bluetooth MIDI de serie",
+        "Carece de entrada de micrófono directa para cantantes",
+        "La pantalla LCD monocroma es funcional pero algo pequeña para navegar entre 705 sonidos"
+      ],
+      "analysis": "El Korg XE20 resuelve un dilema clásico: muchos aficionados quieren tocar con el peso real de un piano de 88 teclas contrapesadas, pero se aburren practicando solo con sonido de piano y metrónomo. Korg fusiona aquí la acción NH (Natural Weighted Hammer Action) de sus pianos domésticos con un motor de arranger heredado de su serie profesional Pa. Esto se traduce en más de 280 estilos musicales que siguen tus acordes en tiempo real con batería, bajo y guitarras sorprendentemente naturales, además de 184 voces de polifonía para que nada se corte aunque uses acompañamiento denso y pedal sustain. Su gran ventaja práctica frente a la competencia está en la amplificación: sus dos altavoces de 18W llenan sin esfuerzo un salón grande sin sonar comprimidos. También añade salidas de línea estéreo L/R profesionales para conectarlo a un equipo de sonido externo y puerto USB para reproducir pistas MP3 o WAV desde un pendrive.",
+      "queryES": "Korg XE20 piano digital",
+      "queryUS": "Korg XE20 digital piano"
+    },
+    {
+      "name": "Roland FP-E50",
+      "badge": "Alternativa premium",
+      "bestFor": "Cantautores y músicos que exigen Bluetooth, entrada de micrófono con efectos y acción PHA-4",
+      "priceRange": "750 – 890 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard con escape",
+        "Motores SuperNATURAL Piano + ZEN-Core (256 voces)",
+        "Bluetooth Audio/MIDI y entrada de micrófono con armonizador"
+      ],
+      "pros": [
+        "Tacto PHA-4 ligeramente superior en precisión y repetición rápida",
+        "Incluye Bluetooth Audio/MIDI y entrada de micrófono con armonías vocales",
+        "Más de 1.000 sonidos del motor ZEN-Core con gran calidad en sintes y metales"
+      ],
+      "cons": [
+        "Precio notablemente más alto que el Korg XE20",
+        "Pesa 17,1 kg, mucho menos manejable para moverlo con frecuencia"
+      ],
+      "analysis": "El Roland FP-E50 es el competidor más moderno del XE20 y sube el listón en conectividad y tacto. Su teclado PHA-4 Standard tiene textura tipo marfil y mecanismo de escape, y suma entrada de micrófono con efectos y Bluetooth integrado. Sin embargo, cuesta bastante más dinero y pesa casi 6 kilos adicionales (17,1 kg), por lo que el Korg XE20 sigue siendo más ligero, más potente en altavoces internos y más accesible en presupuesto.",
+      "queryES": "Roland FP-E50 piano digital",
+      "queryUS": "Roland FP-E50 digital piano"
+    },
+    {
+      "name": "Casio CDP-S360",
+      "badge": "Alternativa compacta",
+      "bestFor": "Quienes tienen poco espacio, buscan funcionamiento con pilas y un presupuesto algo menor",
+      "priceRange": "460 – 540 € / USD",
+      "keySpecs": [
+        "88 teclas Scaled Hammer Action II",
+        "128 voces de polifonía, 700 sonidos y 200 ritmos",
+        "Chasis ultradelgado de 10,9 kg y compatible con pilas AA"
+      ],
+      "pros": [
+        "Muy compacto en profundidad (apenas 23 cm) y funciona con 6 pilas AA",
+        "Incluye rueda de Pitch Bend y compatibilidad con pedalera de 3 pedales",
+        "Precio más económico que el Korg XE20"
+      ],
+      "cons": [
+        "Altavoces de 2x 8 W bastante más limitados en graves y volumen máximo",
+        "Sin salidas de línea L/R dedicadas (solo minijack de auriculares)"
+      ],
+      "analysis": "El Casio CDP-S360 apuesta por un formato ultradelgado que cabe en cualquier escritorio estrecho y puede usarse con pilas. Ofrece 700 sonidos y 200 ritmos por menos dinero que el XE20, pero sus altavoces de 8W se quedan cortos cuando activas estilos completos de batería y bajo, y el recorrido de sus teclas es algo más corto que el del teclado NH de Korg.",
+      "queryES": "Casio CDP-S360 piano digital",
+      "queryUS": "Casio CDP-S360 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tacto-nh-y-diseno-de-panel",
+      "heading": "Tacto contrapesado NH y ergonomía del panel de control",
+      "level": 2,
+      "paragraphs": [
+        "El Korg XE20 monta el teclado NH (Natural Weighted Hammer Action) de 88 teclas, fabricado en Japón por Korg y probado durante años en modelos como el B2 o el SP-280. Es una acción contrapesada graduada: las teclas más graves ofrecen mayor resistencia y las agudas se aligeran progresivamente, imitando la física de los martillos de un piano acústico. Su tacto es equilibrado y algo ágil, lo que resulta muy práctico cuando pasas de tocar una pieza clásica de piano a disparar solos de órgano, cuerdas o sintetizador con los estilos integrados.",
+        "En cuanto a la interfaz, Korg ha hecho un buen trabajo distribuyendo los controles alrededor de una pantalla LCD central retroiluminada. A la izquierda tienes el acceso rápido a los estilos de acompañamiento (4 variaciones, 2 intros, 2 finales y fill-in automático), y a la derecha el selector numérico para elegir cualquiera de los 705 sonidos o guardar tus configuraciones favoritas en bancos de Set List. No es tan minimalista como un piano puro, pero cualquier usuario entiende el flujo en diez minutos."
+      ],
+      "bullets": [
+        "Teclas de tamaño estándar con tres curvas de sensibilidad (Light, Normal, Heavy) más modo fijo.",
+        "Modo Split para dividir el teclado (ej. bajo o acordes a la izquierda y piano o saxo a la derecha).",
+        "Botones físicos dedicados para transpositor, metrónomo y grabadora de canciones."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si vienes de un teclado de 61 teclas tipo arranger y quieres dar el salto a 88 teclas contrapesadas sin perder tus ritmos de acompañamiento, la transición al XE20 es inmediata."
+      }
+    },
+    {
+      "id": "dos-pianos-de-concierto-y-arranger",
+      "heading": "Dos pianos de concierto, 705 sonidos y altavoces de 36 W",
+      "level": 2,
+      "paragraphs": [
+        "Una queja habitual en los pianos digitales con muchos ritmos es que sacrifican la calidad del piano principal. Korg evitó ese error dotando al XE20 de dos muestras estéreo principales muy cuidadas: un Piano Alemán (brillante, claro, ideal para pop, rock y música clásica) y un Piano Italiano (más cálido, redondo y expresivo para baladas o jazz). Además, la polifonía de 184 voces da margen de sobra para combinar capas de piano + cuerdas mientras suena un estilo completo de batería, bajo y metales.",
+        "Pero el verdadero protagonista físico son sus altavoces de 2x 18W (36W en total) alojados en cajas con buena resonancia. En comparación con los 16W de un Casio CDP-S360 o los 12W de un Roland FP-10, la diferencia de volumen y graves es abismal. Los bombos y líneas de bajo de los acompañamientos suenan con pegada real sin necesidad de conectar altavoces externos en casa."
+      ],
+      "bullets": [
+        "Más de 280 estilos con cuatro variaciones cada uno para construir canciones enteras.",
+        "41 kits de batería y percusión con sonido realista heredado de la serie Pa.",
+        "Efectos digitales independientes para las partes de acompañamiento y las del teclado."
+      ]
+    },
+    {
+      "id": "conectividad-usb-y-reproduccion-de-audio",
+      "heading": "Conectividad, grabación y uso con pistas MP3/WAV",
+      "level": 2,
+      "paragraphs": [
+        "En el panel trasero del Korg XE20 encontramos conexiones pensadas tanto para estudiar en casa como para tocar en pequeños eventos. Incluye salidas de línea estéreo L/MONO y R en formato jack de 1/4\" para enchufar directamente a una mesa de mezclas o amplificador, una entrada Audio In minijack para conectar el móvil por cable, y salida de auriculares frontal.",
+        "Además cuenta con dos puertos USB distintos: USB-to-Host (para conectar al ordenador como controlador MIDI y grabar en tu DAW) y USB-to-Device (para pinchar una memoria USB). Gracias a este último puerto puedes reproducir archivos MP3 o WAV directamente desde el pendrive y tocar encima, o grabar tus propias interpretaciones."
+      ],
+      "bullets": [
+        "Compatible con la unidad de 3 pedales Korg PU-2 opcional (además del pedal sustain incluido).",
+        "No tiene Bluetooth integrado; si quieres audio inalámbrico necesitarás un receptor Bluetooth conectado al Audio In."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién es el Korg XE20 (y quién debería elegir otro modelo)",
+      "level": 2,
+      "paragraphs": [
+        "El Korg XE20 brilla especialmente para adultos autodidactas que quieren practicar piano en serio pero disfrutan tocando canciones completas con batería y banda virtual, para músicos de salón, iglesias o restaurantes que necesitan salidas profesionales L/R en un cuerpo de 11,4 kg, y para profesores que buscan versatilidad sonora en clase.",
+        "No lo recomendamos si solo buscas un piano puro minimalista para estudiar música clásica (para eso un Roland FP-10 o Yamaha P-145 cuesta menos y tiene menos distracciones), ni si necesitas conectar un micrófono directamente al piano para cantar (en ese caso el Roland FP-E50 es mejor opción)."
+      ],
+      "bullets": [
+        "Ideal si valoras potencia de altavoces internos y 280+ estilos listos para usar.",
+        "Menos indicado si dependes de Bluetooth inalámbrico sin cables."
+      ]
+    },
+    {
+      "id": "accesorios-y-soporte-recomendado",
+      "heading": "Soporte, pedalera y accesorios recomendados para el XE20",
+      "level": 2,
+      "paragraphs": [
+        "El Korg XE20 viene de serie con un pedal damper básico, el adaptador de corriente y el atril. Si vas a dejarlo fijo en el salón, Korg vende el mueble de madera opcional STB1 que encaja a la perfección y permite atornillar el piano con seguridad; si prefieres moverlo, un soporte en Z o en X doble reforzado soporta sin problemas sus 11,4 kg.",
+        "También merece mucho la pena actualizar el pedal básico por un pedal sustain pesado con medio pedal o por la barra de tres pedales Korg PU-2 si vas a estudiar repertorio pianístico con pedal de resonancia, una corda y sostenuto."
+      ],
+      "bullets": [
+        "Mueble opcional Korg STB1 o soporte en Z metálico estable.",
+        "Barra de 3 pedales Korg PU-2 o pedal sustain tipo piano Korg DS-1H.",
+        "Funda acolchada de 88 teclas si planeas llevarlo a ensayos."
+      ],
+      "callout": {
+        "label": "Consejo de compra",
+        "text": "Existe la versión Korg XE20SP que ya incluye el mueble STB1 y la barra de 3 pedales en un solo paquete; compara su precio frente a comprar el XE20 suelto."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿vale la pena el Korg XE20 frente a sus rivales?",
+    "paragraphs": [
+      "En el rango de 580 a 690 € o USD, el Korg XE20 ofrece una combinación difícil de igualar: teclado contrapesado NH completo, 184 voces de polifonía, 280+ estilos musicales de calidad profesional y 36 W de sonido integrado que suenan con autoridad en cualquier sala.",
+      "Frente al Casio CDP-S360 gana claramente en potencia de altavoces, calidad de acompañamientos y salidas profesionales L/R. Frente al Roland FP-E50 pierde en Bluetooth y entrada de micrófono, pero ahorra entre 150 y 200 € / USD y casi 6 kilos de peso. Si buscas un piano-arranger equilibrado y potente, el XE20 es una apuesta segura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Korg XE20 tiene teclas contrapesadas reales?",
+      "answer": "Sí. Incorpora las 88 teclas con mecanismo de martillo graduado NH (Natural Weighted Hammer Action) de Korg, con mayor peso en los graves y tacto más ligero en los agudos, igual que en los pianos digitales Korg B2."
+    },
+    {
+      "question": "¿Se pueden conectar auriculares y un pendrive USB al Korg XE20?",
+      "answer": "Sí. Cuenta con salida de auriculares frontal para practicar en silencio y puerto USB-to-Device trasero para conectar un pendrive con pistas MP3 o WAV, además de USB-to-Host para conectarlo al ordenador por MIDI."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre Korg XE20 y Korg XE20SP?",
+      "answer": "El instrumento es exactamente el mismo. La diferencia es que el Korg XE20 viene solo el teclado portátil con atril y pedal sencillo, mientras que el pack XE20SP incluye además el mueble de madera STB1 y la unidad fija de tres pedales."
+    },
+    {
+      "question": "¿Tiene Bluetooth el Korg XE20?",
+      "answer": "No, el Korg XE20 no incluye Bluetooth Audio ni MIDI integrado. Sin embargo, dispone de entrada física Audio In (minijack) donde puedes conectar un móvil por cable o un pequeño adaptador Bluetooth externo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

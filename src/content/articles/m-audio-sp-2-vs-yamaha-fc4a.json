@@ -1,0 +1,237 @@
+{
+  "id": 280,
+  "slug": "m-audio-sp-2-vs-yamaha-fc4a",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "pedales-soportes-accesorios",
+  "title": "M-Audio SP-2 vs Yamaha FC4A: Qué Pedal de Sustain Conviene Más",
+  "metaDescription": "Comparativa directa M-Audio SP-2 vs Yamaha FC4A: diferencias en acción de teclas, polifonía, altavoces y cuál comprar en Amazon.",
+  "primaryKeyword": "m-audio sp-2 vs yamaha fc4a",
+  "secondaryKeywords": [
+    "m-audio sp-2 vs yamaha fc4a amazon",
+    "m-audio sp-2 vs yamaha fc4a precio",
+    "m-audio sp-2 vs yamaha fc4a calidad precio",
+    "m-audio sp-2",
+    "yamaha fc4a"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en \"m-audio sp-2 vs yamaha fc4a\" evaluando M-Audio SP-2, Yamaha FC4A en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "M-Audio SP-2",
+    "Yamaha FC4A"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "Pedal sustain tipo piano",
+    "action": "Interruptor on/off mecánico",
+    "polyphony": "Jack 6.3 mm (1/4\") estándar",
+    "idealFor": "Teclados portátiles, pianos digitales y MIDI"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "9 min de lectura",
+  "wordCount": 1710,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El M-Audio SP-2 gana en compatibilidad y relación calidad-precio porque incluye interruptor de polaridad para funcionar con cualquier marca (Yamaha, Casio, Roland, Korg o controladores MIDI) por la mitad de precio. El Yamaha FC4A cuesta más, pero ofrece un recorrido más silencioso, estable y firme bajo el pie, pensado específicamente para teclados Yamaha.",
+  "comparisonTable": {
+    "caption": "M-Audio SP-2 vs Yamaha FC4A: comparativa técnica de pedales de sustain",
+    "headers": [
+      "Característica",
+      "M-Audio SP-2",
+      "Yamaha FC4A",
+      "Ventaja práctica"
+    ],
+    "rows": [
+      [
+        "Interruptor de polaridad",
+        "Sí (universal)",
+        "No (estándar Yamaha NC)",
+        "M-Audio SP-2"
+      ],
+      [
+        "Sensación y resistencia",
+        "Recorrido firme, ligero clic mecánico",
+        "Muy suave, silencioso y progresivo",
+        "Yamaha FC4A"
+      ],
+      [
+        "Estabilidad en el suelo",
+        "Base engomada correcta (0.7 kg)",
+        "Base ancha con goma antideslizante superior",
+        "Yamaha FC4A"
+      ],
+      [
+        "Longitud del cable",
+        "Aprox. 1.8 metros (jack 6.3 mm)",
+        "Aprox. 1.8 metros (jack 6.3 mm)",
+        "Empate"
+      ],
+      [
+        "Soporte medio pedal",
+        "No (solo encendido/apagado)",
+        "No (para eso existe el FC3A)",
+        "Empate"
+      ],
+      [
+        "Precio habitual",
+        "20 – 28 € / USD",
+        "42 – 55 € / USD",
+        "M-Audio SP-2"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "M-Audio SP-2",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Quienes buscan un pedal tipo piano económico y compatible con cualquier teclado",
+      "priceRange": "20 – 28 € / USD",
+      "keySpecs": [
+        "Interruptor de polaridad en la base",
+        "Pedal metálico cromado tipo piano",
+        "Conector jack TS de 6.3 mm (1/4\")"
+      ],
+      "pros": [
+        "Funciona en Yamaha, Casio, Roland, Korg y controladores MIDI",
+        "Cuesta prácticamente la mitad que las alternativas de marca de piano",
+        "Chasis robusto que aguanta transporte diario en funda"
+      ],
+      "cons": [
+        "Puede hacer un ligero clic audible si tocas sin auriculares a volumen bajo",
+        "En suelos muy pulidos tiende a deslizarse si pisas hacia adelante con fuerza"
+      ],
+      "analysis": "El M-Audio SP-2 se ha convertido en el pedal de sustain más vendido en Amazon porque resuelve el mayor dolor de cabeza al comprar un accesorio suelto: la polaridad. Gracias a una pequeña pestaña situada debajo del cuerpo, puedes cambiar entre polaridad normalmente abierta y normalmente cerrada en dos segundos. Si alguna vez cambias de un teclado Casio a un Yamaha o lo conectas a un controlador MIDI Arturia o Akai, el pedal seguirá funcionando sin invertir el efecto. Bajo el pie ofrece un tacto tipo piano convincente, con un muelle de dureza media y una lengüeta cromada sólida. Su única pega frente a pedales más caros es que el mecanismo interno produce un pequeño clic mecánico cuando lo sueltas rápido, algo inapreciable con amplificación pero audible en habitaciones totalmente en silencio.",
+      "queryES": "M-Audio SP-2",
+      "queryUS": "M-Audio SP-2"
+    },
+    {
+      "name": "Yamaha FC4A",
+      "badge": "Mejor tacto y silencio",
+      "bestFor": "Usuarios de teclados y pianos portátiles Yamaha que priorizan firmeza y cero ruido",
+      "priceRange": "42 – 55 € / USD",
+      "keySpecs": [
+        "Diseño de goma antideslizante de alta adherencia",
+        "Mecanismo amortiguado silencioso",
+        "Conector jack de 6.3 mm compatible con gama Yamaha"
+      ],
+      "pros": [
+        "Recorrido muy fluido y silencioso al pisar y soltar",
+        "Se queda pegado al suelo incluso sobre tarima o baldosa",
+        "Construcción oficial Yamaha pensada para durar años de práctica"
+      ],
+      "cons": [
+        "No tiene interruptor de polaridad para otras marcas",
+        "Precio elevado para ser un pedal on/off sin medio pedal"
+      ],
+      "analysis": "El Yamaha FC4A es la evolución del veterano FC4 y se nota desde la primera pisada que está diseñado por una marca de pianos. Mientras muchos pedales universales tienen un tacto ligeramente esponjoso o ruidoso, el FC4A baja con una resistencia uniforme y vuelve arriba sin golpes secos ni ruidos de muelle. La base incorpora una goma estriada mucho más ancha y adherente, de modo que puedes tocar durante una hora seguida sobre parquet sin que el pedal se vaya escapando hacia el fondo del soporte. Eso sí, carece de selector de polaridad: está calibrado para funcionar de forma nativa con modelos como Yamaha PSR-E383, PSR-E473, NP-15, P-145 o P-225. Si tienes un Korg o un Casio antiguo sin opción de invertir polaridad en el menú, el efecto quedará al revés.",
+      "queryES": "Yamaha FC4A",
+      "queryUS": "Yamaha FC4A"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-tacto-respuesta-bajo-pie",
+      "heading": "Tacto bajo el pie, recorrido y ruido mecánico en casa",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pasas del típico pedal cuadrado de plástico que viene en la caja de muchos teclados a cualquiera de estos dos modelos, el cambio es inmediato. Tanto el M-Audio SP-2 como el Yamaha FC4A imitan la geometría de la lengüeta metálica de un piano acústico, lo que te permite apoyar el talón en el suelo y controlar el sustain con la punta del pie sin sufrir calambres.",
+        "La diferencia aparece en el refinamiento del mecanismo interno. El Yamaha FC4A cuenta con una amortiguación mucho más limpia: si estudias de noche con auriculares mientras alguien duerme en la habitación de al lado, apenas escucharás el movimiento del pedal. El M-Audio SP-2 cumple muy bien en dureza de muelle, pero su tope superior suena ligeramente más metálico cuando levantas el pie rápido entre cambio de acorde y cambio de acorde."
+      ],
+      "bullets": [
+        "M-Audio SP-2: muelle de tensión media, respuesta rápida y ligero sonido mecánico al soltar.",
+        "Yamaha FC4A: recorrido más suave, retorno amortiguado y funcionamiento casi inaudible."
+      ]
+    },
+    {
+      "id": "polaridad-compatibilidad-marcas",
+      "heading": "Polaridad y compatibilidad: el detalle que evita sustos al enchufar",
+      "level": 2,
+      "paragraphs": [
+        "No todos los fabricantes usan el mismo estándar eléctrico en la entrada Sustain. Yamaha y Korg suelen trabajar con polaridad normalmente cerrada, mientras que Roland, Casio y muchos controladores MIDI utilizan normalmente abierta. Si enchufas un pedal con la polaridad equivocada, las notas se quedarán sonando eternamente cuando NO pisas el pedal y se cortarán al pisarlo.",
+        "Aquí el M-Audio SP-2 juega con una ventaja clarísima gracias a su interruptor inferior. Te sirve hoy para un Casio Casiotone, mañana para un Yamaha PSR y pasado para un controlador MIDI Arturia. El Yamaha FC4A solo es recomendable si usas un teclado Yamaha o un equipo moderno que permita invertir la polaridad desde la pantalla de configuración."
+      ],
+      "bullets": [
+        "Enciende siempre el teclado con el pedal ya conectado para que detecte la polaridad correcta.",
+        "Si un pedal sin interruptor suena al revés, apaga el teclado, desenchúfalo y revisa el menú Utility/Function."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Si tienes más de un teclado de distintas marcas o un controlador MIDI USB, elige el M-Audio SP-2 sin dudarlo; te ahorrará incompatibilidades."
+      }
+    },
+    {
+      "id": "estabilidad-suelo-agarre-alfombra",
+      "heading": "Estabilidad en parquet, baldosa y alfombra",
+      "level": 2,
+      "paragraphs": [
+        "Un pedal que se desliza diez centímetros cada cinco minutos arruina la concentración mientras practicas. El Yamaha FC4A pesa algo más en su base y utiliza una suela de goma gruesa con dibujo específico que se clava bien incluso en suelos de madera barnizada o gres liso.",
+        "El M-Audio SP-2 incorpora cuatro almohadillas de goma y un peso aceptable de unos 700 gramos. Sobre una alfombra fina aguanta en su sitio sin problemas, pero en suelos muy resbaladizos y con postura de pie (por ejemplo, tocando en un ensayo) puede desplazarse poco a poco si no apoyas bien el talón en la parte trasera del chasis."
+      ],
+      "bullets": [
+        "Yamaha FC4A: agarre sobresaliente en suelos duros y lisos.",
+        "M-Audio SP-2: agarre bueno en alfombra y correcto en suelo liso si colocas un tope o alfombrilla."
+      ]
+    },
+    {
+      "id": "sustain-on-off-vs-medio-pedal",
+      "heading": "Lo que ninguno de los dos hace: el medio pedal (half-damper)",
+      "level": 2,
+      "paragraphs": [
+        "Conviene aclarar una duda frecuente antes de pagar de más: ni el M-Audio SP-2 ni el Yamaha FC4A tienen función de medio pedal. Ambos funcionan como un interruptor binario (encendido o apagado) con conector TS mono de dos polos.",
+        "Para estudiar piano moderno, pop, rock, acompañamiento o arreglos con teclado portátil, un pedal on/off es todo lo que necesitas. Solo si tienes un piano digital contrapesado avanzado (como el Yamaha P-225 o un Roland FP-30X) y estudias repertorio clásico que exija controlar la resonancia intermedia, deberías mirar el Yamaha FC3A o el Roland DP-10, que usan conector TRS estéreo."
+      ],
+      "bullets": [
+        "Teclados portátiles de 61 teclas (PSR-E383, CT-S300): solo admiten pedal on/off como el SP-2 o el FC4A.",
+        "Pianos digitales compatibles con medio pedal: aprovechan mejor un modelo TRS como el FC3A."
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar-segun-equipo",
+      "heading": "Veredicto: cuándo comprar el M-Audio SP-2 y cuándo el Yamaha FC4A",
+      "level": 2,
+      "paragraphs": [
+        "La decisión entre ambos se resume en presupuesto, marca de tu teclado y nivel de exigencia con el ruido y el agarre. El M-Audio SP-2 ofrece el 90 % de la experiencia por cerca de la mitad de dinero y además es universal, lo que lo convierte en la compra más lógica para principiantes, estudiantes con teclado portátil y productores con controladores MIDI.",
+        "El Yamaha FC4A justifica su sobrecoste si ya tienes un piano o teclado Yamaha en un soporte fijo en casa, tocas sobre suelo liso y valoras un tacto más refinado, silencioso y estable sin preocuparte por cambiar de marca en el futuro."
+      ],
+      "bullets": [
+        "Compra el M-Audio SP-2 si buscas máximo ahorro, compatibilidad universal o usas Casio, Korg, Roland o MIDI.",
+        "Compra el Yamaha FC4A si tienes un Yamaha fijo en casa y prefieres tacto silencioso y base ultraestable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo asegurarte de que el pedal sirve para tu teclado",
+    "paragraphs": [
+      "Antes de comprar cualquier pedal de sustain, revisa la parte trasera de tu teclado o controlador y confirma que la toma dice Sustain o Damper y acepta un jack grande de 6.3 mm (1/4 de pulgada). Algunos miniteclados antiguos o juguetes usan minijack de 3.5 mm y necesitarían un adaptador que no siempre funciona bien.",
+      "También comprueba la longitud del cable si usas un soporte alto para tocar de pie: tanto el SP-2 como el FC4A rondan el metro ochenta, medida más que suficiente para ir desde el suelo hasta el panel trasero de cualquier soporte en X o en Z."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El M-Audio SP-2 funciona bien con teclados Yamaha como el PSR-E383 o el P-145?",
+      "answer": "Sí, funciona perfectamente. Solo tienes que deslizar el pequeño interruptor de polaridad situado debajo del M-Audio SP-2 hacia la posición contraria si notas que el sonido se queda mantenido cuando no pisas el pedal."
+    },
+    {
+      "question": "¿Puedo usar el Yamaha FC4A en un teclado Casio o en un controlador MIDI Arturia?",
+      "answer": "Depende del modelo. Como el Yamaha FC4A no tiene interruptor físico de polaridad, funcionará al revés en muchos Casio y controladores MIDI salvo que el propio teclado o el software del ordenador te permita invertir la polaridad del pedal desde la configuración."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el Yamaha FC4A y el Yamaha FC3A?",
+      "answer": "Por fuera son casi idénticos, pero el FC4A es un pedal estándar encendido/apagado compatible con cualquier teclado Yamaha, mientras que el FC3A incorpora función de medio pedal (half-damper) para pianos digitales compatibles con conector TRS."
+    },
+    {
+      "question": "¿Por qué mi pedal de sustain suena al revés cuando enciendo el teclado?",
+      "answer": "Ocurre por dos motivos: o bien has pisado el pedal justo mientras el teclado se encendía (muchos equipos calibran la polaridad al arrancar), o bien la polaridad del pedal no coincide con la de tu marca. Apaga el teclado, cambia el interruptor del pedal si tiene (como el M-Audio SP-2) y vuelve a encenderlo sin pisar nada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-soportes-teclado-piano-digital",
+    "mejores-pedales-sustain-universales-piano",
+    "mejores-banquetas-piano-teclado",
+    "mejores-auriculares-piano-digital"
+  ]
+}

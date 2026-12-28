@@ -1,0 +1,236 @@
+{
+  "id": 43,
+  "slug": "como-funcionan-los-3-pedales-del-piano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-mueble",
+  "title": "Para Qué Sirven los 3 Pedales del Piano (Damper, Sostenuto y Una Corda)",
+  "metaDescription": "Guía práctica en español sobre para qué sirven los 3 pedales del piano: explicación clara de damper, sostenuto y una corda, ejercicios y medio pedal.",
+  "primaryKeyword": "para que sirven los 3 pedales del piano",
+  "secondaryKeywords": [
+    "para que sirven los 3 pedales del piano paso a paso",
+    "para que sirven los 3 pedales del piano principiantes",
+    "guia para que sirven los 3 pedales del piano",
+    "consejos pianos digitales mueble"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"para que sirven los 3 pedales del piano\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha Arius YDP-145",
+    "Roland RP107"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "Pedalera fija de 3 pedales",
+    "polyphony": "192 a 256 voces",
+    "idealFor": "Estudiantes que empiezan a usar los pedales correctamente"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "9 min de lectura",
+  "wordCount": 1720,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Los tres pedales del piano cumplen funciones distintas de izquierda a derecha: el pedal izquierdo (Una Corda o Soft) suaviza el volumen y vuelve el timbre más íntimo; el pedal central (Sostenuto) mantiene sonando solo las notas que tenías pulsadas al pisarlo, dejando secas las siguientes; y el pedal derecho (Damper o Sustain) levanta todos los apagadores para prolongar y unir las notas incluso tras soltar las teclas.",
+  "comparisonTable": {
+    "caption": "Resumen de los 3 pedales del piano de izquierda a derecha",
+    "headers": [
+      "Posición y nombre",
+      "Con qué pie se pisa",
+      "Efecto musical real",
+      "Frecuencia de uso"
+    ],
+    "rows": [
+      [
+        "Izquierdo: Una Corda (Soft)",
+        "Pie izquierdo",
+        "Reduce ligeramente el volumen y atenúa los armónicos brillantes",
+        "Ocasional (pasajes suaves en clásico y romántico)"
+      ],
+      [
+        "Central: Sostenuto",
+        "Pie izquierdo (o derecho según obra)",
+        "Sostiene únicamente las notas pulsadas en el instante de pisarlo",
+        "Poco frecuente (repertorio avanzado o contemporáneo)"
+      ],
+      [
+        "Derecho: Damper / Sustain",
+        "Pie derecho (siempre)",
+        "Deja vibrar todas las cuerdas libres hasta que levantas el pie",
+        "Constante (95 % de la música moderna y clásica)"
+      ],
+      [
+        "Medio pedal (en Damper)",
+        "Pie derecho (presión parcial)",
+        "Controla cuánta resonancia queda sin emborronar la armonía",
+        "Intermedio y avanzado (imprescindible en pianos de mueble)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha Arius YDP-145",
+      "badge": "Pedalera Fija con Medio Pedal",
+      "bestFor": "Estudiantes que quieren aprender técnica real de pedaleo desde cero",
+      "priceRange": "850 – 980 € / USD",
+      "keySpecs": [
+        "3 pedales integrados: Damper (con medio pedal), Sostenuto y Soft",
+        "88 teclas contrapesadas GHS",
+        "Simulación de resonancia de apagadores (Damper Resonance)"
+      ],
+      "pros": [
+        "Resistencia metálica firme muy similar a la de un piano acústico",
+        "Respuesta progresiva de medio pedal en el pedal derecho",
+        "Altura fija y ergonómica para apoyar el talón en el suelo"
+      ],
+      "cons": [
+        "No incluye función de paso de página por pedal vía Bluetooth",
+        "Requiere montaje inicial del mueble para fijar la barra"
+      ],
+      "analysis": "El Yamaha Arius YDP-145 incluye de serie una barra completa con los tres pedales en su posición estándar. Lo más valioso para un estudiante es que el pedal derecho no funciona como un simple interruptor encendido/apagado, sino que reconoce el medio pedal (half-damper): si lo pisas hasta la mitad, las notas decaen más rápido que pisándolo a fondo, permitiéndote limpiar armonías sin cortes secos. Además, su motor de sonido añade resonancia simpática de las cuerdas al bajar el pedal derecho, logrando un realismo muy superior al de un pedal portátil básico.",
+      "queryES": "Yamaha Arius YDP-145 piano digital",
+      "queryUS": "Yamaha Arius YDP-145 digital piano"
+    },
+    {
+      "name": "Roland RP107",
+      "badge": "Pedal Progresivo de Alta Precisión",
+      "bestFor": "Pianistas que buscan control fino de medio pedal y conectividad",
+      "priceRange": "790 – 920 € / USD",
+      "keySpecs": [
+        "3 pedales integrados con detección continua en el Damper",
+        "88 teclas PHA-4 Standard con escape",
+        "256 voces de polifonía para evitar cortes con pedal"
+      ],
+      "pros": [
+        "Detección continua de profundidad en el pedal derecho",
+        "256 voces aseguran que el sustain largo nunca corte notas graves",
+        "Los pedales pueden asignarse a funciones en apps si lo necesitas"
+      ],
+      "cons": [
+        "Acabado de los pedales en metal plateado sensible a huellas",
+        "Mueble compacto con menor caja acústica que gamas altas"
+      ],
+      "analysis": "El Roland RP107 combina sus 256 voces de polifonía con un pedal Damper de detección continua, lo que lo hace especialmente agradecido al estudiar obras con mucho pedal. Al pisar el pedal derecho, la transición entre sonido seco y resonante es gradual, evitando ese salto brusco típico de los pedales baratos. Si estás aprendiendo repertorio clásico, pop o bandas sonoras donde el pie derecho trabaja sin descanso, tener la triple pedalera fija desde el primer día evita malos hábitos posturales.",
+      "queryES": "Roland RP107 piano digital",
+      "queryUS": "Roland RP107 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pedal-derecho-damper-sustain",
+      "heading": "1. El pedal derecho (Damper o Sustain): el alma de la resonancia",
+      "level": 2,
+      "paragraphs": [
+        "El pedal derecho es el protagonista absoluto y el primero que aprenderás a usar. En un piano acústico, cada cuerda tiene encima una pieza de fieltro llamada apagador que impide que vibre cuando sueltas la tecla. Al pisar el pedal derecho, levantas todos los apagadores a la vez: las notas que toques seguirán sonando incluso cuando levantes los dedos para buscar el siguiente acorde.",
+        "Su función no es solo alargar las notas, sino unir frases musicales con fluidez (legato) y enriquecer el sonido gracias a la resonancia por simpatía. En los pianos digitales modernos, pisar este pedal activa muestras especiales que recrean esa reverberación natural de las cuerdas abiertas."
+      ],
+      "bullets": [
+        "Se acciona siempre con el pie derecho, apoyando el talón firmemente en el suelo.",
+        "En las partituras se indica con las abreviaturas 'Ped.' para pisar y un asterisco '*' para soltar.",
+        "Un buen pedal derecho permite el 'medio pedal' para controlar cuánta cola sonora queda."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Nunca dejes el pie derecho pegado al pedal durante toda la canción; si no lo levantas al cambiar de acorde, las notas chocan y la música suena sucia y borrosa."
+      }
+    },
+    {
+      "id": "pedal-central-sostenuto",
+      "heading": "2. El pedal central (Sostenuto): el gran desconocido",
+      "level": 2,
+      "paragraphs": [
+        "El pedal central suele confundir a casi todos los principiantes porque parece hacer lo mismo que el derecho, pero su comportamiento es mucho más selectivo. El Sostenuto solo mantiene sonando las notas cuyas teclas tenías pulsadas exactamente en el instante en que pisaste el pedal; cualquier nota que toques después sonará seca y normal.",
+        "Resulta muy útil cuando quieres mantener un bajo profundo resonando con la mano izquierda mientras tocas melodías limpias y rápidas con la derecha por encima sin que se mezclen. Curiosamente, en muchos pianos acústicos verticales antiguos este pedal no es un Sostenuto, sino una sordina de fieltro para estudiar más bajo."
+      ],
+      "bullets": [
+        "Orden correcto: primero pulsas la nota o acorde, luego pisas el Sostenuto y finalmente sueltas los dedos.",
+        "Si pisas el pedal antes de tocar las teclas, no sostendrá nada.",
+        "Es el pedal menos utilizado en música pop, jazz básico y niveles iniciales."
+      ],
+      "callout": null
+    },
+    {
+      "id": "pedal-izquierdo-una-corda-soft",
+      "heading": "3. El pedal izquierdo (Una Corda o Soft): suavidad y color íntimo",
+      "level": 2,
+      "paragraphs": [
+        "En un piano de cola acústico, pisar el pedal izquierdo desplaza lateralmente todo el mecanismo del teclado unos milímetros para que cada macillo golpee solo una o dos cuerdas en lugar de las tres habituales (de ahí el nombre italiano 'Una Corda'). El efecto no es únicamente bajar el volumen, sino volver el timbre más dulce, velado y cálido.",
+        "En un piano digital o en un vertical acústico, este pedal reduce ligeramente el volumen y aplica un filtro que suaviza los armónicos agudos. Se utiliza con el pie izquierdo en pasajes muy expresivos, finales delicados o acompañamientos que no deben tapar a un cantante."
+      ],
+      "bullets": [
+        "En partituras aparece indicado como 'una corda' (pisar) y 'tre corde' (soltar).",
+        "No debe usarse como sustituto de tocar suave con los dedos; primero controla el peso de tu mano.",
+        "Se pisa con el pie izquierdo manteniendo el talón en el suelo."
+      ],
+      "callout": null
+    },
+    {
+      "id": "tecnica-del-pedal-sincopado-paso-a-paso",
+      "heading": "Cómo usar el pedal derecho bien desde el primer día: técnica sincopada",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al empezar es pisar el pedal a la vez que bajas las manos sobre el teclado. Si haces eso, queda un pequeño hueco seco entre un acorde y el siguiente, o bien arrastras el acorde anterior dentro del nuevo. La técnica profesional se llama 'pedal sincopado' (o pedal a destiempo).",
+        "Funciona en tres pasos rápidos que pronto se vuelven automáticos: primero tocas el acorde nuevo con los dedos; una fracción de segundo después, mientras aún sujetas las teclas, levantas rápido el pie derecho y vuelves a pisar el pedal para limpiar el acorde viejo y atrapar el nuevo."
+      ],
+      "bullets": [
+        "Paso 1: Toca el acorde A y pisa el pedal.",
+        "Paso 2: Toca el acorde B (en ese instante exacto, sube el pie para borrar A).",
+        "Paso 3: Vuelve a bajar el pie antes de levantar los dedos del acorde B."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Apoya siempre el talón en el suelo y mueve solo la punta del pie sobre el pedal; levantar toda la pierna provoca golpes ruidosos y fatiga en el tobillo."
+      }
+    },
+    {
+      "id": "que-pedales-necesitas-en-piano-digital",
+      "heading": "¿Necesitas los 3 pedales si compras tu primer piano digital?",
+      "level": 2,
+      "paragraphs": [
+        "Durante el primer año de aprendizaje, el 98 % de tu práctica usará exclusivamente el pedal derecho (Damper / Sustain). Por eso los pianos portátiles incluyen un único pedal suelto. Sin embargo, si compras un pedal suelto barato de plástico cuadrado, te faltará peso, se moverá por el suelo y no tendrás función de medio pedal.",
+        "Si eliges un piano digital de mueble como el Yamaha Arius YDP-145 o el Roland RP107, ya tendrás los tres pedales fijos integrados desde el principio. Si compras un portátil, merece mucho la pena invertir 25–35 € / USD en un pedal de sustain metálico tipo piano con base de goma, y valorar más adelante la triple pedalera oficial si abordas repertorio clásico avanzado."
+      ],
+      "bullets": [
+        "Principiante absoluto: basta 1 buen pedal de sustain metálico pesado (con polaridad compatible).",
+        "Estudiante de clásico o mueble en casa: triple pedalera fija con medio pedal.",
+        "Comprueba siempre la compatibilidad de polaridad (normalmente abierta o cerrada) si compras un pedal universal."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué buscar en los pedales de un piano digital",
+    "paragraphs": [
+      "Al elegir un piano digital para casa, fíjate en que el pedal derecho soporte detección continua o al menos medio pedal (half-damper). Esta característica marca una gran diferencia en cuanto empiezas a tocar piezas con cambios armónicos frecuentes, ya que evita que el sonido se corte de forma robótica.",
+      "Si tu presupuesto permite un piano de mueble con triple pedalera fija como el Yamaha Arius YDP-145 o el Roland RP107, disfrutarás de una postura natural desde el primer día sin tener que recolocar el pedal con el pie cada cinco minutos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Con qué pie se pisa cada uno de los 3 pedales del piano?",
+      "answer": "El pie derecho se encarga siempre del pedal derecho (Damper / Sustain). El pie izquierdo se encarga del pedal izquierdo (Una Corda) y, cuando se necesita en obras avanzadas, también del pedal central (Sostenuto). Nunca cruces el pie derecho hacia la izquierda."
+    },
+    {
+      "question": "¿Para qué sirve el pedal central en un piano vertical acústico?",
+      "answer": "En la mayoría de pianos verticales de estudio, el pedal central no es un Sostenuto sino un pedal de sordina o práctica: al pisarlo y bloquearlo hacia un lado, baja una tela de fieltro entre los macillos y las cuerdas para reducir drásticamente el volumen."
+    },
+    {
+      "question": "¿Qué es el medio pedal en un piano digital?",
+      "answer": "Es la capacidad de detectar posiciones intermedias entre soltar el pedal por completo y pisarlo a fondo. Permite limpiar parcialmente las resonancias graves manteniendo un ligero colchón armónico, algo imposible en los pedales simples de encendido/apagado."
+    },
+    {
+      "question": "¿Por qué mi pedal de sustain funciona al revés (suena largo cuando lo suelto)?",
+      "answer": "Ocurre cuando usas un pedal universal con la polaridad invertida respecto a tu teclado (por ejemplo, pedales Yamaha y Roland/Casio usan polaridades opuestas). Muchos pedales universales tienen un pequeño interruptor debajo para invertir la polaridad, o bien debes encender el teclado sin pisar el pedal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-mueble-casa",
+    "yamaha-arius-ydp-145",
+    "roland-rp107",
+    "donner-ddp-80"
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "id": 71,
+  "slug": "roland-fp-90x",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Roland FP-90X: Análisis del Teclado Híbrido PHA-50 de Gama Alta",
+  "metaDescription": "Análisis a fondo de Roland FP-90X: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "roland fp-90x analisis",
+  "secondaryKeywords": [
+    "roland fp-90x analisis amazon",
+    "roland fp-90x analisis precio",
+    "roland fp-90x analisis calidad precio",
+    "roland fp-90x",
+    "yamaha p-525"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"roland fp-90x analisis\" evaluando Roland FP-90X, Yamaha P-525, Casio PX-S5000 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Roland FP-90X",
+    "Yamaha P-525",
+    "Casio PX-S5000"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas híbridas PHA-50",
+    "action": "Madera y polímero con escape",
+    "polyphony": "Ilimitada en piano (PureAcoustic)",
+    "idealFor": "Pianistas exigentes, conservatorio y escenario"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "10 min de lectura",
+  "wordCount": 2067,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Roland FP-90X es el buque insignia de los pianos portátiles de Roland gracias a su mecánica híbrida PHA-50 con laterales de madera, su motor de modelado PureAcoustic Piano de polifonía ilimitada en los sonidos principales y un sistema de cuatro altavoces de 60 W totales. Es la opción definitiva si exiges tacto de piano de cola en formato transportable, aunque sus 23,6 kg lo hacen más adecuado para quedarse fijo o moverlo en estuche con ruedas.",
+  "comparisonTable": {
+    "caption": "Comparativa del Roland FP-90X frente a Yamaha P-525 y Casio PX-S5000",
+    "headers": [
+      "Modelo",
+      "Acción de tecla",
+      "Motor y polifonía",
+      "Altavoces y peso",
+      "Puntos fuertes"
+    ],
+    "rows": [
+      [
+        "Roland FP-90X",
+        "PHA-50 híbrida (madera + resina)",
+        "PureAcoustic Modeling / Ilimitada*",
+        "4 altavoces (60 W) / 23,6 kg",
+        "Tacto robusto, polifonía ilimitada, entrada micro"
+      ],
+      [
+        "Yamaha P-525",
+        "GrandTouch-S (teclas de madera)",
+        "CFX y Bösendorfer / 256 voces",
+        "4 altavoces (52 W) / 22 kg",
+        "Muestreo Yamaha clásico y gran claridad"
+      ],
+      [
+        "Casio PX-S5000",
+        "Smart Hybrid Hammer Action",
+        "AiR Sound Source / 192 voces",
+        "2 x 8 W / 11,5 kg",
+        "Ultraligero y diseño ultradelgado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland FP-90X",
+      "badge": "Protagonista Gama Alta",
+      "bestFor": "Pianistas avanzados, estudiantes de grado medio/superior de conservatorio y músicos profesionales que buscan tacto híbrido y gran potencia sonora",
+      "priceRange": "1.850 – 2.150 € / 1.999 – 2.299 USD",
+      "keySpecs": [
+        "88 teclas PHA-50 (estructura híbrida de madera y material moldeado con escape)",
+        "Motor PureAcoustic Piano Modeling con polifonía ilimitada en pianos acústicos",
+        "Sistema de 4 altavoces (2 x 25 W + 2 x 5 W tweeters) de 60 W totales",
+        "362 tonos, ecualizador de 3 bandas, entrada de micrófono y Bluetooth Audio/MIDI"
+      ],
+      "pros": [
+        "La mecánica PHA-50 ofrece una estabilidad lateral, peso y rebote excepcionales",
+        "Polifonía ilimitada en los pianos principales mediante modelado físico en tiempo real",
+        "Sistema de 4 altavoces de 60 W capaz de llenar salones amplios sin distorsión",
+        "Auriculares con efecto Headphones Acoustic Projection para estudio inmersivo"
+      ],
+      "cons": [
+        "Pesa 23,6 kg, por lo que moverlo solo sin funda con ruedas resulta exigente",
+        "Precio elevado si solo lo vas a usar como hobby ocasional"
+      ],
+      "analysis": "El Roland FP-90X juega en una liga completamente distinta a los pianos portátiles económicos. Al posar los dedos sobre su teclado PHA-50 se percibe de inmediato la diferencia constructiva: cada tecla combina laterales de madera natural —que aportan masa, calidez y equilibrio— con un núcleo interno de polímero de alta durabilidad que evita deformaciones por humedad o cambios de temperatura. El resultado es un tacto firme, silencioso y sin juego lateral, con un punto de escape nítido que responde a pasajes rápidos de Chopin, Debussy o jazz moderno. En lugar de basarse únicamente en muestras grabadas estáticas, su motor PureAcoustic Piano Modeling calcula en tiempo real la vibración de las cuerdas, los armónicos de la tabla y la interacción con los pedales, ofreciendo polifonía ilimitada en los pianos principales. Todo ello se proyecta a través de cuatro altavoces biamplificados de 60 W con tweeters dedicados que aportan aire y brillo en los agudos. Añade entrada de micrófono con efectos, salidas de línea, Bluetooth Audio/MIDI y un panel intuitivo con faders.",
+      "queryES": "Roland FP-90X piano digital",
+      "queryUS": "Roland FP-90X digital piano"
+    },
+    {
+      "name": "Yamaha P-525",
+      "badge": "Rival Japonés Directo",
+      "bestFor": "Pianistas clásicos que prefieren el timbre muestreado de los pianos de cola Yamaha CFX y Bösendorfer Imperial",
+      "priceRange": "1.790 – 2.050 € / 1.999 – 2.199 USD",
+      "keySpecs": [
+        "88 teclas GrandTouch-S con teclas blancas de madera",
+        "Muestreo de Yamaha CFX y Bösendorfer Imperial (256 voces)",
+        "Altavoces de 2 vías (20 W + 6 W) x 2 (52 W totales)",
+        "Peso de 22 kg e interfaz de audio/MIDI USB"
+      ],
+      "pros": [
+        "Teclado GrandTouch-S muy expresivo y ligeramente más ágil en repeticiones",
+        "Sonido CFX y Bösendorfer muy apreciado por quienes vienen de pianos acústicos Yamaha",
+        "Incluye ritmos de acompañamiento sencillos y Bluetooth Audio/MIDI"
+      ],
+      "cons": [
+        "No tiene entrada de micrófono dedicada ni ecualizador físico en faders",
+        "Su motor de 256 voces, aunque amplísimo, es por muestreo y no por modelado físico ilimitado"
+      ],
+      "analysis": "El Yamaha P-525 es el competidor natural del Roland FP-90X, y elegir entre ambos suele reducirse a una cuestión de gusto personal entre tacto y carácter sonoro. El P-525 monta la excelente mecánica GrandTouch-S de Yamaha con teclas de madera y ofrece un timbre muestreado más tradicional y cristalino gracias al CFX y al Bösendorfer. El FP-90X, por su parte, responde con un timbre modelado más moldeable en armónicos, un sistema de altavoces algo más potente (60 W frente a 52 W) y mejores herramientas de escenario como la entrada de micrófono y los deslizadores de ecualización.",
+      "queryES": "Yamaha P-525 piano digital",
+      "queryUS": "Yamaha P-525 digital piano"
+    },
+    {
+      "name": "Casio PX-S5000",
+      "badge": "Alternativa Ultraligera",
+      "bestFor": "Músicos que necesitan teclas híbridas con madera pero con un peso pluma para transportar cada semana",
+      "priceRange": "850 – 980 € / 899 – 999 USD",
+      "keySpecs": [
+        "88 teclas Smart Hybrid Hammer Action (laterales de abeto)",
+        "192 voces de polifonía y 23 sonidos integrados",
+        "Peso récord de solo 11,5 kg y 232 mm de profundidad",
+        "Funciona con adaptador o 6 pilas AA (incluye adaptador Bluetooth WU-BT10)"
+      ],
+      "pros": [
+        "Pesa menos de la mitad que el Roland FP-90X (11,5 kg frente a 23,6 kg)",
+        "Cuesta cerca de la mitad manteniendo teclas híbridas con madera",
+        "Cabe en prácticamente cualquier escritorio estrecho o funda ligera"
+      ],
+      "cons": [
+        "Altavoces de 8 W x 2 mucho menos potentes y profundos que los 60 W del FP-90X",
+        "Longitud de pivote de tecla más corta que la mecánica PHA-50"
+      ],
+      "analysis": "Si te atrae la idea de las teclas con madera pero los casi 24 kilos del Roland FP-90X te parecen imposibles de mover, el Casio PX-S5000 es una alternativa inteligente. Logra meter teclas híbridas de abeto y resina en un chasis ultradelgado de apenas 11,5 kg que incluso funciona con pilas. Obviamente, no compite en potencia de altavoces ni en profundidad de pivote frente al FP-90X —donde el Roland es muy superior para estudio serio en casa—, pero como piano portátil ligero con tacto cuidado cumple con nota.",
+      "queryES": "Casio PX-S5000 piano digital",
+      "queryUS": "Casio PX-S5000 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-pha50-madera-polimero",
+      "heading": "Mecánica PHA-50: qué se siente al tocar teclas híbridas de madera",
+      "level": 2,
+      "paragraphs": [
+        "La razón principal por la que muchos pianistas invierten en el Roland FP-90X es su teclado PHA-50, la misma mecánica que Roland instala en varios de sus pianos de mueble de gama alta (series HP y LX). A diferencia de las teclas de plástico hueco convencionales, la PHA-50 une laterales de madera auténtica con un bastidor interno moldeado y un pasador estabilizador en cada tecla.",
+        "Al tocar, esto se traduce en cero vibración lateral cuando atacas acordes fuertes en fortissimo y una sensación sólida y amortiguada al llegar al fondo de la tecla. El peso está graduado de graves a agudos, la textura Ébano/Marfil absorbe la humedad durante sesiones largas y el punto de escape permite controlar el pianissimo con una precisión que rara vez se ve en pianos portátiles."
+      ],
+      "bullets": [
+        "Longitud de tecla amplia para facilitar el toque cerca del fondo en tonalidades con muchos sostenidos",
+        "Laterales de madera sin mantenimiento ni riesgo de alabeo por cambios de clima",
+        "100 niveles de sensibilidad al tacto ajustables desde el menú Piano Designer"
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "El motor PureAcoustic Piano Modeling del FP-90X ofrece polifonía ilimitada en los sonidos de piano acústico principales (y 256 voces en el resto de los 362 tonos internos)."
+      }
+    },
+    {
+      "id": "motor-pureacoustic-y-personalizacion",
+      "heading": "Motor PureAcoustic Piano Modeling: sonido vivo sin límites de polifonía",
+      "level": 2,
+      "paragraphs": [
+        "Mientras la mayoría de fabricantes graba cada nota en estudio y la reproduce al pulsar la tecla, Roland apuesta en el FP-90X por el modelado físico en tiempo real en sus pianos acústicos principales. El procesador calcula cómo golpean los macillos, cómo resuenan las cuerdas vecinas y cómo cambia el timbre según la posición del pedal.",
+        "La ventaja práctica para el intérprete es doble: primero, nunca escucharás un corte abrupto de notas por mucha densidad de pedal que uses; segundo, puedes abrir el editor integrado My Stage y Piano Designer para modificar a tu gusto la apertura de la tapa, la resonancia del mueble, el brillo de cada nota o la afinación de temperamento histórico."
+      ],
+      "bullets": [
+        "Dos bancos principales de modelado: Concert (brillante y abierto) y Ballad/Stage (cálido y presente)",
+        "362 sonidos totales incluyendo pianos eléctricos, órganos, cuerdas y sintetizadores de calidad",
+        "Posibilidad de guardar tus ajustes personalizados en memorias de registro rápido"
+      ]
+    },
+    {
+      "id": "cuatro-altavoces-60w-y-auriculares",
+      "heading": "Cuatro altavoces de 60 W y proyección espacial en auriculares",
+      "level": 2,
+      "paragraphs": [
+        "Un teclado de gama alta pierde parte de su encanto si suena enlatado a través de altavoces pequeños. Roland ha equipado al FP-90X con un sistema de cuatro vías: dos altavoces principales de 8 x 12 cm alimentados por 25 W cada uno y dos tweeters tipo cúpula de 2,5 cm con 5 W por lado, alcanzando 60 W reales.",
+        "En una sala de estar grande o un aula de música, la separación entre graves profundos y agudos definidos da la sensación de estar frente a un piano de mueble completo. Cuando toca practicar de noche, la tecnología Headphones Acoustic Projection recrea un campo sonoro tridimensional en los auriculares para que el sonido parezca venir del instrumento y no de dentro de la cabeza, reduciendo la fatiga auditiva."
+      ],
+      "bullets": [
+        "Dos salidas frontales de auriculares (una de 6,3 mm y otra de 3,5 mm) para máxima comodidad",
+        "Ecualizador físico de 3 bandas en el panel izquierdo para domar graves en salas resonantes"
+      ]
+    },
+    {
+      "id": "conectividad-profesional-y-escenario",
+      "heading": "Conectividad profesional para escenario y estudio de grabación",
+      "level": 2,
+      "paragraphs": [
+        "En la parte trasera, el Roland FP-90X está preparado para cualquier entorno profesional. Dispone de salidas estéreo L/Mono y R de 6,3 mm, entrada auxiliar estéreo, entrada de micrófono con ganancia independiente y efectos vocales (compresor, duplicador y eco), conectores MIDI DIN de 5 pines tradicionales (In/Out), puerto USB para audio y MIDI simultáneos y entrada para memoria USB.",
+        "También incluye Bluetooth Audio y Bluetooth MIDI nativos, lo que te permite enviar bases musicales sin cables desde tu teléfono o trabajar con partituras digitales y la app Roland Piano App en tu tablet."
+      ],
+      "bullets": [
+        "Puertos MIDI DIN clásicos + USB Audio/MIDI + Bluetooth doble",
+        "Tres entradas de pedal (Damper, Sostenuto, Soft) compatibles con pedales continuos",
+        "Grabación directa en pendrive USB en formato audio WAV y MIDI"
+      ]
+    },
+    {
+      "id": "peso-portabilidad-y-para-quien-es",
+      "heading": "El factor peso: ¿es realmente portátil con 23,6 kg?",
+      "level": 2,
+      "paragraphs": [
+        "Hay que ser claros antes de pulsar el botón de compra: aunque el FP-90X entra en la categoría de piano portátil porque no lleva mueble fijo de serie, sus 23,6 kg y sus 134 cm de largo lo convierten en un instrumento pesado para moverlo en solitario cada día. Si buscas algo para llevar en metro o cargar por escaleras estrechas todas las semanas, el Casio PX-S5000 o el Kawai ES520 son mucho más manejables.",
+        "El FP-90X es perfecto para tenerlo en casa sobre su mueble oficial KSC-90 (ocupando menos espacio que un piano digital de consola tradicional) o para moverlo puntualmente en coche con un estuche rígido o bolsa con ruedas cuando tengas conciertos importantes."
+      ],
+      "bullets": [
+        "Peso del piano solo: 23,6 kg (casi 33 kg si le sumas el mueble y la pedalera triple)",
+        "Incluye el pedal continuo Roland DP-10 de serie en la caja"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo configurar tu Roland FP-90X en casa o directo",
+    "paragraphs": [
+      "Si el Roland FP-90X va a vivir en el salón o en tu estudio, la mejor inversión adicional es el mueble Roland KSC-90 junto con la pedalera triple KPD-90 (disponibles en negro y blanco a juego). Esta combinación fija el piano con total rigidez, elimina cualquier balanceo al tocar fuerte y te da acceso a los tres pedales de cola con soporte para medio pedal.",
+      "Si lo vas a usar en directo o prefieres un soporte portátil, elige un soporte tipo mesa o en Z de acero certificado para más de 40 kg (evita los soportes en X simples que suelen vibrar con pianos pesados) y añade unos auriculares abiertos o cerrados de buena calidad para aprovechar el modo Acoustic Projection."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre el Roland FP-60X y el FP-90X?",
+      "answer": "La diferencia principal está en el teclado, el motor de piano y los altavoces. El FP-90X monta la mecánica híbrida PHA-50 con madera (superior a la PHA-4 del FP-60X), usa el motor PureAcoustic Modeling con polifonía ilimitada en pianos y sube a 4 altavoces de 60 W frente a los 26 W del FP-60X."
+    },
+    {
+      "question": "¿El Roland FP-90X sirve para estudiar conservatorio?",
+      "answer": "Sí, es uno de los mejores pianos portátiles para estudiantes de grado medio y superior de conservatorio gracias a la precisión de la mecánica PHA-50, el tacto de madera y el control del escape y el medio pedal."
+    },
+    {
+      "question": "¿Puedo conectar un micrófono y cantar mientras toco?",
+      "answer": "Sí, incluye una entrada jack de micrófono con control de ganancia y efectos vocales integrados (compresor, duplicador y eco) que se mezclan directamente por los altavoces o las salidas de línea."
+    },
+    {
+      "question": "¿Incluye mueble o pedalera triple en el precio base?",
+      "answer": "No, el precio base incluye el piano, el atril, la fuente de alimentación y un pedal de sustain simple de alta calidad (DP-10). El mueble KSC-90 y la pedalera triple KPD-90 se venden aparte o en packs específicos en Amazon."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

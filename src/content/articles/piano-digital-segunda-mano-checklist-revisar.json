@@ -1,0 +1,234 @@
+{
+  "id": 188,
+  "slug": "piano-digital-segunda-mano-checklist-revisar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Comprar un Piano Digital de Segunda Mano: 9 Fallos que Debes Revisar",
+  "metaDescription": "Guía práctica en español sobre comprar piano digital segunda mano checklist: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomend",
+  "primaryKeyword": "comprar piano digital segunda mano checklist",
+  "secondaryKeywords": [
+    "comprar piano digital segunda mano checklist paso a paso",
+    "comprar piano digital segunda mano checklist principiantes",
+    "guia comprar piano digital segunda mano checklist",
+    "consejos pianos digitales portatiles"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"comprar piano digital segunda mano checklist\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Roland FP-10",
+    "Yamaha P-145"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "Martillo graduado (PHA-4 / GHC)",
+    "polyphony": "64 a 128 voces mínimo",
+    "idealFor": "Compradores de pianos usados o reacondicionados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "9 min de lectura",
+  "wordCount": 1808,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de pagar por un piano digital de segunda mano, prueba las 88 teclas una por una a volumen suave y fuerte para detectar sensores sucios, teclas hundidas o clics mecánicos. Revisa la toma de auriculares, el conector de corriente, la respuesta del pedal de sustain, posibles distorsiones en los altavoces y confirma que el precio usado sea al menos un 30–35 % inferior al de un modelo nuevo equivalente con garantía.",
+  "comparisonTable": {
+    "caption": "Checklist rápido de inspección presencial al comprar un piano digital usado",
+    "headers": [
+      "Punto a revisar",
+      "Cómo comprobarlo en 30 segundos",
+      "Señal de alerta roja",
+      "Coste de reparación orientativo"
+    ],
+    "rows": [
+      [
+        "Sensores de velocidad",
+        "Tocar cada una de las 88 teclas suave y fuerte",
+        "Una tecla suena siempre al 100 % o no suena",
+        "60 – 140 € (tira de contacto)"
+      ],
+      [
+        "Mecánica y ruidos",
+        "Tocar con el volumen apagado en silencio",
+        "Golpes secos, muelles o teclas que rozan",
+        "80 – 200 € (fieltros / martillos)"
+      ],
+      [
+        "Conectores traseros",
+        "Mover suavemente el cable de luz y auriculares",
+        "Cortes intermitentes o ruido en un canal",
+        "50 – 110 € (soldadura placa)"
+      ],
+      [
+        "Altavoces integrados",
+        "Tocar acordes graves con volumen al 75 %",
+        "Vibración metálica o zumbido de cono roto",
+        "70 – 150 € (sustitución cono)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland FP-10",
+      "badge": "Referencia Segura Nuevo",
+      "bestFor": "Quienes prefieren estrenar mecánica PHA-4 con garantía frente a un usado antiguo",
+      "priceRange": "390 – 450 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard con escape",
+        "Motor de sonido SuperNATURAL Piano (96 voces)",
+        "Bluetooth MIDI y salida USB a ordenador"
+      ],
+      "pros": [
+        "Mecánica de martillo muy duradera y expresiva",
+        "Precio nuevo tan ajustado que hace dudar de muchos usados",
+        "Garantía oficial de 2–3 años según país"
+      ],
+      "cons": [
+        "Altavoces de 6 W x 2 pensados para habitaciones pequeñas",
+        "Salida de auriculares en minijack 3,5 mm"
+      ],
+      "analysis": "El Roland FP-10 es la vara de medir obligatoria antes de comprar un piano digital de segunda mano. En portales de usados es frecuente ver modelos de hace 8 o 10 años —con polifonía de 32 voces, teclas desgastadas y sin garantía— por 300 o 350 euros. Por apenas unos euros más puedes estrenar un FP-10 nuevo en Amazon con el teclado PHA-4 Standard, uno de los mecanismos más realistas de su categoría, Bluetooth MIDI para apps de aprendizaje y cero sorpresas en gomas de contacto o fieltros vencidos.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    },
+    {
+      "name": "Yamaha P-145",
+      "badge": "Alternativa Compacta Nueva",
+      "bestFor": "Estudiantes que buscan fiabilidad Yamaha actual y diseño ligero",
+      "priceRange": "420 – 480 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHC (Graded Hammer Compact)",
+        "Muestreo de piano de cola Yamaha CFIIIS",
+        "Compatible con pedalera triple LP-5A y app Smart Pianist"
+      ],
+      "pros": [
+        "Chasis más compacto y ligero que su predecesor P-45",
+        "Sonido claro y brillante muy fácil de mezclar",
+        "Gran valor de reventa futuro si decides subir de gama"
+      ],
+      "cons": [
+        "No incluye Bluetooth Audio ni MIDI inalámbrico",
+        "Polifonía de 64 voces suficiente pero justa para capas densas"
+      ],
+      "analysis": "Muchas búsquedas de segunda mano apuntan al clásico Yamaha P-45, pero a menudo los vendedores piden casi lo mismo que cuesta su sucesor actual, el Yamaha P-145. Estrenar un P-145 te asegura una mecánica GHC revisada, menor profundidad sobre el escritorio, puerto USB Audio/MIDI directo para grabar en el ordenador con un solo cable y fieltros completamente nuevos que no claquetean al soltar las teclas.",
+      "queryES": "Yamaha P-145 piano digital",
+      "queryUS": "Yamaha P-145 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-regla-del-descuento-real",
+      "heading": "La regla del precio: cuándo compensa de verdad un piano usado",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy común en el mercado de segunda mano es pagar demasiado por instrumentos con cinco o diez años de antigüedad simplemente porque en su día costaron 700 euros. La electrónica y el muestreo de los pianos digitales avanzan rápido: un piano básico actual de 420 euros suele sonar mejor y tener mejor respuesta dinámica que un modelo de gama media de hace doce años.",
+        "Como regla general, un piano digital portátil usado de menos de 4 años debería costar al menos un 30 % menos que su equivalente nuevo actual, y si supera los 6 años sin garantía, el descuento debería rondar el 45–50 %. Si la diferencia con un modelo nuevo en oferta es inferior a 100 euros, estrenar instrumento con garantía oficial suele ser la decisión más inteligente."
+      ],
+      "bullets": [
+        "Comprueba siempre el precio actual del sucesor nuevo antes de negociar (por ejemplo, P-45 usado frente a P-145 nuevo).",
+        "Valora si incluye soporte de madera, pedal bueno y banqueta: un pack completo de accesorios suma entre 80 y 150 € de ahorro real."
+      ],
+      "callout": {
+        "label": "Cuidado con los pianos de más de 10 años",
+        "text": "Los fabricantes suelen dejar de suministrar repuestos de placas base y tiras de goma tras 7–10 años; una avería electrónica en un modelo descatalogado puede dejar el piano irreparable."
+      }
+    },
+    {
+      "id": "fallos-1-al-3-teclado-y-sensores",
+      "heading": "Fallos 1 al 3: teclado, sensores de velocidad y fieltros",
+      "level": 2,
+      "paragraphs": [
+        "El teclado es la pieza mecánica que más sufre con el uso y la más cara de reparar si requiere desmontar todo el chasis. Empieza apagando el volumen por completo (o desenchufando el piano) y toca todas las teclas de izquierda a derecha. Escucha si alguna tecla hace un clic seco, suena mucho más hueca que sus vecinas o vuelve más lento al soltarla.",
+        "Después enciende el piano, pon el volumen al 50 % y toca cada una de las 88 teclas primero muy suave (pianissimo) y luego con fuerza (fortissimo). Si una tecla no suena al tocarla suave o dispara de repente el volumen máximo sin control dinámico, es síntoma de goma de contacto sucia o agrietada (fallo nº 1), fieltros aplastados (fallo nº 2) o grasa de martillo reseca (fallo nº 3)."
+      ],
+      "bullets": [
+        "Fallo 1 (Gomas/sensores): una tecla suena al 100 % de volumen aunque la roces suave.",
+        "Fallo 2 (Fieltros vencidos): golpe seco y ruidoso al llegar al fondo o al soltar la tecla.",
+        "Fallo 3 (Teclas desalineadas): teclas blancas o negras torcidas o a distinta altura."
+      ],
+      "callout": null
+    },
+    {
+      "id": "fallos-4-al-6-electronica-y-conectores",
+      "heading": "Fallos 4 al 6: fuente de alimentación, jacks y botones",
+      "level": 2,
+      "paragraphs": [
+        "Lleva siempre unos auriculares propios con adaptador de 6,3 mm y 3,5 mm para probar las salidas de audio. Conecta los auriculares y mueve suavemente la clavija en círculo: si escuchas chasquidos o se corta el sonido de un oído, el conector jack está desoldado de la placa (fallo nº 4), algo muy típico cuando alguien ha tirado del cable por accidente.",
+        "Repite exactamente la misma prueba con el conector de corriente trasero (fallo nº 5): comprueba que el transformador sea el original de la marca y que no haya falsos contactos al mover el cable. Por último, pulsa todos los botones del panel, el deslizador de volumen y prueba la entrada del pedal de sustain (fallo nº 6) para verificar que el sonido se mantiene al pisarlo y se corta al soltar."
+      ],
+      "bullets": [
+        "Fallo 4 (Jack de auriculares): pérdida de canal izquierdo/derecho o ruido eléctrico al girar el conector.",
+        "Fallo 5 (Alimentador no original): un cargador genérico de voltaje o polaridad incorrecta daña la placa.",
+        "Fallo 6 (Deslizador de volumen y pedal): ruidos de estática al subir el volumen o sustain invertido/muerto."
+      ],
+      "callout": null
+    },
+    {
+      "id": "fallos-7-al-9-altavoces-humedad-y-chasis",
+      "heading": "Fallos 7 al 9: altavoces, humedad oculta y golpes en el mueble",
+      "level": 2,
+      "paragraphs": [
+        "Sube el volumen al 75–80 % y toca acordes graves con ambas manos en las dos últimas octavas de la izquierda. Si percibes una vibración rasposa o un zumbido metálico que no corresponde al sonido del piano, alguno de los altavoces tiene el cono rasgado o la bobina descentrada (fallo nº 7).",
+        "Inspecciona también las rejillas superiores, los tornillos traseros y la zona bajo las teclas con la linterna del móvil. Manchas de óxido en los tornillos, olor a humedad o restos pegajosos de líquido derramado (fallo nº 8) son motivo inmediato para cancelar la compra, ya que la corrosión en las placas avanza con los meses. Por último, revisa las esquinas inferiores por si el piano ha sufrido una caída que haya fisurado el bastidor interno (fallo nº 9)."
+      ],
+      "bullets": [
+        "Fallo 7 (Altavoces cascados): distorsión clara en notas graves a volumen medio-alto.",
+        "Fallo 8 (Líquidos u óxido): tornillos oxidados o teclas pegajosas por refrescos o café.",
+        "Fallo 9 (Golpes estructurales): grietas cerca de las roscas donde se atornilla al soporte."
+      ],
+      "callout": {
+        "label": "Nunca compres sin probar en persona",
+        "text": "Evita pagar envíos a distancia a particulares sin poder probar las 88 teclas; un golpe en el transporte puede partir los martillos internos de plástico."
+      }
+    },
+    {
+      "id": "alternativas-seguras-si-no-convence",
+      "heading": "Qué hacer si el mercado usado en tu zona está inflado",
+      "level": 2,
+      "paragraphs": [
+        "En muchas ciudades, los vendedores particulares fijan precios irreales pensando en lo que pagaron hace años y no en el valor actual del instrumento. Si tras aplicar este checklist ves que un piano usado con años encima cuesta casi lo mismo que uno de entrada nuevo, no tengas prisa por cerrar la compra.",
+        "Hoy existen pianos digitales de iniciación con 88 teclas contrapesadas reales, garantía completa y envío gratuito que resuelven la etapa de principiante e intermedio durante muchos años sin riesgo de averías ocultas."
+      ],
+      "bullets": [
+        "Compara siempre el precio usado contra modelos actuales de entrada como Roland FP-10 o Yamaha P-145.",
+        "Revisa también productos reacondicionados oficiales con política de devolución de 30 días."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Kit de prueba para llevar el día que vayas a ver el piano",
+    "paragraphs": [
+      "No vayas con las manos vacías a probar un piano digital de segunda mano. Guarda en una bolsa unos auriculares con cable (con adaptador jack grande de 6,3 mm por si acaso), tu teléfono con linterna para revisar los conectores traseros y entre las teclas, y un pequeño trapo para comprobar si la suciedad superficial sale fácil o es un golpe profundo.",
+      "Dedica al menos diez minutos completos a probar el instrumento sin prisas. Si el vendedor intenta meterte prisa, te dice que no tiene el cable de corriente a mano o que «solo falla una tecla pero no se nota», lo más prudente es agradecerle el tiempo y seguir buscando."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos años de vida útil tiene un piano digital de gama básica o media?",
+      "answer": "Bien cuidado en un ambiente seco, la electrónica de un piano digital puede durar fácilmente 12 o 15 años. Sin embargo, las gomas de contacto bajo las teclas y los fieltros amortiguadores suelen necesitar limpieza o sustitución cada 5 a 8 años si se estudia a diario."
+    },
+    {
+      "question": "¿Qué marcas conservan mejor la fiabilidad en segunda mano?",
+      "answer": "Yamaha, Roland, Kawai y Casio suelen ofrecer la mejor durabilidad mecánica y disponibilidad de repuestos durante varios años tras descatalogar un modelo. En cambio, conviene evitar marcas blancas muy baratas sin servicio técnico oficial en tu país."
+    },
+    {
+      "question": "¿Es caro reparar una tecla que suena siempre al máximo volumen?",
+      "answer": "A veces basta con abrir el piano y limpiar con alcohol isopropílico el polvo acumulado sobre la tira de contacto de goma, pero si la goma está rajada hay que sustituir la tira completa. En un servicio técnico oficial, entre mano de obra y repuesto suele costar entre 70 y 140 € / USD."
+    },
+    {
+      "question": "¿Merece la pena comprar un piano digital con más de 10 años por 200 euros?",
+      "answer": "Solo si todas las teclas, conectores y altavoces funcionan al 100 % y es un modelo de gama media-alta en su época (como antiguos Roland FP, Kawai ES o Yamaha P-105/P-115). Si tiene teclas sin contrapesar o polifonía de 32 voces, te quedarás corto en pocos meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

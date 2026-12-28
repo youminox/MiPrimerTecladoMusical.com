@@ -1,0 +1,225 @@
+{
+  "id": 291,
+  "slug": "como-elegir-repertorio-piano-segun-tu-nivel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "Cómo Elegir Canciones Adecuadas a tu Nivel de Teclado sin Frustrarte",
+  "metaDescription": "Guía práctica en español sobre repertorio piano por niveles: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa.",
+  "primaryKeyword": "repertorio piano por niveles",
+  "secondaryKeywords": [
+    "repertorio piano por niveles paso a paso",
+    "repertorio piano por niveles principiantes",
+    "guia repertorio piano por niveles",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"repertorio piano por niveles\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 a 88 teclas",
+    "action": "Sensible o contrapesada",
+    "polyphony": "48 a 96 voces",
+    "idealFor": "Estudiantes autodidactas y principiantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1576,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elegir un buen repertorio de piano por niveles consiste en seleccionar piezas que te exijan solo un diez por ciento por encima de tu técnica actual. Si puedes leer cuatro compases a velocidad lenta sin bloquear los dedos, la obra es adecuada; si necesitas memorizar cada salto tras repetirlo veinte veces, conviene bajar un escalón de dificultad.",
+  "comparisonTable": {
+    "caption": "Mapa de repertorio de piano y teclado organizado por nivel real",
+    "headers": [
+      "Nivel técnico",
+      "Extensión y tonalidad",
+      "Habilidades clave",
+      "Ejemplos de repertorio"
+    ],
+    "rows": [
+      [
+        "Iniciación (0–3 meses)",
+        "Posición fija de 5 dedos, Do mayor",
+        "Pulso estable, independencia básica de manos",
+        "Oda a la Alegría, Minuetos muy simplificados"
+      ],
+      [
+        "Básico (3–12 meses)",
+        "1 a 2 octavas, hasta 1 sostenido o bemol",
+        "Paso del pulgar, acordes tríadas en mano izquierda",
+        "Minueto en Sol (Petzold), Preludio en Do (Bach) adaptado"
+      ],
+      [
+        "Intermedio inicial (1–2 años)",
+        "3 a 5 octavas, hasta 3 alteraciones",
+        "Pedal de sustain, arpegios amplios, dinámicas",
+        "Para Elisa (completa), River Flows in You, Gymnopédie n.º 1"
+      ],
+      [
+        "Intermedio sólido (2+ años)",
+        "88 teclas completas, cualquier tonalidad",
+        "Polifonía a 3 voces, octavas y rubato controlado",
+        "Claro de Luna (1.er mov.), Valses de Chopin sencillos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Ideal para empezar con canciones",
+      "bestFor": "Principiantes que practican pop, bandas sonoras y lecciones guiadas",
+      "priceRange": "205 – 245 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles a la pulsación",
+        "650 sonidos y 260 estilos de acompañamiento",
+        "Función Keys to Success para estudiar por frases"
+      ],
+      "pros": [
+        "Permite estudiar mano derecha e izquierda por separado con metrónomo",
+        "Teclado sensible que enseña a controlar el volumen según la fuerza",
+        "Muy ligero y fácil de guardar en cualquier habitación"
+      ],
+      "cons": [
+        "Sus 61 teclas se quedan cortas en repertorio clásico intermedio",
+        "Acción de muelle sin peso real de martillo acústico"
+      ],
+      "analysis": "El Yamaha PSR-E383 encaja muy bien cuando estás construyendo tu primer repertorio de canciones pop, arreglos sencillos y melodías con acompañamiento. Su sistema de aprendizaje divide cada tema en frases cortas para que no avances hasta dominar los compases previos. Además, al contar con sensibilidad a la velocidad, evita el hábito de aporrear las teclas sin matices. Sus 61 teclas cubren sin problemas los primeros doce meses de estudio antes de dar el salto a obras de piano clásico más amplias.",
+      "queryES": "Yamaha PSR-E383 teclado musical",
+      "queryUS": "Yamaha PSR-E383 portable keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Referencia para repertorio clásico",
+      "bestFor": "Estudiantes que buscan tacto contrapesado de 88 teclas desde el día uno",
+      "priceRange": "390 – 450 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard",
+        "Polifonía de 96 voces con motor SuperNATURAL",
+        "Bluetooth MIDI y salida de auriculares"
+      ],
+      "pros": [
+        "Tacto con escape y peso real que facilita el control de dinámicas",
+        "Extensión completa para tocar cualquier partitura sin recortes",
+        "Compatible con apps de lectura y metrónomo por Bluetooth"
+      ],
+      "cons": [
+        "Altavoces de 6 W orientados hacia abajo, justos para salas grandes",
+        "Pedal de sustain incluido tipo interruptor básico"
+      ],
+      "analysis": "Si tu objetivo a medio plazo incluye piezas como Gymnopédie n.º 1, preludios de Bach o arreglos modernos con pedal de resonancia, el Roland FP-10 te evita cambiar de instrumento al año siguiente. Su mecánica PHA-4 ofrece resistencia graduada entre graves y agudos, algo indispensable para equilibrar melodía y acompañamiento sin que la mano izquierda tape a la derecha. Con unos auriculares cómodos permite practicar escalas y repertorio a cualquier hora con gran fidelidad.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-del-diez-por-ciento",
+      "heading": "La regla práctica para saber si una canción es para ti",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los motivos más frecuentes por los que se abandona el teclado durante los primeros meses es elegir piezas famosas demasiado difíciles. Intentar montar una obra de nivel intermedio cuando aún estás aprendiendo a coordinar ambas manos convierte la práctica diaria en un ejercicio de memoria muscular forzada y tensión en las muñecas.",
+        "Una forma fiable de evaluar cualquier partitura o tutorial es aplicar la regla de los cuatro compases. Siéntate, pon el metrónomo a la mitad de la velocidad original y lee los primeros cuatro compases con manos juntas o alternas. Si consigues resolver el ritmo y las notas en unos diez minutos de prueba lenta, esa canción pertenece a tu zona óptima de aprendizaje."
+      ],
+      "bullets": [
+        "Si tras quince minutos no logras unir dos compases lentos, archiva la pieza para dentro de tres meses.",
+        "Busca arreglos graduados (Easy Piano o Nivel 1–2) en lugar de transcripciones literales de concierto.",
+        "Combina siempre una pieza de reto técnico con otra sencilla que disfrutes tocar de inmediato."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Una pieza adecuada debería quedarte aproximadamente a un 80 % de fluidez tras dos semanas de sesiones de veinte minutos. Si llevas un mes atascado en el tercer compás, el arreglo supera tu nivel actual."
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-elegir-repertorio",
+      "heading": "Tres errores habituales al armar tu lista de canciones",
+      "level": 2,
+      "paragraphs": [
+        "El primer tropiezo consiste en juzgar la dificultad por cómo suena la grabación y no por cómo está escrita. Baladas aparentemente lentas y emotivas esconden a menudo cambios constantes de compás, saltos de dos octavas en la mano izquierda o acordes con extensiones de novena que obligan a forzar la apertura de la mano.",
+        "El segundo error es repetir exactamente el mismo patrón rítmico en todas las obras que eliges. Si tocas cinco canciones seguidas en Do mayor con acordes en bloque a negras, tu cerebro se siente cómodo pero tus dedos no desarrollan agilidad para el paso del pulgar ni control del pedal."
+      ],
+      "bullets": [
+        "Evita elegir únicamente piezas en Do mayor o La menor: introduce tonalidades con un sostenido o un bemol.",
+        "Revisa si tu teclado tiene 61 o 76 teclas antes de imprimir arreglos pensados para 88 teclas.",
+        "No confíes solo en tutoriales de barras cayendo si no indican digitación ni articulación."
+      ]
+    },
+    {
+      "id": "como-construir-un-repertorio-equilibrado",
+      "heading": "Cómo organizar tres piezas simultáneas para avanzar rápido",
+      "level": 2,
+      "paragraphs": [
+        "Los métodos más efectivos de estudio recomiendan trabajar en paralelo tres tipos de piezas con funciones distintas. Así mantienes la motivación alta mientras desarrollas lectura, oído y técnica sin aburrirte repitiendo ejercicios aislados.",
+        "Dedica los primeros diez minutos de tu sesión a un estudio breve o melodía de lectura rápida que puedas terminar en cinco días. Reserva el bloque central para tu pieza principal de nivel actual y cierra los últimos minutos repasando una canción ya dominada para disfrutar de la música con fluidez y expresión."
+      ],
+      "bullets": [
+        "Pieza rápida (1 semana): refuerza lectura a primera vista y ritmo básico.",
+        "Pieza principal (3 a 4 semanas): introduce un reto nuevo como arpegios o pedal.",
+        "Pieza de disfrute (repertorio vivo): canciones ya aprendidas para tocar sin tensión delante de otros."
+      ]
+    },
+    {
+      "id": "adaptar-partituras-a-teclados-de-61-teclas",
+      "heading": "Qué hacer si tu teclado tiene 61 teclas y la canción pide más",
+      "level": 2,
+      "paragraphs": [
+        "Muchos estudiantes comienzan en casa con un teclado portátil de 61 teclas como el Yamaha PSR-E383 o modelos equivalentes. Aunque este formato cubre casi todo el repertorio inicial, algunas adaptaciones modernas incluyen bajos graves en la octava más baja que quedan fuera del rango físico del instrumento.",
+        "Cuando ocurra esto, no descartes la canción automáticamente. Sube la nota grave una octava hacia arriba o sustituye el arpegio extenso de la mano izquierda por un acorde tríada en posición fundamental o primera inversión. Aprender a adaptar un acompañamiento a tu teclado es, además, una habilidad musical muy útil."
+      ],
+      "bullets": [
+        "Usa el botón Octave Shift únicamente si toda la obra se desplaza hacia el registro grave o agudo.",
+        "Simplifica las octavas abiertas en manos pequeñas tocando solo la nota raíz del acorde.",
+        "Si más del 20 % de las piezas que te gustan se salen del rango, planifica pasar a 88 teclas."
+      ]
+    },
+    {
+      "id": "rutina-semanal-para-no-olvidar-canciones",
+      "heading": "Rutina semanal para mantener vivo tu repertorio",
+      "level": 2,
+      "paragraphs": [
+        "Es frustrante dedicar un mes a aprender un tema y olvidarlo por completo dos semanas después al pasar al siguiente. Para evitarlo, reserva el último día de tu semana de estudio —por ejemplo el domingo— exclusivamente para tocar de principio a fin las tres o cuatro últimas piezas que ya terminaste.",
+        "Tocar a un tempo ligeramente más lento del máximo te ayudará a consolidar la memoria visual sobre el teclado y la memoria auditiva. Además, grabarte con el móvil una vez al mes te permitirá detectar aceleraciones involuntarias y comprobar cuánto ha mejorado tu sonido."
+      ],
+      "bullets": [
+        "Lleva un cuaderno o lista con título, tonalidad, tempo objetivo y fecha de cierre.",
+        "Repasa tus piezas antiguas a velocidad relajada para no ensuciar la digitación.",
+        "Graba treinta segundos cada viernes para evaluar equilibrio entre melodía y acompañamiento."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué teclado favorece tu progreso con el repertorio",
+    "paragraphs": [
+      "El instrumento que tienes delante condiciona qué repertorio puedes tocar con comodidad. Si quieres centrarte en canciones populares, ritmos automáticos y aprendizaje guiado por frases, un teclado portátil de 61 teclas sensibles a la pulsación te dará versatilidad inmediata por poco presupuesto.",
+      "Por el contrario, si tu meta incluye piezas de piano moderno, bandas sonoras con pedal de sustain o repertorio clásico progresivo, conviene invertir directamente en un piano digital de 88 teclas contrapesadas. La resistencia graduada de sus teclas entrena la musculatura de los dedos desde el principio y evita límites de extensión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas canciones conviene estudiar al mismo tiempo?",
+      "answer": "Lo ideal para principiantes e intermedios es trabajar entre dos y tres piezas a la vez: una sencilla de lectura rápida, otra principal que suponga un pequeño reto técnico y una tercera ya aprendida para disfrutar y mantener la memoria musical activa sin saturarte."
+    },
+    {
+      "question": "¿Puedo aprender repertorio solo con tutoriales de YouTube sin partituras?",
+      "answer": "Puedes sacar melodías concretas al principio, pero depender únicamente de luces o barras que caen ralentiza mucho cuando las canciones superan los dos minutos. Aprender a leer cifrado americano de acordes y ritmo básico en pentagrama multiplica la velocidad con la que montas temas nuevos."
+    },
+    {
+      "question": "¿Qué nivel hace falta para tocar Para Elisa completa o River Flows in You?",
+      "answer": "Ambas obras corresponden a un nivel intermedio inicial, habitualmente alcanzado tras 12 a 18 meses de práctica constante. Aunque la primera sección de Para Elisa es accesible antes, su parte central exige cambios rápidos de posición y buen control rítmico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

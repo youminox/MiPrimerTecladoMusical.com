@@ -1,0 +1,244 @@
+{
+  "id": 107,
+  "slug": "primeras-canciones-faciles-en-teclado-principiantes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "15 Canciones Fáciles para Tocar en tu Primera Semana de Teclado",
+  "metaDescription": "Guía práctica en español sobre canciones faciles teclado principiantes: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado p",
+  "primaryKeyword": "canciones faciles teclado principiantes",
+  "secondaryKeywords": [
+    "canciones faciles teclado principiantes paso a paso",
+    "canciones faciles teclado principiantes principiantes",
+    "guia canciones faciles teclado principiantes",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"canciones faciles teclado principiantes\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 / 88 teclas",
+    "action": "Repertorio nivel 0–1",
+    "polyphony": "Solo teclas blancas al inicio",
+    "idealFor": "Primera semana en teclado o piano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1575,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Durante tu primera semana en el teclado conviene empezar con melodías que usen únicamente las cinco notas de la posición de Do mayor (Do, Re, Mi, Fa, Sol) como Himno a la Alegría, Estrellita, Cumpleaños Feliz o Jingle Bells. Una vez dominada la mano derecha, incorpora progresiones de 3 o 4 acordes fáciles (Do, Sol, Lam, Fa) para tocar clásicos como Let It Be o Stand By Me.",
+  "comparisonTable": {
+    "caption": "Progresión recomendada de canciones para tus primeros 7 días",
+    "headers": [
+      "Día",
+      "Canción recomendada",
+      "Notas / Acordes clave",
+      "Habilidad que entrenas"
+    ],
+    "rows": [
+      [
+        "Día 1–2",
+        "Himno a la Alegría / Estrellita",
+        "Do–Re–Mi–Fa–Sol (teclas blancas)",
+        "Independencia de 5 dedos"
+      ],
+      [
+        "Día 3–4",
+        "Cumpleaños Feliz / Jingle Bells",
+        "Octava de Do mayor (Do–La)",
+        "Extensión suave del pulgar y meñique"
+      ],
+      [
+        "Día 5–6",
+        "Let It Be / Imagine (intro)",
+        "Acordes C – G – Am – F",
+        "Cambios de acordes en mano izquierda"
+      ],
+      [
+        "Día 7",
+        "Für Elise (tema A) / Clocks",
+        "Patrones repetitivos sencillos",
+        "Coordinación alterna entre ambas manos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Mejor para aprender canciones",
+      "bestFor": "Principiantes que quieren ritmos y canciones guiadas paso a paso",
+      "priceRange": "205 – 245 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles a la velocidad",
+        "125 canciones integradas con modo lección",
+        "260 estilos de acompañamiento automático",
+        "Puerto USB Audio/MIDI"
+      ],
+      "pros": [
+        "Modo Keys to Success que desglosa canciones en frases cortas",
+        "Acompañamiento automático con un solo dedo para sonar como una banda",
+        "Pantalla clara que indica acordes y notas pulsadas"
+      ],
+      "cons": [
+        "Tacto ligero sin contrapeso de martillo",
+        "Rango de 5 octavas suficiente para empezar, limitado para clásico avanzado"
+      ],
+      "analysis": "Para practicar tus primeras 15 canciones en casa, el Yamaha PSR-E383 resulta especialmente motivador. Permite activar un ritmo sencillo de batería y bajo a tempo lento mientras tocas la melodía con la mano derecha, o usar su sistema de lecciones integradas para practicar cada mano por separado hasta dominar el ritmo antes de juntarlas.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 61 key keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Mejor tacto de piano",
+      "bestFor": "Quienes prefieren aprender canciones pop y clásicas en 88 teclas contrapesadas",
+      "priceRange": "390 – 450 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard con acción de martillo",
+        "Motor de sonido SuperNATURAL Piano",
+        "Bluetooth MIDI integrado para apps",
+        "Polifonía de 96 voces"
+      ],
+      "pros": [
+        "Tacto auténtico de piano para desarrollar control de dinámicas",
+        "Bluetooth nativo compatible con Flowkey, Simply Piano y Piano Partner",
+        "Sonido de piano acústico muy expresivo desde la primera nota"
+      ],
+      "cons": [
+        "Sin ritmos de acompañamiento automático integrados",
+        "Altavoces de 2 x 6 W pensados para estudio cercano"
+      ],
+      "analysis": "Si tu objetivo es tocar baladas al piano como Imagine o River Flows in You con expresividad real desde el principio, el Roland FP-10 ofrece una respuesta mecánica muy superior. Gracias a su Bluetooth MIDI integrado, puedes enlazarlo sin cables a tabletas con partituras interactivas que esperan a que pulses la nota correcta.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 88 key digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bloque-1-melodias-de-cinco-dedos",
+      "heading": "Bloque 1: 5 melodías de solo 5 notas (días 1 y 2)",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual en la primera semana es intentar tocar una canción pop completa con saltos por todo el teclado. Para que tus dedos ganen precisión sin frustración, empieza colocando la mano derecha en posición fija de Do mayor: pulgar (1) en Do, índice (2) en Re, corazón (3) en Mi, anular (4) en Fa y meñique (5) en Sol.",
+        "Sin mover la muñeca de sitio ni usar teclas negras, ya puedes tocar cinco melodías reconocibles al instante. Toca despacio, cantando las notas en voz alta mientras mantienes cada dedo asignado a su tecla:"
+      ],
+      "bullets": [
+        "1. Himno a la Alegría (Beethoven): Mi-Mi-Fa-Sol | Sol-Fa-Mi-Re | Do-Do-Re-Mi | Mi-Re-Re.",
+        "2. Frère Jacques (Martinillo): Do-Re-Mi-Do | Do-Re-Mi-Do | Mi-Fa-Sol | Mi-Fa-Sol.",
+        "3. Estrellita dónde estás (versión 5 dedos + La): Do-Do-Sol-Sol | La-La-Sol | Fa-Fa-Mi-Mi | Re-Re-Do.",
+        "4. Mary Had a Little Lamb: Mi-Re-Do-Re | Mi-Mi-Mi | Re-Re-Re | Mi-Sol-Sol.",
+        "5. Aura Lee (Love Me Tender, frase inicial): Do-Fa-Mi-Fa | Sol-Re-Sol | Fa-Mi-Re-Mi-Fa."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Mantén la muñeca relajada y las yemas curvas, como si sostuvieras una pelota pequeña. No aplastes el teclado ni levantes en exceso los dedos que no están tocando."
+      }
+    },
+    {
+      "id": "bloque-2-canciones-populares-y-navidenas",
+      "heading": "Bloque 2: 5 canciones populares con mano izquierda sencilla (días 3 y 4)",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que los cinco dedos de la mano derecha responden con seguridad, amplía ligeramente el rango hasta el La o el Do agudo y añade una sola nota grave (la nota fundamental del acorde) con el índice o el pulgar de la mano izquierda. Ese pequeño paso transforma una melodía plana en música completa.",
+        "En este bloque todas las piezas siguen en tonalidad de Do mayor (teclas blancas) para que no tengas que preocuparte todavía por sostenidos ni bemoles:"
+      ],
+      "bullets": [
+        "6. Jingle Bells (estribillo): Mi-Mi-Mi | Mi-Mi-Mi | Mi-Sol-Do-Re-Mi (bajo en Do y Fa).",
+        "7. Cumpleaños Feliz: Sol-Sol-La-Sol-Do-Si | Sol-Sol-La-Sol-Re-Do.",
+        "8. When the Saints Go Marching In: Do-Mi-Fa-Sol (con bajo alterno en Do y Sol).",
+        "9. La Cucaracha (versión Do mayor): Do-Do-Do-Fa-La | Do-Do-Do-Fa-La.",
+        "10. Oh! Susanna: Do-Re-Mi-Sol-Sol-La-Sol-Mi-Do-Re-Mi-Mi-Re-Do-Re."
+      ],
+      "callout": null
+    },
+    {
+      "id": "bloque-3-canciones-modernas-con-4-acordes",
+      "heading": "Bloque 3: 5 éxitos modernos con 4 acordes básicos (días 5 al 7)",
+      "level": 2,
+      "paragraphs": [
+        "Gran parte de la música pop, rock y baladas modernas se apoya en la misma rueda de cuatro acordes en Do mayor: Do (C: Do-Mi-Sol), Sol (G: Sol-Si-Re), La menor (Am: La-Do-Mi) y Fa (F: Fa-La-Do). Si aprendes a pulsar estas tríadas con la mano izquierda (o con la derecha mientras cantas), desbloqueas cientos de temas.",
+        "Al principio no intentes hacer ritmos complejos: simplemente pulsa cada acorde una vez cada cuatro tiempos, contando en voz alta 1-2-3-4 antes de cambiar al siguiente:"
+      ],
+      "bullets": [
+        "11. Let It Be (The Beatles): secuencia C – G – Am – F (en teclas blancas).",
+        "12. Stand By Me (Ben E. King): secuencia clásica C – Am – F – G.",
+        "13. Imagine (John Lennon, intro): alternancia de acorde C y acorde F con balanceo suave.",
+        "14. Someone Like You (Adele, versión simplificada en Do): arpegio lento sobre C – G – Am – F.",
+        "15. Clocks (Coldplay, patrón simplificado en Do): arpegio descendente de tres notas sobre G – Dm – Am."
+      ],
+      "callout": {
+        "label": "Truco para cambiar de acorde",
+        "text": "No esperes al tiempo 1 del nuevo compás para empezar a mover la mano. Empieza a desplazar los dedos mentalmente en el tiempo 4 anterior para llegar puntual."
+      }
+    },
+    {
+      "id": "como-organizar-tu-sesion-de-20-minutos",
+      "heading": "Cómo organizar sesiones de 20 minutos para avanzar rápido",
+      "level": 2,
+      "paragraphs": [
+        "Practicar dos horas seguidas el domingo sirve de poco frente a 20 minutos diarios bien estructurados. La memoria muscular del teclado se consolida mientras duermes, por lo que la constancia diaria multiplica los resultados desde la primera semana.",
+        "Divide tu tiempo en tres bloques cortos: 5 minutos de calentamiento (tocar las 5 notas Do-Sol arriba y abajo con metrónomo lento a 60 BPM), 10 minutos trabajando dos frases concretas de tu canción actual con manos separadas, y 5 minutos finales disfrutando de tocar de memoria las canciones que ya te salen bien."
+      ],
+      "bullets": [
+        "Estudia siempre por fragmentos de 2 a 4 compases, nunca repitiendo desde el principio tras cada fallo.",
+        "Usa metrónomo lento (60–70 BPM) antes de subir la velocidad original del tema.",
+        "Si un pasaje sale mal tres veces seguidas, reduce el tempo a la mitad."
+      ],
+      "callout": null
+    },
+    {
+      "id": "errores-comunes-en-la-primera-semana",
+      "heading": "Errores típicos que frenan a los principiantes",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es aprender canciones tocando todo con un solo dedo o mirando únicamente tutoriales con barras de colores cayendo sin entender qué notas estás pulsando. Aunque al principio parezca más lento, nombrar los acordes (Do, Sol, Lam, Fa) te permitirá sacar canciones nuevas de oído en pocas semanas.",
+        "El segundo error es tocar con el teclado apoyado en la cama o en una mesa demasiado alta. Si tus codos quedan por debajo del nivel de las teclas, tensionarás antebrazos y hombros en diez minutos. Ajusta tu banqueta o silla para que el antebrazo quede paralelo al suelo."
+      ],
+      "bullets": [
+        "Evita la postura de 'dedos planos' o muñecas caídas por debajo del teclado.",
+        "No corras en las partes fáciles y te frenes en las difíciles: mantén un pulso uniforme.",
+        "Grábate en vídeo con el móvil el día 1 y el día 7 para notar tu progreso real."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué teclado necesitas para disfrutar estas 15 canciones",
+    "paragraphs": [
+      "Cualquier teclado de 61 teclas con tamaño estándar y sensibilidad a la pulsación (como el Yamaha PSR-E383) te permitirá tocar todo este repertorio inicial con comodidad, además de añadir acompañamientos de batería y bajo que hacen mucho más divertida la práctica en solitario.",
+      "Si tienes claro que quieres estudiar piano a largo plazo y buscas el peso real de las teclas acústicas desde el primer día, un piano digital de 88 teclas contrapesadas como el Roland FP-10 te dará la expresividad necesaria para baladas y piezas clásicas sin tener que cambiar de instrumento al año siguiente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito saber leer partituras para tocar estas 15 canciones?",
+      "answer": "No para empezar durante tu primera semana. Puedes tocarlas guiándote por el nombre de las notas (Do-Re-Mi) y los acordes básicos en Do mayor, aunque es muy recomendable ir aprendiendo lectura básica en clave de sol de forma paralela."
+    },
+    {
+      "question": "¿Cuántas teclas necesito como mínimo para tocar canciones fáciles?",
+      "answer": "Con un teclado de 61 teclas (5 octavas) puedes tocar el 100 % de las canciones de iniciación y la gran mayoría de temas pop y bandas sonoras. Solo te faltarán teclas en repertorio clásico avanzado o arreglos de piano solista muy extensos."
+    },
+    {
+      "question": "¿Es mejor aprender primero con la mano derecha o con las dos manos?",
+      "answer": "Siempre conviene dominar primero la melodía con la mano derecha y los acordes sencillos con la izquierda por separado. Cuando cada mano salga fluida sin dudar, júntalas bajando la velocidad a la mitad."
+    },
+    {
+      "question": "¿Qué aplicaciones ayudan a practicar canciones fáciles en casa?",
+      "answer": "Aplicaciones como Simply Piano, Flowkey, Skoove o Yamaha Smart Pianist escuchan el teclado por micrófono o cable USB/Bluetooth y esperan a que toques la nota correcta, funcionando muy bien como complemento a tu práctica diaria."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

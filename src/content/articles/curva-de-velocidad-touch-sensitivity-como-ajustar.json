@@ -1,0 +1,215 @@
+{
+  "id": 212,
+  "slug": "curva-de-velocidad-touch-sensitivity-como-ajustar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Cómo Ajustar la Curva de Sensibilidad (Soft, Medium, Hard) de tu Piano",
+  "metaDescription": "Guía práctica en español sobre ajustar sensibilidad teclas piano digital: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado.",
+  "primaryKeyword": "ajustar sensibilidad teclas piano digital",
+  "secondaryKeywords": [
+    "ajustar sensibilidad teclas piano digital paso a paso",
+    "ajustar sensibilidad teclas piano digital principiantes",
+    "guia ajustar sensibilidad teclas piano digital",
+    "consejos pianos digitales portatiles"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"ajustar sensibilidad teclas piano digital\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Roland FP-10",
+    "Yamaha P-145"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "Curvas Soft / Medium / Hard / Fixed",
+    "polyphony": "64 a 96+ voces",
+    "idealFor": "Estudiantes que buscan control dinámico real"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1674,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar la sensibilidad de las teclas de tu piano digital debes acceder al menú de Touch Response o Key Touch y elegir entre Soft, Medium, Hard o Fixed. Usa Medium como punto de partida realista; cambia a Soft si te cuesta sacar volumen o tienes manos pequeñas, y elige Hard si sueles tocar con demasiada fuerza y quieres entrenar mayor rango dinámico.",
+  "comparisonTable": {
+    "caption": "Guía rápida de curvas de velocidad (Touch Sensitivity) en pianos digitales",
+    "headers": [
+      "Ajuste habitual",
+      "Comportamiento al tocar",
+      "Sensación percibida",
+      "Cuándo usarlo"
+    ],
+    "rows": [
+      [
+        "Soft / Light",
+        "Alcanza volumen alto con poca fuerza",
+        "Tecla aparentemente más blanda",
+        "Niños, práctica nocturna suave o dedos cansados"
+      ],
+      [
+        "Medium / Normal",
+        "Respuesta equilibrada y lineal",
+        "Estándar de fábrica tipo acústico",
+        "Estudio diario, clases y repertorio general"
+      ],
+      [
+        "Hard / Heavy",
+        "Exige mayor velocidad para sonar fuerte",
+        "Tecla más exigente y controlada",
+        "Pianistas con ataque fuerte o repertorio clásico"
+      ],
+      [
+        "Fixed / Off",
+        "Volumen constante sin importar la fuerza",
+        "Sin variación dinámica",
+        "Sonidos de clavecín, órgano o sinte retro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland FP-10",
+      "badge": "Referencia en Tacto",
+      "bestFor": "Estudiantes que buscan 5 niveles de sensibilidad y acción PHA-4 precisa",
+      "priceRange": "390 – 450 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard con escape",
+        "5 niveles de Key Touch + ajuste fijo",
+        "96 voces de polifonía y Bluetooth MIDI"
+      ],
+      "pros": [
+        "Ofrece 5 escalones de sensibilidad muy bien graduados desde la app o teclado",
+        "Superficie texturizada Ivory Feel que evita que resbalen los dedos",
+        "Excelente control en pasajes pianissimo sin perder definición"
+      ],
+      "cons": [
+        "Altavoces de 6 W x 2 discretos para salas grandes sin amplificación",
+        "Cambiar ajustes avanzados sin pantalla resulta más cómodo desde Roland Piano App"
+      ],
+      "analysis": "El Roland FP-10 destaca precisamente cuando empiezas a experimentar con la sensibilidad de las teclas. Su mecánica PHA-4 Standard incorpora doble sensor y simulación de escape, lo que permite traducir matices muy sutiles en el extremo suave del recorrido. Frente a modelos que solo traen tres curvas, el FP-10 ofrece cinco niveles de Key Touch más modo fijo, facilitando adaptar el instrumento si compartes piano entre un adulto con ataque firme y un niño que empieza. Al usar auriculares o audífonos cerrados, el motor SuperNATURAL responde con gran naturalidad a los cambios entre la curva intermedia y la pesada.",
+      "queryES": "Roland FP-10 piano digital 88 teclas",
+      "queryUS": "Roland FP-10 88-key digital piano"
+    },
+    {
+      "name": "Yamaha P-145",
+      "badge": "Alternativa Sencilla",
+      "bestFor": "Principiantes que prefieren ajuste rápido de 4 niveles y teclado ágil",
+      "priceRange": "410 – 470 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHC (Graded Hammer Compact)",
+        "4 curvas de sensibilidad: Hard, Medium, Soft, Fixed",
+        "64 voces de polifonía y audio/MIDI por USB"
+      ],
+      "pros": [
+        "Ajuste inmediato mediante combinación de botón Function y tecla asignada",
+        "Acción GHC ligeramente más ágil para manos pequeñas o principiantes",
+        "Compatible con la app Smart Pianist para ajustar curvas visualmente"
+      ],
+      "cons": [
+        "Polifonía de 64 voces justa para obras muy densas con pedal",
+        "Solo incluye salida de auriculares trasera sin salidas de línea L/R"
+      ],
+      "analysis": "El Yamaha P-145 simplifica el ajuste de sensibilidad con cuatro modos directos: Hard, Medium, Soft y Fixed. Su nueva mecánica GHC reduce el tamaño del chasis respecto al antiguo P-45 manteniendo un peso progresivo más firme en las notas graves y más ligero en los agudos. Para quien empieza desde cero, la curva Medium viene calibrada con mucho equilibrio sobre la muestra de piano de cola CFIIIS, mientras que pasar a Soft ayuda cuando practicas de noche a bajo volumen sin perder claridad en las notas débiles. Además, si conectas el cable USB a la tableta con Smart Pianist, ves en pantalla exactamente qué curva tienes activa sin memorizar atajos de teclas.",
+      "queryES": "Yamaha P-145 piano digital",
+      "queryUS": "Yamaha P-145 88-key digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-curva-de-velocidad",
+      "heading": "Qué es realmente la curva de velocidad en un piano digital",
+      "level": 2,
+      "paragraphs": [
+        "Aunque solemos decir que ajustamos la dureza de las teclas, la curva de sensibilidad no cambia el peso físico de los martillos ni de los muelles internos. Lo que modifica es la relación matemática entre la velocidad con la que bajas la tecla (valor MIDI de 1 a 127) y el volumen o timbre que reproduce el procesador de sonido.",
+        "Cuando presionas una tecla, unos sensores de goma situados debajo miden cuántos milisegundos tarda en recorrer el trayecto. Con la curva en Soft, un toque suave ya dispara un valor MIDI alto y un sonido brillante. Con la curva en Hard, necesitas bajar el dedo mucho más rápido para alcanzar el mismo volumen máximo, reservando más recorrido para los matices intermedios."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "En el estándar MIDI la velocidad va de 0 a 127. Un ajuste Soft comprime el esfuerzo para llegar rápido a 100–127, mientras que un ajuste Hard expande la zona media (40–90) para darte más control en baladas y música clásica."
+      }
+    },
+    {
+      "id": "diferencias-soft-medium-hard-fixed",
+      "heading": "Soft, Medium, Hard y Fixed: cómo responde cada modo",
+      "level": 2,
+      "paragraphs": [
+        "El modo Medium (o Normal) es el equilibrio diseñado por el fabricante para parecerse a un piano acústico de estudio. La inmensa mayoría de profesores recomienda trabajar en Medium durante el primer año para construir una técnica honesta, ya que ni te regala el volumen ni te obliga a golpear el teclado.",
+        "El modo Soft resulta muy útil para niños pequeños que aún tienen poca fuerza en los dedos o para adultos que practican tarde por la noche sin auriculares y quieren evitar golpes fuertes. Por su parte, el modo Hard brilla cuando vienes de un teclado sin contrapeso y tiendes a aporrear las teclas, o cuando grabas por MIDI en un DAW y notas que casi todas tus notas salen cerca del máximo."
+      ],
+      "bullets": [
+        "Soft: ideal para reducir fatiga en manos pequeñas o tocar pasajes rápidos con poco esfuerzo.",
+        "Medium: la opción todoterreno para aprender dinámicas reales (piano, mezzoforte y forte).",
+        "Hard: amplía tu control en pasajes suaves y evita que los acordes suenen estridentes.",
+        "Fixed: desactiva la sensibilidad; imprescindible al usar sonidos de órgano de iglesia, clavecín o sinte analógico."
+      ]
+    },
+    {
+      "id": "como-ajustar-paso-a-paso",
+      "heading": "Cómo cambiar la sensibilidad paso a paso en Yamaha, Roland y Casio",
+      "level": 2,
+      "paragraphs": [
+        "En muchos pianos portátiles sin pantalla LCD, cambiar la sensibilidad se hace manteniendo pulsado un botón de función mientras tocas una tecla concreta del teclado. El orden exacto viene impreso encima de las teclas o en la tabla de referencia rápida del manual.",
+        "En modelos Yamaha como el P-145 o P-225, mantén pulsado el botón Function (o Grand Piano + Function según versión) y presiona las teclas cercanas a Fa#6 o Sol6 asignadas a Fixed, Soft, Medium y Hard. En Roland como el FP-10 o FP-30X, puedes hacerlo desde su aplicación móvil oficial o manteniendo Function mientras pulsas las teclas de ajuste de Key Touch. En Casio Privia como el PX-S1100, el botón Touch Response permite alternar los tres niveles directamente o mediante la app Casio Music Space."
+      ]
+    },
+    {
+      "id": "ejercicios-para-calibrar-tu-tacto",
+      "heading": "Tres pruebas de dos minutos para saber qué curva te conviene",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dejar un ajuste fijo para siempre, dedica cinco minutos a probar las curvas con los auriculares o altavoces a un volumen cómodo. Toca una escala de Do mayor con la mano derecha empezando casi en silencio y subiendo poco a poco hasta tocar fuerte en la última nota, y luego haz el camino inverso.",
+        "Si en Medium notas que a mitad de escala ya alcanzaste el volumen máximo y no tienes margen para seguir creciendo, prueba el modo Hard. Si por el contrario sientes que debes golpear con tensión en la muñeca para que el piano suene lleno y brillante, baja temporalmente a Soft o sube un poco el volumen general del instrumento."
+      ],
+      "bullets": [
+        "Prueba de notas repetidas: toca cinco veces la misma nota intentando que cada golpe suene un poco más fuerte que el anterior.",
+        "Prueba de melodía y acompañamiento: toca un acorde suave en la izquierda y una nota cantada en la derecha; verifica si puedes separarlos con facilidad.",
+        "Prueba de volumen maestro: recuerda no bajar demasiado el volumen físico del piano si eso te obliga a golpear más fuerte las teclas."
+      ],
+      "callout": {
+        "label": "Error frecuente",
+        "text": "Muchos principiantes bajan el deslizador de volumen al mínimo por miedo a molestar y compensan golpeando las teclas con fuerza. Es mejor usar auriculares o activar la curva Soft manteniendo una técnica relajada."
+      }
+    },
+    {
+      "id": "sensibilidad-al-grabar-midi",
+      "heading": "Ajuste recomendado si conectas el piano por USB-MIDI al ordenador",
+      "level": 2,
+      "paragraphs": [
+        "Cuando conectas tu piano digital por USB a instrumentos virtuales como Keyscape, Pianoteq, Kontakt o GarageBand, la curva de sensibilidad del piano sigue afectando los datos MIDI que salen por el cable. Si notas que el piano virtual suena demasiado agresivo o apagado, revisa primero el ajuste en tu propio piano antes de tocar la mezcla.",
+        "Muchos productores prefieren dejar el piano en Medium o Hard y afinar la curva de velocidad directamente dentro del plugin virtual, donde puedes dibujar una gráfica personalizada punto por punto. Así aprovechas al máximo el rango de tus sensores sin recortar información desde el hardware."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué buscar en un piano digital si te importa el control dinámico",
+    "paragraphs": [
+      "Si estás por comprar tu primer piano digital y valoras poder ajustar la sensibilidad con precisión, fíjate en que ofrezca al menos 3 curvas reales más el modo fijo (4 o 5 niveles como en Roland FP-10 o Kawai ES120 son aún mejores). Comprueba también que cuente con mecánica contrapesada de acción martillo y triple sensor si buscas repetir notas muy rápido sin que se corte el sonido.",
+      "Complementar el piano con unos buenos auriculares de estudio y un pedal de sustain progresivo (con soporte de medio pedal) multiplica la sensación de control dinámico mucho más que cualquier efecto de reverberación artificial."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El ajuste de sensibilidad se guarda cuando apago el piano?",
+      "answer": "Depende del modelo. Algunos pianos portátiles básicos vuelven a Medium cada vez que los apagas, mientras que modelos como el Roland FP-10 o gamas medias con función Auto Memory permiten guardar tu curva preferida. Revisa el apartado de Backup o Memory en el manual."
+    },
+    {
+      "question": "¿Cambiar la sensibilidad hace que las teclas pesen menos físicamente?",
+      "answer": "No. El peso físico depende de los martillos o muelles internos de la mecánica y no se puede modificar por software. Sin embargo, al activar la curva Soft necesitarás menos fuerza para sacar volumen, dando la sensación psicológica de que el teclado responde más ligero."
+    },
+    {
+      "question": "¿Qué curva recomiendan los profesores para empezar desde cero?",
+      "answer": "La recomendación estándar es empezar en Medium (Normal). Permite desarrollar fuerza natural en los dedos y aprender la diferencia real entre tocar suave y fuerte. Solo conviene cambiar a Soft en niños muy pequeños con poca fuerza o a Hard si ya tienes mucha pegada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

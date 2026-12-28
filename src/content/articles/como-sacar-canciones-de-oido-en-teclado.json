@@ -1,0 +1,229 @@
+{
+  "id": 143,
+  "slug": "como-sacar-canciones-de-oido-en-teclado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "Cómo Sacar Canciones de Oído en el Teclado: Método en 4 Pasos",
+  "metaDescription": "Guía práctica en español sobre como sacar canciones de oido en piano: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado par",
+  "primaryKeyword": "como sacar canciones de oido en piano",
+  "secondaryKeywords": [
+    "como sacar canciones de oido en piano paso a paso",
+    "como sacar canciones de oido en piano principiantes",
+    "guia como sacar canciones de oido en piano",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"como sacar canciones de oido en piano\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 a 88 teclas",
+    "action": "Sensible / Contrapesada",
+    "polyphony": "48 – 96 voces",
+    "idealFor": "Principiantes y autodidactas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1658,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sacar canciones de oído en el teclado sin frustrarte, sigue un orden fijo de cuatro pasos: primero encuentra la nota de reposo o tonalidad central del tema; segundo, localiza la línea del bajo en tu mano izquierda; tercero, deduce si los acordes sobre ese bajo son mayores o menores; y cuarto, saca la melodía cantada con tu mano derecha por frases cortas.",
+  "comparisonTable": {
+    "caption": "Método en 4 pasos para transcribir cualquier canción pop o balada en teclado",
+    "headers": [
+      "Paso",
+      "Objetivo musical",
+      "Qué mano trabaja",
+      "Truco práctico para no atascarte"
+    ],
+    "rows": [
+      [
+        "1. Tonalidad",
+        "Encontrar la nota que suena a casa o reposo final",
+        "Cualquier dedo (registro medio)",
+        "Canta la última nota del estribillo y búscala tecla por tecla"
+      ],
+      [
+        "2. Línea de bajo",
+        "Identificar la nota más grave de cada cambio armónico",
+        "Mano izquierda",
+        "Sube una octava en la grabación si el bajo suena muy oscuro"
+      ],
+      [
+        "3. Acordes",
+        "Construir tríadas mayores o menores sobre el bajo",
+        "Mano izquierda o derecha",
+        "Usa la escala mayor de la tonalidad como mapa de 7 notas seguras"
+      ],
+      [
+        "4. Melodía",
+        "Reproducir la voz principal o riff característico",
+        "Mano derecha",
+        "Tararea frases de 2 segundos antes de tocarlas en el teclado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Muy Práctico para Entrenar el Oído",
+      "bestFor": "Principiantes que practican pop, acompañamientos y canciones de oído",
+      "priceRange": "210 – 250 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles a la pulsación",
+        "Entrada Aux In / USB Audio para tocar encima de canciones",
+        "Función Smart Chord y detector de acordes en pantalla"
+      ],
+      "pros": [
+        "La pantalla muestra el nombre exacto del acorde que estás pisando",
+        "Permite conectar móvil o PC por USB para escuchar la canción original por sus altavoces",
+        "Botón de transposición rápida si quieres probar un tema en otra tonalidad"
+      ],
+      "cons": [
+        "Teclas ligeras sin contrapeso de piano acústico",
+        "61 teclas pueden quedar justas si sacas arreglos muy amplios"
+      ],
+      "analysis": "El Yamaha PSR-E383 es una herramienta estupenda para aprender a sacar canciones de oído porque su pantalla identifica en tiempo real qué acorde estás tocando. Si pruebas una tríada y no sabes exactamente qué inversión es, el teclado te da la respuesta visual al instante. Además, su interfaz de audio USB permite reproducir canciones desde el teléfono directamente en los altavoces del teclado para comparar tu afinación y tus acordes sin cables extra.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Sonido de Piano Realista para Transcribir",
+      "bestFor": "Estudiantes que prefieren tacto contrapesado y afinación clara en registros graves",
+      "priceRange": "390 – 450 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard",
+        "Motor SuperNATURAL Piano con graves definidos",
+        "Bluetooth MIDI y salida de auriculares"
+      ],
+      "pros": [
+        "Registro grave muy limpio para distinguir notas de bajo sin confusión",
+        "88 teclas completas para cubrir desde bajos profundos hasta melodías agudas",
+        "Buen equilibrio dinámico al acompañar canciones lentas"
+      ],
+      "cons": [
+        "No tiene pantalla integrada para mostrar nombres de acordes",
+        "Carece de entrada Aux In analógica para mezclar música externa sin app"
+      ],
+      "analysis": "Cuando intentas sacar los bajos de una balada o un tema de rock en un teclado barato, las notas graves suelen sonar turbias y cuesta distinguir si es un Fa o un Sol. El Roland FP-10 resuelve ese problema gracias a la claridad de su muestreo en el registro grave y a sus 88 teclas completas. Es ideal si quieres desarrollar el oído directamente sobre un tacto de piano serio y conectar tus auriculares para aislar cada intervalo.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-oido-absoluto-piano",
+      "heading": "Por qué no necesitas oído absoluto para sacar canciones",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente abandona antes de empezar porque cree que sacar canciones de oído requiere un don innato llamado oído absoluto, que consiste en reconocer una nota aislada sin ninguna referencia. En realidad, la inmensa mayoría de músicos profesionales trabaja con oído relativo: la capacidad de medir la distancia entre una nota y otra.",
+        "Tu teclado ya está afinado y tiene todas las notas ordenadas de grave a agudo delante de ti. Solo necesitas encontrar una primera nota de referencia y usar tu voz y tus dedos para comprobar si la siguiente nota sube o baja, y cuánto se mueve."
+      ],
+      "bullets": [
+        "El oído relativo se entrena con práctica diaria de 10 minutos, igual que leer.",
+        "Cantar o tararear la nota en voz alta acelera muchísimo la búsqueda en las teclas.",
+        "No intentes adivinar acordes complejos de golpe: empieza siempre por una sola nota."
+      ]
+    },
+    {
+      "id": "paso-1-encontrar-tonalidad",
+      "heading": "Paso 1: encuentra la tonalidad y la nota de reposo",
+      "level": 2,
+      "paragraphs": [
+        "Pon la canción que quieres sacar y escucha el estribillo. Casi todas las canciones populares tienen una nota que transmite sensación de cierre, descanso o hogar al terminar una frase musical. Si detienes la música justo al final del estribillo, esa nota suele quedar flotando en tu cabeza.",
+        "Tararea esa nota y ve tocando suavemente las teclas del registro central del teclado hasta dar con la que funde exactamente con tu voz. Una vez que la tienes, ya conoces probablemente la tónica de la canción. Si esa nota es, por ejemplo, Sol, es muy probable que la mayoría de notas de la melodía y los acordes pertenezcan a la escala de Sol mayor o Sol menor."
+      ],
+      "bullets": [
+        "Prueba primero las 12 notas dentro de una sola octava central.",
+        "Cuando des con la tecla correcta, sentirás que desaparece el choque sonoro.",
+        "Anota esa nota en un papel; será tu brújula durante toda la canción."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Si te cuesta oír la nota final, busca una versión acústica o en piano de esa misma canción en YouTube para entrenar el primer intento."
+      }
+    },
+    {
+      "id": "paso-2-sacar-linea-de-bajo",
+      "heading": "Paso 2: localiza el bajo antes que los acordes completos",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual de los principiantes es intentar copiar el acorde completo de la guitarra o del piano original desde el primer segundo. Los acordes tienen varias notas superpuestas y confunden al oído inexperto. En cambio, el bajo suele tocar una sola nota grave en cada cambio armónico.",
+        "Céntrate únicamente en el instrumento más grave de la mezcla (bajo eléctrico, sintetizador o mano izquierda del piano) durante los primeros cuatro compases. Saca esas cuatro notas con un solo dedo de tu mano izquierda. Verás que en el 80 % de la música pop, rock y latina se repiten patrones muy parecidos entre sí."
+      ],
+      "bullets": [
+        "Trabaja en bucles de 4 u 8 compases, nunca toda la canción seguida.",
+        "Si escuchas la canción con altavoces pequeños de móvil, ponte auriculares para oír el bajo.",
+        "Comprueba si el bajo se mueve por pasos cercanos o da saltos grandes (cuartas y quintas)."
+      ]
+    },
+    {
+      "id": "paso-3-construir-acordes-mayores-menores",
+      "heading": "Paso 3: convierte cada nota del bajo en un acorde mayor o menor",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que tienes la secuencia de cuatro notas en el bajo, el siguiente paso es probar qué acorde encaja encima de cada una. Para empezar, solo necesitas dominar dos colores básicos: la tríada mayor (alegre, brillante) y la tríada menor (melancólica, seria).",
+        "Por ejemplo, si la nota del bajo es Do, prueba primero Do mayor (Do - Mi - Sol) mientras suena la grabación. Si chirría una nota, prueba Do menor (Do - Mi♭ - Sol). A medida que repitas este proceso, tu oído empezará a reconocer de inmediato cuándo falta una nota brillante o una oscura sin tener que probar al azar."
+      ],
+      "bullets": [
+        "Usa la regla de la escala mayor: en cualquier tono mayor, los acordes I, IV y V suelen ser mayores.",
+        "Los acordes II, III y VI dentro de la misma escala suelen ser menores.",
+        "Cuando un acorde suene casi bien pero con tensión extra, prueba añadir la séptima menor."
+      ]
+    },
+    {
+      "id": "paso-4-melodia-y-ejercicios-diarios",
+      "heading": "Paso 4: saca la melodía por frases cortas y consolida el oído",
+      "level": 2,
+      "paragraphs": [
+        "Con la base armónica resuelta, toca los acordes suavemente con la mano izquierda y busca la melodía principal con la derecha. Divide la estrofa en frases de dos o tres segundos, memoriza el dibujo rítmico y pregúntate siempre si la siguiente nota sube, baja o se repite respecto a la anterior.",
+        "Para progresar rápido, elige canciones sencillas con cuatro acordes repetitivos (como baladas pop o clásicos de los años 80 y 90) antes de lanzarte a temas de jazz o soul. Dedicar diez minutos antes de tu práctica habitual a sacar un estribillo corto transforma tu soltura frente al teclado en cuestión de semanas."
+      ],
+      "bullets": [
+        "Empieza por canciones lentas entre 70 y 95 BPM para tener tiempo de reacción.",
+        "Utiliza herramientas que bajen la velocidad del audio sin cambiar la afinación si un pasaje es rápido.",
+        "Toca la melodía y el bajo a la vez antes de rellenar los acordes completos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué funciones del teclado ayudan a entrenar el oído",
+    "paragraphs": [
+      "No necesitas un sintetizador caro para sacar canciones de oído; un teclado limpio con buen sonido de piano eléctrico o acústico y salida de auriculares es suficiente. Sin embargo, contar con entrada de audio auxiliar o USB Audio facilita mucho tocar encima de la canción original escuchando todo mezclado por tus audífonos.",
+      "También resulta útil un botón de transposición (Transpose) para comprobar rápidamente cómo suena una progresión en otra tonalidad más cómoda de tocar, aunque conviene practicar en varias tonalidades reales para no depender siempre de las teclas blancas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo se tarda en aprender a sacar canciones de oído en el piano?",
+      "answer": "Con diez o quince minutos diarios siguiendo un método ordenado, la mayoría de estudiantes consigue sacar melodías sencillas y progresiones de tres o cuatro acordes en unas cuatro a ocho semanas. La clave es no saltar a canciones con modulaciones complejas el primer día."
+    },
+    {
+      "question": "¿Qué hago si la canción está en una tonalidad con muchos sostenidos o bemoles?",
+      "answer": "Puedes sacarla primero en su tono original buscando el bajo nota a nota, o bien usar el botón de transposición de tu teclado para estudiarla en Do mayor o La menor al principio. Eso sí, intenta volver poco a poco a la tonalidad real para entrenar la mano en teclas negras."
+    },
+    {
+      "question": "¿Es mejor empezar sacando música clásica o canciones pop de oído?",
+      "answer": "Es mucho más práctico empezar con música pop, rock acústico, bandas sonoras sencillas o baladas, porque mantienen una estructura armónica repetitiva de cuatro acordes por sección. La música clásica cambia de armonía casi en cada compás y exige un oído más entrenado."
+    },
+    {
+      "question": "¿Sirven las aplicaciones de reconocimiento de acordes para aprender?",
+      "answer": "Pueden servir como comprobación final después de haberlo intentado tú mismo, pero si miras los acordes en una app desde el principio no entrenas el oído. Úsalas solo para verificar las partes donde realmente te hayas quedado atascado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

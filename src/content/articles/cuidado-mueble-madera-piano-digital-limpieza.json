@@ -1,0 +1,236 @@
+{
+  "id": 276,
+  "slug": "cuidado-mueble-madera-piano-digital-limpieza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-mueble",
+  "title": "Cómo Limpiar el Mueble de Madera o Lacado de tu Piano sin Rayarlo",
+  "metaDescription": "Guía práctica en español sobre limpiar mueble piano digital madera: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para ",
+  "primaryKeyword": "limpiar mueble piano digital madera",
+  "secondaryKeywords": [
+    "limpiar mueble piano digital madera paso a paso",
+    "limpiar mueble piano digital madera principiantes",
+    "guia limpiar mueble piano digital madera",
+    "consejos pianos digitales mueble"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"limpiar mueble piano digital madera\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha Arius YDP-145",
+    "Roland RP107"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "Mueble vertical doméstico",
+    "polyphony": "192 a 256 voces",
+    "idealFor": "Hogares y mantenimiento anual"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "10 min de lectura",
+  "wordCount": 1897,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar el mueble de un piano digital de madera o acabado satinado sin rayarlo, retira primero el polvo suelto con un plumero suave o microfibra seca y pasa después una bayeta de microfibra ligeramente humedecida en agua destilada, secando al instante en el sentido de la veta. Evita alcohol, amoníaco, ceras con silicona y limpiacristales, que opacan los acabados mate y deterioran el lacado.",
+  "comparisonTable": {
+    "caption": "Productos seguros vs. prohibidos según el acabado del piano digital",
+    "headers": [
+      "Zona / Acabado",
+      "Método seguro recomendado",
+      "Productos a evitar siempre",
+      "Frecuencia ideal"
+    ],
+    "rows": [
+      [
+        "Mueble mate / palisandro / nogal",
+        "Microfibra seca o apenas húmeda con agua destilada",
+        "Ceras con silicona, aceites, sprays multiusos",
+        "1 vez por semana"
+      ],
+      [
+        "Mueble negro pulido (lacado espejo)",
+        "Plumero antiestático + pulidor específico de piano",
+        "Papel de cocina, trapos secos con polvo, alcohol",
+        "Cada 1-2 semanas con mucho tacto"
+      ],
+      [
+        "Teclas blancas y negras (plástico / marfil sintético)",
+        "Paño suave húmedo con gota de jabón neutro",
+        "Alcohol isopropílico, acetona, lejía o gel hidroalcohólico",
+        "Cada 2 semanas o tras uso intenso"
+      ],
+      [
+        "Pedales metálicos (latón o cromo)",
+        "Paño seco limpio o limpiametales muy suave sin tocar madera",
+        "Estropajos abrasivos o líquidos ácidos",
+        "1 vez al mes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha Arius YDP-145",
+      "badge": "Mueble Clásico Satinado",
+      "bestFor": "Salones familiares que buscan mueble elegante mate fácil de mantener sin huellas",
+      "priceRange": "950 – 1,090 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHS con teclas negras mate",
+        "Mueble compacto en negro, palisandro o blanco mate",
+        "Tapa deslizante protectora contra el polvo"
+      ],
+      "pros": [
+        "Acabado satinado muy sufrido que disimula huellas y microrrayas diarias",
+        "Tapa deslizante rígida integrada que protege las teclas cuando no tocas",
+        "Sonido de piano de cola Yamaha CFX con 192 voces de polifonía"
+      ],
+      "cons": [
+        "Los paneles laterales de laminado son sensibles a golpes en mudanzas",
+        "El atril trasero requiere pasar un paño fino por las ranuras"
+      ],
+      "analysis": "El Yamaha Arius YDP-145 es uno de los pianos digitales de mueble más agradecidos en el mantenimiento doméstico. Sus acabados en negro mate, palisandro oscuro y blanco satinado utilizan un revestimiento vinílico de alta densidad sobre madera MDF que no atrapa huellas dactilares como ocurre en los pianos lacados de brillo espejo. Para conservarlo como el primer día basta con cerrar su tapa deslizante tras cada sesión y pasar un paño de microfibra limpio semanalmente. Si aparecen marcas de dedos cerca de los botones de control, un paño apenas humedecido con agua destilada devuelve el tono uniforme al instante.",
+      "queryES": "Yamaha Arius YDP-145 piano digital",
+      "queryUS": "Yamaha Arius YDP-145 digital piano"
+    },
+    {
+      "name": "Roland RP107",
+      "badge": "Diseño Robusto Doméstico",
+      "bestFor": "Estudiantes que buscan acción PHA-4 Standard y mueble compacto resistente",
+      "priceRange": "940 – 1,080 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard con tacto marfil",
+        "256 voces de polifonía y motor SuperNATURAL",
+        "Mueble vertical negro mate con tapa integrada"
+      ],
+      "pros": [
+        "Teclas con textura absorbente tipo marfil muy cómoda al tacto",
+        "Chasis sólido con tres pedales metálicos bien integrados",
+        "Conectividad Bluetooth Audio y MIDI para estudiar sin cables"
+      ],
+      "cons": [
+        "La textura porosa de las teclas blancas retiene algo más de grasa si tocas sin lavar manos",
+        "Disponible principalmente en acabado negro mate estándar"
+      ],
+      "analysis": "El Roland RP107 combina un mueble vertical sobrio con el reconocido teclado PHA-4 Standard, cuya superficie imita el tacto ligeramente poroso del marfil y el ébano. Precisamente por esa microtextura antideslizante, conviene lavarse las manos antes de estudiar y limpiar el teclado con un paño de microfibra suavemente humedecido cada quince días, sin usar nunca alcohol ni toallitas desinfectantes que resecarían o alisarían el acabado. Su mueble negro mate resiste bien el roce cotidiano y agradece una limpieza ligera en seco antes de humedecer.",
+      "queryES": "Roland RP107 piano digital mueble",
+      "queryUS": "Roland RP107 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "materiales-mueble-piano-digital",
+      "heading": "Qué material tiene realmente el mueble de tu piano digital",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar cualquier producto, conviene saber que la inmensa mayoría de pianos digitales domésticos (como las series Arius, Clavinova de entrada, Roland RP o Kawai KDP) no están barnizados como un violín antiguo ni hechos de madera maciza sin tratar. Suelen fabricarse con tableros de madera MDF recubiertos por un laminado vinílico texturizado mate o por un lacado poliuretánico de alto brillo.",
+        "Esta diferencia es clave: un laminado mate no necesita ceras nutritivas ni aceites para madera (como Pronto o aceite de teca). De hecho, aplicar cera sobre un mueble mate crea manchas aceitosas desiguales muy difíciles de retirar. Por su parte, los acabados negro pulido o blanco brillo espejo se comportan casi como la pintura de un coche: cualquier mota de polvo arrastrada en seco deja microrrayas circulares visibles a contraluz."
+      ],
+      "bullets": [
+        "Acabado mate o satinado (palisandro, nogal, negro/blanco mate): requiere solo microfibra limpia y agua destilada.",
+        "Acabado lacado alto brillo (Polished Ebony): exige primero retirar el polvo sin frotar y luego usar un paño específico para lacas.",
+        "Panel de botones y pantalla: nunca rocíes líquidos directamente sobre el teclado ni cerca de las rejillas de altavoces."
+      ],
+      "callout": {
+        "label": "Regla básica de seguridad",
+        "text": "Desenchufa el piano de la corriente antes de limpiarlo con un paño húmedo y aplica siempre el líquido sobre la bayeta, jamás directamente sobre el mueble."
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-sin-rayar",
+      "heading": "Protocolo paso a paso para limpiar el mueble sin dejar marcas",
+      "level": 2,
+      "paragraphs": [
+        "La causa número uno de arañazos en pianos domésticos no es un golpe, sino frotar el polvo acumulado con un trapo seco o papel de cocina. Las partículas minerales del polvo doméstico actúan como una lija fina cuando se presionan contra el lacado.",
+        "Sigue siempre un orden en tres fases: primero retira las partículas sueltas sin presión; segundo limpia la suciedad adherida con humedad mínima; y tercero seca de inmediato para evitar cercos de cal o humedad en las juntas del tablero."
+      ],
+      "bullets": [
+        "Paso 1 (En seco sin presión): pasa un plumero atrapapolvo suave o brocha de pelo natural por toda la superficie, incluyendo las esquinas del atril y la tapa.",
+        "Paso 2 (Limpieza húmeda): humedece ligeramente una bayeta de microfibra de pelo corto con agua destilada (escurrida hasta que no gotee) y deslízala en líneas rectas siguiendo la veta.",
+        "Paso 3 (Secado inmediato): pasa una segunda microfibra completamente seca y limpia para eliminar cualquier rastro de humedad.",
+        "Paso 4 (Solo en lacado brillo): si quedan huellas grasas, usa una gota de limpiador específico para pianos lacados (como Cory Key-Brite o MusicNomad) sobre microfibra nueva."
+      ]
+    },
+    {
+      "id": "como-limpiar-teclas-y-pedales",
+      "heading": "Cómo limpiar las teclas (plástico o marfil sintético) y los pedales",
+      "level": 2,
+      "paragraphs": [
+        "Las teclas acumulan grasa natural de los dedos, sudor y restos de crema de manos. En los teclados con acabado marfil sintético (matte ivory feel), esta suciedad oscurece ligeramente la zona central de las teclas más usadas si pasan meses sin limpiarse.",
+        "Nunca utilices alcohol isopropílico, gel desinfectante ni toallitas multiusos sobre las teclas: el alcohol reseca el plástico ABS, vuelve quebradizas las piezas con el tiempo y puede borrar la textura mate antideslizante o agrietar el recubrimiento acrílico. Basta con un paño suave ligeramente humedecido en agua con una gota minúscula de jabón neutro lavavajillas, pasando siempre de atrás hacia delante (desde la madera hacia ti) para que no se cuele líquido entre las rendijas."
+      ],
+      "bullets": [
+        "Limpia tecla por tecla en dirección vertical (hacia el frente), nunca de lado a lado.",
+        "Seca enseguida con otro paño limpio antes de cerrar la tapa del teclado.",
+        "Para los pedales metálicos, frota con un paño seco; si tienen manchas de óxido superficial en latón, protege primero la madera inferior con cartón."
+      ],
+      "callout": {
+        "label": "Hábito preventivo",
+        "text": "Lavarse y secarse bien las manos antes de tocar reduce en un 80 % la necesidad de limpiar las teclas y evita que el acabado mate se vuelva brillante por desgaste."
+      }
+    },
+    {
+      "id": "ubicacion-sol-humedad-y-objetos",
+      "heading": "Ubicación en casa: sol directo, radiadores y objetos encima del piano",
+      "level": 2,
+      "paragraphs": [
+        "Un buen mantenimiento no depende solo de la limpieza, sino de dónde colocas el instrumento. Aunque un piano digital no se desafina por cambios de temperatura como uno acústico, su mueble de madera laminada y su electrónica interna sufren si reciben calor extremo o radiación solar directa durante horas.",
+        "Evita situar el piano pegado a un radiador o justo debajo de una ventana orientada al sur sin cortinas: el sol decolora los acabados en palisandro o blanco y puede deformar ligeramente la tapa superior con los años. También es muy recomendable evitar colocar jarrones con agua, velas o tazas de café sobre el mueble; un descuido mínimo puede hinchar el tablero MDF de forma irreversible o dañar la placa base."
+      ],
+      "bullets": [
+        "Mantén al menos 50 cm de separación respecto a estufas, radiadores o salidas de aire acondicionado.",
+        "Usa un paño o funda transpirable si el piano no tiene tapa deslizante rígida.",
+        "Si colocas un metrónomo mecánico o lámpara encima, pon debajo una base de fieltro suave para no marcar el acabado."
+      ]
+    },
+    {
+      "id": "errores-que-arruinan-el-acabado",
+      "heading": "Cinco errores frecuentes que estropean el mueble de tu piano",
+      "level": 2,
+      "paragraphs": [
+        "Muchas marcas permanentes en pianos seminuevos provienen de intentar darles brillo con productos pensados para otros muebles del hogar. Los muebles de salón barnizados al aceite toleran ceras, pero los laminados y lacados modernos reaccionan mal ante disolventes suaves.",
+        "Repasar esta lista de errores comunes te ayudará a evitar daños estéticos costosos si algún día decides vender tu piano digital para subir de gama."
+      ],
+      "bullets": [
+        "Usar servilletas o papel de cocina: sus fibras de celulosa son ásperas y rayan el negro lacado.",
+        "Aplicar limpiacristales con amoníaco: ataca los plásticos de las teclas y deja velos blanquecinos en el mueble.",
+        "Dejar la tapa abierta toda la semana: facilita la entrada de polvo y pelos en los sensores de goma bajo las teclas.",
+        "Frotar en círculos sobre acabado veta madera: rompe la uniformidad óptica del satinado.",
+        "Usar plumero sucio: reutilizar una bayeta que limpió otras mesas traslada arena microscópica al piano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit básico de limpieza conviene tener junto al piano",
+    "paragraphs": [
+      "No necesitas gastar dinero en kits caros llenos de botes que apenas usarás. Lo más efectivo y seguro es guardar en la banqueta del piano dos bayetas de microfibra ultrafina exclusivas para el instrumento (una para quitar el polvo en seco y otra para pasar ligeramente húmeda), junto con un bote pequeño de agua destilada si el agua del grifo en tu ciudad tiene mucha cal.",
+      "Solo en el caso de tener un piano negro pulido (lacado espejo) merece la pena invertir en un limpiador específico sin siliconas ni ceras formulado para instrumentos musicales. Y si estás buscando comprar tu primer piano digital de mueble y quieres olvidarte de huellas constantes, los acabados mate como los del Yamaha Arius YDP-145 o el Roland RP107 son la opción más práctica para el día a día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar limpiamuebles tipo Pronto o cera para madera en mi piano digital?",
+      "answer": "No es recomendable. La mayoría de los pianos digitales usan laminados vinílicos mate o lacados sintéticos que no absorben la cera. Los sprays con silicona dejan una película grasienta que atrae más polvo, crea reflejos desiguales y puede resultar resbaladiza si cae sobre las teclas."
+    },
+    {
+      "question": "¿Cómo quito una mancha pegajosa o de huellas rebeldes en las teclas?",
+      "answer": "Humedece la esquina de un paño de microfibra suave con agua tibia y una gota mínima de jabón neutro líquido. Frota suavemente la tecla afectada de atrás hacia delante sin empapar las rendijas laterales y seca de inmediato con un paño limpio y seco."
+    },
+    {
+      "question": "¿Es malo limpiar el teclado con toallitas desinfectantes o alcohol?",
+      "answer": "Sí, conviene evitarlos por completo. El alcohol isopropílico, el etanol y los desinfectantes agresivos resecan el plástico ABS de las teclas, pueden provocar microfisuras con el paso de los meses y deterioran la textura rugosa de los teclados con acabado marfil sintético."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene limpiar un piano digital en casa?",
+      "answer": "Si mantienes la tapa cerrada o usas una funda cuando no tocas, basta con pasar una microfibra seca por el mueble una vez a la semana y limpiar las teclas ligeramente cada dos semanas. En casas con mascotas o ventanas muy abiertas, conviene retirar el polvo dos veces por semana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-mueble-casa",
+    "yamaha-arius-ydp-145",
+    "roland-rp107",
+    "donner-ddp-80"
+  ]
+}

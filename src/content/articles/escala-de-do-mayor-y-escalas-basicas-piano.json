@@ -1,0 +1,243 @@
+{
+  "id": 116,
+  "slug": "escala-de-do-mayor-y-escalas-basicas-piano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "Escalas Mayores y Menores en Piano: Orden Recomendado para Aprender",
+  "metaDescription": "Guía práctica en español sobre escalas basicas piano principiantes: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado.",
+  "primaryKeyword": "escalas basicas piano principiantes",
+  "secondaryKeywords": [
+    "escalas basicas piano principiantes paso a paso",
+    "escalas basicas piano principiantes principiantes",
+    "guia escalas basicas piano principiantes",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"escalas basicas piano principiantes\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 a 88 teclas tamaño estándar",
+    "action": "Sensible al tacto o contrapesada",
+    "polyphony": "48 a 96 voces",
+    "idealFor": "Principiantes aprendiendo tonalidades y armonía básica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1625,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para aprender las escalas básicas en piano sin abrumarte, empieza por Do mayor (solo teclas blancas), sigue con su relativa La menor natural y después añade progresivamente las escalas con una o dos alteraciones: Sol mayor, Fa mayor y Re mayor. Este orden lógico te permite dominar primero la digitación y el paso del pulgar antes de enfrentarte a múltiples teclas negras.",
+  "comparisonTable": {
+    "caption": "Las 6 primeras escalas esenciales para principiantes en orden progresivo de estudio",
+    "headers": [
+      "Orden",
+      "Escala",
+      "Teclas negras (alteraciones)",
+      "Notas de la escala"
+    ],
+    "rows": [
+      [
+        "1",
+        "Do mayor",
+        "Ninguna (0)",
+        "Do - Re - Mi - Fa - Sol - La - Si - Do"
+      ],
+      [
+        "2",
+        "La menor natural",
+        "Ninguna (0)",
+        "La - Si - Do - Re - Mi - Fa - Sol - La"
+      ],
+      [
+        "3",
+        "Sol mayor",
+        "1 sostenido (Fa#)",
+        "Sol - La - Si - Do - Re - Mi - Fa# - Sol"
+      ],
+      [
+        "4",
+        "Mi menor natural",
+        "1 sostenido (Fa#)",
+        "Mi - Fa# - Sol - La - Si - Do - Re - Mi"
+      ],
+      [
+        "5",
+        "Fa mayor",
+        "1 bemol (Sib)",
+        "Fa - Sol - La - Sib - Do - Re - Mi - Fa"
+      ],
+      [
+        "6",
+        "Re mayor",
+        "2 sostenidos (Fa#, Do#)",
+        "Re - Mi - Fa# - Sol - La - Si - Do# - Re"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Ideal para empezar",
+      "bestFor": "Practicar escalas básicas con metrónomo y acompañamiento rítmico en 61 teclas",
+      "priceRange": "210 – 250 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles al tacto de tamaño estándar",
+        "Metrónomo integrado y 260 estilos de acompañamiento",
+        "Función Smart Chord y lecciones paso a paso",
+        "Puerto USB audio/MIDI"
+      ],
+      "pros": [
+        "Teclas sensibles para trabajar dinámicas en cada escala",
+        "Puedes poner una base de batería suave mientras practicas escalas",
+        "Muy ligero y fácil de usar desde el primer día"
+      ],
+      "cons": [
+        "Teclas sin contrapeso de martillo",
+        "61 teclas limitan escalas de 4 octavas completas"
+      ],
+      "analysis": "Aprender escalas resulta mucho más ameno cuando no se siente como un ejercicio mecánico aburrido. Con el Yamaha PSR-E383 puedes activar una base rítmica sencilla a 70 bpm y tocar tus escalas de Do mayor o Sol mayor encima como si improvisaras con una banda. Sus 61 teclas sensibles al tacto tienen el ancho estándar de un piano real, así que la memoria espacial que desarrolles entre teclas blancas y negras te servirá exactamente igual cuando pases a un piano de 88 teclas.",
+      "queryES": "Yamaha PSR-E383 teclado musical",
+      "queryUS": "Yamaha PSR-E383 61 key portable keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Mejor para técnica y oído",
+      "bestFor": "Estudiantes que quieren trabajar escalas en 88 teclas contrapesadas reales",
+      "priceRange": "390 – 450 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard con escape",
+        "Polifonía de 96 voces y sonido SuperNATURAL Piano",
+        "Bluetooth MIDI y puerto USB",
+        "Modo Twin Piano para estudiar con profesor o en pareja"
+      ],
+      "pros": [
+        "Contrapeso real de martillo graduado para fortalecer todos los dedos",
+        "Rango completo de 88 teclas para escalas a dos manos en varias octavas",
+        "Bluetooth MIDI compatible con apps de teoría y oído"
+      ],
+      "cons": [
+        "Más pesado (12,3 kg) que un teclado portátil de 61 teclas",
+        "Altavoces orientados hacia abajo pensados para estudio cercano"
+      ],
+      "analysis": "Si quieres tomar en serio el estudio de las escalas mayores y menores, el Roland FP-10 te da un rango completo de 88 teclas con el mecanismo PHA-4 Standard. Al tener teclas contrapesadas y textura marfil mate, notarás al instante la diferencia de altura y peso al pasar de una tecla blanca a un sostenido o bemol, desarrollando una técnica sólida y limpia en todas las tonalidades.",
+      "queryES": "Roland FP-10 piano digital 88 teclas",
+      "queryUS": "Roland FP-10 88 key weighted digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-formula-universal-de-toda-escala-mayor",
+      "heading": "La fórmula secreta de tonos y semitonos para construir cualquier escala mayor",
+      "level": 2,
+      "paragraphs": [
+        "Memorizar escalas de memoria sin entender cómo se forman es el camino más rápido para olvidarlas. En realidad, todas las escalas mayores del mundo obedecen exactamente la misma regla de distancias entre notas: Tono - Tono - Semitono - Tono - Tono - Tono - Semitono (T-T-S-T-T-T-S).",
+        "Un semitono es la distancia más corta en el teclado: pasar de una tecla a la inmediatamente contigua (sin importar si es blanca o negra, como de Mi a Fa o de Sol a Sol#). Un tono equivale a sumar dos semitonos, es decir, dejar una tecla en medio. Si aplicas esta fórmula empezando en Do, salen de forma natural solo teclas blancas; si la aplicas desde Sol, te obliga a subir el Fa a Fa# para mantener la distancia."
+      ],
+      "bullets": [
+        "Fórmula Mayor: Tono - Tono - Semitono - Tono - Tono - Tono - Semitono.",
+        "Fórmula Menor Natural: Tono - Semitono - Tono - Tono - Semitono - Tono - Tono.",
+        "Entre Mi-Fa y Si-Do ya existe un semitono natural sin tecla negra en medio."
+      ],
+      "callout": {
+        "label": "Truco visual en el teclado",
+        "text": "Todas las escalas mayores tienen exactamente el mismo 'dibujo sonoro' aunque cambie la combinación de teclas blancas y negras. Si una nota suena rara al oído, revisa si te saltaste un semitono."
+      }
+    },
+    {
+      "id": "por-que-empezar-por-do-mayor-y-la-menor",
+      "heading": "Paso 1: Domina Do mayor y La menor antes de tocar teclas negras",
+      "level": 2,
+      "paragraphs": [
+        "La escala de Do mayor (Do-Re-Mi-Fa-Sol-La-Si-Do) es el punto de partida universal porque utiliza exclusivamente teclas blancas. Esto te libera de tener que pensar en sostenidos o bemoles y te permite concentrar el 100 % de tu atención en la postura de la mano, la curvatura de los dedos y el paso del pulgar.",
+        "Justo después, sin añadir ninguna tecla negra nueva, pasa a su escala relativa menor: La menor natural (La-Si-Do-Re-Mi-Fa-Sol-La). Usa exactamente las mismas siete teclas blancas, pero al empezar y terminar en La cambia por completo el color emocional, sonando más melancólica. Incluso comparten la misma digitación básica (1-2-3-1-2-3-4-5 en la derecha)."
+      ],
+      "bullets": [
+        "Do mayor suena luminosa, abierta y estable.",
+        "La menor natural suena introspectiva y melancólica usando las mismas teclas.",
+        "Practica ambas primero a manos separadas en una octava y luego en dos."
+      ]
+    },
+    {
+      "id": "escalas-con-una-y-dos-alteraciones",
+      "heading": "Paso 2: Sol mayor, Fa mayor y Re mayor (primeras teclas negras)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando Do mayor y La menor te salgan fluidas a tempo lento, es el momento de introducir la primera tecla negra. Empieza por Sol mayor, que solo añade Fa# (sostenido) justo antes de volver a Sol, manteniendo la misma digitación estándar que Do mayor. Su relativa menor es Mi menor (también con Fa#).",
+        "Después llega Fa mayor (que cambia Si por Sib). Aquí aparece un detalle importante en la mano derecha: como Sib es tecla negra y no conviene poner el pulgar en ella, la digitación cambia a 1-2-3-4 - 1-2-3-4 (el pulgar pasa debajo del dedo 4 en Do). Por último, Re mayor introduce dos sostenidos (Fa# y Do#), que resultan muy cómodos porque encajan bajo los dedos largos 3 y 4."
+      ],
+      "bullets": [
+        "Sol mayor: 1 sostenido (Fa#). Digitación derecha: 1-2-3-1-2-3-4-5.",
+        "Fa mayor: 1 bemol (Sib). Digitación derecha especial: 1-2-3-4-1-2-3-4.",
+        "Re mayor: 2 sostenidos (Fa#, Do#). Digitación derecha: 1-2-3-1-2-3-4-5."
+      ]
+    },
+    {
+      "id": "como-estudiar-escalas-sin-aburrirte",
+      "heading": "Cómo practicar las escalas en 10 minutos para que sirvan al tocar canciones",
+      "level": 2,
+      "paragraphs": [
+        "Tocar escalas arriba y abajo como un robot no sirve de mucho si no las conectas con la música real. El objetivo de estudiar una escala no es la velocidad pura, sino conocer el mapa de notas seguras de una canción y entrenar la igualdad sonora de tus dedos.",
+        "Una forma muy práctica de estudiar es dedicar 5 minutos al metrónomo lento (60–70 bpm) cuidando el sonido ligado, y otros 5 minutos a improvisar melodías cortas con la mano derecha usando solo las notas de esa escala mientras la izquierda mantiene un acorde largo."
+      ],
+      "bullets": [
+        "Canta o di en voz alta el nombre de cada nota mientras la tocas.",
+        "Juega con dinámicas: sube la escala crescendo (de suave a fuerte) y bájala diminuendo.",
+        "Forma los acordes básicos (tríadas) usando las notas 1, 3 y 5 de la escala que estés estudiando."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Antes de aprender las 12 escalas mayores de golpe, aprende las 5 primeras (Do, Sol, Re, La, Fa) y busca canciones reales que estén en esas tonalidades. Así fijarás cada mapa mental para siempre."
+      }
+    },
+    {
+      "id": "errores-tipicos-con-las-primeras-escalas",
+      "heading": "Errores habituales que frenan tu progreso con las escalas",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es intentar correr antes de controlar la digitación. Si te equivocas de dedo en el paso del pulgar por ir demasiado rápido, tu cerebro memorizará el error en lugar de la secuencia correcta. Toca siempre a una velocidad donde puedas pensar cada dedo antes de bajarlo.",
+        "Otro error frecuente es mirar el teclado todo el tiempo cuando empiezas con teclas negras. Intenta sentir con las yemas de los dedos la posición elevada de los grupos de dos y tres teclas negras antes de pulsarlas: esa referencia táctil es tu mejor brújula sobre el piano."
+      ],
+      "bullets": [
+        "No cambies la digitación de un día para otro: respeta siempre los mismos números de dedo.",
+        "Mantén los dedos cerca de las teclas sin levantarlos en exceso al soltar.",
+        "Estudia en sesiones cortas diarias (10 minutos) en lugar de una maratón semanal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué teclado te ayuda más a dominar tus primeras escalas",
+    "paragraphs": [
+      "Para trabajar escalas con soltura necesitas teclas de tamaño estándar y sensibilidad a la pulsación. El Yamaha PSR-E383 es perfecto para empezar con presupuestos ajustados gracias a su metrónomo y bases rítmicas.",
+      "Si buscas desarrollar fuerza real en los dedos y estudiar escalas en varias octavas a dos manos, el Roland FP-10 de 88 teclas contrapesadas te ofrecerá la respuesta más cercana a un piano acústico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué la escala de Do mayor no tiene teclas negras?",
+      "answer": "Porque la disposición natural de las teclas blancas del piano (con semitonos naturales entre Mi-Fa y Si-Do) coincide exactamente con la fórmula de la escala mayor (Tono-Tono-Semitono-Tono-Tono-Tono-Semitono) cuando empiezas desde la nota Do."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre escala menor natural, armónica y melódica?",
+      "answer": "La menor natural sigue las alteraciones de su relativa mayor sin cambios. La menor armónica sube un semitono el séptimo grado (por ejemplo, Sol# en La menor) para dar más tensión al acorde final, y la menor melódica sube sexto y séptimo grado al subir."
+    },
+    {
+      "question": "¿Cuántas escalas debo saber para tocar música pop o moderna?",
+      "answer": "Con dominar Do mayor, Sol mayor, Fa mayor, Re mayor y sus relativas menores (La menor, Mi menor, Re menor, Si menor) ya cubrirás la gran mayoría de canciones populares, baladas y repertorio moderno para principiantes e intermedios."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

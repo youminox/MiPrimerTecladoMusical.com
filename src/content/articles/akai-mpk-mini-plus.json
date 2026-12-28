@@ -1,0 +1,238 @@
+{
+  "id": 131,
+  "slug": "akai-mpk-mini-plus",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "controladores-midi-usb",
+  "title": "Akai MPK Mini Plus: 37 Teclas, Secuenciador y Pads MPC",
+  "metaDescription": "Análisis a fondo de Akai MPK Mini Plus: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "akai mpk mini plus opiniones",
+  "secondaryKeywords": [
+    "akai mpk mini plus opiniones amazon",
+    "akai mpk mini plus opiniones precio",
+    "akai mpk mini plus opiniones calidad precio",
+    "akai mpk mini plus",
+    "akai mpk mini mk3"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"akai mpk mini plus opiniones\" evaluando Akai MPK Mini Plus, Akai MPK Mini MK3, Arturia KeyStep 37 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Akai MPK Mini Plus",
+    "Akai MPK Mini MK3",
+    "Arturia KeyStep 37"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "37 miniteclas Gen 2",
+    "action": "Sintetizador dinámica sensible a la velocidad",
+    "polyphony": "Controlador MIDI (sin motor de sonido interno)",
+    "idealFor": "Productores de beatmaking, estudios compactos y setups híbridos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "11 min de lectura",
+  "wordCount": 2184,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Akai MPK Mini Plus es uno de los controladores MIDI compactos más completos por debajo de 200 €, al combinar 37 miniteclas Gen 2 (tres octavas reales para tocar con dos manos), ocho pads MPC retroiluminados, ruedas reales de Pitch/Modulación y un secuenciador polifónico con salidas CV/Gate y MIDI DIN de 5 pines. Supera ampliamente al MK3 si compones melodías o controlas sintetizadores hardware.",
+  "comparisonTable": {
+    "caption": "Akai MPK Mini Plus frente a sus principales rivales compactos en Amazon",
+    "headers": [
+      "Modelo",
+      "Teclas y octavas",
+      "Pads y controles",
+      "Conectividad destacada"
+    ],
+    "rows": [
+      [
+        "Akai MPK Mini Plus",
+        "37 miniteclas Gen 2 (3 octavas)",
+        "8 pads MPC RGB, 8 knobs, Pitch/Mod + Joystick",
+        "USB-B, MIDI DIN In/Out, CV/Gate, Clock"
+      ],
+      [
+        "Akai MPK Mini MK3",
+        "25 miniteclas Gen 2 (2 octavas)",
+        "8 pads MPC RGB, 8 knobs, Joystick 4 ejes",
+        "Solo USB-B y entrada de pedal sustain"
+      ],
+      [
+        "Arturia KeyStep 37",
+        "37 miniteclas con Aftertouch",
+        "Sin pads, 4 knobs, tiras táctiles Pitch/Mod",
+        "USB, MIDI DIN In/Out, CV/Gate, Sync I/O"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Akai MPK Mini Plus",
+      "badge": "Protagonista",
+      "bestFor": "Productores de home studio que necesitan 3 octavas, pads MPC y control de hardware sin ordenador",
+      "priceRange": "155 – 185 € / USD",
+      "keySpecs": [
+        "37 miniteclas Gen 2 sensibles a la velocidad",
+        "8 pads MPC RGB con Note Repeat y Full Level",
+        "Secuenciador polifónico de 2 pistas (64 pasos) + salidas CV/Gate y MIDI DIN"
+      ],
+      "pros": [
+        "Tres octavas completas que permiten tocar acordes en mano izquierda y melodía en derecha",
+        "Ruedas dedicadas de Pitch Bend y Modulación además del joystick asignable",
+        "Conectividad profesional completa: MIDI 5 pines, CV/Gate, Clock y transporte DAW dedicado"
+      ],
+      "cons": [
+        "No incluye aftertouch en las teclas (a diferencia del Arturia KeyStep 37)",
+        "Su ancho de 45 cm ya no cabe en mochilas pequeñas de portátil estándar"
+      ],
+      "analysis": "El Akai MPK Mini Plus responde a la petición histórica de miles de productores que adoraban el formato del MPK Mini MK3 pero se quedaban cortos con solo 25 teclas. Al añadir una octava completa más (37 teclas Gen 2), el salto en comodidad musical es enorme: ya puedes grabar progresiones de acordes abiertas o líneas de bajo y solista sin pulsar constantemente los botones de cambio de octava. Las teclas mantienen el tacto firme y predecible de la segunda generación de Akai, muy superior al de los controladores económicos de plástico blando. En la parte superior encontramos los icónicos ocho pads MPC sensibles a la presión y velocidad, acompañados de ocho potenciómetros infinitos de 360 grados y botones físicos de transporte (Play, Stop, Record, Loop) que evitan depender del ratón. Su gran as bajo la manga es el secuenciador polifónico integrado de dos pistas y el panel trasero con MIDI DIN de 5 pines y salidas CV/Gate/Clock, lo que lo convierte en un centro neurálgico capaz de disparar sintetizadores analógicos, cajas de ritmos o módulos Eurorack incluso sin ordenador encendido. Con MPC Beats y sonidos de AIR Music Tech incluidos, ofrece una relación prestaciones-precio difícil de batir en su segmento.",
+      "queryES": "Akai MPK Mini Plus controlador MIDI",
+      "queryUS": "Akai MPK Mini Plus MIDI controller"
+    },
+    {
+      "name": "Akai MPK Mini MK3",
+      "badge": "Alternativa Ultracompacta",
+      "bestFor": "Quienes viajan mucho con mochila y priorizan portabilidad extrema por debajo de 100 €",
+      "priceRange": "89 – 105 € / USD",
+      "keySpecs": [
+        "25 miniteclas Gen 2 sensibles",
+        "8 pads MPC retroiluminados",
+        "Alimentación y datos por USB-B"
+      ],
+      "pros": [
+        "Cabe literalmente en cualquier mochila junto al ordenador portátil",
+        "Mismos pads MPC de gran respuesta y pantalla OLED clara",
+        "Precio muy accesible para iniciarse en producción musical"
+      ],
+      "cons": [
+        "25 teclas limitan mucho la interpretación a dos manos",
+        "Carece de ruedas dedicadas, botones de transporte DAW y salidas MIDI DIN / CV"
+      ],
+      "analysis": "El Akai MPK Mini MK3 sigue siendo el rey indiscutible si buscas un teclado que quepa en una mochila urbana para producir en cafeterías, trenes o habitaciones mínimas. Comparte la misma calidad de pads MPC y el teclado Gen 2 de su hermano mayor, pero recorta en extensión (25 teclas), elimina las ruedas físicas de Pitch/Modulación en favor de un único joystick y prescinde del secuenciador y de las conexiones MIDI hardware. Si trabajas exclusivamente con plugins dentro de Ableton Live, FL Studio o Logic y nunca tocas pasajes de piano amplios, ahorras casi la mitad del presupuesto.",
+      "queryES": "Akai MPK Mini MK3",
+      "queryUS": "Akai MPK Mini MK3"
+    },
+    {
+      "name": "Arturia KeyStep 37",
+      "badge": "Alternativa Hardware / Aftertouch",
+      "bestFor": "Músicos centrados en sintetizadores analógicos y diseño sonoro expresivo sin necesidad de pads",
+      "priceRange": "175 – 205 € / USD",
+      "keySpecs": [
+        "37 miniteclas Slimkey con Aftertouch",
+        "Secuenciador polifónico de 64 pasos + arpegiador",
+        "Modo Chord avanzado y LEDs sobre cada tecla"
+      ],
+      "pros": [
+        "Incluye Aftertouch en las teclas para modular vibrato o filtros al presionar más fuerte",
+        "Chasis robusto con base metálica muy estable sobre la mesa",
+        "LEDs indicadores encima de cada tecla ideales para visualizar escalas y secuencias"
+      ],
+      "cons": [
+        "No tiene pads de batería para finger drumming ni botones de transporte DAW dedicados",
+        "Usa tiras táctiles capacitivas en lugar de ruedas mecánicas de Pitch y Modulación"
+      ],
+      "analysis": "El Arturia KeyStep 37 es el rival directo más serio del Akai MPK Mini Plus en la franja de las 37 miniteclas. Arturia prescinde por completo de los pads de batería y apuesta por una construcción con placa metálica, tiras táctiles para Pitch/Mod y unas teclas Slimkey ligeramente más largas que incorporan Aftertouch, un recurso muy valorado al tocar sintetizadores expresivos. Si tu flujo de trabajo gira en torno al finger drumming y al control directo de tu DAW con knobs y transporte, el Akai es más versátil; si vives rodeado de sintes modulares y buscas Aftertouch, el KeyStep 37 lleva ventaja.",
+      "queryES": "Arturia KeyStep 37",
+      "queryUS": "Arturia KeyStep 37"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tacto-37-teclas-gen2-y-construccion",
+      "heading": "Tacto de las 37 teclas Gen 2, chasis y ergonomía sobre el escritorio",
+      "level": 2,
+      "paragraphs": [
+        "Al sacar el Akai MPK Mini Plus de la caja, lo primero que llama la atención frente al MK3 es su proporción más equilibrada. Con 45.1 cm de ancho y algo más de 1.2 kg de peso, deja de sentirse como un juguete ligero y asienta con firmeza sobre el escritorio gracias a sus patas de goma. Aunque sigue siendo un chasis de plástico ABS bien ensamblado, no cruje al tocar acordes enérgicos ni baila cuando golpeas los pads.",
+        "Las 37 miniteclas Gen 2 mantienen el recorrido corto tipo sintetizador, con un retorno rápido y una curva de velocidad muy bien calibrada de fábrica. No están pensadas para estudiar repertorio clásico de piano —para eso necesitas 61 u 88 teclas de tamaño estándar—, pero para componer progresiones de acordes, bajos de trap, arpegios de synthwave o partes de Rhodes en tu DAW resultan cómodas y precisas. Además, contar con tres octavas reales de Do a Do te evita interrumpir la toma para pulsar los botones Octave Up/Down."
+      ],
+      "bullets": [
+        "Rango completo de 3 octavas (37 teclas) ideal para mano izquierda en bajos y derecha en acordes o melodías.",
+        "Controles separados: ruedas mecánicas de Pitch y Modulación a la izquierda más joystick rojo de 4 ejes arriba.",
+        "Botones físicos dedicados de transporte (Play, Stop, Rec, Loop, Rewind, Forward) que aceleran la grabación."
+      ]
+    },
+    {
+      "id": "pads-mpc-knobs-y-secuenciador-interno",
+      "heading": "Pads MPC, potenciómetros y el secuenciador polifónico paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Los ocho pads MPC siguen siendo el sello de identidad de Akai y la razón por la que muchos productores eligen esta marca frente a Arturia o Novation. Tienen el grosor justo, un tacto ligeramente gomoso que absorbe el impacto de los dedos y una sensibilidad dinámica que responde tanto a redobles suaves de hi-hat como a golpes contundentes de bombo y caja. Con los botones Bank A/B duplicas el acceso hasta 16 sonidos al instante, y las funciones Note Repeat y Full Level funcionan de maravilla para programar baterías rápidas.",
+        "La gran novedad del modelo Plus es su secuenciador polifónico integrado de dos pistas (una de melodía/acordes y otra de percusión) de hasta 64 pasos. Puedes grabar patrones en tiempo real o paso a paso sin abrir el ordenador, dispararlos sobre un sintetizador externo y modificar filtros con los ocho encoders giratorios. También incorpora modos Chord y Scale muy útiles para quienes aún están memorizando armonía y quieren probar ideas sin notas disonantes."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Al conectar el Akai MPK Mini Plus por primera vez a Ableton Live, FL Studio o Logic Pro, recuerda seleccionar el preset correspondiente desde el botón Prog Select y activar el modo DAW en preferencias MIDI para que las teclas de transporte funcionen sin mapeo manual."
+      }
+    },
+    {
+      "id": "conectividad-cv-gate-midi-din-y-software",
+      "heading": "Conectividad avanzada: USB, MIDI de 5 pines, CV/Gate y paquete de software",
+      "level": 2,
+      "paragraphs": [
+        "Si observas el panel trasero del MPK Mini Plus, entenderás por qué justifica su diferencia de precio respecto al MK3. Además del puerto USB-B (que alimenta la unidad desde el ordenador o desde un cargador USB estándar de 5V cuando trabajas en modo autónomo) y la entrada para pedal de sustain de 6.3 mm, Akai ha integrado puertos MIDI DIN de entrada y salida de 5 pines, entradas y salidas de reloj analógico (Clock In/Out) y tres salidas minijack CV/Gate/Mod.",
+        "Esto significa que puedes controlar un Korg Volca, un Behringer Neutron, un Arturia MicroFreak o un rack modular Eurorack directamente desde las teclas o desde el secuenciador del MPK Mini Plus. En el apartado de software, el registro del número de serie incluye Akai MPC Beats, instrumentos virtuales de AIR Music Tech (como Hybrid 3, Mini Grand y Velvet) y paquetes de expansión de samples listos para producir desde el primer día."
+      ],
+      "bullets": [
+        "MIDI In y MIDI Out estándar de 5 pines para sintetizadores de escritorio y cajas de ritmos.",
+        "Salidas CV Pitch, Gate y Modulación para equipos analógicos y semimodulares.",
+        "Alimentación flexible por USB desde portátil, tablet iOS/Android o powerbank cuando se usa sin ordenador."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no-conviene",
+      "heading": "Para quién sí vale la pena el Akai MPK Mini Plus (y cuándo elegir otro modelo)",
+      "level": 2,
+      "paragraphs": [
+        "El Akai MPK Mini Plus brilla especialmente para productores de música urbana, electrónica, lo-fi o pop que trabajan en escritorios pequeños y quieren un único controlador todoterreno. Si ya se te ha quedado corto un teclado de 25 teclas o si estás empezando a comprar tu primer sintetizador analógico externo y no quieres depender siempre del ordenador, este modelo cubre ambos mundos con solvencia.",
+        "En cambio, no es la herramienta adecuada si tu objetivo principal es aprender a tocar el piano clásico o desarrollar técnica pianística tradicional: sus miniteclas son estrechas, no tienen contrapeso y 37 notas se quedan cortas para el repertorio de conservatorio. Tampoco lo necesitas si ya dispones de espacio suficiente en la mesa para un teclado de 49 teclas de tamaño estándar como el Arturia KeyLab Essential 49 MK3 o el Novation Launchkey 49."
+      ],
+      "bullets": [
+        "Cómpralo si: quieres pads MPC, 3 octavas compactas y salidas MIDI/CV en un solo equipo.",
+        "Evítalo si: buscas teclas tamaño piano estándar o necesitas Aftertouch obligatorio en cada tecla.",
+        "Alternativa si viajas mucho: Akai MPK Mini MK3 ocupa menos y pesa la mitad."
+      ]
+    },
+    {
+      "id": "accesorios-recomendados-mpk-mini-plus",
+      "heading": "Accesorios imprescindibles para exprimir tu controlador desde el primer día",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el Akai MPK Mini Plus incluye su cable USB en la caja, hay dos accesorios económicos que multiplican su comodidad musical. El primero es un pedal de sustain universal con interruptor de polaridad (como el M-Audio SP-2 o el Yamaha FC4A): aunque toques miniteclas, poder sostener los acordes con el pie mientras mueves los potenciómetros con la mano derecha transforma por completo tus grabaciones de piano eléctrico o pads.",
+        "El segundo accesorio recomendable es una funda semirrígida a medida de EVA si planeas llevarlo a casa de otros músicos o al local de ensayo, ya que el joystick y los ocho knobs sobresalen ligeramente y pueden sufrir golpes dentro de una mochila convencional."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Aunque produzcas beats con muestras, dedica diez minutos al día a tocar inversiones de acordes mayores y menores con ambas manos aprovechando las 37 teclas del MPK Mini Plus; tus melodías ganarán fluidez al instante."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿MPK Mini Plus, MK3 o Arturia KeyStep 37?",
+    "paragraphs": [
+      "Al comparar los precios en Amazon España y Amazon Estados Unidos, el Akai MPK Mini Plus suele situarse entre 155 y 185 € / USD, apenas 60 euros por encima del MK3 y ligeramente por debajo del Arturia KeyStep 37. Por esa diferencia obtienes una octava completa adicional, ruedas dedicadas de Pitch y Modulación, botones de transporte DAW y un puente hardware completo con MIDI DIN y CV/Gate.",
+      "La decisión final se resume en tu estilo de producción: si haces ritmos con los dedos y mezclas plugins con algún sinte externo, el Akai MPK Mini Plus es la compra más equilibrada. Si no usas pads nunca y priorizas el Aftertouch sobre teclas algo más largas, mira el KeyStep 37; y si solo quieres algo diminuto para llevar en la mochila del portátil, quédate con el MK3."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Akai MPK Mini Plus tiene altavoces o sonidos propios sin ordenador?",
+      "answer": "No. Es un controlador MIDI puro y no genera audio por sí mismo ni incluye altavoces. Necesita conectarse por USB a un ordenador, tablet o teléfono con instrumentos virtuales, o bien enviarse por MIDI DIN / CV a un sintetizador externo que produzca el sonido."
+    },
+    {
+      "question": "¿Funciona el Akai MPK Mini Plus con FL Studio, Ableton Live y Logic Pro?",
+      "answer": "Sí, es compatible plug-and-play (Class Compliant) en Windows y macOS sin necesidad de instalar drivers complejos. Incluye plantillas preconfiguradas para Ableton Live, FL Studio, Logic Pro y MPC Beats que mapean automáticamente el transporte y los potenciómetros."
+    },
+    {
+      "question": "¿Se puede usar conectado a un iPad o iPhone?",
+      "answer": "Sí, mediante el adaptador USB-C o Lightning a USB correspondiente. En algunos modelos antiguos de iPad o iPhone con menor entrega de corriente por el puerto, conviene usar un hub USB con alimentación externa para que los LEDs de los pads y la pantalla OLED funcionen sin cortes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-midi-principiantes",
+    "akai-mpk-mini-mk3",
+    "arturia-minilab-3",
+    "arturia-keylab-essential-49-mk3"
+  ]
+}

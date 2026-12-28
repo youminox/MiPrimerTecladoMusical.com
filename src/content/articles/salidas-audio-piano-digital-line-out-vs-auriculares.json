@@ -1,0 +1,214 @@
+{
+  "id": 200,
+  "slug": "salidas-audio-piano-digital-line-out-vs-auriculares",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Salidas Line Out vs Salida de Auriculares en un Piano Digital Explicadas",
+  "metaDescription": "Guía práctica en español sobre line out vs auriculares piano digital: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado par",
+  "primaryKeyword": "line out vs auriculares piano digital",
+  "secondaryKeywords": [
+    "line out vs auriculares piano digital paso a paso",
+    "line out vs auriculares piano digital principiantes",
+    "guia line out vs auriculares piano digital",
+    "consejos pianos digitales portatiles"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"line out vs auriculares piano digital\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Roland FP-10",
+    "Yamaha P-145"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas estándar",
+    "action": "Conectividad en pianos portátiles",
+    "polyphony": "Señal estéreo L/R o TRS",
+    "idealFor": "Pianistas que graban en casa o tocan con altavoces externos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1629,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La salida de auriculares (Phones) incluye un pequeño amplificador diseñado para mover altavoces diminutos en tus oídos y normalmente silencia los altavoces del piano al conectarla. En cambio, la salida Line Out (L/Mono y R) entrega una señal limpia de nivel de línea pensada para conectarse a monitores de estudio, mesas de mezclas o interfaces de audio sin distorsión y manteniendo activos los altavoces propios si los necesitas.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas y prácticas entre salida Line Out y salida de auriculares (Phones)",
+    "headers": [
+      "Característica",
+      "Salida Line Out (L/Mono - R)",
+      "Salida Auriculares (Phones)",
+      "Qué pasa si las intercambias"
+    ],
+    "rows": [
+      [
+        "Tipo de señal",
+        "Nivel de línea constante y limpio",
+        "Señal amplificada de baja impedancia",
+        "Phones en mesa de mezcla puede saturar la entrada"
+      ],
+      [
+        "Conectores habituales",
+        "Dos jacks TS mono de 6.3 mm (L y R)",
+        "Un jack estéreo TRS (3.5 mm o 6.3 mm)",
+        "Necesitas cables adaptadores específicos"
+      ],
+      [
+        "Altavoces del piano",
+        "Siguen sonando (salvo ajuste en menú)",
+        "Se apagan automáticamente al enchufar",
+        "En directo quieres que sigan sonando como monitor"
+      ],
+      [
+        "Uso recomendado",
+        "Grabación, PA, monitores activos",
+        "Estudio silencioso con auriculares",
+        "Usar Phones para grabar añade algo más de ruido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland FP-10",
+      "badge": "Gran tacto, salida única",
+      "bestFor": "Estudiantes en casa que priorizan el teclado contrapesado PHA-4",
+      "priceRange": "410 – 470 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard",
+        "Polifonía de 96 voces",
+        "1 salida minijack estéreo de 3.5 mm (Phones/Output)"
+      ],
+      "pros": [
+        "Mecanismo de tecla realista difícil de superar en su rango de precio",
+        "Bluetooth MIDI integrado para usar apps educativas sin cables",
+        "Tamaño muy compacto ideal para dormitorios pequeños"
+      ],
+      "cons": [
+        "No tiene salidas Line Out dedicadas L/R separadas",
+        "Su salida compartida de 3.5 mm es menos robusta para conciertos"
+      ],
+      "analysis": "El Roland FP-10 es un ejemplo clásico de piano portátil de iniciación que prescinde de salidas Line Out dedicadas para ajustar el precio. En su panel trasero encontrarás una única toma minijack estéreo etiquetada como Phones/Output. Para estudiar en casa con auriculares o conectarlo puntualmente a unos altavoces de escritorio funciona sin problemas usando un cable en Y (de 3.5 mm estéreo a dos jacks de 6.3 mm mono). Eso sí, si planeas tocar en directo con frecuencia o grabar en estudio con cables largos, echarás de menos unas salidas independientes que no silencien los altavoces internos ni dependan de un conector pequeño.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    },
+    {
+      "name": "Yamaha P-145",
+      "badge": "Salida jack 6.3 mm robusta",
+      "bestFor": "Principiantes que valoran una conexión física más resistente y audio por USB",
+      "priceRange": "430 – 495 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHC",
+        "Polifonía de 64 voces",
+        "Salida Phones de 6.3 mm + interfaz USB Audio/MIDI integrada"
+      ],
+      "pros": [
+        "Envía audio digital directo al ordenador por USB sin interfaz externa",
+        "Conector jack grande de 6.3 mm mucho más resistente que el de 3.5 mm",
+        "Sonido de piano de cola CFIIIS equilibrado y claro"
+      ],
+      "cons": [
+        "Tampoco incluye salidas Line Out L/R independientes",
+        "Al conectar un cable a Phones se apagan sus altavoces integrados"
+      ],
+      "analysis": "El Yamaha P-145 resuelve parte de las limitaciones de los modelos básicos gracias a dos detalles muy inteligentes. Por un lado, su salida de auriculares utiliza un jack grande de 6.3 mm mucho más duradero que los conectores minijack finos. Por otro, incorpora interfaz de audio USB integrada: esto significa que si quieres grabarte en el ordenador con sonido limpio de estudio, no necesitas usar la salida analógica de auriculares ni comprar una tarjeta de sonido externa; basta un cable USB hacia el PC o Mac para capturar la señal digital pura sin ruido eléctrico.",
+      "queryES": "Yamaha P-145 piano digital",
+      "queryUS": "Yamaha P-145 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-electrica-entre-ambas-salidas",
+      "heading": "Qué ocurre dentro del piano: amplificador de auriculares vs señal de línea",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas conexiones sacan música por un cable, están pensadas para trabajos eléctricos opuestos. La salida de auriculares (Phones) incorpora un pequeño amplificador de potencia diseñado para empujar los diminutos altavoces que llevas sobre las orejas. Por eso su señal cambia drásticamente cuando subes el volumen general y tiene muy baja impedancia.",
+        "La salida Line Out (normalmente dividida en dos conectores grandes: L/Mono y R) entrega una señal eléctrica estándar mucho más estable, pensada para viajar hacia la entrada de otro amplificador, una mesa de mezclas o una interfaz de grabación. Al no pasar por la etapa amplificadora de auriculares, mantiene una relación señal-ruido más limpia y evita que satures los previos de entrada del equipo receptor."
+      ],
+      "bullets": [
+        "Line Out L/Mono + R: usa dos cables mono TS de 6.3 mm para conservar el sonido estéreo real.",
+        "Si solo conectas un cable en directo, usa siempre la toma marcada como L/Mono para que el piano sume ambos canales.",
+        "Salida Phones: usa un único cable estéreo TRS que transporta canal izquierdo y derecho juntos."
+      ]
+    },
+    {
+      "id": "que-pasa-si-conectas-auriculares-al-line-out",
+      "heading": "Qué pasa si enchufas tus auriculares en la salida Line Out",
+      "level": 2,
+      "paragraphs": [
+        "Es una duda clásica cuando miras detrás de un piano de gama media como un Roland FP-30X o un Kawai ES120. Si conectas unos auriculares directamente en una salida Line Out, escucharás el sonido muy bajito o solo por un lado del oído, porque el conector L/Mono únicamente lleva un canal y no tiene fuerza para mover los transductores.",
+        "A la inversa, si conectas la salida de auriculares a unos monitores de estudio o a una mesa de mezclas porque tu piano no tiene Line Out dedicada, sí funcionará, pero debes tomar una precaución clave: pon el volumen del piano por debajo de la mitad al encenderlo y ve subiendo poco a poco para no distorsionar la entrada."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Si tu piano solo tiene salida de auriculares y quieres grabarte, usa un cable divisor en Y (TRS estéreo a doble TS mono) hacia dos entradas de línea de tu interfaz, nunca un cable de guitarra mono normal."
+      }
+    },
+    {
+      "id": "el-truco-de-los-altavoces-internos-en-directo",
+      "heading": "El problema de los altavoces internos cuando tocas con otras personas",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto introduces una clavija en la toma de auriculares de casi cualquier piano digital, un interruptor mecánico interno corta la corriente hacia los altavoces del instrumento. En tu dormitorio eso es exactamente lo que buscas para no molestar a nadie.",
+        "Sin embargo, si ensayas con un guitarrista o tocas en una sala pequeña conectado a un equipo de sonido externo, que se apaguen los altavoces propios te deja sordo en el escenario si no tienes un monitor apuntándote. Las salidas Line Out independientes permiten mantener sonando los altavoces del piano como referencia personal mientras envías la señal principal al público."
+      ]
+    },
+    {
+      "id": "como-grabar-tu-piano-sin-ruido-en-casa",
+      "heading": "Tres formas de grabar tu piano digital con calidad limpia",
+      "level": 2,
+      "paragraphs": [
+        "Hoy en día no hace falta un estudio profesional para grabar un vídeo tocando o una maqueta decente. Dependiendo de las conexiones que tenga tu teclado, existen tres caminos claros ordenados de mayor a menor limpieza sonora.",
+        "Primero, si tu modelo integra USB Audio (como el Yamaha P-145 o el Roland FP-30X), conecta un cable USB al ordenador o móvil y graba directamente el audio digital sin conversión analógica. Segundo, si tiene salidas Line Out L/R, llévalas a una interfaz de audio USB. Tercero, si solo dispones de salida Phones, usa un cable en Y con el volumen del piano al 60% o 70%."
+      ],
+      "bullets": [
+        "Nunca uses un cable de guitarra mono (TS) en una salida de auriculares estéreo (TRS): cortocircuitarás uno de los canales.",
+        "Mantén los cables de audio lejos de transformadores de corriente para evitar zumbidos de 50/60 Hz.",
+        "Si grabas MIDI por USB, podrás corregir notas falladas y cambiar el sonido del piano después en el ordenador."
+      ]
+    },
+    {
+      "id": "cuando-necesitas-realmente-un-piano-con-line-out",
+      "heading": "Cuándo merece la pena pagar más por un piano con salidas Line Out",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a estudiar únicamente en casa con los altavoces del piano o con auriculares, no necesitas gastar cien o ciento cincuenta euros extra solo por tener salidas Line Out traseras. Modelos de entrada como el Roland FP-10 o el Yamaha P-145 cubren perfectamente el aprendizaje diario.",
+        "En cambio, si planeas tocar en banda, acompañar en iglesias o eventos, o conectar unos monitores de estudio fijos en tu habitación sin tener que estar enchufando y desenchufando cables para que no se apaguen los altavoces, dar el salto a un modelo con salidas L/Mono y R dedicadas te ahorrará muchos dolores de cabeza."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Algunos pianos con salida única de auriculares permiten activar la opción 'Speaker Auto/On' en sus ajustes internos para que los altavoces no se silencien al conectar un cable."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida: qué cable comprar según la conexión de tu piano",
+    "paragraphs": [
+      "Antes de pedir cables por internet, mira con una linterna el panel trasero o delantero de tu teclado para confirmar el tamaño del conector. Si ves dos salidas grandes etiquetadas como Output L/Mono y R, compra un par de cables jack TS de 6.3 mm no balanceados (o una manguera doble) para ir hacia tu mesa o interfaz.",
+      "Si tu teclado solo tiene una salida estéreo de auriculares (Phones), elige un cable inserto en Y que tenga una punta estéreo TRS en el lado del piano y se divida en dos puntas mono TS de 6.3 mm hacia los altavoces externos o la tarjeta de sonido. Evita los adaptadores baratos de plástico que suelen generar chasquidos con el tiempo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar la salida de auriculares del piano a unos altavoces de ordenador?",
+      "answer": "Sí, puedes hacerlo sin peligro siempre que regules el volumen. Conecta un cable minijack estéreo de 3.5 mm desde la toma Phones del piano hasta la entrada Aux In de tus altavoces, empezando con el volumen del piano muy bajo para evitar distorsión."
+    },
+    {
+      "question": "¿Se estropea el piano si uso un cable mono en la salida de auriculares?",
+      "answer": "Aunque no suele quemar el equipo al instante, es una mala práctica eléctrica porque pone a masa uno de los dos canales amplificados del estéreo, provocando pérdida de volumen, sonido extraño o calentamiento innecesario. Usa siempre un conector estéreo TRS o un cable divisor en Y."
+    },
+    {
+      "question": "¿Por qué mi piano suena solo por un altavoz externo cuando uso Line Out?",
+      "answer": "Seguramente conectaste un único cable en la salida R en lugar de L/Mono, o estás usando un cable estéreo en una entrada mono balanceada. Conecta dos cables independientes (L y R) hacia dos canales de tu mesa o usa exclusivamente la toma L/Mono si vas a tocar en mono."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

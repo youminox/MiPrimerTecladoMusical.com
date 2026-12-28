@@ -1,0 +1,219 @@
+{
+  "id": 295,
+  "slug": "que-es-un-vocoder-en-sintetizadores-y-teclados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sintetizadores-arrangers",
+  "title": "Qué Es un Vocoder y Cómo Usar tu Voz con un Sintetizador",
+  "metaDescription": "Guía práctica en español sobre que es un vocoder teclado: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa.",
+  "primaryKeyword": "que es un vocoder teclado",
+  "secondaryKeywords": [
+    "que es un vocoder teclado paso a paso",
+    "que es un vocoder teclado principiantes",
+    "guia que es un vocoder teclado",
+    "consejos sintetizadores arrangers"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"que es un vocoder teclado\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Korg Minilogue XD",
+    "Yamaha Reface CS"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "37 miniteclas o teclas estándar",
+    "action": "Sintetizador sin contrapeso",
+    "polyphony": "4 a 8 voces",
+    "idealFor": "Música electrónica, funk, pop y diseño sonoro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1656,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un vocoder es un procesador de audio presente en muchos sintetizadores y teclados que combina las características tímbricas de tu voz con el sonido armónico de un sintetizador. Al hablar o cantar por un micrófono mientras pulsas un acorde en el teclado, las teclas deciden las notas musicales y tu boca articula las palabras con ese clásico timbre robótico.",
+  "comparisonTable": {
+    "caption": "Vocoder frente a Talk Box y Auto-Tune: diferencias reales en teclado",
+    "headers": [
+      "Efecto vocal",
+      "Cómo funciona",
+      "Qué equipo necesita",
+      "Sonido característico"
+    ],
+    "rows": [
+      [
+        "Vocoder",
+        "Analiza bandas de frecuencia de la voz y las aplica a un sintetizador",
+        "Micrófono + teclado/sintetizador con vocoder o plugin",
+        "Voz robótica polifónica (Daft Punk, Kraftwerk)"
+      ],
+      [
+        "Talk Box",
+        "Envía el audio del sinte por un tubo plástico a tu boca como resonador",
+        "Pedal Talk Box + tubo + micrófono de escenario",
+        "Voz orgánica y nasal funk (Roger Troutman)"
+      ],
+      [
+        "Corrector de tono (Auto-Tune)",
+        "Corrige y cuantiza la afinación de tu voz real en tiempo real",
+        "Micrófono + procesador vocal o plugin DAW",
+        "Voz humana afinada o efecto trap moderno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg Minilogue XD",
+      "badge": "Sintetizador híbrido ideal como portadora",
+      "bestFor": "Músicos que buscan síntesis analógica real y sonidos ricos para estudio",
+      "priceRange": "560 – 630 € / USD",
+      "keySpecs": [
+        "Sintetizador polifónico de 4 voces (2 VCO analógicos + 1 oscilador digital)",
+        "37 teclas delgadas con secuenciador de 16 pasos y multiefectos",
+        "Osciloscopio OLED en tiempo real y salidas estéreo"
+      ],
+      "pros": [
+        "Genera ondas de sierra y pulso muy ricas en armónicos, ideales para alimentar un vocoder externo",
+        "Panel con un control por función perfecto para aprender síntesis desde cero",
+        "Motor de efectos estéreo de estudio con reverb, delay y modulación"
+      ],
+      "cons": [
+        "No incluye micrófono ni vocoder integrado de fábrica (requiere pedal o DAW externo)",
+        "Limitado a 4 voces de polifonía en acordes muy extensos"
+      ],
+      "analysis": "Aunque el Korg Minilogue XD no trae un micrófono de cuello de cisne ni un vocoder integrado en su panel, es uno de los mejores sintetizadores iniciales para entender la síntesis real y actuar como señal portadora (carrier) junto a un vocoder en pedal o software. Su combinación de dos osciladores analógicos con un tercer oscilador digital genera timbres cargados de armónicos agudos, justo la materia prima que necesita cualquier vocoder para que las palabras se entiendan con claridad. Además, su interfaz directa con osciloscopio visual facilita muchísimo aprender cómo funcionan los filtros y envolventes.",
+      "queryES": "Korg Minilogue XD sintetizador",
+      "queryUS": "Korg Minilogue XD synthesizer"
+    },
+    {
+      "name": "Yamaha Reface CS",
+      "badge": "Portátil con 8 voces para acordes",
+      "bestFor": "Teclistas que buscan acordes gruesos, portabilidad y batería integrada",
+      "priceRange": "340 – 395 € / USD",
+      "keySpecs": [
+        "Motor de modelado analógico virtual con 8 voces de polifonía",
+        "37 miniteclas HQ muy agradables al tacto",
+        "Altavoces integrados y funcionamiento con 6 pilas AA"
+      ],
+      "pros": [
+        "Sus 8 voces permiten acordes amplios de séptima y novena sin cortes de notas",
+        "Teclado compacto de gran calidad mecánica y altavoces propios para tocar en el sofá",
+        "Deslizadores intuitivos sin menús ocultos para diseñar sonidos al vuelo"
+      ],
+      "cons": [
+        "No dispone de entrada de micrófono ni vocoder integrado",
+        "Sin memoria interna de presets directa en el chasis (requiere app o web)"
+      ],
+      "analysis": "El Yamaha Reface CS destaca por ofrecer 8 voces de polifonía real en un formato portátil con altavoces incorporados, algo clave si te gusta construir armonías ricas para acompañar voces o alimentar un vocoder en tu ordenador o pedalera. Su motor de modelado analógico cuenta con cinco tipos de oscilador —incluyendo Multi-Saw y Ring Mod— que producen colchones densos y brillantes. Aunque no incluye vocoder integrado de serie, conectarlo por audio a un DAW con un vocoder software o a un procesador vocal externo te da acordes mucho más amplios que los sintetizadores analógicos de cuatro voces.",
+      "queryES": "Yamaha Reface CS sintetizador",
+      "queryUS": "Yamaha Reface CS synthesizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "modulator-y-carrier-explicado-facil",
+      "heading": "El secreto del vocoder: qué son el modulador y la portadora",
+      "level": 2,
+      "paragraphs": [
+        "Para entender cómo un teclado hace hablar a un sintetizador conviene imaginar dos ingredientes trabajando juntos. El primer ingrediente se llama modulador (modulator) y casi siempre es tu voz entrando por un micrófono. El vocoder divide esa señal vocal en varias bandas de frecuencia —por ejemplo, 8, 16 o 32 filtros— y mide en tiempo real cuánta energía hay en los graves, medios y agudos cuando pronuncias vocales y consonantes.",
+        "El segundo ingrediente se llama portadora (carrier) y es el sonido continuo que genera el sintetizador al pulsar las teclas. El vocoder aplica el mapa de volumen de tu voz sobre las frecuencias del sintetizador: así, el sintetizador aporta la afinación y los acordes, mientras tu voz moldea el sonido para que se escuchen palabras inteligibles."
+      ],
+      "bullets": [
+        "Modulador = tu voz (aporta ritmo, consonantes y articulación de palabras).",
+        "Portadora = el sintetizador (aporta las notas, acordes y textura electrónica).",
+        "Si hablas al micro sin pulsar ninguna tecla del sintetizador, no sonará nada."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Un vocoder de 8 bandas suena más áspero y retro tipo años ochenta, mientras que uno de 16 o 32 bandas permite entender con mucha mayor nitidez cada sílaba que pronuncias."
+      }
+    },
+    {
+      "id": "como-conectar-y-tocar-tu-primer-vocoder",
+      "heading": "Cómo usar un vocoder paso a paso sin que suene embarrado",
+      "level": 2,
+      "paragraphs": [
+        "La primera vez que alguien prueba un vocoder suele decepcionarse porque apenas se entiende lo que dice. Esto ocurre casi siempre por dos motivos: elegir un sonido de sintetizador demasiado pobre en agudos (como una onda senoidal suave o un bajo apagado) o intentar cantar con demasiada reverb.",
+        "Para conseguir esa claridad clásica de estudio, selecciona en tu sintetizador una onda de sierra (sawtooth) brillante con el filtro bastante abierto y un poco de ruido blanco para reforzar las consonantes como la 's' o la 't'. Mantén el micrófono cerca de la boca, vocaliza de forma ligeramente exagerada y toca acordes limpios con ambas manos o intervalos de quinta en el registro medio."
+      ],
+      "bullets": [
+        "Usa ondas ricas en armónicos (Sawtooth o Square) como portadora.",
+        "Vocaliza marcando bien las consonantes y evita cantar demasiado rápido al principio.",
+        "Activa un filtro paso alto suave en la voz si los golpes de aire ('p', 'b') saturan el micro."
+      ]
+    },
+    {
+      "id": "vocoders-en-teclados-reales-vs-software",
+      "heading": "Teclados con vocoder integrado frente a plugins en ordenador",
+      "level": 2,
+      "paragraphs": [
+        "En el mercado existen sintetizadores diseñados específicamente con vocoder y micrófono de cuello de cisne incluido, como el veterano Korg microKORG, el Roland JD-Xi o teclados arranger avanzados con entrada de micro. Su ventaja es la inmediatez: enchufas la corriente, conectas los auriculares y empiezas a tocar coros robóticos en segundos sin configurar tarjetas de sonido.",
+        "Sin embargo, si ya tienes un sintetizador sin vocoder (como un Korg Minilogue XD o un Yamaha Reface CS) o un teclado controlador MIDI, puedes lograr exactamente el mismo resultado en casa usando un plugin gratuito dentro de tu DAW —como TAL-Vocoder— o un pedal de vocoder dedicado como el Electro-Harmonix V256."
+      ],
+      "bullets": [
+        "Sinte con vocoder integrado: ideal para directo y cero configuración de ordenador.",
+        "Sinte + plugin VST (TAL-Vocoder): máxima calidad y control visual de las bandas.",
+        "Sinte + pedal vocoder: solución flexible para añadir voz robótica a cualquier teclado."
+      ]
+    },
+    {
+      "id": "que-armonia-tocar-para-que-suene-espectacular",
+      "heading": "Qué acordes tocar en el teclado para lucir un vocoder",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de cantar a capela, con un vocoder tu voz no necesita estar perfectamente afinada porque el teclado fija la altura exacta de cada nota. Puedes hablar en tono monótono mientras tus dedos tocan progresiones de acordes complejas y el resultado sonará como un coro sintético perfectamente afinado.",
+        "Los acordes que mejor funcionan son las tríadas abiertas, los acordes suspendidos (sus2 y sus4) y las séptimas mayores en el registro central del teclado (alrededor del Do central hasta una octava por encima). Evita amontonar muchas notas muy graves juntas, ya que ensucian la inteligibilidad de las palabras."
+      ],
+      "bullets": [
+        "Toca acordes sostenidos de 3 o 4 notas en el registro medio del teclado.",
+        "Prueba a mantener una nota pedal en el bajo y mover acordes arriba mientras hablas.",
+        "Combina el vocoder con un toque de chorus estéreo para ampliar la sensación de coro."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-configurar-el-microfono",
+      "heading": "Tres errores habituales con el micrófono y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente en directos o ensayos con vocoder es el acople o realimentación. Si el micrófono capta el sonido que sale de los altavoces de la habitación, entra en bucle y genera un pitido molesto. Por eso conviene usar auriculares al practicar en casa o un micrófono dinámico cardioide apuntando lejos de los monitores.",
+        "También es habitual ajustar la ganancia del micrófono demasiado baja por miedo a saturar, dejando al vocoder sin señal suficiente para abrir sus filtros. Ajusta la ganancia de entrada para que los picos al hablar fuerte rocen el color ámbar sin llegar al rojo."
+      ],
+      "bullets": [
+        "Elige micrófonos dinámicos (tipo Shure SM58) en directo para rechazar ruido ambiente.",
+        "Verifica si tu teclado necesita activar alimentación Phantom (48 V) solo si usas micro de condensador.",
+        "Graba la pista de voz seca por separado en tu DAW por si luego quieres reajustar los acordes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo elegir tu primer equipo para experimentar con vocoder",
+    "paragraphs": [
+      "Antes de comprar un teclado pensando en el vocoder, decide si quieres un equipo todo en uno para escenario o si prefieres construir tu sonido en estudio. Si tocas en directo y quieres inmediatez, busca un sintetizador con entrada de micrófono y vocoder dedicado integrado.",
+      "Si en cambio grabas en casa con ordenador, un buen sintetizador analógico o de modelado como el Korg Minilogue XD o el Yamaha Reface CS te dará mucha mejor calidad de teclas y síntesis general, y podrás añadir el efecto de vocoder con plugins gratuitos o un pedal externo cuando lo necesites."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace falta saber cantar afinado para usar un vocoder?",
+      "answer": "No. Esa es precisamente una de las grandes ventajas del vocoder: la afinación la determinan las teclas que estás pulsando en el sintetizador, mientras que tu voz solo aporta la pronunciación, el ritmo y la energía de las palabras."
+    },
+    {
+      "question": "¿Puedo usar un vocoder con un teclado que no tiene entrada de micrófono?",
+      "answer": "Sí. Puedes conectar la salida de audio de tu teclado y un micrófono a una interfaz de audio en tu ordenador, y utilizar un plugin gratuito como TAL-Vocoder dentro de cualquier programa de grabación para mezclar ambas señales."
+    },
+    {
+      "question": "¿Cuántas voces de polifonía necesito en un sintetizador para hacer coros con vocoder?",
+      "answer": "Con 4 voces como mínimo ya puedes tocar tríadas y séptimas sencillas, aunque disponer de 8 voces o más resulta mucho más cómodo para mantener acordes amplios sin que se corte la nota anterior al cambiar de mano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sintetizadores-principiantes",
+    "korg-minilogue-xd",
+    "pianos-sintetizadores-korg",
+    "sintetizadores-analogicos-economicos"
+  ]
+}

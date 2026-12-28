@@ -1,0 +1,222 @@
+{
+  "id": 279,
+  "slug": "teclado-midi-25-vs-49-vs-61-teclas-elegir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladores-midi-usb",
+  "title": "Controlador MIDI de 25 vs 49 vs 61 Teclas: Qué Tamaño según tu Música",
+  "metaDescription": "Guía práctica en español sobre controlador midi 25 vs 49 vs 61 teclas: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado pa",
+  "primaryKeyword": "controlador midi 25 vs 49 vs 61 teclas",
+  "secondaryKeywords": [
+    "controlador midi 25 vs 49 vs 61 teclas paso a paso",
+    "controlador midi 25 vs 49 vs 61 teclas principiantes",
+    "guia controlador midi 25 vs 49 vs 61 teclas",
+    "consejos controladores midi usb"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"controlador midi 25 vs 49 vs 61 teclas\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Arturia MiniLab 3",
+    "Akai MPK Mini MK3"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "25 / 49 / 61 teclas",
+    "action": "Synth-action / Miniteclas",
+    "polyphony": "Depende del DAW / ordenador",
+    "idealFor": "Productores, beatmakers y teclistas en estudio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1643,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un controlador MIDI de 25 teclas sirve para hacer beats, bajos y melodías simples en escritorios pequeños o de viaje; el de 49 teclas es el punto dulce para grabar acordes con las dos manos en un home studio; y el de 61 teclas resulta necesario si tocas repertorio de piano, usas divisiones de teclado (splits) o buscas evitar el cambio constante de octava.",
+  "comparisonTable": {
+    "caption": "Comparativa práctica entre controladores MIDI de 25, 49 y 61 teclas",
+    "headers": [
+      "Tamaño",
+      "Rango de octavas",
+      "Ancho aproximado",
+      "Uso musical ideal"
+    ],
+    "rows": [
+      [
+        "25 teclas",
+        "2 octavas (C a C)",
+        "32 – 45 cm",
+        "Beats, líneas de bajo, leads y producción móvil en mochila"
+      ],
+      [
+        "49 teclas",
+        "4 octavas (C a C)",
+        "78 – 85 cm",
+        "Home studio, acordes a dos manos y control de plugins"
+      ],
+      [
+        "61 teclas",
+        "5 octavas (C a C)",
+        "95 – 105 cm",
+        "Tocar piano/órgano en vivo, arreglos complejos y splits"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arturia MiniLab 3",
+      "badge": "Mejor 25 teclas creativo",
+      "bestFor": "Productores principiantes y setups compactos con DAW",
+      "priceRange": "95 – 115 € / USD",
+      "keySpecs": [
+        "25 miniteclas sensibles a la velocidad",
+        "8 pads RGB en 2 bancos",
+        "8 potenciómetros y 4 faders asignables"
+      ],
+      "pros": [
+        "Incluye Analog Lab Intro y Ableton Live Lite",
+        "Tira táctil capacitiva muy cómoda para pitch y modulación",
+        "Salida MIDI DIN física además de USB-C"
+      ],
+      "cons": [
+        "Miniteclas estrechas para manos grandes",
+        "Dos octavas obligan a usar botones de octava con frecuencia"
+      ],
+      "analysis": "El Arturia MiniLab 3 destaca dentro del formato de 25 teclas por su equilibrio entre tamaño reducido y controles reales de mezcla. Sus cuatro deslizadores permiten ajustar volúmenes o envolventes ADSR sin tocar el ratón, mientras que los ocho pads responden con buena sensibilidad para programar baterías en Ableton, FL Studio o Logic. No sustituye a un teclado de tamaño completo si quieres estudiar piano, pero para construir maquetas sobre una mesa pequeña es de lo más práctico que existe.",
+      "queryES": "Arturia MiniLab 3",
+      "queryUS": "Arturia MiniLab 3"
+    },
+    {
+      "name": "Akai MPK Mini MK3",
+      "badge": "Referencia en beatmaking",
+      "bestFor": "Creadores de hip hop, trap, electrónica y producción portátil",
+      "priceRange": "90 – 110 € / USD",
+      "keySpecs": [
+        "25 miniteclas Gen 2",
+        "8 pads estilo MPC retroiluminados",
+        "Joystick de 4 direcciones y pantalla OLED"
+      ],
+      "pros": [
+        "Pads con tacto excelente heredado de la serie MPC",
+        "Arpegiador y función Note Repeat integrados",
+        "Cabe sin problema en una mochila estándar de 15 pulgadas"
+      ],
+      "cons": [
+        "No tiene faders dedicados",
+        "Sin salida MIDI DIN de 5 pines"
+      ],
+      "analysis": "El Akai MPK Mini MK3 es un clásico en escritorios pequeños por una razón muy concreta: sus ocho pads estilo MPC permiten lanzar samples y ritmos con una pegada que pocos teclados compactos igualan. La pequeña pantalla OLED muestra al instante el valor exacto del parámetro que estás moviendo y el arpegiador integrado ayuda a sacar ideas rápidas sin dominar teoría avanzada. Si tu prioridad son los ritmos y las líneas de sintetizador en poco espacio, cumple de sobra.",
+      "queryES": "Akai MPK Mini MK3",
+      "queryUS": "Akai MPK Mini MK3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-determina-numero-teclas-midi",
+      "heading": "Qué determina realmente si necesitas 25, 49 o 61 teclas",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre un controlador MIDI de 25, 49 o 61 teclas no va de prestigio ni de nivel musical, sino de espacio físico en tu mesa y de cómo grabas tus ideas en el ordenador. Como estos equipos no generan sonido propio y envían datos digitales a tu DAW (Ableton Live, FL Studio, Logic Pro, Cubase o Reaper), todos traen botones de Octave + y Octave - para desplazar el registro hacia graves o agudos.",
+        "El problema surge cuando intentas tocar con las dos manos a la vez. Con dos octavas apenas puedes colocar un bajo en la mano izquierda y un acorde sencillo en la derecha sin que choquen los dedos. Por eso conviene analizar tu forma de trabajar antes de fijarte solo en el precio o en la cantidad de perillas brillantes que tenga el chasis."
+      ],
+      "bullets": [
+        "Mide el ancho libre de tu escritorio delante del monitor antes de comprar.",
+        "Piensa si grabas por capas (primero bajo, luego acordes, luego melodía) o todo a la vez.",
+        "Ten en cuenta si vas a meter el controlador en una mochila para producir fuera de casa."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Un controlador de 25 teclas suele usar miniteclas de unos 2 cm de ancho, mientras que casi todos los de 49 y 61 teclas montan teclas de tamaño estándar similares a las de un piano."
+      }
+    },
+    {
+      "id": "cuando-elegir-25-teclas",
+      "heading": "Cuándo conviene un controlador MIDI de 25 teclas",
+      "level": 2,
+      "paragraphs": [
+        "El formato de 25 teclas (dos octavas completas de Do a Do) brilla cuando produces música urbana, electrónica o bandas sonoras por pistas separadas. En estos estilos rara vez tocas pasajes pianísticos amplios en tiempo real: primero disparas un patrón de batería en los pads, luego grabas una línea de bajo en una pista y después añades una melodía o un pad atmosférico.",
+        "Además, los modelos de 25 teclas ocupan menos que un teclado QWERTY de ordenador extendido. Puedes dejarlo justo delante del portátil sin apartar el ratón ni los monitores de estudio. Eso sí, si estás empezando a estudiar armonía o quieres practicar inversiones de acordes con fluidez, se te quedará corto en pocas semanas."
+      ],
+      "bullets": [
+        "Ideal para habitaciones compartidas, escritorios de menos de 100 cm o viajes.",
+        "Suele incluir 8 pads de percusión y controles rotativos suficientes para automatizar filtros.",
+        "Fácil de guardar en un cajón cuando no estás produciendo."
+      ]
+    },
+    {
+      "id": "por-que-49-teclas-equilibrio-estudio",
+      "heading": "Por qué 49 teclas es el estándar del home studio",
+      "level": 2,
+      "paragraphs": [
+        "Cuatro octavas (49 teclas) representan el punto de equilibrio más cómodo para la mayoría de productores caseros y compositores. En este rango ya puedes tocar acordes abiertos con la mano izquierda —por ejemplo, tónica y quinta o décima— mientras desarrollas una melodía con la derecha sin quedarte sin notas en mitad de la frase.",
+        "Otro detalle práctico es la ergonomía: al medir alrededor de 80 centímetros de ancho, un teclado de 49 teclas cabe en una bandeja extraíble estándar o sobre la mesa principal dejando espacio lateral para la interfaz de audio y el ratón. También te permite asignar la primera octava a cambios de articulación (keyswitches) en librerías orquestales sin sacrificar todo el teclado útil."
+      ],
+      "bullets": [
+        "Teclas de tamaño completo en la gran mayoría de modelos del mercado.",
+        "Espacio suficiente para tocar progresiones de jazz, pop o lo-fi a dos manos.",
+        "Suele incorporar faders de 45 mm para controlar pistas del mezclador."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si nunca has tocado el teclado pero quieres aprender acordes mientras produces tus propias canciones, empieza por 49 teclas si tu mesa lo permite."
+      }
+    },
+    {
+      "id": "cuando-dar-salto-61-teclas",
+      "heading": "Cuándo merece la pena dar el salto a 61 teclas",
+      "level": 2,
+      "paragraphs": [
+        "El controlador de 61 teclas (cinco octavas) está pensado para quienes vienen del piano, tocan arreglos completos en directo con un ordenador portátil o trabajan con divisiones de teclado (splits). Por ejemplo, puedes asignar un bajo eléctrico a las dos octavas inferiores y un piano eléctrico Rhodes a las tres superiores para tocar en un ensayo sin cambiar de instrumento.",
+        "La contrapartida evidente es el tamaño: ronda el metro de largo y pesa bastante más, por lo que suele requerir un soporte en X o en Z dedicado en lugar de vivir encima del escritorio junto al teclado del ordenador. También conviene recordar que un MIDI de 61 teclas casi siempre tiene acción semicontrapesada o de sintetizador ligera, no el tacto de martillo de un piano digital de 88 teclas."
+      ],
+      "bullets": [
+        "Imprescindible si usas librerías de piano virtual y tocas arpegios amplios.",
+        "Permite dividir zonas (bajo + teclado principal) en actuaciones en vivo.",
+        "Reduce al mínimo la necesidad de pulsar botones de cambio de octava."
+      ]
+    },
+    {
+      "id": "prueba-practica-antes-comprar",
+      "heading": "Prueba práctica de 3 minutos para acertar con tu tamaño",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir un modelo al carrito, haz una comprobación sencilla sobre tu mesa actual. Toma una cinta métrica y marca 35 cm (25 teclas), 82 cm (49 teclas) y 100 cm (61 teclas). Comprueba dónde quedarían el teclado del ordenador y el ratón cuando el controlador esté enchufado; si tienes que trabajar incómodo o girar el cuello hacia el monitor, acabarás desconectando el controlador y usándolo mucho menos.",
+        "Después, piensa en tu última canción o maqueta: si dibujas las notas con el ratón porque no sabes tocar todavía, un 25 o 49 teclas te dará inmediatez. Si en cambio ya tocas piezas básicas de piano o acompañamientos con pedal de sustain (asegúrate de que el controlador tenga entrada trasera Sustain Jack de 6.3 mm), descarta las 25 teclas y quédate entre 49 y 61."
+      ],
+      "bullets": [
+        "Verifica que el controlador incluya entrada física para pedal de sustain si vas a tocar acordes largos.",
+        "Comprueba el software incluido (Ableton Live Lite, Analog Lab, Komplete Start) para no gastar extra en sonidos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida: otros detalles que importan aparte del número de teclas",
+    "paragraphs": [
+      "Más allá de contar teclas, fíjate en el tipo de sensibilidad y en los controles físicos. Todos los modelos actuales ofrecen sensibilidad a la velocidad (velocity), es decir, suenan más fuerte cuanto más rápido bajas la tecla, pero solo algunos añaden aftertouch para modular el sonido presionando la tecla ya bajada.",
+      "También revisa si se alimenta únicamente por USB desde el ordenador o si incluye salida MIDI DIN de 5 pines para conectar sintetizadores hardware externos en el futuro sin encender el PC."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede aprender a tocar el piano con un controlador MIDI de 49 teclas?",
+      "answer": "Puedes aprender acordes básicos, escalas, lectura de partituras sencillas y acompañamiento pop con 49 teclas. Sin embargo, para estudiar piano clásico o técnica pianística formal necesitarás más adelante 88 teclas contrapesadas, ya que los controladores de 49 teclas suelen ser blandos y sin peso de martillo."
+    },
+    {
+      "question": "¿Un controlador MIDI de 25 teclas suena por sí solo sin ordenador?",
+      "answer": "No. Un controlador MIDI no tiene altavoces ni banco de sonidos interno; solo envía órdenes digitales de nota, duración e intensidad. Necesitas conectarlo por USB a un ordenador con un DAW, a una tablet/móvil compatible o a un módulo de sonido externo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre miniteclas y teclas de tamaño estándar?",
+      "answer": "Las miniteclas son más estrechas y cortas para que 25 teclas quepan en unos 32 a 40 cm. Son muy prácticas para transportar, pero si tienes dedos anchos o costumbre de tocar piano, las teclas de tamaño estándar (presentes en casi todos los modelos de 49 y 61 teclas) resultan mucho más precisas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-midi-principiantes",
+    "akai-mpk-mini-mk3",
+    "arturia-minilab-3",
+    "arturia-keylab-essential-49-mk3"
+  ]
+}

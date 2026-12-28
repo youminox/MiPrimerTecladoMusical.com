@@ -1,0 +1,239 @@
+{
+  "id": 142,
+  "slug": "como-reducir-ruido-teclas-piano-digital-vecinos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Cómo Reducir el Ruido de Golpes de Teclas del Piano Digital para Vecinos",
+  "metaDescription": "Guía práctica en español sobre reducir ruido teclas piano vecinos piso: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado p",
+  "primaryKeyword": "reducir ruido teclas piano vecinos piso",
+  "secondaryKeywords": [
+    "reducir ruido teclas piano vecinos piso paso a paso",
+    "reducir ruido teclas piano vecinos piso principiantes",
+    "guia reducir ruido teclas piano vecinos piso",
+    "consejos pianos digitales portatiles"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"reducir ruido teclas piano vecinos piso\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Roland FP-10",
+    "Yamaha P-145"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas",
+    "action": "Contrapesada silenciosa",
+    "polyphony": "64 – 96 voces",
+    "idealFor": "Pisos, departamentos y estudio nocturno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "9 min de lectura",
+  "wordCount": 1775,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reducir el ruido de las teclas del piano digital hacia los vecinos, debes cortar la vibración estructural que baja por el soporte hasta el suelo usando una alfombra gruesa de goma EVA o tapete antivibración bajo las patas y el pedal. Además, apoya el instrumento sobre un soporte estable de madera o tipo mesa en lugar de una tijera metálica hueca, utiliza auriculares cerrados y ajusta la sensibilidad táctil del teclado.",
+  "comparisonTable": {
+    "caption": "Soluciones efectivas para aislar el ruido mecánico del piano digital en un piso",
+    "headers": [
+      "Medida aplicada",
+      "Qué ruido reduce",
+      "Coste aproximado",
+      "Impacto real para vecinos"
+    ],
+    "rows": [
+      [
+        "Alfombra de goma EVA + moqueta densa",
+        "Vibración estructural (golpe sordo al piso inferior)",
+        "20 – 45 € / USD",
+        "Muy alto (reduce hasta 60-70% la transmisión al suelo)"
+      ],
+      [
+        "Tiras de neopreno bajo el soporte",
+        "Resonancia entre patas y tarima o cerámica",
+        "10 – 18 € / USD",
+        "Alto en suelos de madera o tarima flotante"
+      ],
+      [
+        "Cambio de soporte X por soporte tipo mesa o mueble",
+        "Traqueteo metálico y vibración lateral",
+        "65 – 130 € / USD",
+        "Alto, especialmente tocando acordes fuertes"
+      ],
+      [
+        "Ajuste de sensibilidad (Touch Response: Soft)",
+        "Fuerza necesaria al pulsar en pasajes fortissimo",
+        "0 € / USD",
+        "Medio-alto si sueles golpear con demasiada tensión"
+      ],
+      [
+        "Auriculares cerrados circumaurales",
+        "Sonido aéreo directo del altavoz",
+        "35 – 90 € / USD",
+        "Total respecto al audio, cero impacto en el golpe físico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland FP-10",
+      "badge": "Teclado Silencioso de Referencia",
+      "bestFor": "Quienes buscan acción contrapesada realista con buen control dinámico nocturno",
+      "priceRange": "390 – 450 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard con escape",
+        "Polifonía de 96 voces",
+        "Salida de auriculares minijack + Bluetooth MIDI"
+      ],
+      "pros": [
+        "Mecánica muy sólida que no traquetea en exceso al soltar las teclas",
+        "Tres niveles de sensibilidad táctil más modo fijo para tocar suave de noche",
+        "Diseño compacto fácil de colocar sobre soportes robustos"
+      ],
+      "cons": [
+        "El peso de la tecla sigue generando golpe físico si tocas muy fuerte",
+        "Incluye pedal básico tipo interruptor que conviene apoyar sobre goma"
+      ],
+      "analysis": "El Roland FP-10 destaca en pisos compartidos porque su mecanismo PHA-4 Standard tiene un retorno amortiguado y menos juego lateral que otros modelos económicos. Aunque ninguna tecla contrapesada es completamente muda, su respuesta progresiva te permite controlar pasajes suaves sin tener que aporrear el teclado para que suene expresivo. Combinado con auriculares cerrados y una base de goma densa bajo su soporte, resulta muy manejable en horarios nocturnos sin sacrificar el tacto de piano acústico.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    },
+    {
+      "name": "Yamaha P-145",
+      "badge": "Alternativa Ligera y Estable",
+      "bestFor": "Estudiantes en apartamentos pequeños que priorizan estabilidad y peso contenido",
+      "priceRange": "410 – 470 € / USD",
+      "keySpecs": [
+        "88 teclas GHC (Graded Hammer Compact)",
+        "Polifonía de 64 voces",
+        "Compatible con mueble estable L-100"
+      ],
+      "pros": [
+        "Acción GHC ligeramente más ágil y menos pesada que generaciones anteriores",
+        "Mueble opcional L-100 muy firme que elimina el ruido de soportes en tijera",
+        "Buena respuesta con auriculares gracias al optimizador estereofónico"
+      ],
+      "cons": [
+        "En un soporte en X barato puede amplificar el golpe seco en tarima",
+        "El pedal incluido es sencillo y desliza sin base antideslizante"
+      ],
+      "analysis": "El Yamaha P-145 renovó el mecanismo clásico de la marca con las teclas GHC, algo más cortas pero bien amortiguadas en el fondo del recorrido. En un departamento con vecinos abajo, su ventaja principal aparece cuando lo combinas con su soporte de madera L-100 o una mesa firme, evitando el tamborileo metálico típico de los atriles plegables. Su salida de audífonos ofrece una espacialidad cómoda para estudiar durante horas sin fatiga auditiva.",
+      "queryES": "Yamaha P-145 piano digital",
+      "queryUS": "Yamaha P-145 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-molesta-ruido-teclas-auriculares",
+      "heading": "Por qué los vecinos oyen el piano aunque uses auriculares",
+      "level": 2,
+      "paragraphs": [
+        "Cuando conectas tus auriculares o audífonos al piano digital, silencias el sonido aéreo que sale de los altavoces, pero no detienes la energía mecánica de tus dedos. Cada vez que una tecla contrapesada llega al fondo de su recorrido, un pequeño martillo interno golpea el fieltro amortiguador y transmite un impulso seco hacia la carcasa.",
+        "Esa vibración de baja frecuencia viaja por las patas del soporte hasta el suelo de madera, tarima flotante o baldosa. Para el vecino del piso de abajo, el techo actúa como una caja de resonancia que convierte tu práctica de escalas o acordes en un golpeteo rítmico constante, muy parecido al de alguien caminando con tacones o dando golpes suaves en el suelo."
+      ],
+      "bullets": [
+        "El ruido aéreo se frena con auriculares; el ruido estructural viaja por contacto físico.",
+        "Las teclas contrapesadas hacen más ruido mecánico que las teclas ligeras de un teclado portátil.",
+        "El pedal de sustain también genera golpes secos si se pisa con fuerza sobre suelo rígido."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "El problema casi nunca está en las paredes laterales, sino en la transmisión directa por el suelo hacia la vivienda inferior."
+      }
+    },
+    {
+      "id": "desacoplar-piano-suelo-alfombras",
+      "heading": "Cómo desacoplar el soporte y el pedal del suelo paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "La medida más rentable para frenar el ruido estructural consiste en interponer materiales elásticos de alta densidad entre el piano y el pavimento. Una simple alfombra decorativa fina apenas absorbe frecuencias graves; necesitas una base multicapa que amortigüe el impacto antes de que alcance la losa del edificio.",
+        "La combinación más práctica en casa es colocar losetas de goma EVA o caucho reciclado (como las de gimnasio o bases antivibración para lavadoras) cubiertas por una alfombra gruesa de pelo corto. Además, conviene poner una almohadilla específica de goma o neopreno justo debajo del pedal de sustain, ya que muchas veces el talón y la carcasa del pedal golpean el suelo con más fuerza que las propias teclas."
+      ],
+      "bullets": [
+        "Usa caucho o goma EVA de al menos 12 a 20 mm de grosor bajo todo el área del soporte.",
+        "Añade tacos de neopreno o silicona directamente bajo cada punto de apoyo.",
+        "Coloca el pedal encima de una alfombrilla independiente para que no rebote contra la tarima."
+      ]
+    },
+    {
+      "id": "soporte-y-ubicacion-en-habitacion",
+      "heading": "El papel del soporte y la ubicación dentro de la habitación",
+      "level": 2,
+      "paragraphs": [
+        "Un soporte barato en forma de X suele estar fabricado con tubos metálicos huecos que vibran y amplifican cada golpe de tecla como si fueran campanas. Al cambiar a un soporte tipo mesa con cuatro patas independientes, un mueble de madera específico del fabricante o un escritorio robusto bien asentado, reduces drásticamente el traqueteo mecánico.",
+        "La ubicación dentro del piso también influye. Si colocas el piano pegado a una pared medianera que da al dormitorio del vecino o en el centro de una tarima flotante con cámara de aire, la resonancia aumenta. Siempre que puedas, sitúa el instrumento junto a un muro de carga o una pared que dé al exterior o a tu propio pasillo, manteniendo un par de centímetros de separación respecto al rodapié."
+      ],
+      "bullets": [
+        "Evita que la parte trasera del piano toque la pared directamente.",
+        "Revisa y aprieta los tornillos del soporte cada pocos meses para eliminar holguras.",
+        "Si tocas sobre tarima flotante, una base amplia reparte mejor la carga que cuatro puntas finas."
+      ]
+    },
+    {
+      "id": "ajustes-piano-y-tecnica-nocturna",
+      "heading": "Ajustes del teclado y técnica de estudio para tocar de noche",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los pianos digitales actuales incluyen un ajuste de sensibilidad táctil (Touch Response o Key Touch) con opciones como Soft, Medium y Hard. Si practicas a última hora de la tarde o de noche, seleccionar el modo Soft permite alcanzar el volumen normal tocando con mucha menos fuerza física, reduciendo el impacto de los martillos.",
+        "También merece la pena revisar tu propia técnica. Muchos principiantes golpean las teclas desde arriba con muñecas rígidas o dejan caer el peso entero del brazo en cada acorde. Practicar de noche pasajes de lectura lenta, digitación relajada y control dinámico en piano o mezzopiano no solo cuida la convivencia con los vecinos, sino que mejora tu precisión musical."
+      ],
+      "bullets": [
+        "Activa la curva táctil Soft o Light en el menú del instrumento por la noche.",
+        "Sube ligeramente el volumen de los auriculares para no compensar tocando más fuerte.",
+        "Reserva los estudios de octavas en fortissimo y acordes pesados para horarios diurnos."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Tocar suave con control es más difícil que tocar fuerte. Aprovecha las sesiones nocturnas para trabajar legato, independencia de dedos y relajación."
+      }
+    },
+    {
+      "id": "que-teclado-elegir-si-vives-en-piso",
+      "heading": "Qué tener en cuenta si aún vas a comprar tu primer piano",
+      "level": 2,
+      "paragraphs": [
+        "Si todavía estás buscando instrumento y sabes que tu edificio tiene suelos finos, ten en cuenta que la acción de martillo graduada siempre produce cierto ruido mecánico, especialmente al soltar la tecla rápido. Aun así, modelos bien construidos como el Roland FP-10 o el Yamaha P-145 amortiguan mejor el retorno que los teclados genéricos muy baratos.",
+        "Por otro lado, si tu horario habitual es exclusivamente nocturno y priorizas el silencio absoluto sobre el tacto de piano acústico, un teclado portátil de 61 teclas semicontrapesadas o sensibles a la velocidad genera mucho menos impacto en el suelo, aunque a medio plazo te limitará si quieres estudiar repertorio clásico avanzado."
+      ],
+      "bullets": [
+        "Prueba en tienda física cuánto suena la tecla en vacío con el piano apagado.",
+        "Descarta teclados sin amortiguación de fieltro decente en el retorno de la tecla.",
+        "Calcula dentro de tu presupuesto unos 40 € / USD extra para alfombra antivibración y auriculares cerrados."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: accesorios clave para aislar tu piano en casa",
+    "paragraphs": [
+      "Antes de gastar dinero en paneles acústicos de espuma para la pared —que apenas sirven para el golpe de las teclas porque están pensados para eco vocal—, invierte en desacoplar el suelo. Busca planchas de caucho reciclado de alta densidad o tapetes específicos para batería electrónica; funcionan exactamente igual para pianos digitales.",
+      "Completa el conjunto con unos auriculares cerrados circumaurales que rodeen toda la oreja. Así evitarás escuchar el golpeteo plástico de las teclas mientras tocas y no tendrás la tentación inconsciente de pulsar más fuerte para oírte mejor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los paneles de espuma en la pared evitan que el vecino oiga las teclas?",
+      "answer": "No de forma significativa. La espuma acústica piramidal reduce la reverberación dentro de tu propia habitación, pero no bloquea la vibración mecánica que baja por las patas del soporte hacia el suelo del vecino. Para eso necesitas masa y aislamiento elástico debajo del piano y del pedal."
+    },
+    {
+      "question": "¿Hace menos ruido un piano de mueble o uno portátil?",
+      "answer": "Un piano de mueble suele estar mejor asentado y no sufre el traqueteo metálico de un soporte en tijera barato, pero transmite su peso directamente al suelo si no pones goma debajo. Un portátil sobre soporte tipo mesa con tacos de neopreno y alfombra densa puede ser igual de silencioso."
+    },
+    {
+      "question": "¿Qué diferencia hay entre ruido de tecla al bajar y al subir?",
+      "answer": "Muchos pianistas olvidan el ruido de retorno: cuando sueltas la tecla de golpe, el mecanismo rebota contra el tope superior y produce un clac agudo. Mantener los dedos cerca de las teclas y controlar la subida reduce ese ruido casi a la mitad."
+    },
+    {
+      "question": "¿Puedo poner fieltro por fuera debajo de las teclas?",
+      "answer": "No es recomendable pegar fieltros caseros en la superficie ni abrir el piano si está en garantía, ya que altera el recorrido del sensor y puede provocar notas que no suenan o pierden dinámica. Es mucho más seguro aislar el soporte desde el suelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

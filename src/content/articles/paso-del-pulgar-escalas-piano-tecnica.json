@@ -1,0 +1,228 @@
+{
+  "id": 113,
+  "slug": "paso-del-pulgar-escalas-piano-tecnica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "El Paso del Pulgar en Escalas de Piano: Cómo Hacerlo Fluido y Limpio",
+  "metaDescription": "Guía práctica en español sobre paso del pulgar escalas piano: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa.",
+  "primaryKeyword": "paso del pulgar escalas piano",
+  "secondaryKeywords": [
+    "paso del pulgar escalas piano paso a paso",
+    "paso del pulgar escalas piano principiantes",
+    "guia paso del pulgar escalas piano",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"paso del pulgar escalas piano\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 a 88 teclas sensibles o contrapesadas",
+    "action": "Teclas rígidas para control de peso",
+    "polyphony": "48 a 96 voces recomendadas",
+    "idealFor": "Principiantes trabajando escalas y digitación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1671,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El paso del pulgar consiste en deslizar el dedo 1 (pulgar) por debajo de los dedos 3 o 4 mientras tocas una escala ascendente con la mano derecha (o descendente con la izquierda), manteniendo la muñeca relajada y sin girar el codo hacia afuera. La clave para que suene limpio y uniforme es preparar el pulgar con antelación apenas tocas la nota anterior, evitando golpes de volumen o saltos bruscos.",
+  "comparisonTable": {
+    "caption": "Digitación estándar del paso del pulgar en la escala de Do mayor (1 = pulgar, 5 = meñique)",
+    "headers": [
+      "Mano y dirección",
+      "Secuencia de dedos (1 octava)",
+      "Dónde ocurre el paso",
+      "Error más común"
+    ],
+    "rows": [
+      [
+        "Derecha subiendo",
+        "1 - 2 - 3 - [1] - 2 - 3 - 4 - 5",
+        "Pulgar pasa bajo el dedo 3 (de Mi a Fa)",
+        "Levantar el codo hacia afuera al pasar"
+      ],
+      [
+        "Derecha bajando",
+        "5 - 4 - 3 - 2 - 1 - [3] - 2 - 1",
+        "Dedo 3 cruza por encima del 1 (de Fa a Mi)",
+        "Hundir la muñeca y perder el legato"
+      ],
+      [
+        "Izquierda subiendo",
+        "5 - 4 - 3 - 2 - 1 - [3] - 2 - 1",
+        "Dedo 3 cruza por encima del 1 (de Sol a La)",
+        "Cortar la nota del pulgar antes de cruzar"
+      ],
+      [
+        "Izquierda bajando",
+        "1 - 2 - 3 - [1] - 2 - 3 - 4 - 5",
+        "Pulgar pasa bajo el dedo 3 (de La a Sol)",
+        "Golpear demasiado fuerte el pulgar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland FP-10",
+      "badge": "Mejor tacto para técnica",
+      "bestFor": "Practicar escalas, paso del pulgar y control de peso con acción de martillo",
+      "priceRange": "390 – 450 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard con escape",
+        "Polifonía de 96 voces y motor SuperNATURAL Piano",
+        "Bluetooth MIDI y puerto USB para apps educativas",
+        "Metrónomo integrado y modo Twin Piano"
+      ],
+      "pros": [
+        "Mecanismo PHA-4 con tacto muy cercano al piano acústico",
+        "Permite controlar con precisión la fuerza del pulgar frente al resto de dedos",
+        "Formato compacto fácil de ubicar en casa"
+      ],
+      "cons": [
+        "Altavoces de 6 W + 6 W pensados para estudio cercano o auriculares",
+        "Interfaz sin pantalla, manejable mejor desde la app gratuita"
+      ],
+      "analysis": "Cuando trabajas la técnica del paso del pulgar, el tipo de teclado que tienes delante marca una gran diferencia. El Roland FP-10 monta el mecanismo PHA-4 Standard, uno de los más precisos en su rango de precio. Gracias al contrapeso real de martillo y a la textura ligeramente rugosa de sus teclas blancas, notas enseguida si estás golpeando demasiado fuerte con el pulgar o si estás ligando bien las notas. Es la herramienta ideal si quieres construir una técnica limpia desde el primer año.",
+      "queryES": "Roland FP-10 piano digital 88 teclas",
+      "queryUS": "Roland FP-10 88 key weighted digital piano"
+    },
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Opción accesible",
+      "bestFor": "Principiantes con presupuesto ajustado que practican digitación en 61 teclas",
+      "priceRange": "210 – 250 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles a la pulsación",
+        "Polifonía de 48 voces y 650 sonidos",
+        "Metrónomo integrado y función de lecciones",
+        "Conexión USB audio/MIDI"
+      ],
+      "pros": [
+        "Sensibilidad táctil suficiente para detectar golpes bruscos del pulgar",
+        "Muy ligero para practicar en cualquier escritorio",
+        "Metrónomo claro para trabajar escalas a tempo lento"
+      ],
+      "cons": [
+        "Teclas sin contrapeso de martillo",
+        "Rango de 61 teclas limita escalas muy amplias a dos manos"
+      ],
+      "analysis": "Si estás empezando con un presupuesto más contenido, el Yamaha PSR-E383 ofrece teclas sensibles al tacto que ya te permiten escuchar los cambios de volumen cuando el pulgar cae con demasiada fuerza. Aunque no tiene la resistencia de martillo de un piano digital de 88 teclas, su precisión mecánica y su metrónomo integrado son más que suficientes para dominar la coordinación de las escalas básicas de dos y tres octavas.",
+      "queryES": "Yamaha PSR-E383 teclado musical",
+      "queryUS": "Yamaha PSR-E383 61 key portable keyboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-paso-del-pulgar-y-para-que-sirve",
+      "heading": "Qué es exactamente el paso del pulgar y por qué lo necesitas",
+      "level": 2,
+      "paragraphs": [
+        "Tenemos cinco dedos en cada mano, pero las escalas musicales tienen siete notas antes de volver a repetirse en la siguiente octava. Si intentaras tocar una escala de Do mayor subiendo sin usar el paso del pulgar, te quedarías sin dedos al llegar a la nota Sol y tendrías que dar un salto en el aire que rompería el fraseo.",
+        "El paso del pulgar resuelve este problema creando una cinta continua sobre el teclado. Al pasar el pulgar (dedo 1) por debajo de la palma hacia la siguiente tecla mientras el dedo 3 o el dedo 4 sigue sonando, consigues enlazar octavas enteras con sonido ligado (legato), sin huecos de silencio ni cortes de ritmo."
+      ],
+      "bullets": [
+        "Permite tocar pasajes largos de forma fluida sin mirar constantemente las manos.",
+        "Evita tensiones en el hombro al eliminar saltos bruscos de posición.",
+        "Es la base de prácticamente todas las escalas mayores, menores y arpegios."
+      ]
+    },
+    {
+      "id": "mecanica-paso-a-paso-mano-derecha",
+      "heading": "Cómo ejecutar el paso del pulgar paso a paso (ejemplo en Do mayor)",
+      "level": 2,
+      "paragraphs": [
+        "Coloca tu mano derecha en posición natural con el dedo 1 en Do, 2 en Re y 3 en Mi. El secreto ocurre mucho antes de que le toque sonar al Fa: en el mismo instante en que bajas el dedo 2 sobre Re, tu pulgar ya debe empezar a desplazarse suavemente hacia la derecha por debajo de la palma.",
+        "Cuando bajas el dedo 3 sobre Mi, el pulgar ya está colocado justo encima del Fa, listo para bajar con el peso natural del dedo y sin necesidad de girar la muñeca. Al sonar el Fa, los dedos 2, 3, 4 y 5 se acomodan de golpe en bloque sobre Sol, La, Si y Do sin que tengas que estirar la mano."
+      ],
+      "bullets": [
+        "Paso 1: Toca Do (1) y relaja el pulgar inmediatamente.",
+        "Paso 2: Al tocar Re (2), desliza el pulgar por debajo acercándolo a Fa.",
+        "Paso 3: Al tocar Mi (3), el pulgar ya espera sobre Fa; púlsalo suave con el lateral de la yema.",
+        "Paso 4: Desplaza el resto de la mano sobre Sol-La-Si-Do en un movimiento único y horizontal."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "El pulgar no debe hundirse rígido debajo de la palma. Imagina que tu mano se desliza sobre raíles paralelos al borde del teclado: la muñeca apenas gira unos grados y el codo permanece quieto junto al cuerpo."
+      }
+    },
+    {
+      "id": "tres-errores-tipicos-y-como-corregirlos",
+      "heading": "Los tres errores más frecuentes al practicar el paso del pulgar",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los principiantes cometen los mismos fallos durante las primeras semanas. El primero es el 'acento del pulgar': como el pulgar es más corto y pesado que el resto de dedos, suele caer como un martillo sobre el Fa, produciendo una nota mucho más fuerte que las demás.",
+        "El segundo error es sacar el codo hacia afuera en forma de ala de pollo para hacer hueco al pulgar. Ese gesto crea tensión en el antebrazo y te ralentiza en cuanto subes la velocidad. El tercero es olvidar la vuelta (el cruce del dedo 3 por encima del pulgar al bajar), dejando un corte seco entre Fa y Mi."
+      ],
+      "bullets": [
+        "Solución al acento: toca el pulgar pensando que acaricias la tecla con su esquina lateral, no con el centro del hueso.",
+        "Solución al codo: apoya un libro fino o imagina sostener un papel bajo el brazo mientras practicas lento.",
+        "Solución al corte en el descenso: mantén pulsado el pulgar un instante mientras el dedo 3 cruza por encima de forma natural."
+      ]
+    },
+    {
+      "id": "ejercicios-practicos-10-minutos",
+      "heading": "Rutina de 10 minutos para automatizar el movimiento",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas pasar horas haciendo escalas para notar mejoría. Dedica diez minutos al inicio de tu práctica diaria con el metrónomo a 60 pulsaciones por minuto (una nota por pulso). Trabaja primero manos separadas antes de juntarlas.",
+        "Un ejercicio excelente es el 'bloqueo en el cruce': toca Do-Re-Mi y detente sobre Mi con el pulgar ya colocado encima de Fa sin bajarlo todavía. Comprueba que tu muñeca está blanda y tus hombros bajos. Solo cuando verifiques que no hay tensión, baja el pulgar suavemente y completa la octava."
+      ],
+      "bullets": [
+        "Ejercicio 1 (Mi-Fa en bucle): alterna solo dedo 3 en Mi y dedo 1 en Fa durante 30 segundos buscando igualdad de volumen.",
+        "Ejercicio 2 (grupos de 4 notas): toca Do-Re-Mi-Fa rápido y descansa en Fa relajando toda la mano.",
+        "Ejercicio 3 (en dos octavas): sube y baja dos octavas completas primero en blancas (lento) y luego en negras."
+      ]
+    },
+    {
+      "id": "importancia-del-teclado-para-aprender-tecnica",
+      "heading": "Cómo influye tu teclado en el control del paso del pulgar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la técnica se aprende en cualquier teclado rígido con teclas de tamaño estándar, la sensibilidad al tacto es obligatoria para corregir el golpe del pulgar. Si tu teclado suena siempre igual de fuerte sin importar la fuerza que apliques, nunca sabrás si estás cayendo con demasiado peso sobre el dedo 1.",
+        "Si además puedes practicar en un piano digital con teclas contrapesadas de martillo (como el Roland FP-10 o el Yamaha P-145), la propia resistencia mecánica de la tecla te ayudará a equilibrar la fuerza entre el pulgar y los dedos largos."
+      ],
+      "bullets": [
+        "Activa siempre la sensibilidad táctil de tu teclado cuando practiques escalas.",
+        "Usa el metrónomo integrado a velocidad lenta antes de intentar correr.",
+        "Graba 20 segundos con tu móvil desde un lateral para ver si tu muñeca da saltos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo recomendado para trabajar escalas y digitación en casa",
+    "paragraphs": [
+      "Si estás empezando desde cero y quieres un instrumento con tacto realista para dominar el paso del pulgar y el peso del brazo, el Roland FP-10 ofrece la mejor acción contrapesada en su rango de precio.",
+      "Para presupuestos más ajustados o pisos pequeños, el Yamaha PSR-E383 cumple perfectamente gracias a sus 61 teclas rígidas sensibles a la pulsación y su metrónomo integrado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El paso del pulgar se hace igual con las teclas negras?",
+      "answer": "La lógica es la misma, pero en escalas con teclas negras suele ser aún más cómodo porque las teclas negras están más altas y dejan más espacio debajo para el pulgar. Como regla general, nunca pongas el pulgar sobre una tecla negra en escalas mayores o menores estándar salvo excepciones muy concretas."
+    },
+    {
+      "question": "¿Por qué me duele la muñeca al practicar escalas?",
+      "answer": "Suele ocurrir por girar demasiado la muñeca hacia los lados al pasar el pulgar o por mantener los dedos rígidos en el aire cuando no están tocando. Baja la velocidad a la mitad, relaja los hombros y mueve todo el antebrazo lateralmente acompañando a la mano."
+    },
+    {
+      "question": "¿Cuándo paso el dedo 4 en lugar del dedo 3?",
+      "answer": "En una escala de varias octavas, alternas el paso bajo el dedo 3 y bajo el dedo 4 para que la mano vuelva a caer en el mismo sitio en la octava siguiente. En Do mayor mano derecha: 1-2-3-(1)-2-3-4-(1)-2-3-(1)-2-3-4-5."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

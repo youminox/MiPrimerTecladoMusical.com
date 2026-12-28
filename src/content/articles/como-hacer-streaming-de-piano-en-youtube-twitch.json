@@ -1,0 +1,205 @@
+{
+  "id": 299,
+  "slug": "como-hacer-streaming-de-piano-en-youtube-twitch",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladores-midi-usb",
+  "title": "Cómo Transmitir o Grabar Vídeos Tocando el Piano con Audio Limpio",
+  "metaDescription": "Guía práctica en español sobre como grabar videos tocando piano audio limpio: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomen",
+  "primaryKeyword": "como grabar videos tocando piano audio limpio",
+  "secondaryKeywords": [
+    "como grabar videos tocando piano audio limpio paso a paso",
+    "como grabar videos tocando piano audio limpio principiantes",
+    "guia como grabar videos tocando piano audio limpio",
+    "consejos controladores midi usb"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"como grabar videos tocando piano audio limpio\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Arturia MiniLab 3",
+    "Akai MPK Mini MK3"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "Conexión USB-MIDI / Audio",
+    "action": "Captura directa por línea o VST",
+    "polyphony": "Cero ruido ambiental",
+    "idealFor": "Creadores de YouTube, Twitch y Reels"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1520,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar vídeos o hacer streaming tocando el piano con audio limpio nunca dependas del micrófono integrado del móvil o webcam. Conecta las salidas de línea del piano a una interfaz de audio USB hacia OBS Studio, o usa USB-Audio directo si tu teclado lo incluye; si usas controlador MIDI con VST, captura el audio del DAW mediante un cable virtual o interfaz con loopback.",
+  "comparisonTable": {
+    "caption": "Métodos para grabar o transmitir piano con audio limpio en YouTube y Twitch",
+    "headers": [
+      "Método de conexión",
+      "Calidad de audio",
+      "Ruido de teclas",
+      "Nivel de dificultad"
+    ],
+    "rows": [
+      [
+        "Micrófono del móvil / webcam",
+        "Baja (eco y compresión)",
+        "Muy alto (se oye todo el golpe)",
+        "Muy fácil (no recomendado)"
+      ],
+      [
+        "Cable USB-Audio directo del piano",
+        "Excelente (digital estéreo)",
+        "Cero ruido mecánico",
+        "Fácil (solo si el piano tiene USB Audio)"
+      ],
+      [
+        "Salidas L/R del piano a Interfaz USB",
+        "Profesional (estéreo limpio)",
+        "Cero ruido mecánico",
+        "Media (estándar en Twitch/YouTube)"
+      ],
+      [
+        "Teclado/Controlador MIDI + VST en DAW",
+        "Máxima calidad de estudio",
+        "Cero ruido mecánico",
+        "Media-Alta (requiere enrutar audio a OBS)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arturia MiniLab 3",
+      "badge": "Mejor Suite de Pianos y Producción",
+      "bestFor": "Creadores que graban covers, beats y directos usando pianos VST en el ordenador",
+      "priceRange": "95 – 110 € / USD",
+      "keySpecs": [
+        "25 miniteclas sensibles + 8 pads RGB y 8 encoders",
+        "Conexión USB-C y salida MIDI DIN física",
+        "Incluye Analog Lab Intro y Ableton Live Lite"
+      ],
+      "pros": [
+        "Incluye sonidos de piano, sintes y teclados listos para sonar con calidad profesional en OBS",
+        "Integración inmediata con Ableton Live y otros DAWs sin configuraciones tediosas",
+        "Construcción muy sólida y compacta para escritorios de streaming"
+      ],
+      "cons": [
+        "25 miniteclas no sirven para repertorio pianístico clásico a dos manos",
+        "Requiere ordenador conectado para generar sonido"
+      ],
+      "analysis": "Si tu canal de YouTube o Twitch combina producción musical, lo-fi beats, arreglos cortos o enseñanza armónica en un escritorio compacto, el Arturia MiniLab 3 resuelve dos problemas de golpe: te da un controlador USB-C fiable y te entrega un paquete de software con pianos eléctricos, acústicos y sintetizadores listos para capturar internamente sin ruido de sala. Al trabajar 100 % en el entorno digital del ordenador, la señal llega cristalina a OBS Studio o a tu editor de vídeo.",
+      "queryES": "Arturia MiniLab 3",
+      "queryUS": "Arturia MiniLab 3"
+    },
+    {
+      "name": "Akai MPK Mini MK3",
+      "badge": "Clásico Compacto para Streaming",
+      "bestFor": "Streamers que disparan pistas, acordes y efectos en directo",
+      "priceRange": "90 – 105 € / USD",
+      "keySpecs": [
+        "25 miniteclas Gen 2 sensibles + joystick 4 direcciones",
+        "8 pads MPC retroiluminados con Note Repeat",
+        "Entrada para pedal de sustain y USB-B"
+      ],
+      "pros": [
+        "Pads tipo MPC ideales para lanzar bases rítmicas o efectos durante un directo",
+        "Entrada dedicada para pedal de sustain para tocar acordes más naturales",
+        "Muy reconocido y compatible con cualquier programa de streaming o DAW"
+      ],
+      "cons": [
+        "Teclas pequeñas orientadas a producción, no a técnica de piano tradicional",
+        "Pantalla OLED pequeña solo para parámetros básicos"
+      ],
+      "analysis": "El Akai MPK Mini MK3 es un habitual en setups de streaming musical porque ocupa poquísimo espacio frente al teclado del ordenador y permite controlar instrumentos virtuales, baterías y clips en tiempo real. Su entrada para pedal de sustain ayuda a sostener acordes de piano VST mientras manejas escenas en Twitch con los pads o el ratón. Si grabas tutoriales cortos, improvisaciones sobre bases o sesiones de composición en directo, ofrece una respuesta rápida y fiable.",
+      "queryES": "Akai MPK Mini MK3",
+      "queryUS": "Akai MPK Mini MK3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suena-mal-grabar-con-el-movil",
+      "heading": "Por qué suena mal grabar el piano directamente con el móvil",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno de quien sube su primer vídeo tocando es apoyar el teléfono sobre una estantería y darle a grabar. Incluso en un piano digital bueno, el micrófono del móvil capta tres cosas a la vez: el sonido de los altavoces rebotando en las paredes de la habitación, el claqueteo plástico de tus dedos golpeando las teclas y cualquier ruido de la calle o del ventilador del ordenador.",
+        "Además, los teléfonos aplican compresión automática para llamadas de voz: cuando tocas suave suben el ruido de fondo, y cuando das un acorde fuerte aplastan el volumen provocando un efecto de bombeo muy desagradable. Separar la captura de audio por cable de la grabación de vídeo cambia el resultado de amateur a profesional al instante."
+      ]
+    },
+    {
+      "id": "tres-formas-de-sacar-audio-limpio",
+      "heading": "Las tres formas reales de sacar audio limpio hacia tu ordenador o móvil",
+      "level": 2,
+      "paragraphs": [
+        "La vía más sencilla ocurre si tu piano digital moderno cuenta con USB Audio integrado (como muchos Yamaha, Casio o Roland recientes). En ese caso, un solo cable USB conectado al ordenador o al móvil mediante adaptador OTG envía el sonido estéreo digital sin pérdidas directamente a la app de cámara o a OBS Studio.",
+        "Si tu teclado solo tiene salidas de audio analógicas (dos jacks L/R o salida de auriculares) y un puerto USB que únicamente envía datos MIDI, tienes dos caminos excelentes: conectar las salidas del piano a una interfaz de audio USB de dos entradas (como una Focusrite Scarlett 2i2 o similar), o enviar MIDI al ordenador para disparar un piano virtual (VST) con calidad de estudio."
+      ],
+      "bullets": [
+        "USB Audio directo: cero cables extra, ideal si tu piano lo soporta.",
+        "Salidas L/R a Interfaz USB: la opción más estable y universal para streaming con micrófono de voz incluido.",
+        "MIDI + Piano VST: el sonido de mejor calidad si tu ordenador es potente y usas controlador o teclado MIDI."
+      ]
+    },
+    {
+      "id": "como-enrutar-audio-y-voz-en-obs-studio",
+      "heading": "Cómo configurar OBS Studio para emitir piano y voz sin eco ni retardo",
+      "level": 2,
+      "paragraphs": [
+        "Si haces directos en Twitch o YouTube y quieres hablar con tu audiencia entre canción y canción, necesitas una interfaz de audio con al menos dos entradas (o una mesa mezcladora USB) más un micrófono dinámico o de condensador. Conecta el piano en estéreo a dos canales de línea —o en mono si solo tienes una entrada libre— y el micrófono a la entrada XLR.",
+        "Dentro de OBS Studio, añade una fuente de 'Captura de entrada de audio' seleccionando tu interfaz, y desactiva el micrófono de la webcam para evitar ecos duplicados. Recuerda monitorizar todo con auriculares cerrados conectados a la interfaz: si escuchas el piano por altavoces mientras el micro está abierto, la audiencia oirá tu piano dos veces con un ligero retardo."
+      ],
+      "callout": {
+        "label": "Truco de sincronización",
+        "text": "Si notas que tus dedos en la cámara van unos milisegundos adelantados respecto al sonido en OBS, ajusta un pequeño retardo (Sync Offset de 50 a 120 ms) en las propiedades de audio avanzadas."
+      }
+    },
+    {
+      "id": "grabar-video-cenital-y-sincronizar-facil",
+      "heading": "Ángulo de cámara, iluminación y sincronización rápida para YouTube o Reels",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas una cámara de cine para que tus vídeos luzcan atractivos. Un buen móvil moderno montado en un brazo articulado por encima del teclado (plano cenital o en ángulo de tres cuartos desde la derecha) permite ver claramente qué teclas pulsas. Coloca una luz suave lateral para evitar reflejos blancos sobre las teclas negras brillantes.",
+        "Si grabas el vídeo en el móvil y el audio limpio aparte en el ordenador (por ejemplo en Audacity, GarageBand o Reaper), da una palmada clara frente a la cámara o toca una sola nota seca al empezar. Ese pico visual y sonoro te servirá para alinear ambas pistas en dos segundos dentro de CapCut, DaVinci Resolve o Premiere."
+      ]
+    },
+    {
+      "id": "errores-tipicos-de-ganancia-y-cableado",
+      "heading": "Errores típicos de ganancia, cables mono y saturación que debes evitar",
+      "level": 2,
+      "paragraphs": [
+        "El fallo técnico más frecuente al usar una interfaz de audio es enchufar un cable estéreo TRS desde la salida de auriculares del piano a una entrada balanceada mono de la interfaz: la señal se cancela parcialmente y suena hueca, sin graves ni volumen. Usa siempre dos cables TS mono desde las salidas L y R del piano hacia dos entradas de línea de la interfaz, o un cable en Y específico que divida el estéreo en dos canales separados.",
+        "Vigila también los medidores de entrada antes de emitir: toca los acordes más fuertes de tu repertorio y ajusta la ganancia para que los picos ronden entre -12 dB y -6 dB. Así evitarás que el piano distorsione justo en el clímax de la canción."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo mínimo recomendado para grabar piano con sonido profesional",
+    "paragraphs": [
+      "Primero comprueba en el manual de tu teclado si el puerto USB transmite audio además de MIDI. Si es así, solo necesitas el cable USB adecuado y unos auriculares cerrados.",
+      "Si tu teclado no envía audio por USB, invierte en una interfaz de audio USB con dos entradas combo (para conectar el piano en estéreo o un teclado en mono más un micrófono de voz) y dos cables jack TS de buena calidad. Y si prefieres producir o grabar desde el escritorio con pianos virtuales, un controlador MIDI USB compacto te dará flexibilidad total."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cable USB normal para grabar el sonido de mi piano en el ordenador?",
+      "answer": "Solo si tu piano digital incluye función USB Audio Interface integrada. Muchos teclados económicos únicamente envían datos MIDI por USB (órdenes de qué tecla pulsas), por lo que necesitarás un piano virtual en el ordenador o sacar el audio por las salidas jack."
+    },
+    {
+      "question": "¿Cómo evito que se oiga el golpe de las teclas en mis directos?",
+      "answer": "Capturando el sonido directamente por cable (USB Audio o interfaz) y usando auriculares en lugar de altavoces. Si además usas un micrófono para hablar, colócalo cerca de tu boca y con ganancia moderada para que no recoja el ruido mecánico del teclado."
+    },
+    {
+      "question": "¿Es mejor grabar el piano en estéreo o en mono para YouTube?",
+      "answer": "Siempre que puedas, en estéreo. Los sonidos de piano digital tienen efectos de reverb, cuerdas y panorama (graves ligeramente a la izquierda, agudos a la derecha) que pierden mucha amplitud si los sumas a mono."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-midi-principiantes",
+    "akai-mpk-mini-mk3",
+    "arturia-minilab-3",
+    "arturia-keylab-essential-49-mk3"
+  ]
+}

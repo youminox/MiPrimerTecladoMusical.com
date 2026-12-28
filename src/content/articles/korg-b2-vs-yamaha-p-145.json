@@ -1,0 +1,250 @@
+{
+  "id": 241,
+  "slug": "korg-b2-vs-yamaha-p-145",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Korg B2 vs Yamaha P-145: Comparativa de Tacto, Altavoces y Precio",
+  "metaDescription": "Comparativa Korg B2 vs Yamaha P-145: diferencias reales en acción de teclas (NH vs GHC), polifonía, altavoces de 15W vs 7W, peso y cuál comprar en Amazon.",
+  "primaryKeyword": "korg b2 vs yamaha p-145",
+  "secondaryKeywords": [
+    "korg b2 vs yamaha p-145 amazon",
+    "korg b2 vs yamaha p-145 precio",
+    "korg b2 vs yamaha p-145 calidad precio",
+    "korg b2",
+    "yamaha p-145"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en \"korg b2 vs yamaha p-145\" evaluando Korg B2, Yamaha P-145 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Korg B2",
+    "Yamaha P-145"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas",
+    "action": "NH (Korg) vs GHC (Yamaha)",
+    "polyphony": "120 vs 64 voces",
+    "idealFor": "Principiantes y estudiantes en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1843,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Korg B2 gana en potencia de altavoces (15W x 2 frente a 7W x 2), polifonía (120 voces frente a 64) y entrada de audio auxiliar física, además de incluir un pedal metálico real en la caja. El Yamaha P-145 gana en compacidad y ligereza (11,1 kg), compatibilidad con la app Smart Pianist y un sonido de piano de cola CFIIIS muy equilibrado para practicar con auriculares.",
+  "comparisonTable": {
+    "caption": "Korg B2 vs Yamaha P-145: comparativa técnica punto por punto",
+    "headers": [
+      "Especificación",
+      "Korg B2",
+      "Yamaha P-145",
+      "Ganador"
+    ],
+    "rows": [
+      [
+        "Teclado (88 teclas)",
+        "NH (Natural Weighted Hammer)",
+        "GHC (Graded Hammer Compact)",
+        "Empate técnico (tacto distinto)"
+      ],
+      [
+        "Polifonía máxima",
+        "120 voces",
+        "64 voces",
+        "Korg B2"
+      ],
+      [
+        "Altavoces integrados",
+        "15W x 2 (MFB)",
+        "7W x 2",
+        "Korg B2 (muy superior)"
+      ],
+      [
+        "Sonidos incluidos",
+        "12 sonidos (5 pianos)",
+        "10 sonidos",
+        "Korg B2"
+      ],
+      [
+        "Conectividad USB",
+        "USB Audio + USB MIDI",
+        "USB Audio + USB MIDI",
+        "Empate"
+      ],
+      [
+        "Entrada Audio IN",
+        "Sí (minijack 3.5 mm)",
+        "No",
+        "Korg B2"
+      ],
+      [
+        "Pedal incluido",
+        "Metálico estilo piano",
+        "Interruptor cuadrado plástico",
+        "Korg B2"
+      ],
+      [
+        "Peso aproximado",
+        "11,4 kg",
+        "11,1 kg",
+        "Yamaha P-145 (más fino)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg B2",
+      "badge": "Ganador en Altavoces y Polifonía",
+      "bestFor": "Quienes tocan sin auriculares en casa y quieren potencia sonora sin gastar extra en pedal",
+      "priceRange": "395 – 460 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas NH (Natural Weighted Hammer Action)",
+        "Polifonía de 120 voces y 12 sonidos con pianos alemán, italiano y japonés",
+        "Altavoces de 15W x 2 con tecnología MFB y pedal metálico incluido"
+      ],
+      "pros": [
+        "Altavoces de 30W totales con graves mucho más llenos que sus rivales directos",
+        "120 voces de polifonía que evitan cortes de notas con pedal sostenido",
+        "Incluye pedal metálico tipo piano real y entrada Audio IN para el móvil"
+      ],
+      "cons": [
+        "Chasis algo más profundo y alto que el diseño estilizado del Yamaha P-145",
+        "Salida única trasera compartida para auriculares y línea"
+      ],
+      "analysis": "El Korg B2 es uno de los pianos digitales portátiles más completos en la franja de los 400 a 460 € / USD, y sobre el papel supera al Yamaha P-145 en varios apartados prácticos. Lo primero que llama la atención al encenderlo es el volumen y el cuerpo de sus altavoces de 15W por lado con sistema Motion Feedback (MFB): mientras otros modelos de entrada suenan delgados si no usas auriculares, el Korg B2 llena una habitación mediana con presencia real en los graves. También suma puntos por duplicar la polifonía hasta 120 voces, ofrecer 5 timbres de piano acústico distintos (alemán, italiano, japonés, clásico y balada) e incluir en la caja un pedal metálico de aspecto y tacto serio.",
+      "queryES": "Korg B2 piano digital",
+      "queryUS": "Korg B2 digital piano"
+    },
+    {
+      "name": "Yamaha P-145",
+      "badge": "Más Compacto y Ligero",
+      "bestFor": "Estudiantes que buscan un piano muy estrecho, fácil de transportar y con sonido Yamaha",
+      "priceRange": "415 – 475 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHC (Graded Hammer Compact)",
+        "Motor de sonido del piano de cola Yamaha CFIIIS (10 sonidos)",
+        "Altavoces de 7W x 2 y compatibilidad con la app Smart Pianist"
+      ],
+      "pros": [
+        "Diseño ultracompacto y delgado que cabe en escritorios estrechos",
+        "Sonido de piano Yamaha CFIIIS muy claro y definido al usar auriculares",
+        "Integración excelente con la app Smart Pianist y Rec'n'Share por USB"
+      ],
+      "cons": [
+        "Polifonía limitada a 64 voces y altavoces de solo 7W x 2",
+        "El pedal incluido de plástico cuadrado resulta básico y se desliza fácilmente"
+      ],
+      "analysis": "El Yamaha P-145 sustituyó al veterano P-45 apostando por un chasis mucho más corto y estilizado, pensado para pisos pequeños o músicos que lo mueven con frecuencia. Su nueva mecánica GHC (Graded Hammer Compact) recorta el tamaño de la caja manteniendo un peso contrapesado graduado agradable, algo más ligero y ágil que la acción antigua GHS. El timbre del piano de cola Yamaha CFIIIS brilla especialmente con auriculares o audífonos, con agudos limpios y buena respuesta para pop, rock y repertorio de iniciación. No obstante, sus 64 voces de polifonía y sus altavoces traseros de 7W lo dejan por detrás del Korg B2 cuando tocas al aire en salas amplias.",
+      "queryES": "Yamaha P-145 piano digital",
+      "queryUS": "Yamaha P-145 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tacto-nh-vs-ghc",
+      "heading": "Tacto del teclado: acción NH de Korg frente a GHC de Yamaha",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos ofrecen 88 teclas de tamaño completo con acción de martillo graduada (más firmes en los graves y progresivamente más suaves en los agudos), pero la sensación bajo los dedos cambia ligeramente. La mecánica NH (Natural Weighted Hammer) del Korg B2 tiene un recorrido tradicional con una resistencia media y un retorno muy directo, agradable para quien viene de estudiar en un piano vertical.",
+        "La acción GHC (Graded Hammer Compact) del Yamaha P-145 fue rediseñada para reducir la profundidad del mueble. Se siente un poco más ligera y rápida en los pasajes repetitivos, lo que muchos principiantes encuentran cómodo durante las primeras semanas porque cansa menos los dedos, aunque los pianistas acostumbrados a pianos acústicos pesados pueden preferir la firmeza ligeramente mayor del Korg o de un Roland FP-10."
+      ],
+      "bullets": [
+        "Korg B2: 3 niveles de sensibilidad al tacto + pulsación algo más tradicional.",
+        "Yamaha P-145: 4 niveles de sensibilidad (Hard/Medium/Soft/Fixed) y recorrido compacto.",
+        "Ninguno de los dos cuenta con textura mate imitación marfil en las teclas blancas."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Si vienes de un teclado sin peso y te preocupa que las teclas contrapesadas te resulten duras al principio, ambos modelos permiten ajustar la curva de sensibilidad para sonar fuerte sin golpear con exceso."
+      }
+    },
+    {
+      "id": "sonido-polifonia-y-altavoces",
+      "heading": "Sonido, polifonía (120 vs 64 voces) y potencia de altavoces",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde se abre la brecha más grande entre ambos pianos. El Korg B2 monta dos altavoces ovalados de 15W por canal (30W en total) orientados hacia abajo con tecnología MFB que controla el movimiento del cono para evitar distorsión en graves. El Yamaha P-145 reduce la amplificación a 7W x 2 (14W totales) con proyección trasera: suena limpio a volumen bajo en una habitación pequeña, pero pierde cuerpo si tocas acordes graves con energía.",
+        "En polifonía ocurre algo similar: el Korg B2 ofrece 120 voces, mientras que el Yamaha P-145 se queda en 64 voces. Para tocar piezas sencillas de iniciación 64 voces bastan, pero si usas mucho el pedal de sustain en arpegios largos o activas el modo Dual (piano + cuerdas), las 120 voces del Korg dan un margen de seguridad muy superior."
+      ],
+      "bullets": [
+        "Korg B2: 5 pianos acústicos distintos (alemán e italiano entre ellos) + 120 voces.",
+        "Yamaha P-145: sonido Yamaha CFIIIS muy equilibrado con auriculares, pero 64 voces."
+      ]
+    },
+    {
+      "id": "conectividad-apps-y-grabacion",
+      "heading": "Conectividad, entrada de audio y aplicaciones móviles",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Korg B2 como el Yamaha P-145 dieron el salto moderno al USB Audio y MIDI bidireccional: con un solo cable conectado al ordenador, tablet o móvil puedes grabar el sonido estéreo limpio del piano sin interfaces externas y usar apps de aprendizaje.",
+        "La ventaja de Yamaha está en su ecosistema de software: la app gratuita Smart Pianist permite cambiar sonidos, ajustar metrónomo o ver partituras desde la pantalla del móvil de forma muy intuitiva, y Rec'n'Share facilita grabar vídeos para redes sociales. Korg responde incluyendo una entrada analógica Audio IN (minijack de 3,5 mm) para reproducir pistas de acompañamiento desde cualquier teléfono directamente por los altavoces de 30W del piano, además de incluir un paquete de software educativo (Skoove, Korg Module)."
+      ],
+      "bullets": [
+        "Yamaha P-145: mejor integración con app propia (Smart Pianist) y diseño limpio.",
+        "Korg B2: único con entrada física Audio IN para conectar un móvil por cable auxiliar."
+      ]
+    },
+    {
+      "id": "dimensiones-peso-y-accesorios-incluidos",
+      "heading": "Tamaño, portabilidad y lo que viene dentro de la caja",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a colocar el piano sobre un escritorio de ordenador o en una habitación muy estrecha, el Yamaha P-145 mide apenas 26,8 cm de fondo y 12,9 cm de alto, con un peso de 11,1 kg. Es extraordinariamente fácil de guardar bajo una cama o transportar en funda.",
+        "El Korg B2 pesa prácticamente lo mismo (11,4 kg), pero es más profundo (33,6 cm) para alojar su caja acústica de 15W x 2. A cambio, Korg incluye en la caja un pedal de sustain metálico de buena calidad que no tendrás que sustituir el primer mes, mientras que el pequeño interruptor plástico cuadrado que trae el Yamaha P-145 obliga casi siempre a comprar un pedal aparte por 20-25 € / USD."
+      ],
+      "bullets": [
+        "Yamaha P-145: más estrecho y estético en escritorios pequeños.",
+        "Korg B2: ahorras dinero desde el día uno gracias al pedal metálico incluido."
+      ]
+    },
+    {
+      "id": "veredicto-cual-elegir",
+      "heading": "Veredicto: Korg B2 o Yamaha P-145, cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Si los comparamos estrictamente por lo que ofrecen por cada euro o dólar invertido, el Korg B2 es una compra más redonda para la mayoría de principiantes y hogares: duplica la potencia de altavoces, duplica la polifonía, trae más sonidos de piano, añade entrada Audio IN y viene con un pedal metálico real en la caja.",
+        "El Yamaha P-145 tiene todo el sentido si priorizas un diseño ultradelgado para un escritorio estrecho, te gusta específicamente el timbre brillante de los pianos Yamaha y piensas practicar casi siempre con auriculares o conectado a la app Smart Pianist. En cualquiera de los dos casos, conviene añadir una banqueta regulable y un soporte estable en Z o mueble oficial para no tocar en mesas demasiado altas."
+      ],
+      "bullets": [
+        "Elige Korg B2 si tocas habitualmente con altavoces, quieres 120 voces y mejor relación especificaciones/precio.",
+        "Elige Yamaha P-145 si necesitas el chasis más compacto posible y te atrae el ecosistema Yamaha Smart Pianist."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: en qué fijarte antes de elegir",
+    "paragraphs": [
+      "Al elegir un piano digital de 88 teclas contrapesadas en la gama de entrada (400–480 € / USD), no mires solo la marca en el frontal: comprueba la potencia real de los altavoces si vas a tocar sin auriculares, el tipo de pedal incluido en la caja y la polifonía máxima. Un pedal de plástico ligero suele obligar a gastar dinero extra a las dos semanas.",
+      "Si el presupuesto te permite subir ligeramente de escalón o encuentras una buena oferta, ten también en el radar el Roland FP-10 (tacto PHA-4 muy firme, aunque altavoces de 6W x 2) o el Yamaha P-225 si quieres más polifonía dentro de la propia marca Yamaha. Entre el Korg B2 y el Yamaha P-145, la balanza técnica se inclina claramente hacia el Korg salvo que necesites ahorrar centímetros de fondo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál tiene mejor sonido de piano, el Korg B2 o el Yamaha P-145?",
+      "answer": "Con auriculares es cuestión de gustos: el Yamaha P-145 ofrece el clásico timbre claro y brillante del CFIIIS, mientras que el Korg B2 te permite alternar entre un piano alemán cálido y un italiano más brillante. Sin auriculares, el Korg B2 suena claramente mejor gracias a sus altavoces de 15W x 2."
+    },
+    {
+      "question": "¿Sirven estos dos modelos para estudiar primer curso de conservatorio?",
+      "answer": "Pueden servir para empezar los primeros meses porque tienen 88 teclas contrapesadas, pero para estudiar Grado Elemental completo en conservatorio suelen pedir un piano con mueble fijo y pedalera integrada de tres pedales (algo que en Korg ofrece el B2SP con mueble, o gamas como Yamaha Arius YDP-145 y Roland RP107)."
+    },
+    {
+      "question": "¿Tienen Bluetooth Audio o Bluetooth MIDI?",
+      "answer": "No, ninguno de los dos incluye Bluetooth integrado de serie. Ambos se conectan por cable USB-B (USB TO HOST) para transmitir audio y MIDI digital hacia ordenador, tablet o smartphone."
+    },
+    {
+      "question": "¿Qué soporte necesito para el Korg B2 o el Yamaha P-145?",
+      "answer": "Cualquier soporte en X doble reforzado o soporte en Z soporta sin problema sus 11 kg de peso. Si vas a dejarlo fijo en el salón, ambas marcas venden también su mueble de madera a juego (Korg STB1 y Yamaha L-100) para darle estética de piano vertical."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

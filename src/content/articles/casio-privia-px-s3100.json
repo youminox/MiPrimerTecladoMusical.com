@@ -1,0 +1,251 @@
+{
+  "id": 79,
+  "slug": "casio-privia-px-s3100",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Casio Privia PX-S3100: Reseña con Ritmos, Pantalla y Pitch Bend",
+  "metaDescription": "Análisis a fondo de Casio Privia PX-S3100: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "casio privia px-s3100 analisis",
+  "secondaryKeywords": [
+    "casio privia px-s3100 analisis amazon",
+    "casio privia px-s3100 analisis precio",
+    "casio privia px-s3100 analisis calidad precio",
+    "casio privia px-s3100",
+    "casio px-s1100"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"casio privia px-s3100 analisis\" evaluando Casio Privia PX-S3100, Casio PX-S1100, Roland FP-E50 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Casio Privia PX-S3100",
+    "Casio PX-S1100",
+    "Roland FP-E50"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "Smart Scaled Hammer Action",
+    "polyphony": "192 voces",
+    "idealFor": "Músicos de directo y creadores que buscan 88 teclas ultraligeras con ritmos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "9 min de lectura",
+  "wordCount": 1775,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Casio Privia PX-S3100 toma el chasis ultradelgado de 11,4 kg y el teclado Smart Scaled Hammer Action del PX-S1100 y lo transforma en una estación de trabajo portátil: añade 700 tonos, 200 ritmos de acompañamiento, pantalla LCD retroiluminada, rueda de pitch bend, dos perillas asignables en tiempo real y Bluetooth Audio/MIDI incluido. Es ideal para músicos versátiles que necesitan mucho más que un piano acústico.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: Casio Privia PX-S3100 vs PX-S1100 y Roland FP-E50",
+    "headers": [
+      "Modelo",
+      "Teclado y peso",
+      "Sonidos / Ritmos",
+      "Controles y extras"
+    ],
+    "rows": [
+      [
+        "Casio Privia PX-S3100",
+        "Smart Scaled Hammer (11,4 kg)",
+        "700 tonos / 200 ritmos",
+        "Pantalla LCD, pitch bend, 2 perillas, pilas AA"
+      ],
+      [
+        "Casio Privia PX-S1100",
+        "Smart Scaled Hammer (11,2 kg)",
+        "18 tonos / sin ritmos",
+        "Panel táctil minimalista, pilas AA"
+      ],
+      [
+        "Roland FP-E50",
+        "PHA-4 Standard (17,1 kg)",
+        "1.018 tonos / 177 ritmos",
+        "2 ruedas, entrada micro con armonizador"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio Privia PX-S3100",
+      "badge": "Protagonista",
+      "bestFor": "Tecladistas de banda, productores y aficionados que quieren 700 tonos en 11,4 kg",
+      "priceRange": "790 – 920 € / USD",
+      "keySpecs": [
+        "88 teclas Smart Scaled Hammer Action",
+        "700 sonidos + 200 ritmos + 100 tipos de arpegio",
+        "Pantalla LCD, rueda pitch bend y 2 perillas asignables",
+        "Bluetooth Audio/MIDI incluido y salidas L/R"
+      ],
+      "pros": [
+        "Relación peso-prestaciones insuperable: 11,4 kg y 23,2 cm de fondo",
+        "Controles en tiempo real (pitch bend y 2 knobs para filtro/efectos)",
+        "Memorias de registro (96 bancos) para cambiar de sonido al instante en directo"
+      ],
+      "cons": [
+        "Precio cercano al del Roland FP-E50, que tiene mecánica PHA-4 superior",
+        "Altavoces de 16 W válidos para casa, pero justos sin amplificación en vivo"
+      ],
+      "analysis": "El Casio Privia PX-S3100 es el buque insignia portátil para quien no quiere elegir entre un piano de 88 teclas contrapesadas y un teclado de escenario con acompañamientos. Mantiene exactamente las mismas dimensiones milimétricas del PX-S1100, pero su panel superior táctil cobra vida con una pantalla LCD retroiluminada y controles pensados para manipular el sonido mientras tocas. Las dos perillas físicas a la izquierda permiten abrir el filtro de un sintetizador, añadir distorsión a un órgano o controlar el tempo al vuelo, mientras la rueda de pitch bend da vida a solos de guitarra, vientos o sintes. Con 700 tonos, 200 ritmos, grabadora MIDI de 3 pistas, grabadora WAV en pendrive, salidas L/R dedicadas, Bluetooth WU-BT10 incluido y opción de funcionar con 6 pilas AA, es una navaja suiza musical lista para casa o escenario.",
+      "queryES": "Casio Privia PX-S3100",
+      "queryUS": "Casio Privia PX-S3100"
+    },
+    {
+      "name": "Casio Privia PX-S1100",
+      "badge": "Alternativa Sencilla",
+      "bestFor": "Estudiantes de piano que no necesitan ritmos ni 700 sonidos",
+      "priceRange": "580 – 680 € / USD",
+      "keySpecs": [
+        "88 teclas Smart Scaled Hammer Action",
+        "18 sonidos esenciales",
+        "Polifonía de 192 voces",
+        "Bluetooth WU-BT10 incluido"
+      ],
+      "pros": [
+        "Ahorro de unos 200 € manteniendo el mismo tacto y sonido de piano principal",
+        "Estética aún más limpia y minimalista",
+        "Mismas salidas L/R y funcionamiento a pilas"
+      ],
+      "cons": [
+        "Sin pantalla LCD ni ritmos de acompañamiento",
+        "Sin rueda de pitch bend ni perillas de control"
+      ],
+      "analysis": "Si te gusta el formato ultradelgado de la serie Privia pero sabes que el 95 % del tiempo vas a tocar sonido de piano acústico o piano eléctrico, el PX-S1100 es la compra más racional. Comparten teclado, polifonía de 192 voces, altavoces de 16 W y adaptador Bluetooth. Pagar la diferencia por el PX-S3100 solo compensa si realmente vas a usar sus 700 timbres, ritmos, registros de directo o controles de sintetizador.",
+      "queryES": "Casio Privia PX-S1100",
+      "queryUS": "Casio Privia PX-S1100"
+    },
+    {
+      "name": "Roland FP-E50",
+      "badge": "Alternativa en Tacto",
+      "bestFor": "Quienes tocan en casa y priorizan mecánica PHA-4 y entrada de micrófono",
+      "priceRange": "750 – 890 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard con escape",
+        "1.018 tonos ZEN-Core + 177 ritmos",
+        "Entrada de micrófono con armonizador vocal",
+        "Polifonía de 256 voces y 22 W"
+      ],
+      "pros": [
+        "Teclado PHA-4 más profundo y realista para estudio pianístico",
+        "Motor ZEN-Core de mayor calibre en sintetizadores y órganos",
+        "Entrada de micrófono con efectos vocales integrados"
+      ],
+      "cons": [
+        "Pesa 17,1 kg (casi 6 kg más que el Casio) y es mucho más ancho",
+        "No funciona con pilas"
+      ],
+      "analysis": "El Roland FP-E50 compite prácticamente al mismo precio que el Casio PX-S3100 y ofrece un teclado PHA-4 superior, mayor polifonía (256 voces), altavoces de 22 W y entrada de micrófono con armonizador. ¿Por qué elegir entonces el Casio? Por la portabilidad radical: el PX-S3100 pesa casi seis kilos menos, cabe en espacios diminutos, funciona con pilas y ofrece 96 memorias de registro pensadas para cambiar sonidos rápidamente en directo.",
+      "queryES": "Roland FP-E50 piano digital",
+      "queryUS": "Roland FP-E50 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pantalla-perillas-y-control-en-directo",
+      "heading": "Pantalla LCD, rueda de pitch bend y perillas asignables",
+      "level": 2,
+      "paragraphs": [
+        "La gran diferencia de manejo entre el Casio PX-S1100 y el PX-S3100 salta a la vista en cuanto enciendes el panel superior. El PX-S3100 incorpora una pantalla LCD retroiluminada de alto contraste que muestra el sonido activo, el ritmo, el tempo, las capas y la división del teclado sin obligarte a memorizar combinaciones ocultas de teclas.",
+        "En el lateral izquierdo suma una rueda de pitch bend junto a dos perillas rotatorias asignables (Knobs 1 y 2) que permiten modificar en tiempo real parámetros como frecuencia de corte de filtro, resonancia, velocidad del rotor del órgano, reverb o balance entre capas. Además, sus 96 bancos de registro te permiten guardar configuraciones completas para saltar de un tema a otro en segundos durante un concierto."
+      ],
+      "bullets": [
+        "Controles táctiles capacitivos retroiluminados que se ven bien en escenarios oscuros.",
+        "Botón dedicado de categoría para navegar rápido entre los 700 tonos.",
+        "Entrada adicional para pedal de expresión (EXP) además del pedal sustain y triple pedal."
+      ],
+      "callout": {
+        "label": "Ventaja en directo",
+        "text": "La entrada independiente para pedal de expresión en el PX-S3100 permite controlar el volumen de cuerdas, órganos o capas de pad con el pie mientras tocas piano con ambas manos."
+      }
+    },
+    {
+      "id": "tacto-smart-scaled-y-portabilidad",
+      "heading": "Tacto Smart Scaled Hammer Action y portabilidad extrema",
+      "level": 2,
+      "paragraphs": [
+        "Mover un piano de 88 teclas contrapesadas suele ser un suplicio para la espalda, pero el Casio Privia PX-S3100 detiene la báscula en 11,4 kg y mide apenas 23,2 cm de fondo. Puedes llevarlo con una sola mano en su funda acolchada SC-800P y montarlo en segundos en escenarios estrechos o habitaciones pequeñas.",
+        "Sus 88 teclas Smart Scaled Hammer Action mantienen el acabado texturizado tipo marfil y ébano con respuesta graduada de graves a agudos. Al igual que en el PX-S1100, es un teclado ágil y cómodo para tocar durante horas, aunque si buscas la palanca más larga posible para repertorio clásico muy avanzado, el Roland FP-E50 ofrece un punto de pivote más profundo."
+      ],
+      "bullets": [
+        "5 curvas de sensibilidad al tacto más modo fijo.",
+        "Funciona con adaptador de corriente o con 6 pilas AA (hasta 2 horas con uso intensivo de ritmos/altavoces, hasta 4 horas con piano básico).",
+        "Solo 200 gramos más pesado que el PX-S1100 pese a llevar mucha más electrónica."
+      ]
+    },
+    {
+      "id": "700-tonos-200-ritmos-y-efectos-dsp",
+      "heading": "700 tonos, 200 ritmos y efectos DSP para cualquier estilo",
+      "level": 2,
+      "paragraphs": [
+        "El motor AiR del PX-S3100 brilla primero en sus pianos acústicos de cola y verticales, con resonancia de cuerdas y respuesta dinámica muy natural dentro de sus 192 voces de polifonía. A partir de ahí despliega 700 sonidos que incluyen pianos eléctricos vintage con DSP dedicados, órganos con efecto rotary, bajos, guitarras, vientos y sintetizadores.",
+        "Sus 200 ritmos de acompañamiento cubren desde baladas y jazz hasta música latina, funk y electrónica, con variaciones A/B, intros, finales y autoarmonización. Puedes superponer dos sonidos (Layer) y dividir el teclado (Split) para tocar bajo con la mano izquierda y piano eléctrico o sinte con la derecha, todo guardado en registros."
+      ],
+      "bullets": [
+        "100 tipos de arpegiador sincronizables con el tempo del ritmo.",
+        "Grabadora MIDI de 3 pistas (hasta 5 canciones) y grabación de audio WAV en USB.",
+        "Altavoces traseros de 8 W + 8 W suficientes para estudio en casa."
+      ]
+    },
+    {
+      "id": "conectividad-bluetooth-y-apps",
+      "heading": "Conectividad profesional, Bluetooth WU-BT10 y app Music Space",
+      "level": 2,
+      "paragraphs": [
+        "Al igual que el PX-S1100, el PX-S3100 incluye en la caja el adaptador Bluetooth WU-BT10 para audio y MIDI inalámbrico. Puedes reproducir pistas de acompañamiento desde el móvil por los altavoces del piano o controlar instrumentos virtuales en un iPad sin cables.",
+        "En la parte trasera ofrece salidas de línea estéreo L/MONO y R de 6,3 mm para conectar directamente a PA o interfaz de audio, entrada auxiliar de 3,5 mm, puertos USB-B y USB-A, doble toma de auriculares frontal y conexiones para sustain, pedal de expresión y barra triple SP-34."
+      ],
+      "bullets": [
+        "Compatible con Casio Music Space para editar capas, ritmos y efectos desde tablet.",
+        "No incluye entrada de micrófono (punto donde destaca el Roland FP-E50).",
+        "USB-B compatible con PC, Mac, iOS y Android sin drivers complejos."
+      ]
+    },
+    {
+      "id": "accesorios-recomendados-px-s3100",
+      "heading": "Accesorios clave para sacar partido al Casio PX-S3100",
+      "level": 2,
+      "paragraphs": [
+        "Para aprovechar la orientación versátil de este modelo, merece la pena acompañarlo de tres accesorios concretos. Primero, sustituye el pedal interruptor SP-3 incluido por un pedal metálico tipo Casio SP-20 o por la unidad triple SP-34 si vas a tocar piano clásico en casa; y si tocas en banda, añade un pedal de expresión para controlar órganos y cuerdas.",
+        "Segundo, si lo mueves a ensayos o bolos, la funda oficial Casio SC-800P encaja como un guante en sus dimensiones estrechas y deja hueco para el soporte de partituras y los pedales. Si se queda fijo en el salón, el mueble de madera CS-68P le da una presencia impecable."
+      ],
+      "bullets": [
+        "Pedal de expresión compatible: modelos estándar con conector TRS de 6,3 mm.",
+        "Mueble fijo opcional: Casio CS-68P (negro).",
+        "Funda de transporte recomendada: Casio SC-800P tipo mochila."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir el Casio Privia PX-S3100",
+    "paragraphs": [
+      "El Casio Privia PX-S3100 es una compra sobresaliente si buscas un piano de 88 teclas contrapesadas que pese poco más de 11 kilos, quepa en cualquier rincón y te dé control total sobre 700 sonidos, ritmos y efectos sin depender de un ordenador.",
+      "Antes de decidirte, compáralo únicamente con dos rivales: el Casio PX-S1100 (si quieres ahorrar unos 200 € porque solo usas sonido de piano) y el Roland FP-E50 (si no te importa cargar con 17 kg y prefieres teclado PHA-4 más profundo y entrada de micrófono)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia principal entre el Casio PX-S3100 y el PX-S1100?",
+      "answer": "Comparten el mismo teclado Smart Scaled Hammer Action, altavoces de 16 W, polifonía de 192 voces y diseño ultradelgado. El PX-S3100 añade pantalla LCD, 700 sonidos (frente a 18), 200 ritmos, arpegiador, rueda de pitch bend, dos perillas asignables, entrada para pedal de expresión y 96 memorias de registro."
+    },
+    {
+      "question": "¿Sirve el Casio PX-S3100 para tocar en directo con una banda?",
+      "answer": "Sí, es uno de los mejores teclados portátiles de 88 teclas para directo ligero gracias a sus 11,4 kg, sus salidas de línea estéreo L/R de 6,3 mm, sus 96 memorias de registro para cambiar sonidos al vuelo y sus controles en tiempo real."
+    },
+    {
+      "question": "¿El Casio Privia PX-S3100 incluye entrada de micrófono?",
+      "answer": "No, el PX-S3100 no tiene entrada de micrófono. Sí cuenta con una entrada auxiliar mini jack de 3,5 mm para conectar reproductores de audio externos. Si necesitas conectar un micrófono con efectos vocales, el Roland FP-E50 es la alternativa adecuada."
+    },
+    {
+      "question": "¿Incluye el adaptador Bluetooth en la caja?",
+      "answer": "Sí, el Casio Privia PX-S3100 incluye de serie el adaptador USB Bluetooth Audio y MIDI modelo WU-BT10, listo para emparejar con tu móvil o tablet sin compras adicionales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "id": 34,
+  "slug": "donde-esta-el-do-central-en-el-teclado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "Dónde Está el Do Central en un Teclado de 61, 76 u 88 Teclas",
+  "metaDescription": "Guía práctica en español sobre donde esta el do central en el teclado: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado pa",
+  "primaryKeyword": "donde esta el do central en el teclado",
+  "secondaryKeywords": [
+    "donde esta el do central en el teclado paso a paso",
+    "donde esta el do central en el teclado principiantes",
+    "guia donde esta el do central en el teclado",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"donde esta el do central en el teclado\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61, 76 u 88 teclas",
+    "action": "Sensible o contrapesada",
+    "polyphony": "48 a 96 voces",
+    "idealFor": "Estudiantes que empiezan desde cero"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "10 min de lectura",
+  "wordCount": 1931,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Do central (llamado C4 en cifrado americano) es la tecla blanca situada inmediatamente a la izquierda del grupo de dos teclas negras más cercano al centro del instrumento. En un teclado de 61 teclas corresponde al tercer Do contando desde la izquierda; en uno de 76 teclas también es el tercer Do; y en un piano de 88 teclas es el cuarto Do desde el extremo grave.",
+  "comparisonTable": {
+    "caption": "Ubicación exacta del Do central (C4) según el tamaño del teclado o piano",
+    "headers": [
+      "Tamaño del teclado",
+      "Primera tecla grave",
+      "Posición del Do central (C4)",
+      "Referencia visual rápida"
+    ],
+    "rows": [
+      [
+        "49 teclas (controlador MIDI)",
+        "Do2 (C2)",
+        "3.º Do desde la izquierda",
+        "Justo en el centro exacto del teclado"
+      ],
+      [
+        "61 teclas (teclado estándar)",
+        "Do2 (C2)",
+        "3.º Do desde la izquierda",
+        "Bajo las letras centrales de la marca"
+      ],
+      [
+        "76 teclas (intermedio)",
+        "Mi1 (E1)",
+        "3.º Do desde la izquierda",
+        "Ligeramente a la izquierda del centro físico"
+      ],
+      [
+        "88 teclas (piano completo)",
+        "La0 (A0)",
+        "4.º Do desde la izquierda",
+        "Cerca de la cerradura o logotipo central"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Ideal para Aprender",
+      "bestFor": "Principiantes y niños que buscan 61 teclas sensibles y lecciones integradas",
+      "priceRange": "215 – 260 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles al tacto",
+        "Polifonía de 48 voces",
+        "650 sonidos y función de lecciones"
+      ],
+      "pros": [
+        "El Do central coincide visualmente con el centro del panel",
+        "Incluye modo Duo para dividir el teclado con profesor",
+        "Conexión USB-to-Host para apps de aprendizaje"
+      ],
+      "cons": [
+        "Teclas sin contrapeso de martillo",
+        "No incluye banqueta ni atril de suelo en la caja básica"
+      ],
+      "analysis": "El Yamaha PSR-E383 es una de las opciones más prácticas si estás dando tus primeros pasos y necesitas orientarte con rapidez sobre las octavas. Al tener 61 teclas que arrancan en Do2, el Do central queda justo en la tercera octava contando desde la izquierda, alineado casi de forma exacta con el logotipo frontal de Yamaha. Su teclado responde a la fuerza con la que pulsas, algo fundamental para no adquirir vicios al estudiar dinámicas básicas. Además, incorpora altavoces nítidos para estudiar en una habitación, salida de auriculares para practicar de noche y puerto USB audio/MIDI para conectarlo a una tableta o computadora. Si buscas un teclado portátil ligero para empezar teoría y acordes sin gastar mucho, cumple con solvencia.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Mejor Tacto 88 Teclas",
+      "bestFor": "Estudiantes que prefieren formato completo de piano desde el primer día",
+      "priceRange": "410 – 475 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4",
+        "Polifonía de 96 voces",
+        "Bluetooth MIDI integrado"
+      ],
+      "pros": [
+        "Rango completo de piano acústico con C4 en posición real",
+        "Tacto de martillo progresivo muy cercano al piano tradicional",
+        "Compatible con apps de lectura mediante Bluetooth"
+      ],
+      "cons": [
+        "Altavoces de 6 W pensados para estudio cercano o audífonos",
+        "Pedal incluido de tipo interruptor sencillo"
+      ],
+      "analysis": "Si tu objetivo es estudiar piano en serio desde el comienzo, aprender directamente sobre las 88 teclas del Roland FP-10 evita confusiones al pasar luego a un piano acústico en una escuela o conservatorio. Aquí el Do central es el cuarto Do desde la izquierda, precedido por un grupo incompleto de teclas en el extremo grave que empieza en La0. La mecánica PHA-4 ofrece resistencia graduada: las notas graves pesan un poco más que las agudas, exactamente igual que en un piano de pared o de cola. Gracias a su conectividad Bluetooth MIDI puedes enlazarlo con aplicaciones en el teléfono o iPad que te muestran en pantalla si estás pulsando el Do4 correcto o una octava equivocada.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-visual-grupos-teclas-negras",
+      "heading": "La regla visual de las teclas negras para encontrar cualquier Do",
+      "level": 2,
+      "paragraphs": [
+        "Antes de buscar el Do central, conviene entender cómo se organiza visualmente cualquier teclado o piano. Si miras las teclas negras de izquierda a derecha, verás que nunca están repartidas de forma uniforme: se agrupan en bloques alternos de dos teclas negras y tres teclas negras.",
+        "Ese patrón se repite de un extremo al otro del instrumento. Cada vez que localizas un grupo de dos teclas negras, la tecla blanca situada inmediatamente a la izquierda de la primera tecla negra de ese par es siempre un Do. No importa si estás en un órgano portátil económico o en un piano de cola de concierto: esa referencia no cambia jamás."
+      ],
+      "bullets": [
+        "Grupo de 2 teclas negras: la blanca a su izquierda es Do.",
+        "Grupo de 3 teclas negras: la blanca a su izquierda es Fa.",
+        "Evita contar teclas blancas una por una desde el borde; usa los bloques negros como mapa."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Cierra los ojos y palpa suavemente las teclas negras para distinguir los grupos de dos y de tres. Cuando lo domines al tacto, encontrarás el Do central sin mirar abajo."
+      }
+    },
+    {
+      "id": "como-encontrar-do-central-segun-teclas",
+      "heading": "Cómo ubicar el Do central según tengas 61, 76 u 88 teclas",
+      "level": 2,
+      "paragraphs": [
+        "Una duda muy habitual al empezar es por qué el Do central no está siempre en el mismo número de Do contando desde la izquierda. La razón es sencilla: los teclados reducidos recortan octavas de los extremos para ahorrar espacio y peso, así que cada tamaño empieza en una nota grave distinta.",
+        "En un teclado de 61 teclas la primera nota de la izquierda es Do2, por lo que el Do central (C4) es el tercer Do. En un teclado de 76 teclas el extremo izquierdo empieza en Mi1; aunque tienes notas más graves que en el de 61, el primer Do que aparece sigue siendo Do2, así que el Do central también es el tercero. En cambio, un piano de 88 teclas comienza en La0 e incluye el Do1 completo, desplazando el Do central al cuarto Do desde la izquierda."
+      ],
+      "bullets": [
+        "61 teclas (C2 a C7): cuenta 1, 2 y detente en el 3.º Do.",
+        "76 teclas (E1 a G7): el primer Do es C2, así que el central sigue siendo el 3.º Do.",
+        "88 teclas (A0 a C8): el primer Do es C1, por lo que el Do central es el 4.º Do."
+      ],
+      "callout": {
+        "label": "Truco del logotipo",
+        "text": "En la mayoría de pianos digitales y teclados domésticos, las letras de la marca (Yamaha, Roland, Casio, Kawai) quedan justo encima o muy cerca del Do central."
+      }
+    },
+    {
+      "id": "que-significa-c4-y-por-que-es-referencia",
+      "heading": "Por qué se llama C4 y qué papel cumple en la partitura",
+      "level": 2,
+      "paragraphs": [
+        "En notación internacional o cifrado americano, las notas se identifican con letras y un número de octava. La letra C representa al Do, y el número 4 indica que pertenece a la cuarta octava del piano completo estándar (con una frecuencia aproximada de 261,63 Hz).",
+        "En la lectura de partituras, el Do central funciona como puente entre los dos pentagramas. La mano derecha suele leer en clave de Sol por encima del Do4, mientras que la mano izquierda lee en clave de Fa por debajo de él. Si colocas por error el pulgar derecho una octava más arriba (C5) o más abajo (C3), toda la melodía sonará demasiado aguda o demasiado grave respecto al acompañamiento."
+      ],
+      "bullets": [
+        "C4 en clave de Sol: se escribe en una línea adicional justo debajo del pentagrama.",
+        "C4 en clave de Fa: se escribe en una línea adicional justo encima del pentagrama.",
+        "En teclados con función Split o acompañamiento automático, C4 suele quedar en la zona de melodía."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Algunos manuales antiguos de marcas japonesas numeran el Do central como C3 en lugar de C4. Si ves C3 en una pantalla MIDI pero suena en el centro, es solo esa convención."
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-sentarse-al-teclado",
+      "heading": "Errores comunes al sentarse frente al teclado y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes se sientan centrando su cuerpo frente al interruptor de encendido o frente al centro físico de un teclado de 76 teclas, donde en realidad queda el Si3 o el Re4. Lo correcto es alinear el centro de tu torso —aproximadamente la altura del ombligo— directamente frente al Do central.",
+        "Otro fallo habitual ocurre al usar pegatinas con nombres de notas sobre las teclas. Aunque al principio dan seguridad, retrasan la memoria visual y táctil porque acostumbran la vista a leer letras en lugar de reconocer la geometría de las teclas negras. Si decides usar una guía visual, retírala tras la primera semana de práctica."
+      ],
+      "bullets": [
+        "Ajusta la altura de la banqueta o banco para que los antebrazos queden paralelos al suelo.",
+        "Coloca el cuerpo frente a C4, no frente a los botones de ritmos del panel izquierdo.",
+        "Si usas auriculares o audífonos, comprueba el balance estéreo al tocar notas graves y agudas."
+      ],
+      "callout": {
+        "label": "Postura correcta",
+        "text": "En un teclado de 61 teclas centrado en su soporte, el Do central queda justo frente a ti. En uno de 76 teclas, desplaza ligeramente la banqueta hacia la izquierda para alinearte con C4."
+      }
+    },
+    {
+      "id": "ejercicios-practicos-cinco-minutos",
+      "heading": "Tres ejercicios de cinco minutos para fijar el Do central",
+      "level": 2,
+      "paragraphs": [
+        "Una vez localizado el Do central, dedícale cinco minutos diarios durante tres días para que tu mano lo encuentre de forma automática. La clave está en combinar oído, vista y tacto sin depender de etiquetas.",
+        "Empieza tocando todos los Do del teclado de izquierda a derecha con el dedo índice, escuchando cómo cambia la altura del sonido desde el registro grave hasta el agudo. Al llegar al centro, quédate en C4 y canta o tararea esa nota para grabarla en tu oído interno."
+      ],
+      "bullets": [
+        "Ejercicio 1 (Barrido de octavas): toca cada Do desde el más grave al más agudo y vuelve directo a C4.",
+        "Ejercicio 2 (A ciegas): aparta las manos sobre las rodillas, cierra los ojos, busca un par de teclas negras en el centro y pulsa C4.",
+        "Ejercicio 3 (Posición de cinco dedos): apoya el pulgar derecho en C4 y toca Do-Re-Mi-Fa-Sol subiendo y bajando con ritmo constante."
+      ],
+      "callout": {
+        "label": "Meta semanal",
+        "text": "Cuando logres pulsar el Do central cinco veces seguidas sin mirar el teclado ni dudar con los grupos negros, habrás superado el primer gran obstáculo de orientación."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué teclado elegir según dónde quieras practicar",
+    "paragraphs": [
+      "Si vas a estudiar canciones modernas, acordes básicos o quieres un instrumento fácil de guardar en casa, un teclado portátil de 61 teclas sensibles como el Yamaha PSR-E383 te ofrece el tamaño justo para orientarte rápido y aprender con lecciones integradas. Su rango cubre sin problema la mayoría de piezas de iniciación y pop.",
+      "Por el contrario, si planeas estudiar piano clásico, leer partituras a dos manos en clave de Sol y Fa o dar el salto futuro a un piano acústico, merece la pena empezar directamente con 88 teclas contrapesadas como las del Roland FP-10. Así aprenderás desde el primer día la distancia real de las octavas y la resistencia natural de cada registro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Do central suena igual en un teclado de 61 teclas que en un piano de 88?",
+      "answer": "Sí, exactamente igual. La frecuencia del Do central (C4) es de 261,63 Hz en cualquier instrumento afinado de forma estándar. Lo único que cambia entre un teclado de 61 teclas y un piano de 88 es cuántas octavas graves y agudas hay a su izquierda y a su derecha."
+    },
+    {
+      "question": "¿Por qué algunos programas de música muestran el Do central como C3?",
+      "answer": "Existen dos estándares de numeración MIDI. El sistema científico internacional llama C4 al Do central, mientras que fabricantes como Yamaha o ciertos DAWs clásicos lo etiquetan como C3 para que las notas MIDI más bajas empiecen en C-2 en lugar de C-1. En ambos casos es la misma tecla física."
+    },
+    {
+      "question": "¿Puedo aprender a tocar piano en un teclado de 61 teclas aunque tenga menos octavas?",
+      "answer": "Sí, durante los primeros meses o incluso el primer año casi todo el repertorio inicial se mueve alrededor del Do central y cabe en 61 teclas. Solo echarás en falta las 88 teclas cuando abordes obras clásicas avanzadas o necesites el peso real de los martillos."
+    },
+    {
+      "question": "¿Cómo sé si mi teclado tiene el Do central activado en el modo normal y no transportado?",
+      "answer": "Comprueba en la pantalla del teclado que la función Transpose esté en 0 y Octave en 0. Si activaste la transposición por accidente, al pulsar la tecla física del Do central escucharás otra nota distinta y te costará seguir cualquier tutorial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "notas-musicales-en-el-teclado-guia-visual",
+    "cifrado-americano-piano-teclado-tabla"
+  ]
+}

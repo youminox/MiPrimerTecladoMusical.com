@@ -1,0 +1,245 @@
+{
+  "id": 64,
+  "slug": "acordes-mayores-y-menores-piano-principiantes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aprendizaje-teoria-metodo",
+  "title": "Acordes Mayores y Menores en Teclado: Fórmula de Semitonos Fácil",
+  "metaDescription": "Guía práctica en español sobre acordes mayores y menores piano: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa.",
+  "primaryKeyword": "acordes mayores y menores piano",
+  "secondaryKeywords": [
+    "acordes mayores y menores piano paso a paso",
+    "acordes mayores y menores piano principiantes",
+    "guia acordes mayores y menores piano",
+    "consejos aprendizaje teoria metodo"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"acordes mayores y menores piano\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Yamaha PSR-E383",
+    "Roland FP-10"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 u 88 teclas",
+    "action": "Sensible o contrapesada",
+    "polyphony": "48 a 96 voces",
+    "idealFor": "Principiantes de armonía práctica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1890,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para formar cualquier acorde mayor en el teclado sin saber solfeo, elige la nota raíz, cuenta 4 semitonos hacia la derecha para la segunda nota y 3 semitonos más para la tercera (fórmula 4-3). Para cualquier acorde menor, invierte los saltos y cuenta 3 semitonos primero y 4 después (fórmula 3-4), recordando incluir tanto teclas blancas como negras al contar.",
+  "comparisonTable": {
+    "caption": "Tabla rápida de los acordes mayores y menores más usados para empezar a tocar canciones",
+    "headers": [
+      "Acorde",
+      "Fórmula de semitonos",
+      "Notas exactas en el teclado",
+      "Carácter sonoro"
+    ],
+    "rows": [
+      [
+        "Do mayor (C)",
+        "4 + 3",
+        "Do – Mi – Sol",
+        "Alegre, abierto y brillante"
+      ],
+      [
+        "Do menor (Cm)",
+        "3 + 4",
+        "Do – Mib – Sol",
+        "Melancólico y recogido"
+      ],
+      [
+        "Sol mayor (G)",
+        "4 + 3",
+        "Sol – Si – Re",
+        "Luminoso y resolutivo"
+      ],
+      [
+        "La menor (Am)",
+        "3 + 4",
+        "La – Do – Mi",
+        "Nostálgico y muy común en pop"
+      ],
+      [
+        "Re mayor (D)",
+        "4 + 3",
+        "Re – Fa# – La",
+        "Enérgico y cálido"
+      ],
+      [
+        "Mi menor (Em)",
+        "3 + 4",
+        "Mi – Sol – Si",
+        "Íntimo y suave"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSR-E383",
+      "badge": "Teclado Didáctico",
+      "bestFor": "Principiantes que quieren ver los acordes en pantalla y practicar con ritmos",
+      "priceRange": "195 – 240 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles al tacto",
+        "Función Smart Chord y detector de acordes en pantalla LCD",
+        "650 sonidos y 260 estilos de acompañamiento"
+      ],
+      "pros": [
+        "Muestra en la pantalla el nombre exacto del acorde que estás pisando",
+        "Incluye modo de aprendizaje paso a paso y ritmos automáticos",
+        "Ligero y fácil de colocar en cualquier escritorio de casa"
+      ],
+      "cons": [
+        "Teclas sin contrapeso tipo órgano, no sirven para técnica clásica",
+        "Altavoces de 2,5W justos para habitaciones ruidosas"
+      ],
+      "analysis": "Aprender acordes mayores y menores resulta mucho más rápido cuando el propio instrumento te confirma al instante si estás pisando las notas correctas. El Yamaha PSR-E383 destaca precisamente por su pantalla LCD retroiluminada y su función de diccionario y detección de acordes: tocas una tríada con la mano izquierda y el teclado te indica en el panel si es un Fa mayor o un Re menor, además de acompañarte con batería y bajo en tiempo real. Sus 61 teclas tienen sensibilidad al tacto —suenan más fuerte o más suave según cómo pulses— y su modo Smart Chord permite disparar progresiones completas mientras practicas la melodía con la mano derecha.",
+      "queryES": "Yamaha PSR-E383 teclado",
+      "queryUS": "Yamaha PSR-E383 keyboard"
+    },
+    {
+      "name": "Roland FP-10",
+      "badge": "Piano Contrapesado",
+      "bestFor": "Estudiantes que quieren aprender armonía con tacto real de piano de 88 teclas",
+      "priceRange": "390 – 460 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard",
+        "96 voces de polifonía con motor SuperNATURAL",
+        "Bluetooth MIDI compatible con apps de acordes"
+      ],
+      "pros": [
+        "Tacto de martillo realista para controlar el volumen de cada nota del acorde",
+        "Se conecta sin cables a tablets para usar apps visuales de teoría",
+        "Suficientes octavas para tocar acordes graves con la izquierda y melodías arriba"
+      ],
+      "cons": [
+        "No tiene pantalla para mostrar el nombre del acorde pulsado",
+        "Requiere un soporte firme por sus 12,3 kg de peso"
+      ],
+      "analysis": "Cuando tocas acordes de tres o cuatro notas en un piano digital contrapesado como el Roland FP-10, desarrollas el control físico real que exige el instrumento: aprender a que el pulgar no aplaste al meñique y equilibrar la fuerza entre ambas manos. Gracias a su conexión Bluetooth MIDI, puedes enlazarlo a aplicaciones en tu móvil o tablet que iluminan en pantalla cada acorde mayor y menor que vas construyendo. Es la opción recomendada si buscas quedarte con un instrumento duradero de 88 teclas desde el primer día.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-un-semitono-en-el-teclado",
+      "heading": "El concepto clave antes de empezar: qué es un semitono",
+      "level": 2,
+      "paragraphs": [
+        "Olvida durante diez minutos las partituras y los nombres complicados de las escalas. Para construir cualquier acorde mayor o menor en tu teclado solo necesitas saber contar semitonos. Un semitono es la distancia mínima posible entre una tecla y la tecla inmediatamente pegada a su derecha o izquierda, contando absolutamente todas: blancas y negras.",
+        "El error más habitual de quien empieza es saltarse las teclas negras o pensar que entre Mi y Fa hay una tecla oculta. Fíjate en tu teclado: entre Do y Do# hay un semitono; entre Do# y Re hay otro semitono; pero entre Mi y Fa —y también entre Si y Do— no existe tecla negra en medio, así que pasar de Mi a Fa ya cuenta como un semitono completo."
+      ],
+      "bullets": [
+        "1 semitono = avanzar a la tecla inmediatamente vecina (blanca o negra).",
+        "Nunca cuentes la tecla de partida como el número 1; empieza a contar en la siguiente.",
+        "Entre Mi–Fa y Si–Do siempre hay exactamente 1 semitono de distancia."
+      ],
+      "callout": {
+        "label": "Regla visual",
+        "text": "Pon el dedo sobre cualquier nota del teclado y muévelo una tecla a la derecha sin dejar huecos: eso es un semitono. Cuatro pasos así forman la base de todo acorde mayor."
+      }
+    },
+    {
+      "id": "formula-acordes-mayores-4-3",
+      "heading": "Cómo sacar cualquier acorde mayor con la fórmula 4 + 3",
+      "level": 2,
+      "paragraphs": [
+        "Un acorde mayor básico (llamado tríada mayor) se compone de tres notas: la tónica o nota principal que da nombre al acorde, la tercera mayor y la quinta justa. Usando nuestra fórmula de semitonos, el esquema siempre es 4 + 3, sin excepciones en las doce notas musicales.",
+        "Hagamos la prueba con Do mayor (C). Coloca tu pulgar derecho en Do (tónica). Ahora cuenta 4 semitonos hacia la derecha: Do# (1), Re (2), Re# (3), Mi (4). Ya tienes la segunda nota: Mi. Desde Mi, vuelve a contar 3 semitonos hacia la derecha: Fa (1), Fa# (2), Sol (3). Al pulsar Do – Mi – Sol a la vez escuchas un Do mayor perfecto. Si aplicas exactamente la misma cuenta empezando en Re, contarás 4 semitonos hasta Fa# y 3 más hasta La: acabas de descubrir Re mayor (D) sin memorizar ninguna tabla."
+      ],
+      "bullets": [
+        "Paso 1: Elige la nota raíz (tónica) que da nombre al acorde.",
+        "Paso 2: Cuenta 4 semitonos a la derecha para hallar la nota central.",
+        "Paso 3: Desde esa nota central, cuenta 3 semitonos más para hallar la tercera nota."
+      ]
+    },
+    {
+      "id": "formula-acordes-menores-3-4",
+      "heading": "Cómo transformar cualquier acorde en menor con la fórmula 3 + 4",
+      "level": 2,
+      "paragraphs": [
+        "La magia de los acordes menores es que solo cambian la nota del medio respecto al acorde mayor. En lugar de contar 4 y luego 3, la fórmula se invierte a 3 + 4. Fíjate en que la suma total sigue siendo 7 semitonos desde la primera nota hasta la última, lo que significa que la nota más grave y la más aguda son idénticas en ambos acordes.",
+        "Volvamos al ejemplo de Do. Si ya tenías Do mayor (Do – Mi – Sol), para convertirlo en Do menor (Cm) basta con bajar la tecla central (Mi) un solo semitono hacia la izquierda hasta llegar a Mib (la tecla negra justo antes de Mi). Comprobemos la fórmula 3 + 4: desde Do cuentas 3 semitonos (Do#, Re, Mib) y desde Mib cuentas 4 semitonos (Mi, Fa, Fa#, Sol). El resultado es Do – Mib – Sol, con ese matiz nostálgico instantáneo."
+      ],
+      "bullets": [
+        "De mayor a menor: baja la nota central exactamente 1 semitono a la izquierda.",
+        "De menor a mayor: sube la nota central exactamente 1 semitono a la derecha.",
+        "Los acordes menores que solo usan teclas blancas son Re menor (Dm), Mi menor (Em) y La menor (Am)."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Practica alternar Do mayor y Do menor moviendo únicamente el dedo corazón un semitono hacia atrás. Entrenarás tanto el oído como la independencia de ese dedo."
+      }
+    },
+    {
+      "id": "digitacion-correcta-para-tocar-acordes",
+      "heading": "Con qué dedos pisar las tríadas para no coger malos hábitos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos autodidactas tocan los acordes usando el pulgar, el índice y el dedo corazón, dejando el anular y el meñique encogidos en el aire. Esa postura te bloquea la mano y te impide enlazar acordes con fluidez o añadir notas de adorno más adelante.",
+        "La digitación estándar para cualquier tríada básica en posición fundamental es usar los dedos 1, 3 y 5 (pulgar, corazón y meñique) en la mano derecha, y 5, 3 y 1 (meñique, corazón y pulgar) en la mano izquierda. Deja los dedos 2 y 4 relajados sobre las teclas intermedias, sin levantarlos hacia el techo. Al principio el meñique parecerá débil, pero en dos semanas ganará firmeza y estabilidad."
+      ],
+      "bullets": [
+        "Mano derecha: Pulgar (1) – Corazón (3) – Meñique (5).",
+        "Mano izquierda: Meñique (5) – Corazón (3) – Pulgar (1).",
+        "Mantén la muñeca nivelada con el antebrazo y deja caer el peso del brazo en lugar de golpear con fuerza."
+      ]
+    },
+    {
+      "id": "rutina-practica-de-10-minutos",
+      "heading": "Rutina práctica de 10 minutos para dominar los acordes básicos",
+      "level": 2,
+      "paragraphs": [
+        "No intentes memorizar los 24 acordes mayores y menores en una tarde. La forma más efectiva de interiorizar la fórmula 4-3 y 3-4 es trabajar con progresiones reales que aparecen en cientos de canciones de pop, rock y baladas.",
+        "Empieza por la rueda más famosa de la música moderna: Do mayor (C), Sol mayor (G), La menor (Am) y Fa mayor (F). Toca cada acorde cuatro pulsos seguidos con un metrónomo lento a 65 BPM usando la mano derecha mientras la izquierda toca únicamente la nota grave principal. Cuando logres encadenarlos sin mirar la tabla, repite el ejercicio subiendo todo un tono para descubrir Re mayor, La mayor, Si menor y Sol mayor usando la cuenta de semitonos."
+      ],
+      "bullets": [
+        "Minutos 1–3: Construye 4 acordes al azar contando 4+3 y 3+4 lentamente.",
+        "Minutos 4–7: Enlaza C – G – Am – F a tempo lento (60-70 BPM) sin parar el pulso.",
+        "Minutos 8–10: Toca el acorde en bloque en el tiempo 1 y repite las notas una por una (arpegio) en los tiempos 2, 3 y 4."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué teclado conviene si estás empezando a estudiar acordes",
+    "paragraphs": [
+      "Para aprender la fórmula de semitonos y formar tus primeros acordes te sirve cualquier teclado que tenga al menos 61 teclas de tamaño estándar y sensibilidad al tacto. Evita los mini-teclados de juguete de 32 o 49 teclas estrechas, porque la separación entre dedos al pisar tríadas no se corresponde con la realidad.",
+      "Si tu presupuesto ronda los 200 € / USD y te motiva tocar con ritmos de batería y ver el nombre del acorde en pantalla, un teclado arreglista como el Yamaha PSR-E383 te lo pondrá muy fácil. Si prefieres invertir desde el inicio en la sensación real de un piano acústico para largo plazo, un piano digital de 88 teclas contrapesadas como el Roland FP-10 es la apuesta segura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre un acorde mayor y uno menor?",
+      "answer": "La única diferencia está en la nota central (la tercera). En el acorde mayor está a 4 semitonos de la nota raíz (sonido alegre y brillante), mientras que en el acorde menor está a 3 semitonos (sonido melancólico o serio). La primera y la tercera nota del acorde no cambian."
+    },
+    {
+      "question": "¿Cuántos acordes mayores y menores existen en total en el piano?",
+      "answer": "Como hay 12 notas distintas por octava (7 teclas blancas y 5 teclas negras), existen exactamente 12 acordes mayores y 12 acordes menores en estado fundamental, es decir, 24 tríadas básicas que cubren casi cualquier canción popular."
+    },
+    {
+      "question": "¿Qué significa una letra sola o con una 'm' minúscula en los cifrados (C, Am, Dm)?",
+      "answer": "Es el cifrado americano. Una letra mayúscula sola indica un acorde mayor (C = Do mayor, G = Sol mayor). Cuando lleva una 'm' minúscula al lado indica que es menor (Am = La menor, Dm = Re menor)."
+    },
+    {
+      "question": "¿Por qué a veces el acorde suena muy grueso o sucio en la parte izquierda del teclado?",
+      "answer": "En el registro muy grave del piano las frecuencias chocan entre sí al tocar tres notas tan juntas. Por eso la mano izquierda suele tocar solo la nota raíz o la raíz y la quinta (1 y 5), dejando la tríada completa para la zona central del teclado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-teclado-completo-principiantes",
+    "como-empezar-tocar-teclado-desde-cero",
+    "donde-esta-el-do-central-en-el-teclado",
+    "notas-musicales-en-el-teclado-guia-visual"
+  ]
+}

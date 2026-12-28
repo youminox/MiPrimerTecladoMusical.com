@@ -1,0 +1,245 @@
+{
+  "id": 38,
+  "slug": "que-son-teclas-contrapesadas-accion-martillo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Qué Son las Teclas Contrapesadas y la Acción de Martillo Graduada",
+  "metaDescription": "Guía práctica en español sobre que son teclas contrapesadas piano: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para c",
+  "primaryKeyword": "que son teclas contrapesadas piano",
+  "secondaryKeywords": [
+    "que son teclas contrapesadas piano paso a paso",
+    "que son teclas contrapesadas piano principiantes",
+    "guia que son teclas contrapesadas piano",
+    "consejos pianos digitales portatiles"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"que son teclas contrapesadas piano\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Roland FP-10",
+    "Yamaha P-145"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas",
+    "action": "Acción de martillo graduada",
+    "polyphony": "64 a 96 voces",
+    "idealFor": "Estudiantes de piano y técnica real"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "9 min de lectura",
+  "wordCount": 1729,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las teclas contrapesadas con acción de martillo son un mecanismo interno de los pianos digitales que sustituye los resortes simples por pequeños contrapesos móviles. Al pulsar una tecla, el dedo impulsa un martillo mecánico que reproduce el peso, la inercia y el rebote de un piano acústico, siendo más firmes en las notas graves y más ligeras en las agudas cuando es graduada.",
+  "comparisonTable": {
+    "caption": "Diferencias entre los cuatro tipos de teclas más comunes en el mercado",
+    "headers": [
+      "Tipo de teclado",
+      "Mecanismo interno",
+      "Sensación al pulsar",
+      "Recomendado para"
+    ],
+    "rows": [
+      [
+        "Sin peso (Synth-action)",
+        "Resorte simple de metal o goma",
+        "Muy blanda, rebote inmediato",
+        "Sintetizadores, órganos y principiantes ocasionales"
+      ],
+      [
+        "Semicontrapesada",
+        "Resorte reforzado + pequeña masa",
+        "Resistencia media, aún elástica",
+        "Controladores MIDI y teclados escénicos ligeros"
+      ],
+      [
+        "Contrapesada (Hammer Action)",
+        "Martillos internos equilibrados",
+        "Peso realista de piano acústico",
+        "Pianos digitales de estudio y directo"
+      ],
+      [
+        "Acción de martillo graduada (GHS/GHC/PHA-4)",
+        "Martillos más pesados en graves y ligeros en agudos",
+        "La más fiel a un piano tradicional",
+        "Estudiantes de piano, conservatorio y práctica diaria"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland FP-10",
+      "badge": "Mecánica PHA-4 Destacada",
+      "bestFor": "Quienes buscan sensación de martillo graduada con escape al mejor precio",
+      "priceRange": "410 – 475 € / USD",
+      "keySpecs": [
+        "88 teclas PHA-4 Standard con escape",
+        "Superficie táctil tipo marfil en blancas",
+        "Motor de sonido SuperNATURAL Piano"
+      ],
+      "pros": [
+        "Incluye simulación de escape (ese leve clic al tocar muy suave)",
+        "Excelente control del rango dinámico en pianissimos",
+        "Graduación realista de graves a agudos"
+      ],
+      "cons": [
+        "Tecla ligeramente más firme que la de Yamaha para manos muy pequeñas",
+        "Altavoces de 6 W x 2 orientados hacia abajo"
+      ],
+      "analysis": "Si quieres experimentar qué son unas buenas teclas contrapesadas sin gastar mil euros, el Roland FP-10 es una de las referencias más sólidas. Su mecánica PHA-4 Standard incorpora martillos graduados y, además, añade simulación de escape y triple sensor o detección precisa de repetición, lo que te permite repetir una misma nota con rapidez sin soltar del todo la tecla. Las teclas blancas tienen un acabado ligeramente poroso que imita el tacto del marfil y evita que los dedos patinen cuando sudan en sesiones largas. Es un instrumento pensado para desarrollar musculatura y control expresivo reales desde el primer día.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    },
+    {
+      "name": "Yamaha P-145",
+      "badge": "Tacto Ágil y Ligero",
+      "bestFor": "Principiantes y adultos que prefieren una acción graduada cómoda y portátil",
+      "priceRange": "430 – 495 € / USD",
+      "keySpecs": [
+        "88 teclas GHC (Graded Hammer Compact)",
+        "Muestreo de piano de cola CFIIIS",
+        "11,1 kg de peso total"
+      ],
+      "pros": [
+        "Acción algo más ágil y amigable para dedos principiantes",
+        "Chasis muy compacto y fácil de transportar",
+        "Respuesta muy limpia en música pop, clásica y contemporánea"
+      ],
+      "cons": [
+        "Superficie de teclas totalmente lisa y brillante",
+        "No incluye simulación de escape mecánico"
+      ],
+      "analysis": "El Yamaha P-145 estrena el teclado GHC (Graded Hammer Compact), diseñado para mantener la respuesta graduada tradicional de Yamaha en un cuerpo más delgado y ligero. Al tocarlo notas claramente cómo las octavas graves ofrecen mayor resistencia que las agudas, pero con una pulsación ligeramente más ágil y accesible que resulta muy cómoda para quienes vienen de un teclado ligero o empiezan desde cero. Su peso total de 11,1 kg demuestra que hoy en día tener acción de martillo real no obliga a cargar con un mueble pesado. Combinado con su sonido CFIIIS, ofrece una experiencia pianística muy equilibrada.",
+      "queryES": "Yamaha P-145 piano digital",
+      "queryUS": "Yamaha P-145 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-piano-acustico-vs-digital",
+      "heading": "Por qué un piano real pesa y cómo lo imita un piano digital",
+      "level": 2,
+      "paragraphs": [
+        "En un piano acústico tradicional no hay resortes ni electrónica: cuando pulsas una tecla, accionas una palanca de madera compleja que lanza un macillo de fieltro contra unas cuerdas tensadas. Esa masa en movimiento es lo que sientes bajo tus dedos como peso, inercia y rebote natural.",
+        "En un piano digital no existen cuerdas ni macillos golpeando nada, pero los fabricantes colocan pequeños martillos metálicos escondidos debajo de cada tecla. Al presionarla, levantas ese contrapeso mientras sensores ópticos o de goma miden exactamente a qué velocidad baja la tecla para disparar el sonido con el volumen y el timbre adecuados."
+      ],
+      "bullets": [
+        "Tecla sin peso: solo doblas un resorte o una cúpula de silicona.",
+        "Tecla contrapesada: pones en movimiento un contrapeso físico con inercia real.",
+        "El sonido se calcula según la velocidad de descenso de la tecla, no por la fuerza bruta al fondo."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Un buen teclado contrapesado requiere unos 50 a 60 gramos de presión en el centro para vencer la inercia inicial de la tecla, muy similar a un piano vertical."
+      }
+    },
+    {
+      "id": "que-significa-accion-martillo-graduada",
+      "heading": "Qué significa 'graduada' (Graded Hammer) y por qué importa",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez te sientas ante un piano de cola, notarás que las cuerdas graves son largas y gruesas, por lo que necesitan martillos más grandes y pesados para vibrar. En cambio, las cuerdas agudas son cortas y finas, impulsadas por martillos más pequeños y ligeros.",
+        "La acción de martillo graduada (que verás abreviada como GHS, GHC, PHA-4 o Scaled Hammer Action) replica exactamente esa diferencia de peso a lo largo de las 88 teclas. Las notas graves de la mano izquierda oponen algo más de resistencia al tocarlas, y esa sensación se va aligerando progresivamente hasta llegar al extremo agudo de la mano derecha."
+      ],
+      "bullets": [
+        "Graves (mano izquierda): pulsación más firme que ayuda a controlar el volumen del bajo.",
+        "Registro medio: equilibrio ideal para melodías y acompañamientos.",
+        "Agudos (mano derecha): tacto más ligero para facilitar pasajes rápidos y trinos."
+      ],
+      "callout": {
+        "label": "Ojo con los términos",
+        "text": "No confundas 'sensible al tacto' (touch sensitive) con 'contrapesado'. Muchos teclados baratos son sensibles al volumen pero sus teclas siguen siendo blandas como las de un órgano."
+      }
+    },
+    {
+      "id": "beneficios-tecnica-expresividad-principiante",
+      "heading": "Beneficios reales para tu técnica y oído desde el primer mes",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente piensa que las teclas contrapesadas son un lujo reservado para pianistas avanzados, cuando en realidad es al revés: quien más se beneficia de ellas es el principiante. Al ofrecer resistencia natural, la tecla te ayuda a apoyar el peso del brazo y a curvar los dedos con postura correcta.",
+        "En un teclado blando sin contrapeso, cualquier roce accidental dispara una nota fuerte, lo que vuelve muy difícil tocar pasajes suaves (piano o pianissimo) mientras destacas una melodía con otro dedo. La acción de martillo te da un margen de control mucho más amplio entre el sonido más suave y el más potente."
+      ],
+      "bullets": [
+        "Previene el hábito de tocar con dedos planos o rígidos.",
+        "Permite controlar dinámicas suaves y fuertes con precisión.",
+        "Facilita el paso inmediato a cualquier piano acústico de escuela o escenario."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si notas cierto cansancio en los antebrazos los primeros días con un teclado contrapesado, no fuerces los dedos: relaja los hombros y deja caer el peso natural del brazo."
+      }
+    },
+    {
+      "id": "diferencia-semicontrapesadas-vs-contrapesadas",
+      "heading": "Cuidado con el marketing: semicontrapesadas frente a contrapesadas",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar ofertas online es muy frecuente encontrarse con etiquetas ambiguas como 'teclas semicontrapesadas', 'estilo piano' o 'semi-weighted'. Conviene saber qué hay detrás de cada término para no llevarte una sorpresa al abrir la caja.",
+        "Un teclado semicontrapesado sigue basándose en un muelle al que se le añade una pequeña pieza de plástico o metal para darle algo más de cuerpo, pero carece de martillo basculante. Se hunde con facilidad y rebota rápido como un resorte. Es útil en controladores MIDI o teclados ligeros de escenario para tocar órganos y pianos eléctricos, pero nunca ofrece la sensación de un piano acústico."
+      ],
+      "bullets": [
+        "Busca términos claros: Hammer Action, Graded Hammer, PHA-4, GHS, GHC o Scaled Hammer.",
+        "Desconfía de expresiones vagas como 'sensación piano' en modelos de menos de 250 € / USD.",
+        "Un piano de 88 teclas contrapesadas rara vez pesa menos de 10 u 11 kg."
+      ],
+      "callout": {
+        "label": "Pista del peso",
+        "text": "El peso del instrumento en la ficha técnica no engaña: si un teclado de 88 teclas pesa solo 5 o 6 kg, casi seguro que es semicontrapesado y no tiene martillos."
+      }
+    },
+    {
+      "id": "cuando-no-necesitas-teclas-contrapesadas",
+      "heading": "Cuándo NO necesitas teclas contrapesadas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las teclas contrapesadas son indispensables para estudiar piano, hay situaciones concretas donde pueden jugar en tu contra o resultar innecesarias. Si tu instrumento principal es el órgano Hammond, el acordeón o los sintetizadores de música electrónica, el peso de martillo te frenará en técnicas como los glissandos rápidos o las repeticiones de notas de sinte.",
+        "También conviene valorar la portabilidad extrema o la edad del estudiante. Para niños muy pequeños (de 4 a 6 años) o personas que viajan cada semana cargando el teclado a la espalda, un teclado ligero de 61 teclas sensibles puede ser un punto de partida más práctico durante el primer año."
+      ],
+      "bullets": [
+        "Órgano, sintetizador y música electrónica: mejor acción ligera o semicontrapesada.",
+        "Viajes constantes en transporte público: teclados portátiles de 4 a 6 kg.",
+        "Estudio de piano en casa: siempre acción de martillo graduada."
+      ],
+      "callout": {
+        "label": "Equilibrio ideal",
+        "text": "Si quieres aprender piano en casa y solo moverlo de forma puntual, los 11 a 12,6 kg de un piano digital portátil actual son totalmente manejables."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué mirar en la ficha técnica antes de comprar un piano contrapesado",
+    "paragraphs": [
+      "Al comparar pianos digitales de entrada, presta atención al nombre exacto de la mecánica y a la presencia de sensores fiables. Tanto el Roland FP-10 (con su teclado PHA-4 Standard) como el Yamaha P-145 (con su mecánica GHC) ofrecen acción de martillo graduada auténtica en una franja de precio razonable.",
+      "Si buscas una pulsación ligeramente más firme con tacto texturizado y simulación de escape para repertorio clásico, el Roland FP-10 lleva ventaja. Si prefieres un teclado algo más ágil para dedos principiantes y un chasis más liviano para moverlo por casa, el Yamaha P-145 es una apuesta muy cómoda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las teclas contrapesadas hacen mucho ruido al tocar con auriculares?",
+      "answer": "Toda mecánica con martillos físicos produce un ligero golpe sordo al bajar la tecla y volver arriba, audible si tocas en silencio absoluto con auriculares o audífonos. Es completamente normal y ocurre en todos los pianos digitales contrapesados; una alfombra bajo el soporte reduce la vibración hacia el piso inferior."
+    },
+    {
+      "question": "¿Las teclas contrapesadas se vuelven más blandas con el uso?",
+      "answer": "Con los años de práctica diaria, los fieltros internos de amortiguación se asientan ligeramente, pero una mecánica de calidad de marcas como Roland, Yamaha, Kawai o Casio mantiene su resistencia durante muchos años sin perder el contrapeso."
+    },
+    {
+      "question": "¿Un niño de 7 años puede tocar en teclas contrapesadas sin hacerse daño?",
+      "answer": "Sí, de hecho es lo recomendable para que desarrolle buena postura desde el inicio. Los niños de esa edad tocan pianos acústicos reales en las escuelas de música sin ningún problema, siempre que la altura de la banqueta esté bien ajustada."
+    },
+    {
+      "question": "¿Qué es el 'escape' en una tecla contrapesada como la del Roland FP-10?",
+      "answer": "El escape (escapement) reproduce ese pequeñísimo escalón o clic casi imperceptible que sientes al presionar muy despacio la tecla de un piano de cola, provocado por el mecanismo que libera el martillo justo antes de golpear la cuerda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

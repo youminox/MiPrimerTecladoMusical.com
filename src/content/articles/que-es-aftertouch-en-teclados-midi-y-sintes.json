@@ -1,0 +1,209 @@
+{
+  "id": 258,
+  "slug": "que-es-aftertouch-en-teclados-midi-y-sintes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladores-midi-usb",
+  "title": "Qué Es el Aftertouch (Channel y Polifónico) en Teclados MIDI",
+  "metaDescription": "Guía práctica en español sobre que es aftertouch teclado midi: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa.",
+  "primaryKeyword": "que es aftertouch teclado midi",
+  "secondaryKeywords": [
+    "que es aftertouch teclado midi paso a paso",
+    "que es aftertouch teclado midi principiantes",
+    "guia que es aftertouch teclado midi",
+    "consejos controladores midi usb"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"que es aftertouch teclado midi\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Arturia MiniLab 3",
+    "Akai MPK Mini MK3"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "25 – 61 teclas / pads",
+    "action": "Sensible a presión continua (Aftertouch)",
+    "polyphony": "Depende del sintetizador / DAW",
+    "idealFor": "Productores, teclistas de directo y diseñadores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1513,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El aftertouch (también llamado post-pulsación) es una función MIDI que mide cuánta presión sigues ejerciendo sobre una tecla o pad después de haberlo pulsado hasta el fondo. Permite modular en tiempo real parámetros como el vibrato, la apertura del filtro o el volumen sin quitar las manos del teclado ni usar la rueda de modulación.",
+  "comparisonTable": {
+    "caption": "Comparativa rápida: Velocity vs Channel Aftertouch vs Polyphonic Aftertouch",
+    "headers": [
+      "Tipo de mensaje MIDI",
+      "Cuándo se mide",
+      "Alcance",
+      "Uso musical habitual"
+    ],
+    "rows": [
+      [
+        "Velocity (Velocidad)",
+        "Solo en el instante de golpear la tecla",
+        "Por cada nota individual",
+        "Volumen inicial y brillo del ataque"
+      ],
+      [
+        "Channel Aftertouch (Mono)",
+        "Mientras mantienes la tecla presionada",
+        "Afecta a todas las notas pulsadas a la vez",
+        "Vibrato en solos, abrir filtro en pads"
+      ],
+      [
+        "Polyphonic Aftertouch (Poly)",
+        "Mientras mantienes cada tecla presionada",
+        "Independiente para cada dedo/nota",
+        "Expresividad tipo cuerda o viento por voz"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arturia MiniLab 3",
+      "badge": "Mejor flujo híbrido",
+      "bestFor": "Productores en casa que buscan pads sensibles, faders y una integración impecable con Analog Lab",
+      "priceRange": "95 – 115 € / USD",
+      "keySpecs": [
+        "25 miniteclas sensibles a la velocidad",
+        "8 pads RGB sensibles a velocidad y presión",
+        "8 encoders rotativos, 4 faders y salida MIDI DIN"
+      ],
+      "pros": [
+        "Incluye Analog Lab Intro con cientos de presets listos para modular",
+        "Faders y perillas muy útiles para compensar la falta de aftertouch en teclas",
+        "Construcción sólida, cable USB-C incluido y pantalla OLED informativa"
+      ],
+      "cons": [
+        "Las 25 teclas no tienen aftertouch (solo los pads responden a presión continua)",
+        "Rango de dos octavas limitado para tocar acordes amplios a dos manos"
+      ],
+      "analysis": "El Arturia MiniLab 3 es uno de los controladores compactos más recomendables para aprender producción musical y modulación MIDI en casa. Aunque sus 25 miniteclas no incorporan aftertouch de tecla —algo habitual por debajo de los 150 € / USD—, sus 8 pads RGB sí detectan presión continua y sus 4 faders más 8 potenciómetros permiten mapear el filtro o el vibrato con total fluidez. Además, el paquete de software incluido con Ableton Live Lite y Analog Lab Intro te permite experimentar al instante con sintetizadores virtuales que responden a presión y automatización MIDI.",
+      "queryES": "Arturia MiniLab 3 controlador midi",
+      "queryUS": "Arturia MiniLab 3 midi controller"
+    },
+    {
+      "name": "Akai MPK Mini MK3",
+      "badge": "Clásico portátil con pads MPC",
+      "bestFor": "Beatmakers y principiantes que quieren pads legendarios y joystick 4 direcciones",
+      "priceRange": "89 – 110 € / USD",
+      "keySpecs": [
+        "25 miniteclas Gen 2 dinámicas",
+        "8 pads estilo MPC retroiluminados con sensibilidad a presión",
+        "Joystick de 4 ejes para Pitch y Modulación"
+      ],
+      "pros": [
+        "Pads de respuesta excelente ideales para ritmos y disparo de muestras",
+        "Joystick muy cómodo para añadir vibrato o modulación con el pulgar",
+        "Tamaño ultracompacto que cabe en cualquier mochila junto al portátil"
+      ],
+      "cons": [
+        "Las teclas tampoco incluyen aftertouch físico",
+        "Carece de faders deslizantes dedicados para mezclar pistas"
+      ],
+      "analysis": "El Akai MPK Mini MK3 es un estándar en escritorios pequeños gracias a la calidad de sus 8 pads tipo MPC, que responden tanto a la velocidad del golpe como a la presión posterior (aftertouch de pad). Aunque sus teclas no tienen sensor de post-pulsación, su joystick de cuatro direcciones cumple una función expresiva muy parecida cuando tocas líneas solistas con la mano derecha y modulas con la izquierda. Es una puerta de entrada económica y muy duradera para entender cómo funcionan los mensajes CC, el pitch bend y la presión MIDI dentro de cualquier DAW moderno.",
+      "queryES": "Akai MPK Mini MK3 controlador midi",
+      "queryUS": "Akai MPK Mini MK3 midi controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-velocity-y-aftertouch",
+      "heading": "Diferencia entre velocidad (Velocity) y aftertouch",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común confundir la sensibilidad a la velocidad con el aftertouch, pero miden momentos completamente distintos de tu interpretación. La velocidad (Velocity) registra únicamente qué tan rápido baja la tecla desde arriba hasta el fondo en el milisegundo en que la golpeas.",
+        "El aftertouch entra en escena justo después: una vez que la tecla ya está abajo y la nota está sonando, un sensor bajo el teclado (normalmente una tira resistiva de presión) mide si aprietas más fuerte contra la base. Esa presión extra envía datos MIDI continuos (entre 0 y 127) para transformar el sonido en vivo."
+      ],
+      "bullets": [
+        "Velocity = fuerza del golpe inicial (determina si la nota nace suave o fuerte).",
+        "Aftertouch = presión sostenida mientras la nota sigue sonando (permite que el sonido evolucione).",
+        "Un teclado puede tener sensibilidad a la velocidad sin tener aftertouch; la mayoría de teclados económicos son así."
+      ]
+    },
+    {
+      "id": "channel-aftertouch-vs-polyphonic-aftertouch",
+      "heading": "Channel Aftertouch vs Polyphonic Aftertouch: cómo funciona cada uno",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del estándar MIDI existen dos tipos de aftertouch muy diferentes en complejidad y precio. El más habitual en sintetizadores y controladores de gama media es el Channel Aftertouch (también llamado monofónico). Utiliza una única barra sensora compartida bajo todas las teclas: si tocas un acorde de tres notas y aprietas más fuerte el dedo meñique, el mensaje de presión se aplica por igual a las tres notas del acorde.",
+        "El Polyphonic Aftertouch (o polifónico) coloca un sensor independiente bajo cada tecla. Esto significa que puedes sostener un acorde con la mano izquierda y apretar únicamente la nota más aguda para abrirle el filtro o darle vibrato, dejando las otras dos notas intactas. Hasta hace poco solo existía en teclados muy caros o sistemas MPE, aunque hoy empieza a verse en controladores modernos de gama media-alta."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Si ves las siglas MPE (MIDI Polyphonic Expression) en un controlador o sintetizador software, significa que soporta presión independiente por nota junto con deslizamiento lateral de pitch."
+      }
+    },
+    {
+      "id": "para-que-sirve-en-la-practica",
+      "heading": "Para qué sirve el aftertouch en la práctica al tocar y producir",
+      "level": 2,
+      "paragraphs": [
+        "En un piano acústico tradicional no puedes cambiar el volumen ni el timbre de una nota una vez que el martillo ya golpeó la cuerda. Por eso, en pianos digitales el aftertouch casi nunca se usa. Donde brilla de verdad es en sintetizadores, órganos, cuerdas orquestales e instrumentos de viento virtuales.",
+        "Imagina tocar un solo de saxofón o guitarra eléctrica con ambas manos ocupadas, o sostener un pad ambiental con las dos manos: con un ligero empujón extra de los dedos puedes introducir un vibrato natural al final de la frase, abrir progresivamente el filtro paso-bajo o activar un efecto de distorsión o trémolo sin soltar el teclado para buscar la rueda de modulación."
+      ],
+      "bullets": [
+        "Vibrato expresivo en leads de sintetizador y emulaciones de viento.",
+        "Apertura progresiva del brillo (Cutoff) en colchones armónicos y pads.",
+        "Control de velocidad de rotación (Leslie) en órganos Hammond virtuales.",
+        "Modulación de volumen (swell) en secciones de cuerdas sin usar pedal de expresión."
+      ]
+    },
+    {
+      "id": "como-configurarlo-y-ejercicios-de-control",
+      "heading": "Cómo configurarlo en tu DAW y dos ejercicios para dominarlo",
+      "level": 2,
+      "paragraphs": [
+        "Para usar aftertouch necesitas dos cosas: un teclado o pad que lo envíe físicamente, y un sintetizador (hardware o plugin) cuyo parche tenga asignado el parámetro Aftertouch a algún destino como LFO Amount o Filter Cutoff. En programas como Ableton Live, Logic Pro o Arturia Analog Lab basta con abrir la matriz de modulación del instrumento y elegir Aftertouch como fuente.",
+        "Muchos principiantes cometen el error de activar el aftertouch sin querer porque tocan con demasiada tensión. Practica estos dos ejercicios sencillos para educar la mano:"
+      ],
+      "bullets": [
+        "Ejercicio de umbral: toca un acorde suave sin disparar la modulación (observa el monitor MIDI de tu DAW para confirmar que el aftertouch marca 0) y luego presiona conscientemente hasta llegar a 100.",
+        "Ejercicio de vibrato natural: mantén una nota larga durante 4 tiempos; durante los primeros 2 tiempos déjala limpia y en los tiempos 3 y 4 aplica presión progresiva, imitando a un violinista."
+      ]
+    },
+    {
+      "id": "necesitas-un-teclado-con-aftertouch-o-no",
+      "heading": "¿Realmente necesitas aftertouch en tu primer controlador MIDI?",
+      "level": 2,
+      "paragraphs": [
+        "Si estás comprando tu primer teclado controlador de menos de 120 € / USD para aprender producción, hacer beats o estudiar piano básico, no te obsesiones con el aftertouch en las teclas. A ese nivel, es mucho más importante contar con teclas cómodas, buena integración con tu DAW y controles físicos como faders, perillas o un pedal de expresión/sustain.",
+        "Además, controladores compactos como el Arturia MiniLab 3 o el Akai MPK Mini MK3 ya te permiten practicar la presión continua en sus pads o usar la rueda/joystick de modulación. El aftertouch de tecla se convierte en una compra muy valiosa más adelante cuando ya compones música electrónica expresiva, bandas sonoras o tocas sintetizadores en directo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "En qué fijarte si buscas un controlador o sinte con aftertouch",
+    "paragraphs": [
+      "Lee siempre la hoja de especificaciones completa antes de comprar: muchas marcas anuncian que un controlador tiene 'pads con aftertouch', pero sus teclas únicamente detectan velocidad. Si quieres post-pulsación en el teclado propiamente dicho, busca explícitamente 'keys with aftertouch' o 'channel aftertouch'.",
+      "También conviene comprobar si la curva de presión es ajustable desde el software del fabricante; una curva demasiado blanda disparará el vibrato cada vez que toques fuerte por accidente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Todos los teclados MIDI tienen aftertouch?",
+      "answer": "No. La inmensa mayoría de controladores económicos y teclados para principiantes solo tienen sensibilidad a la velocidad (Velocity). El aftertouch suele aparecer en sintetizadores y controladores de gama media o profesional."
+    },
+    {
+      "question": "¿Se puede añadir aftertouch por software a un teclado que no lo tiene?",
+      "answer": "No de forma física en las teclas, porque requiere un sensor de presión debajo del teclado. Sin embargo, puedes simular el mismo efecto usando un pedal de expresión o asignando la rueda de modulación o un fader al mismo parámetro en tu DAW."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Channel Aftertouch y MPE?",
+      "answer": "El Channel Aftertouch envía un único valor de presión para todo el teclado a la vez. MPE (MIDI Polyphonic Expression) permite presión independiente por cada nota (Poly Aftertouch) además de deslizamiento de afinación lateral y movimiento vertical en superficies táctiles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-midi-principiantes",
+    "akai-mpk-mini-mk3",
+    "arturia-minilab-3",
+    "arturia-keylab-essential-49-mk3"
+  ]
+}

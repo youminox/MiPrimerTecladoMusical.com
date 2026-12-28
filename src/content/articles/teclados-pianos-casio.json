@@ -1,0 +1,272 @@
+{
+  "id": 196,
+  "slug": "teclados-pianos-casio",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "teclados-portatiles-principiantes",
+  "title": "Mejores Teclados y Pianos Casio: Casiotone, Privia y Celviano",
+  "metaDescription": "Guía comercial de mejores teclados Casio en Amazon: comparamos Casiotone CT-S300, CT-S1, CDP-S110 y Privia PX-S1100 con precios, pros y contras.",
+  "primaryKeyword": "mejores teclados casio",
+  "secondaryKeywords": [
+    "mejores teclados casio amazon",
+    "mejores teclados casio precio",
+    "mejores teclados casio calidad precio",
+    "casio ct-s300",
+    "casio ct-s1"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en \"mejores teclados casio\" evaluando Casio CT-S300, Casio CT-S1, Casio CDP-S110, Casio Privia PX-S1100 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Casio CT-S300",
+    "Casio CT-S1",
+    "Casio CDP-S110",
+    "Casio Privia PX-S1100"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "61 / 88 teclas",
+    "action": "Sensible / Contrapesada Scaled II",
+    "polyphony": "48 – 192 voces",
+    "idealFor": "Iniciación portátil, diseño compacto y hogar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "10 min de lectura",
+  "wordCount": 1935,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores teclados y pianos Casio según tu presupuesto son el Casio CT-S300 como teclado portátil de iniciación con 61 teclas y ritmos, el Casio CT-S1 si priorizas mejor sonido de piano y diseño minimalista, el Casio CDP-S110 como puerta de entrada económica a las 88 teclas contrapesadas, y el Casio Privia PX-S1100 como piano digital ultracompacto con Bluetooth y 192 voces de polifonía.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores teclados y pianos Casio vigentes en Amazon",
+    "headers": [
+      "Modelo Casio",
+      "Teclas y acción",
+      "Polifonía y sonidos",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Casio Casiotone CT-S300",
+        "61 teclas sensibles (estilo piano)",
+        "48 voces · 400 tonos · 77 ritmos",
+        "Niños, principiantes absolutos y uso con pilas"
+      ],
+      [
+        "Casio Casiotone CT-S1",
+        "61 teclas sensibles (motor AiX)",
+        "64 voces · 61 sonidos de alta calidad",
+        "Adultos en pisos pequeños y amantes del diseño limpio"
+      ],
+      [
+        "Casio CDP-S110",
+        "88 teclas contrapesadas Scaled Hammer II",
+        "64 voces · 10 sonidos esenciales",
+        "Primer piano de 88 teclas con presupuesto ajustado"
+      ],
+      [
+        "Casio Privia PX-S1100",
+        "88 teclas contrapesadas Smart Scaled",
+        "192 voces · 18 sonidos · Bluetooth Audio/MIDI",
+        "Estudio serio en casa y transporte ligero (11,2 kg)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio CT-S300",
+      "badge": "Mejor Teclado Económico de 61 Teclas",
+      "bestFor": "Niños, estudiantes que empiezan desde cero y quienes buscan portabilidad extrema",
+      "priceRange": "155 – 185 € / USD",
+      "keySpecs": [
+        "61 teclas tamaño estándar sensibles al tacto",
+        "Asa de transporte integrada en el chasis (3,3 kg)",
+        "400 sonidos, 77 ritmos y modo Dance Music",
+        "Rueda de Pitch Bend y puerto micro-USB MIDI"
+      ],
+      "pros": [
+        "Incluye sensibilidad a la pulsación y rueda de Pitch Bend en un precio muy bajo",
+        "Ligero y cómodo de guardar bajo la cama o llevar a clase gracias a su asa",
+        "Funciona con 6 pilas AA durante horas y es compatible con Casio Music Space"
+      ],
+      "cons": [
+        "Pantalla LCD básica sin retroiluminación",
+        "Sonido de piano acústico correcto para empezar, pero inferior al CT-S1"
+      ],
+      "analysis": "El Casio Casiotone CT-S300 es uno de los teclados de iniciación más vendidos en Amazon porque resuelve muy bien lo esencial sin disparar el presupuesto. A diferencia de los modelos de juguete más baratos (como el CT-S200), el CT-S300 sí incorpora sensibilidad a la pulsación: si tocas suave suena bajo y si tocas fuerte gana volumen, algo indispensable para aprender dinámica desde el primer mes. Su asa moldeada en el chasis y sus apenas 3,3 kg permiten moverlo con una sola mano, y su conexión USB-MIDI lo hace totalmente compatible con aplicaciones educativas en tablet o PC.",
+      "queryES": "Casio CT-S300 teclado musical",
+      "queryUS": "Casio CT-S300 portable keyboard"
+    },
+    {
+      "name": "Casio CT-S1",
+      "badge": "Mejor Sonido en Formato Compacto",
+      "bestFor": "Quienes buscan un teclado elegante de 61 teclas con sonidos de piano muy realistas",
+      "priceRange": "210 – 245 € / USD",
+      "keySpecs": [
+        "61 teclas sensibles con motor de sonido AiX",
+        "64 voces de polifonía y 61 tonos seleccionados",
+        "Altavoces bass-reflex con sonido envolvente",
+        "Disponible en negro, blanco y rojo"
+      ],
+      "pros": [
+        "Motor de sonido AiX muy superior al de otros teclados de 61 teclas de este precio",
+        "Estética minimalista con tela acústica que queda bien en cualquier salón",
+        "Pianos eléctricos, órganos y teclados vintage sorprendentemente expresivos"
+      ],
+      "cons": [
+        "No incluye ritmos automáticos ni pantalla numérica",
+        "El adaptador Bluetooth WU-BT10 se vende por separado"
+      ],
+      "analysis": "El Casio CT-S1 prescinde de cientos de botones, pantallas complejas y ritmos de acompañamiento para centrarse en lo que realmente importa al tocar: un sonido de gran calidad y una experiencia limpia. Gracias al motor AiX heredado de gamas superiores, sus pianos acústicos, Rhodes, Wurlitzer y órganos tienen una calidez y una respuesta dinámica que sorprenden en un instrumento de 4,5 kg. Sus altavoces con sistema horizontal bass-reflex proyectan un sonido con mucho más cuerpo que el de la mayoría de teclados portátiles de 61 teclas. Es la compra ideal si quieres un segundo teclado para el sofá o un instrumento compacto para practicar sin distracciones.",
+      "queryES": "Casio CT-S1 teclado",
+      "queryUS": "Casio CT-S1 keyboard"
+    },
+    {
+      "name": "Casio CDP-S110",
+      "badge": "88 Teclas Contrapesadas Más Accesible",
+      "bestFor": "Principiantes con presupuesto ajustado que quieren tacto de piano de 88 teclas",
+      "priceRange": "340 – 390 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas Scaled Hammer Action II",
+        "64 voces de polifonía y 10 sonidos básicos",
+        "Chasis ultradelgado de solo 23,2 cm de fondo",
+        "Funcionamiento por corriente o 6 pilas AA"
+      ],
+      "pros": [
+        "Acceso muy económico a un teclado completo de 88 teclas con peso real",
+        "Textura mate antideslizante en teclas blancas y negras",
+        "Ocupa poquísimo espacio en escritorios o dormitorios estrechos"
+      ],
+      "cons": [
+        "64 voces de polifonía pueden quedarse algo justas en piezas clásicas con mucho pedal",
+        "Altavoces de 8 W x 2 discretos y sin salida de línea dedicada (solo auriculares)"
+      ],
+      "analysis": "El Casio CDP-S110 cumple una misión muy clara: ofrecer 88 teclas contrapesadas reales en el menor tamaño y precio posibles dentro de una marca reconocida. Su mecánica Scaled Hammer Action II presenta un peso graduado más firme en los graves y más ligero en los agudos, junto con una superficie granulada que evita que los dedos resbalen. Con apenas 10,5 kg y 23 centímetros de profundidad, cabe sobre mesas donde otros pianos digitales no entran. Aunque sus 10 sonidos y 64 voces de polifonía son básicos frente a modelos más caros, resulta más que suficiente para cursar los primeros dos años de piano moderno o clásico.",
+      "queryES": "Casio CDP-S110 piano digital",
+      "queryUS": "Casio CDP-S110 digital piano"
+    },
+    {
+      "name": "Casio Privia PX-S1100",
+      "badge": "Ganador Calidad-Precio de la Marca",
+      "bestFor": "Estudiantes serios, pisos modernos y músicos que buscan ligereza y Bluetooth",
+      "priceRange": "560 – 640 € / USD",
+      "keySpecs": [
+        "88 teclas Smart Scaled Hammer Action",
+        "192 voces de polifonía y motor Multi-Dimensional Morphing AiR",
+        "Incluye adaptador Bluetooth Audio y MIDI WU-BT10",
+        "Salidas de línea estéreo L/R y grabación en USB"
+      ],
+      "pros": [
+        "El piano digital de 88 teclas con altavoces más delgado del mundo",
+        "Polifonía de 192 voces y simulación de resonancia de cuerdas muy musical",
+        "Bluetooth Audio incluido para tocar sobre canciones desde el móvil"
+      ],
+      "cons": [
+        "Panel táctil brillante muy elegante pero propenso a huellas dactilares",
+        "Pivote de tecla algo más corto que en pianos de chasis más profundo"
+      ],
+      "analysis": "El Casio Privia PX-S1100 es la joya equilibrada del catálogo actual de Casio. Mantiene ese perfil ultradelgado de 23,2 cm y 11,2 kg que caracteriza a la serie Privia, pero da un salto enorme respecto al CDP-S110 en realismo sonoro, polifonía (192 voces) y conectividad. Incluye en la caja el adaptador inalámbrico WU-BT10, lo que te permite enviar música desde Spotify o YouTube por Bluetooth a los altavoces del piano para tocar encima, o conectarlo sin cables a apps de aprendizaje. Además, añade salidas de audio estéreo profesionales para amplificarlo en ensayos o grabaciones, consolidándose como una alternativa muy seria al Yamaha P-145 o Roland FP-30X.",
+      "queryES": "Casio Privia PX-S1100 piano digital",
+      "queryUS": "Casio Privia PX-S1100 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-divide-el-catalogo-casio",
+      "heading": "Casiotone, CDP, Privia y Celviano: entender las gamas de Casio",
+      "level": 2,
+      "paragraphs": [
+        "Casio organiza su catálogo en cuatro familias muy diferenciadas para que no confundas un teclado portátil de aprendizaje con un piano de estudio. La gama Casiotone (CT-S) agrupa teclados ligeros de 61 teclas pensados para iniciación, práctica con ritmos o portabilidad total. Son ideales para niños, colegios y músicos que buscan ligereza.",
+        "Cuando entras en las 88 teclas contrapesadas aparecen tres escalones: la serie CDP (como el CDP-S110) representa la entrada económica para estudiar en casa; la serie Privia (PX-S1100, PX-S3100 y PX-S5000) ofrece un diseño ultradelgado con mejor motor de sonido AiR y mayor polifonía; y finalmente Celviano (AP) corresponde a los pianos digitales con mueble tradicional de madera para el salón."
+      ],
+      "bullets": [
+        "Casiotone (CT-S): 61 teclas ligeras, uso con pilas y precio de entrada.",
+        "CDP-S: 88 teclas contrapesadas económicas y compactas.",
+        "Privia (PX-S): 88 teclas de gama media-alta ultradelgadas.",
+        "Celviano (AP): pianos de mueble fijo con 3 pedales integrados."
+      ],
+      "callout": {
+        "label": "Dato útil",
+        "text": "Evita modelos Casio de 61 teclas sin sensibilidad (como el CT-S100 o CT-S200) si quieres aprender piano de verdad; da el salto mínimo al CT-S300 o CT-S1."
+      }
+    },
+    {
+      "id": "tacto-y-sonido-casio-frente-a-yamaha-y-roland",
+      "heading": "Cómo es el tacto y el sonido Casio frente a Yamaha o Roland",
+      "level": 2,
+      "paragraphs": [
+        "En los últimos años Casio ha renovado por completo su firma sonora. Mientras los antiguos teclados económicos sonaban algo sintéticos, los actuales motores AiX (en Casiotone CT-S1) y Multi-Dimensional Morphing AiR (en Privia PX-S1100) ofrecen un timbre de piano brillante, limpio y con buena presencia de armónicos al usar el pedal de sustain.",
+        "Respecto al tacto en 88 teclas, los modelos delgados de Casio tienen un recorrido ligeramente más compacto que el PHA-4 de Roland, con un retorno ágil que facilita pasajes rápidos y música moderna. A cambio, logran pesos cercanos a los 11 kilos cuando la competencia suele rondar los 14 o 15 kilos, una ventaja enorme si tienes que mover el piano."
+      ],
+      "bullets": [
+        "Peso promedio en 88 teclas Casio: 10,5 a 11,5 kg.",
+        "Timbre característico: claro, definido y versátil para pop, rock y clásico."
+      ],
+      "callout": null
+    },
+    {
+      "id": "app-casio-music-space-y-bluetooth",
+      "heading": "Conectividad, pilas y la app gratuita Casio Music Space",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos fuertes transversales de Casio es su apuesta por la movilidad real: desde el CT-S300 hasta el Privia PX-S1100 pueden funcionar con pilas AA cuando no tienes un enchufe cerca o quieres tocar en el jardín. Además, toda la gama actual se integra con la aplicación gratuita Casio Music Space para Android e iPad.",
+        "Dentro de Casio Music Space puedes visualizar partituras en PDF, usar el modo de rodillo de piano para aprender canciones paso a paso, simular la acústica de distintas salas de concierto o cambiar sonidos sin navegar por combinaciones de teclas."
+      ],
+      "bullets": [
+        "Todos los modelos analizados incluyen puerto USB-MIDI para ordenador o tablet.",
+        "El PX-S1100 incluye adaptador Bluetooth WU-BT10 en la caja; en CT-S1 es opcional."
+      ],
+      "callout": null
+    },
+    {
+      "id": "que-accesorios-necesitas-con-un-casio",
+      "heading": "Accesorios imprescindibles para completar tu teclado Casio",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de teclados portátiles Casio incluyen el atril para partituras y el adaptador de corriente (y un pedal básico SP-3 en los de 88 teclas), pero no traen soporte ni banqueta. Si compras un CT-S300 o CT-S1, un soporte sencillo en X regulable y un pedal de sustain tipo piano con cambio de polaridad completan el equipo por poco dinero.",
+        "Si eliges el CDP-S110 o el Privia PX-S1100 para dejarlos fijos en casa, merece mucho la pena adquirir el mueble de madera original Casio CS-46 o CS-68 respectivamente, que aporta estabilidad total y evita balanceos al tocar fuerte."
+      ],
+      "bullets": [
+        "Cambia el pedal cuadrado básico SP-3 por un pedal tipo piano (SP-20 o M-Audio SP-2) cuanto antes.",
+        "Usa auriculares con cable de diadema cómoda para practicar de noche."
+      ],
+      "callout": {
+        "label": "Recomendación",
+        "text": "Si compras el Privia PX-S1100 y tocas repertorio clásico, puedes añadirle la barra de tres pedales oficial Casio SP-34 para tener medio pedal real."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuál Casio elegir según tu perfil",
+    "paragraphs": [
+      "Si buscas el mejor teclado económico para empezar o para un niño, el Casio CT-S300 ofrece sensibilidad al tacto, ritmos y portabilidad por menos de 190 € / USD. Si prefieres mejor sonido de piano y diseño cuidado en 61 teclas, sube al Casio CT-S1.",
+      "Para estudiar piano con técnica real de 88 teclas contrapesadas, el CDP-S110 es la opción de entrada más barata y compacta, mientras que el Casio Privia PX-S1100 es el modelo más recomendable a largo plazo gracias a sus 192 voces de polifonía, mejor respuesta sonora y Bluetooth Audio/MIDI incluido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia principal entre Casio CT-S300 y CT-S1?",
+      "answer": "El CT-S300 está pensado como teclado de iniciación con 400 sonidos, 77 ritmos automáticos, pantalla LCD y rueda de Pitch Bend. El CT-S1 tiene menos sonidos (61) y no trae ritmos, pero utiliza el motor de sonido AiX y mejores altavoces, por lo que sus pianos y órganos suenan mucho más realistas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Casio CDP-S110 y Privia PX-S1100?",
+      "answer": "Aunque ambos tienen 88 teclas contrapesadas y el mismo tamaño ultradelgado, el Privia PX-S1100 triplica la polifonía (192 frente a 64 voces), ofrece un motor de sonido AiR mucho más expresivo, incluye adaptador Bluetooth Audio/MIDI y añade salidas de línea estéreo y compatibilidad con triple pedal."
+    },
+    {
+      "question": "¿Son buenos los pianos Casio comparados con Yamaha o Roland?",
+      "answer": "Sí, especialmente desde la generación actual Casiotone, Privia PX-S y Celviano. Casio destaca por ofrecer instrumentos más ligeros, delgados y con mejor relación equipamiento-precio (como Bluetooth incluido o funcionamiento a pilas), manteniendo una calidad sonora muy competitiva."
+    },
+    {
+      "question": "¿Los teclados Casio incluyen el pedal de sustain?",
+      "answer": "Los modelos de 88 teclas como el CDP-S110 y el PX-S1100 suelen incluir un pedal interruptor básico (SP-3), mientras que los de 61 teclas (CT-S300 y CT-S1) no lo traen en la caja estándar y conviene comprarlo aparte."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-teclados-musicales-principiantes",
+    "mejores-teclados-musicales-ninos",
+    "yamaha-psr-e383",
+    "casio-casiotone-ct-s300"
+  ]
+}

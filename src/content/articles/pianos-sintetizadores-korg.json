@@ -1,0 +1,255 @@
+{
+  "id": 29,
+  "slug": "pianos-sintetizadores-korg",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "sintetizadores-arrangers",
+  "title": "Mejores Pianos Digitales y Sintetizadores Korg en Amazon",
+  "metaDescription": "Guía comercial de mejores pianos y sintetizadores Korg: comparamos las series vigentes en Amazon (Korg B2, Korg Liano, Korg Minilogue XD, Korg LP-380U) para elegir sin equivocarte.",
+  "primaryKeyword": "mejores pianos y sintetizadores korg",
+  "secondaryKeywords": [
+    "mejores pianos y sintetizadores korg amazon",
+    "mejores pianos y sintetizadores korg precio",
+    "mejores pianos y sintetizadores korg calidad precio",
+    "korg b2",
+    "korg liano"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en \"mejores pianos y sintetizadores korg\" evaluando Korg B2, Korg Liano, Korg Minilogue XD, Korg LP-380U en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Korg B2",
+    "Korg Liano",
+    "Korg Minilogue XD",
+    "Korg LP-380U"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "37 a 88 teclas",
+    "action": "Contrapesada NH / RH3 / Semicontrapesada / Slim",
+    "polyphony": "4 a 120 voces según serie",
+    "idealFor": "Estudiantes de piano y productores"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "11 min de lectura",
+  "wordCount": 2130,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El catálogo actual de Korg en Amazon cubre desde pianos digitales para estudiar desde cero hasta sintetizadores analógicos de referencia. Si buscas tacto contrapesado para aprender piano clásico o moderno, el Korg B2 es la opción más equilibrada; si priorizas ligereza extrema para moverlo a diario, el Korg Liano destaca con solo 6 kg; para mueble elegante en casa el Korg LP-380U ofrece acción RH3 japonesa, y en síntesis creativa el Korg Minilogue XD lidera su categoría.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores pianos digitales y sintetizadores Korg en Amazon",
+    "headers": [
+      "Modelo Korg",
+      "Tipo y teclas",
+      "Polifonía y sonido",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Korg B2",
+        "Piano portátil / 88 contrapesadas NH",
+        "120 voces / 12 sonidos",
+        "390 – 450 € / USD"
+      ],
+      [
+        "Korg Liano",
+        "Piano ultraligero / 88 semicontrapesadas LS",
+        "120 voces / 8 sonidos",
+        "290 – 340 € / USD"
+      ],
+      [
+        "Korg LP-380U",
+        "Piano de mueble slim / 88 contrapesadas RH3",
+        "120 voces / 30 sonidos",
+        "920 – 1,050 € / USD"
+      ],
+      [
+        "Korg Minilogue XD",
+        "Sintetizador híbrido / 37 slim",
+        "4 voces / 2 VCO + Multi-Engine",
+        "570 – 650 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg B2",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Principiantes y estudiantes que buscan 88 teclas contrapesadas fiables sin gastar de más",
+      "priceRange": "390 – 450 € / USD",
+      "keySpecs": [
+        "Teclado Natural Weighted Hammer Action (NH) de 88 teclas graduadas",
+        "120 voces de polifonía máxima y 12 sonidos esenciales",
+        "Altavoces estéreo de 15 W x 2 y puerto USB Audio/MIDI"
+      ],
+      "pros": [
+        "Altavoces más potentes y con mejor cuerpo que la mayoría de rivales de entrada",
+        "Incluye conexión USB que transmite tanto MIDI como audio digital directo",
+        "Opción de ampliar con el mueble STB1 y pedalera triple PU-2"
+      ],
+      "cons": [
+        "Su peso de 11,4 kg y grosor lo hacen menos práctico para transportar a diario",
+        "No tiene pantalla ni ritmos de acompañamiento integrados"
+      ],
+      "analysis": "El Korg B2 es la puerta de entrada más sensata de la marca japonesa para quien quiere aprender piano con técnica real. Su mecánica NH reproduce el peso progresivo de un piano acústico: más firme en los graves y más ligero en los agudos, ayudando a desarrollar fuerza e independencia en los dedos desde la primera clase. Sus 12 sonidos incluyen pianos de concierto alemanes e italianos con buena dinámica, además de pianos eléctricos, órganos y clave. Un punto diferencial frente a otros modelos económicos es su puerto USB-B bidireccional, que permite grabar el audio del piano directamente en el ordenador o tableta sin necesidad de comprar una interfaz externa. Con 30 W totales de amplificación, suena lleno en cualquier habitación mediana.",
+      "queryES": "Korg B2 piano digital",
+      "queryUS": "Korg B2 digital piano"
+    },
+    {
+      "name": "Korg Liano",
+      "badge": "Más Ligero",
+      "bestFor": "Quienes viajan, viven en pisos pequeños o tocan teclados modernos y órganos sin exigir martillo pesado",
+      "priceRange": "290 – 340 € / USD",
+      "keySpecs": [
+        "Teclado Light Touch (LS) de 88 teclas semicontrapesadas",
+        "Solo 6 kg de peso y 7,3 cm de grosor total",
+        "Altavoces Bass Reflex frontales (8 W x 2) y funcionamiento con 6 pilas AA"
+      ],
+      "pros": [
+        "Sorprendentemente fino y fácil de guardar bajo la cama o llevar en funda",
+        "Puerto Bass Reflex frontal que proyecta graves limpios hacia el intérprete",
+        "Funciona hasta 8 horas con pilas AA para ensayar en exteriores"
+      ],
+      "cons": [
+        "Las teclas no tienen mecanismo de martillo real para conservatorio clásico",
+        "Pedal de sustain incluido básico tipo interruptor cuadrado"
+      ],
+      "analysis": "El Korg Liano resuelve un problema muy concreto: tener un teclado completo de 88 teclas que no ocupe media sala ni rompa la espalda al moverlo. Con apenas 6 kilos y un perfil ultrafino de 7,3 cm, cabe en escritorios estrechos donde un piano contrapesado convencional no entraría. Su teclado LS semicontrapesado resulta muy ágil para pop, rock, acompañamiento vocal o producción MIDI, aunque conviene tener claro que ofrece menos resistencia que el mecanismo NH del B2. Destaca el diseño de sus altavoces con tubo bass reflex orientado hacia arriba, logrando una claridad vocal y una respuesta en graves impropia de un chasis tan delgado. Además, mantiene el USB Audio/MIDI para conectarse al móvil o al DAW.",
+      "queryES": "Korg Liano piano digital",
+      "queryUS": "Korg Liano digital piano"
+    },
+    {
+      "name": "Korg LP-380U",
+      "badge": "Mejor Mueble Slim",
+      "bestFor": "Hogares que buscan un piano digital fijo elegante fabricado con mecánica japonesa superior",
+      "priceRange": "920 – 1,050 € / USD",
+      "keySpecs": [
+        "Teclado Real Weighted Hammer Action 3 (RH3) fabricado en Japón",
+        "Mueble compacto de solo 26 cm de profundidad con tapa plana",
+        "Amplificación potente de 22 W x 2 y triple pedal integrado"
+      ],
+      "pros": [
+        "Acción RH3 de gama media-alta con excelente repetición de nota y control",
+        "Tapa abatible que queda totalmente plana como mesa auxiliar cuando está cerrada",
+        "Sonido de gran volumen y pegada gracias a sus altavoces bajo el teclado"
+      ],
+      "cons": [
+        "Precio notablemente superior a modelos portátiles como el B2",
+        "No incorpora conectividad Bluetooth integrada"
+      ],
+      "analysis": "El Korg LP-380U da un salto cualitativo evidente respecto a las gamas básicas gracias a su teclado RH3 (Real Weighted Hammer Action 3), el mismo que emplea la marca en pianos de escenario profesionales. La respuesta al rebote en pasajes rápidos, trinos y dinámicas suaves es mucho más precisa, lo que lo hace apto incluso para estudiantes de grado medio. Su mueble de 26 cm de fondo encaja en pasillos o salones ajustados y la tapa de cierre amortiguado protege las teclas del polvo. Con 44 W totales de salida y 30 sonidos de alta calidad, ofrece una experiencia doméstica sólida sin necesitar altavoces externos.",
+      "queryES": "Korg LP-380U piano digital",
+      "queryUS": "Korg LP-380U digital piano"
+    },
+    {
+      "name": "Korg Minilogue XD",
+      "badge": "Mejor Sintetizador",
+      "bestFor": "Músicos y productores que desean crear sonidos electrónicos reales desde cero",
+      "priceRange": "570 – 650 € / USD",
+      "keySpecs": [
+        "Arquitectura híbrida: 2 VCO analógicos + oscilador digital Multi-Engine por voz",
+        "4 voces de polifonía, 37 teclas slim y osciloscopio OLED en tiempo real",
+        "Secuenciador polifónico de 16 pasos y triple motor de efectos estéreo"
+      ],
+      "pros": [
+        "Panel metálico intuitivo con perillas dedicadas para aprender síntesis sin menús",
+        "Oscilador digital personalizable que añade FM, wavetables y efectos de usuario",
+        "Construcción robusta con trasera de madera y salidas CV/Sync"
+      ],
+      "cons": [
+        "Sin altavoces integrados: requiere auriculares o monitores de estudio",
+        "4 voces de polifonía limitan los acordes complejos a dos manos"
+      ],
+      "analysis": "Dentro de la división de sintetizadores de Korg, el Minilogue XD ocupa el punto dulce entre precio accesible, sonido analógico auténtico y versatilidad moderna. A diferencia de los pianos B2 o Liano, aquí no buscas emular un piano de cola, sino diseñar bajos contundentes, leads expresivos y texturas ambientales girando filtros y envolventes en vivo. La pantalla OLED con osciloscopio muestra exactamente cómo cambia la forma de onda, convirtiéndolo en una herramienta didáctica fantástica. Si haces música electrónica, pop o bandas sonoras en un estudio doméstico, complementa a la perfección a cualquier piano digital.",
+      "queryES": "Korg Minilogue XD sintetizador",
+      "queryUS": "Korg Minilogue XD synthesizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-entre-gamas-korg",
+      "heading": "Cómo se divide el catálogo Korg: pianos portátiles, de mueble y sintetizadores",
+      "level": 2,
+      "paragraphs": [
+        "Korg es una de las pocas marcas japonesas que brilla tanto en pianos digitales domésticos como en sintetizadores profesionales usados en giras mundiales. Sin embargo, esa amplitud de catálogo suele confundir a quien compra su primer instrumento en Amazon. La clave está en distinguir primero si necesitas emular un piano acústico tradicional (88 teclas y sonido polifónico amplio) o si buscas crear timbres electrónicos desde cero.",
+        "Dentro de sus pianos digitales, la letra o serie marca el tipo de teclado y mueble: los modelos Liano apuestan por portabilidad extrema con tecla ligera; la serie B (como el B2 y su variante B2SP con mueble incluido) ofrece tecla contrapesada NH para estudio serio; y las series LP o C1 suben al mecanismo RH3 con mueble de madera integrado. Por su parte, la familia Logue (Monologue, Minilogue XD, Prologue) agrupa los sintetizadores analógicos e híbridos."
+      ],
+      "bullets": [
+        "Serie Liano: 88 teclas semicontrapesadas LS, 6 kg de peso, ideal para movilidad y espacios mínimos",
+        "Serie B2: 88 teclas contrapesadas NH, enfoque 100 % pianístico económico",
+        "Serie LP-380U: 88 teclas RH3 de gama alta en mueble slim de 26 cm de fondo",
+        "Serie Minilogue XD: 37 teclas slim, síntesis híbrida para producción musical y diseño sonoro"
+      ]
+    },
+    {
+      "id": "mecanicas-de-teclado-ls-nh-rh3",
+      "heading": "LS vs NH vs RH3: qué teclado Korg elegir según tu objetivo",
+      "level": 2,
+      "paragraphs": [
+        "El tacto de las teclas es el factor que más condiciona tu progreso durante los primeros años. El teclado LS (Light Touch) del Korg Liano responde a la velocidad para tocar con matices de volumen, pero su resistencia es suave, parecida a la de un teclado sintetizador o un órgano. Resulta comodísimo si tocas acordes de acompañamiento o si padeces molestias en las muñecas, pero no entrena la musculatura necesaria para pasar luego a un piano acústico.",
+        "El mecanismo NH (Natural Weighted Hammer) del Korg B2 introduce martillos reales graduados sin muelles: las notas graves ofrecen mayor peso que las agudas. Por encima se sitúa el RH3 (Real Weighted Hammer Action 3) del LP-380U, que mejora el retorno rápido de la tecla, reduce el rebote ruidoso y ofrece una transición mucho más fina entre pianissimo y fortissimo."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Si vas a asistir a clases de piano o conservatorio, elige siempre mecánica contrapesada (mínimo NH como el Korg B2). Reserva la tecla semicontrapesada LS del Liano solo si la portabilidad o el peso de 6 kg son obligatorios."
+      }
+    },
+    {
+      "id": "conectividad-usb-audio-y-apps",
+      "heading": "Ventaja clave en Korg: puerto USB Audio/MIDI en un solo cable",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle técnico donde Korg aventaja a varios competidores de su mismo rango de precio es la inclusión de USB Audio además de USB MIDI en modelos recientes como el B2, el Liano y el LP-380U. Mientras muchos pianos económicos solo envían datos MIDI por USB (obligándote a usar sonidos virtuales del ordenador o comprar una interfaz de audio para grabar el sonido real del piano), estos Korg transmiten audio estéreo digital bidireccional.",
+        "En la práctica, esto significa que puedes conectar tu iPhone, iPad o portátil con un solo cable y grabar el sonido del propio piano en GarageBand, Logic o BandLab con cero ruido de fondo, o bien reproducir pistas de acompañamiento desde YouTube directamente a través de los altavoces del piano para tocar encima."
+      ],
+      "bullets": [
+        "Compatible con software incluido como Skoove (lecciones de piano) y Korg Module",
+        "Grabación limpia sin cables de audio analógicos ni tarjetas de sonido externas",
+        "En el Minilogue XD, el puerto USB gestiona MIDI y el software Sound Librarian"
+      ]
+    },
+    {
+      "id": "donde-ahorrar-y-packs-amazon",
+      "heading": "Cómo acertar con los packs y versiones en Amazon España y Estados Unidos",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar estos modelos en Amazon verás varias referencias parecidas que conviene diferenciar antes de añadir al carrito. En el caso del Korg B2, existe el modelo suelto (solo teclado, atril y pedal sencillo), el Korg B2N (con tecla ligera más blanda, similar al Liano pero en chasis B2) y el Korg B2SP, que ya viene de fábrica con el soporte de madera STB1 y la unidad de tres pedales metálicos.",
+        "Si el piano va a quedarse fijo en tu habitación o salón, comprar el pack B2SP suele salir más económico que adquirir el soporte de madera y la pedalera triple por separado meses después. En cambio, si necesitas moverlo o guardarlo tras estudiar, un soporte en tijera doble reforzado para el B2 o el Liano te dará más flexibilidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuál de estos Korg encaja contigo",
+    "paragraphs": [
+      "Resume tu decisión según el uso principal durante los próximos dos años. Si quieres aprender piano desde cero con un presupuesto ajustado de alrededor de 400 € / USD y buscas buen sonido en casa, el Korg B2 (o el pack B2SP) es la apuesta más equilibrada. Si el espacio es crítico o necesitas llevar el instrumento a ensayos en transporte público, el Korg Liano te dará 88 teclas con apenas 6 kg.",
+      "Cuando el presupuesto sube hacia los 1,000 € / USD y buscas un mueble definitivo para el salón con tacto de nivel superior, el Korg LP-380U justifica la diferencia por su acción RH3 japonesa y su tapa plana. Finalmente, si tu objetivo es producir música electrónica, aprender síntesis sustractiva o sumar texturas analógicas a tu estudio, el Korg Minilogue XD juega en otra liga y te dará años de exploración sonora."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Korg B2 sirve para empezar conservatorio o escuela de música?",
+      "answer": "Sí, cumple los dos requisitos básicos que piden la mayoría de profesores para los primeros cursos: 88 teclas de tamaño estándar y acción contrapesada graduada (NH). Si quieres practicar desde el principio con los tres pedales tradicionales, te conviene mirar la versión Korg B2SP o añadir la pedalera PU-2."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Korg B2 y el Korg Liano?",
+      "answer": "La diferencia principal está en el tacto y el peso. El Korg B2 tiene teclas contrapesadas con martillo (NH), altavoces de 30 W totales y pesa 11,4 kg. El Korg Liano usa teclas semicontrapesadas ligeras (LS), altavoces de 16 W con bass reflex y pesa solo 6 kg, pudiendo funcionar incluso con pilas."
+    },
+    {
+      "question": "¿Puedo aprender a tocar el piano con un Korg Minilogue XD?",
+      "answer": "No es lo recomendable. El Minilogue XD solo tiene 37 teclas estrechas y 4 voces de polifonía, por lo que no permite tocar piezas a dos manos ni ofrece sonidos de piano acústico real. Está pensado exclusivamente como sintetizador para crear sonidos electrónicos."
+    },
+    {
+      "question": "¿Los pianos Korg incluyen banqueta y auriculares en la caja?",
+      "answer": "De serie suelen incluir únicamente el piano, el adaptador de corriente, el atril para partituras y un pedal de sustain básico (o la pedalera triple en el B2SP y LP-380U). La banqueta regulable y los auriculares se compran aparte, salvo en packs específicos de algunas tiendas en Amazon."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sintetizadores-principiantes",
+    "korg-minilogue-xd",
+    "sintetizadores-analogicos-economicos",
+    "que-es-un-sintetizador-y-como-empezar-desde-cero"
+  ]
+}

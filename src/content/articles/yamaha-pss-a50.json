@@ -1,0 +1,267 @@
+{
+  "id": 121,
+  "slug": "yamaha-pss-a50",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "teclados-portatiles-principiantes",
+  "title": "Yamaha PSS-A50: Miniteclado de 37 Teclas Sensibles con Arpegiador",
+  "metaDescription": "Análisis a fondo de Yamaha PSS-A50: tacto de teclas, sonido real, pros, contras, comparativa frente a rivales y precio en Amazon ES y US.",
+  "primaryKeyword": "yamaha pss-a50 opiniones",
+  "secondaryKeywords": [
+    "yamaha pss-a50 opiniones amazon",
+    "yamaha pss-a50 opiniones precio",
+    "yamaha pss-a50 opiniones calidad precio",
+    "yamaha pss-a50",
+    "casio sa-81"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"yamaha pss-a50 opiniones\" evaluando Yamaha PSS-A50, Casio SA-81, Akai MPK Mini MK3 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Yamaha PSS-A50",
+    "Casio SA-81",
+    "Akai MPK Mini MK3"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "37 miniteclas HQ",
+    "action": "Sensible a la pulsación (3 curvas)",
+    "polyphony": "32 voces",
+    "idealFor": "Viajes, productores y aprendizaje ligero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "11 min de lectura",
+  "wordCount": 2300,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Yamaha PSS-A50 es uno de los mejores miniteclados portátiles por debajo de los 100 € gracias a sus 37 miniteclas HQ sensibles a la pulsación, heredadas de la serie profesional Reface. Incluye 42 sonidos de gran calidad, arpegiador de 138 patrones, grabador de frases y conexión USB-MIDI para usarlo con ordenador o tablet. No sirve para estudiar piano clásico con dos manos, pero es imbatible como teclado de viaje, inspiración o controlador compacto con sonido propio.",
+  "comparisonTable": {
+    "caption": "Comparativa del Yamaha PSS-A50 frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Teclas y tacto",
+      "Sonido integrado",
+      "Conectividad",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "Yamaha PSS-A50",
+        "37 miniteclas HQ sensibles",
+        "Sí (42 sonidos + altavoz 1,4 W)",
+        "USB-MIDI, salida auriculares",
+        "Portátil creativo + controlador MIDI con audio propio"
+      ],
+      [
+        "Casio SA-81",
+        "44 miniteclas sin sensibilidad",
+        "Sí (100 sonidos + 50 ritmos)",
+        "Solo salida auriculares",
+        "Iniciación infantil muy básica"
+      ],
+      [
+        "Akai MPK Mini MK3",
+        "25 miniteclas sensibles",
+        "No (requiere PC/DAW)",
+        "USB-MIDI, entrada sustain",
+        "Beatmaking y producción en DAW con pads"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha PSS-A50",
+      "badge": "Protagonista del análisis",
+      "bestFor": "Músicos viajeros, productores y niños/adultos que buscan portabilidad real",
+      "priceRange": "85 – 105 € / USD",
+      "keySpecs": [
+        "37 miniteclas HQ sensibles a la velocidad",
+        "138 tipos de arpegiador, Motion Effect y Phrase Recorder",
+        "USB-MIDI y alimentación por 4 pilas AA o USB"
+      ],
+      "pros": [
+        "Teclado HQ de tacto muy superior al de otros miniteclados económicos",
+        "Funciona de forma autónoma con pilas y también como controlador USB-MIDI",
+        "Arpegiador musical y grabador de frases en bucle muy divertidos para componer"
+      ],
+      "cons": [
+        "Altavoz mono pequeño de 1,4 W (mejora muchísimo con auriculares)",
+        "No incluye entrada para pedal de sustain ni adaptador de corriente en la caja"
+      ],
+      "analysis": "El Yamaha PSS-A50 ocupa un hueco muy especial en el catálogo de instrumentos portátiles porque combina lo mejor de dos mundos: la libertad de encenderlo en el sofá sin ordenador y un teclado serio que no se siente como un juguete. Sus 37 miniteclas HQ derivan directamente de la gama profesional Yamaha Reface; tienen un recorrido limpio, silencioso y responden con precisión a la fuerza con la que tocas, permitiendo elegir entre tres curvas de sensibilidad (Soft, Medium, Hard) o desactivarlas. Aunque sus 42 sonidos parecen pocos frente a teclados infantiles con cientos de efectos rellenos, aquí cada timbre está muy cuidado: pianos acústicos aprovechables, pianos eléctricos tipo Rhodes, órganos y bajos sintéticos con pegada. Su arpegiador de 138 patrones y el botón Motion Effect (que aplica filtros, vibratos o retardos en tiempo real) lo convierten en una pequeña máquina de ideas que cabe en cualquier mochila con apenas 1,2 kg de peso.",
+      "queryES": "Yamaha PSS-A50 miniteclado",
+      "queryUS": "Yamaha PSS-A50 mini keyboard"
+    },
+    {
+      "name": "Casio SA-81",
+      "badge": "Alternativa infantil más económica",
+      "bestFor": "Niños de 4 a 7 años que empiezan a explorar notas",
+      "priceRange": "65 – 80 € / USD",
+      "keySpecs": [
+        "44 miniteclas sin sensibilidad a la pulsación",
+        "100 tonos, 50 ritmos y 10 canciones integradas",
+        "Pantalla LCD y salida de auriculares"
+      ],
+      "pros": [
+        "Tiene 44 teclas (7 más que el PSS-A50) para algo más de rango",
+        "Incluye ritmos de batería integrados para tocar encima",
+        "Carcasa resistente y precio algo inferior"
+      ],
+      "cons": [
+        "Teclas sin sensibilidad: todas las notas suenan siempre al mismo volumen",
+        "Sin puerto USB-MIDI para conectarlo al ordenador o tablet"
+      ],
+      "analysis": "El Casio SA-81 es el rival más directo por tamaño y precio si buscas un teclado pequeño para casa o para un niño pequeño. A su favor tiene 44 miniteclas frente a las 37 del Yamaha y un banco de ritmos de acompañamiento automático que resulta atractivo para los más pequeños. Sin embargo, carece de dos características clave del PSS-A50: sus teclas no son sensibles a la fuerza de pulsación y no incluye puerto USB-MIDI. Si el teclado es para un adulto, un productor o un niño que ya muestra interés serio por aprender música con matices, el Yamaha PSS-A50 es un instrumento mucho más capaz.",
+      "queryES": "Casio SA-81 teclado",
+      "queryUS": "Casio SA-81 keyboard"
+    },
+    {
+      "name": "Akai MPK Mini MK3",
+      "badge": "Alternativa si solo produces en ordenador",
+      "bestFor": "Beatmakers y productores de DAW que necesitan pads",
+      "priceRange": "89 – 105 € / USD",
+      "keySpecs": [
+        "25 miniteclas sensibles a la velocidad",
+        "8 pads MPC retroiluminados y 8 knobs asignables",
+        "Entrada de pedal sustain y pantalla OLED"
+      ],
+      "pros": [
+        "Pads de batería MPC de referencia para programar ritmos",
+        "8 potenciómetros rotativos para controlar filtros y efectos del DAW",
+        "Incluye entrada física para pedal de sustain"
+      ],
+      "cons": [
+        "No tiene altavoz ni sonidos propios: no suena si no lo enchufas al PC",
+        "Solo 25 teclas (2 octavas), muy justo para tocar melodías largas"
+      ],
+      "analysis": "Cuestan casi lo mismo, pero el Akai MPK Mini MK3 y el Yamaha PSS-A50 resuelven necesidades opuestas. El Akai brilla cuando estás sentado frente al ordenador produciendo hip-hop o electrónica gracias a sus ocho pads tipo MPC, sus perillas infinitas y su entrada de pedal sustain. Pero en cuanto apagas el portátil, el MPK Mini queda mudo. El Yamaha PSS-A50 sacrifica los pads y potenciómetros a cambio de tres octavas completas (37 teclas), un tacto de tecla notablemente más refinado y autonomía total para practicar o componer ideas lejos de la pantalla.",
+      "queryES": "Akai MPK Mini MK3",
+      "queryUS": "Akai MPK Mini MK3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tacto-y-construccion-teclas-hq",
+      "heading": "Tacto y construcción: por qué sus 37 miniteclas HQ marcan la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "Quien prueba el Yamaha PSS-A50 por primera vez suele sorprenderse al comprobar que un teclado de unos 90 euros tiene mejor tacto que controladores MIDI más caros. El secreto está en el teclado HQ (High Quality) Mini que Yamaha desarrolló originalmente para su serie de sintetizadores portátiles Reface. A diferencia de los miniteclados de juguete que crujen o se atascan si pulsas en la parte trasera de la tecla, las teclas del PSS-A50 bajan con suavidad uniforme y ofrecen una resistencia ligera pero muy controlada.",
+        "La sensibilidad a la velocidad funciona con tres niveles de ajuste (Soft, Medium y Hard) más un modo fijo para sonidos de órgano o clavecín. Con 37 teclas (tres octavas completas de Do a Do) tienes espacio suficiente para tocar melodías con mano derecha y acordes sencillos o líneas de bajo con la izquierda, o para probar progresiones de acordes abiertas sin pulsar el botón de cambio de octava cada dos segundos."
+      ],
+      "bullets": [
+        "Dimensiones compactas: 50,6 cm de ancho y solo 1,2 kg de peso.",
+        "Teclas estrechas (miniteclas): cómodas para dedos de niños y muy ágiles para adultos que buscan portabilidad.",
+        "Construcción ligera en plástico mate robusto con botones táctiles claros."
+      ],
+      "callout": {
+        "label": "Dato de profesor",
+        "text": "Aunque las miniteclas permiten tocar acordes más abiertos con manos pequeñas, no sustituyen el ancho estándar (16,5 cm por octava) si buscas desarrollar memoria muscular para un piano normal."
+      }
+    },
+    {
+      "id": "sonidos-arpegiador-y-motion-effect",
+      "heading": "Calidad de sonido, arpegiador y funciones creativas integradas",
+      "level": 2,
+      "paragraphs": [
+        "Yamaha ha optado por la calidad frente a la cantidad: en lugar de meter 400 sonidos mediocres, el PSS-A50 ofrece 40 voces melódicas y 2 kits de percusión muy bien seleccionados. Destacan especialmente el piano acústico principal, el piano eléctrico cálido, el clavinet, las cuerdas sintéticas y los bajos analógicos. Eso sí, el altavoz integrado es un único transductor mono de 1,4 W pensado para escucharte en silencio en una habitación; en cuanto conectas unos auriculares o unos altavoces externos por su salida minijack, el sonido gana muchísimo cuerpo y estéreo.",
+        "La joya escondida del panel es su arpegiador con 138 patrones y la función Hold. Pulsas un acorde, activas el arpegiador y el teclado genera automáticamente secuencias rítmicas, líneas de bajo o arpegios de sintetizador mientras tú manipulas el botón Motion Effect para abrir filtros, añadir trémolo o crear efectos de cinta. Además, incorpora un grabador de frases que permite capturar un bucle rápido y tocar encima para probar ideas al vuelo."
+      ],
+      "bullets": [
+        "42 sonidos esenciales sin relleno inútil.",
+        "138 arpegios variados: desde piano clásico y guitarra hasta secuencias electrónicas.",
+        "Motion Effect: 34 efectos dinámicos aplicables manteniendo pulsado el botón dedicado."
+      ],
+      "callout": {
+        "label": "Truco creativo",
+        "text": "Activa el botón Hold del arpegiador para que siga sonando el patrón sin mantener los dedos pegados al teclado, dejándote libre para cambiar parámetros o grabar otra pista."
+      }
+    },
+    {
+      "id": "conectividad-usb-midi-y-alimentacion",
+      "heading": "Conectividad USB-MIDI y alimentación: un estudio en la mochila",
+      "level": 2,
+      "paragraphs": [
+        "El puerto Micro-USB trasero convierte al Yamaha PSS-A50 en un controlador MIDI Class Compliant compatible con Windows, macOS, iPad e iPhone (con adaptador). Al conectarlo a GarageBand, Ableton Live, FL Studio o Logic, transmite notas y sensibilidad a la velocidad sin instalar drivers complejos. También cumple el papel contrario: puedes alimentarlo directamente desde el puerto USB del ordenador o desde una batería externa (powerbank) de móvil, olvidándote de gastar pilas en casa.",
+        "Cuando sales de viaje, basta con colocar cuatro pilas alcalinas o recargables AA en la base para tener horas de autonomía total. Como punto mejorable, Yamaha no incluye el cable/adaptador de corriente de pared en la caja ni dispone de entrada física para pedal de sustain, por lo que si quieres usar pedal al grabar en el ordenador tendrás que mapearlo aparte o usar el sustain integrado en el panel."
+      ],
+      "bullets": [
+        "Puerto USB-MIDI: envía datos MIDI y recibe alimentación eléctrica de 5V.",
+        "Salida combinada de auriculares y línea en formato minijack estéreo de 3,5 mm.",
+        "Funciona con 4 pilas AA (no incluidas) o con cualquier cargador USB estándar de 5V."
+      ],
+      "callout": {
+        "label": "Ojo con los cables",
+        "text": "El cable USB incluido en la caja sirve para alimentación y datos MIDI, pero asegúrate de no usar un cable micro-USB de solo carga si algún día lo sustituyes."
+      }
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no-conviene",
+      "heading": "Para quién sí vale la pena el Yamaha PSS-A50 (y para quién no)",
+      "level": 2,
+      "paragraphs": [
+        "El PSS-A50 brilla especialmente en tres perfiles de comprador. Primero, productores musicales y guitarristas/cantantes que necesitan un teclado de 37 notas en el escritorio para sacar acordes, melodías o líneas de bajo en el DAW y valoran poder desenchufarlo y llevárselo al sofá. Segundo, viajeros frecuentes que no quieren perder el hábito de practicar escalas, intervalos o armonía en hoteles. Tercero, niños de entre 6 y 10 años que empiezan a explorar la música y se benefician de unas teclas sensibles que sí premian tocar suave o fuerte.",
+        "Por el contrario, no es el instrumento adecuado si tu objetivo principal es aprender piano clásico o moderno a dos manos en casa. Con 37 miniteclas te quedarás sin espacio enseguida al intentar tocar obras sencillas de dos manos, y la falta de entrada para pedal de sustain limita el repertorio pianístico. En ese caso, invertir un poco más en un teclado de 61 teclas de tamaño estándar como el Casio CT-S300 o el Yamaha PSR-E383 es una decisión mucho más acertada."
+      ],
+      "bullets": [
+        "Sí: teclado de viaje, bocetos de composición, controlador MIDI con sonido propio, primer teclado sensible infantil.",
+        "No: estudiar piano a dos manos en casa, tocar con pedal de sustain físico, sustituir un 61 teclas estándar."
+      ],
+      "callout": {
+        "label": "Comparativa rápida",
+        "text": "Si buscas ritmos de acompañamiento tradicionales para un niño pequeño sin usar ordenador, mira el PSS-F30 (mismo chasis con ritmos automáticos en lugar de arpegiador y sin sensibilidad)."
+      }
+    },
+    {
+      "id": "accesorios-recomendados-pss-a50",
+      "heading": "Accesorios recomendados para sacar partido al PSS-A50",
+      "level": 2,
+      "paragraphs": [
+        "Al ser un teclado tan ligero y minimalista, apenas necesita accesorios caros, pero dos pequeños añadidos multiplican su utilidad. El primero es un buen par de auriculares con cable minijack de 3,5 mm: dado que el altavoz integrado es pequeño y mono, escuchar el piano eléctrico o los arpegios en estéreo con auriculares transforma la experiencia por completo.",
+        "El segundo accesorio recomendable es un juego de pilas recargables NiMH AA o una pequeña powerbank USB que probablemente ya tengas en casa, junto con una funda acolchada compacta de 52–55 cm si vas a meterlo en la mochila junto a un portátil. Si planeas conectarlo a un iPhone o iPad moderno con USB-C o Lightning, necesitarás el adaptador USB correspondiente."
+      ],
+      "bullets": [
+        "Auriculares con cable de 3,5 mm para disfrutar del sonido estéreo real.",
+        "Pilas AA recargables o powerbank USB para usarlo en cualquier lugar.",
+        "Funda acolchada de 37 teclas para proteger las miniteclas en viajes."
+      ],
+      "callout": {
+        "label": "Ahorro en casa",
+        "text": "No hace falta comprar el adaptador de corriente oficial de Yamaha; cualquier cargador de móvil USB de 5V/1A o superior funciona perfectamente con el cable incluido."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo valorar el Yamaha PSS-A50 antes de pedirlo",
+    "paragraphs": [
+      "Antes de añadir el Yamaha PSS-A50 al carrito de Amazon, ten muy claras sus dimensiones y su propósito. Es un miniteclado portátil de 37 teclas estrechas pensado para ser versátil, inspirador y caber en cualquier mochila. Su tacto HQ sensible a la pulsación y la calidad de sus 42 sonidos lo colocan muy por encima de cualquier teclado infantil genérico de supermercado, y su puerto USB-MIDI le da una segunda vida en el estudio.",
+      "Si necesitas 61 teclas de tamaño completo para estudiar canciones con ambas manos desde el primer día, sube a un Yamaha PSR-E383 o Casio CT-S300. Si quieres pads de batería y perillas para mezclar exclusivamente en tu DAW sin importarte que el teclado no suene por sí solo, el Akai MPK Mini MK3 encajará mejor. Pero si buscas un compañero musical autónomo, sensible y compacto por menos de 100 €, el Yamaha PSS-A50 es casi imposible de superar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Yamaha PSS-A50 tiene teclas de tamaño normal o pequeñas?",
+      "answer": "Tiene 37 miniteclas (de tamaño reducido respecto a un piano estándar), concretamente el teclado HQ Mini de Yamaha. Son más estrechas y cortas que las de un teclado convencional de 61 teclas, lo que permite que el instrumento mida solo 50,6 cm de ancho y quepa en una mochila, manteniendo una sensibilidad a la pulsación muy precisa."
+    },
+    {
+      "question": "¿Se puede conectar un pedal de sustain al Yamaha PSS-A50?",
+      "answer": "No directamente. El Yamaha PSS-A50 no cuenta con conector jack para pedal de sustain ni de expresión. Incluye un botón de sustain en el propio panel para mantener las notas sonando, y si lo usas como controlador MIDI en un ordenador puedes conectar un pedal MIDI USB independiente o asignarlo en tu DAW."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Yamaha PSS-A50 y el Yamaha PSS-F30?",
+      "answer": "Comparten el mismo tamaño y miniteclas, pero están pensados para públicos distintos. El PSS-A50 tiene teclas sensibles a la pulsación, arpegiador, grabador de frases y puerto USB-MIDI (ideal para jóvenes, adultos y productores). El PSS-F30 no tiene teclas sensibles ni USB-MIDI, pero incluye acompañamientos automáticos de ritmos y canciones infantiles."
+    },
+    {
+      "question": "¿Viene con cargador de pared incluido?",
+      "answer": "No incluye adaptador de enchufe de pared ni pilas AA en la caja; únicamente trae el cable USB de alimentación y datos. Puedes enchufarlo directamente a un ordenador, a una batería externa (powerbank) o a cualquier cargador USB estándar de teléfono móvil de 5V."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-teclados-musicales-principiantes",
+    "mejores-teclados-musicales-ninos",
+    "yamaha-psr-e383",
+    "casio-casiotone-ct-s300"
+  ]
+}

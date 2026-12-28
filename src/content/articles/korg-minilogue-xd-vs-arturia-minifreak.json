@@ -1,0 +1,232 @@
+{
+  "id": 257,
+  "slug": "korg-minilogue-xd-vs-arturia-minifreak",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "sintetizadores-arrangers",
+  "title": "Korg Minilogue XD vs Arturia MiniFreak: Qué Sintetizador Elegir",
+  "metaDescription": "Comparativa directa Korg Minilogue XD vs Arturia MiniFreak: diferencias en acción de teclas, polifonía, altavoces y cuál comprar en Amazon.",
+  "primaryKeyword": "korg minilogue xd vs arturia minifreak",
+  "secondaryKeywords": [
+    "korg minilogue xd vs arturia minifreak amazon",
+    "korg minilogue xd vs arturia minifreak precio",
+    "korg minilogue xd vs arturia minifreak calidad precio",
+    "korg minilogue xd",
+    "arturia minifreak"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en \"korg minilogue xd vs arturia minifreak\" evaluando Korg Minilogue XD, Arturia MiniFreak en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Korg Minilogue XD",
+    "Arturia MiniFreak"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "37 miniteclas",
+    "action": "Sintetizador (Velocity + Aftertouch en MiniFreak)",
+    "polyphony": "4 voces (XD) vs 6 voces (MiniFreak)",
+    "idealFor": "Productores, diseño sonoro y directos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1541,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Korg Minilogue XD es la mejor opción si buscas calidez analógica real (dos VCO más un oscilador digital personalizable) y un panel directo ideal para aprender síntesis sustractiva. El Arturia MiniFreak gana en polifonía (6 voces frente a 4), incluye aftertouch en sus 37 teclas, matriz de modulación profunda y su propio plugin gemelo MiniFreak V para el DAW.",
+  "comparisonTable": {
+    "caption": "Korg Minilogue XD vs Arturia MiniFreak: cara a cara técnico",
+    "headers": [
+      "Especificación",
+      "Korg Minilogue XD",
+      "Arturia MiniFreak",
+      "Ganador"
+    ],
+    "rows": [
+      [
+        "Arquitectura",
+        "Híbrido (2 VCO analógicos + Multi-Engine digital)",
+        "Híbrido (2 motores digitales + filtros analógicos)",
+        "Según sonido"
+      ],
+      [
+        "Polifonía máxima",
+        "4 voces",
+        "6 voces (12 en modo parafónico)",
+        "Arturia MiniFreak"
+      ],
+      [
+        "Teclado",
+        "37 teclas slim sensibles a velocidad",
+        "37 teclas slim con velocidad y aftertouch",
+        "Arturia MiniFreak"
+      ],
+      [
+        "Efectos integrados",
+        "3 ranuras simultáneas (Mod, Reverb, Delay)",
+        "3 ranuras digitales con 10+ algoritmos",
+        "Empate"
+      ],
+      [
+        "Secuenciador",
+        "16 pasos polifónico con Motion Sequence",
+        "64 pasos polifónico con Spice & Dice",
+        "Arturia MiniFreak"
+      ],
+      [
+        "Software incluido",
+        "Librería y SDK de osciladores de usuario",
+        "MiniFreak V (plugin VST/AU idéntico)",
+        "Arturia MiniFreak"
+      ],
+      [
+        "Precio orientativo",
+        "550 – 650 € / USD",
+        "520 – 600 € / USD",
+        "Arturia MiniFreak"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg Minilogue XD",
+      "badge": "Rey de la calidez analógica",
+      "bestFor": "Quienes desean osciladores analógicos reales, inmediatez física y expansión con osciladores de terceros",
+      "priceRange": "550 – 650 € / USD",
+      "keySpecs": [
+        "4 voces de polifonía analógica real",
+        "2 VCO + oscilador digital Multi-Engine abierto",
+        "Panel metálico con osciloscopio OLED en tiempo real"
+      ],
+      "pros": [
+        "Sonido analógico con cuerpo, grosor en bajos y filtro muy musical",
+        "Un potenciómetro por función principal: curva de aprendizaje intuitiva",
+        "Miles de osciladores y efectos de usuario descargables para el Multi-Engine"
+      ],
+      "cons": [
+        "Polifonía limitada a 4 voces (justa para acordes con novenas o séptimas)",
+        "Sus 37 teclas slim no tienen aftertouch"
+      ],
+      "analysis": "El Korg Minilogue XD perfecciona la fórmula del Minilogue original añadiendo un tercer oscilador digital llamado Multi-Engine, filtros más agresivos heredados del Monologue y una sección de efectos estéreo en 32 bits muy superior. Al sentarte frente a su panel de aluminio con trasera de madera, entiendes por qué es uno de los sintetizadores más recomendados para aprender: casi cada parámetro tiene su propio potenciómetro o interruptor, y el pequeño osciloscopio OLED te enseña visualmente cómo se deforma la onda al girar cada mando. Sus cuatro voces suenan con esa pegada analógica orgánica difícil de imitar, aunque conviene saber que en acordes largos de cuatro notas con mucha cola de reverb puedes notar la limitación de polifonía. Es un instrumento muy agradecido tanto en estudio como en directo.",
+      "queryES": "Korg Minilogue XD sintetizador",
+      "queryUS": "Korg Minilogue XD synthesizer"
+    },
+    {
+      "name": "Arturia MiniFreak",
+      "badge": "Máxima versatilidad y modulación",
+      "bestFor": "Diseñadores sonoros, productores híbridos con DAW y músicos que usan acordes de 5 o 6 notas",
+      "priceRange": "520 – 600 € / USD",
+      "keySpecs": [
+        "6 voces polifónicas con filtros analógicos por voz",
+        "22+ modos de oscilador digital (FM, Karplus, Wavetable, Vocoder)",
+        "37 teclas con aftertouch y plugin MiniFreak V incluido"
+      ],
+      "pros": [
+        "Polifonía de 6 voces mucho más cómoda para pads y acordes complejos",
+        "Matriz de modulación de 7 fuentes × 13 destinos muy inspiradora",
+        "Incluye el sintetizador virtual MiniFreak V para trabajar sin cables en tu DAW"
+      ],
+      "cons": [
+        "Menos inmediatez purista: muchas funciones dependen de la pantalla OLED y menús",
+        "El filtro analógico suena limpio, pero tiene menos carácter vintage que el de Korg"
+      ],
+      "analysis": "El Arturia MiniFreak lleva el concepto experimental del MicroFreak a un formato serio de escenario y estudio, con teclado tradicional de 37 miniteclas, dos motores de sonido digitales por voz y filtros analógicos reales que redondean la señal. Su gran ventaja frente al Korg es la amplitud sonora: puedes pasar de un bajo FM metálico a texturas granulares, cuerdas Karplus-Strong o síntesis virtual analógica clásica en segundos, todo ello con 6 voces de polifonía (o 12 en parafónico) y un teclado que sí responde al aftertouch. Además, Arturia incluye gratis la licencia de MiniFreak V, un plugin idéntico al hardware que se sincroniza bidireccionalmente con el sintetizador físico, haciendo que guardar presets y automatizar parámetros en tu proyecto sea comodísimo.",
+      "queryES": "Arturia MiniFreak sintetizador",
+      "queryUS": "Arturia MiniFreak synthesizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-sonora-y-caracter",
+      "heading": "Arquitectura sonora: analógico con extra digital vs laboratorio digital con filtro analógico",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos modelos se etiquetan como sintetizadores híbridos, parten de filosofías opuestas. El Korg Minilogue XD es un sintetizador analógico en su corazón: sus dos osciladores principales (VCO) generan ondas dientes de sierra, triangulares y cuadradas mediante circuitería analógica pura, sumando un tercer oscilador digital para añadir ruido, FM o tablas de onda.",
+        "El Arturia MiniFreak invierte la ecuación: sus dos motores por voz son 100 % digitales con más de 20 tipos de síntesis distintos (desde SuperWave hasta física acústica o vocoder por entrada de audio), y luego pasan por un filtro analógico multimodo que aporta calidez y evita la frialdad digital."
+      ],
+      "bullets": [
+        "Korg Minilogue XD: brilla en bajos gordos, leads clásicos, pads cálidos y sonido de los 70 y 80.",
+        "Arturia MiniFreak: brilla en texturas modernas, diseño sonoro experimental, IDM, synthwave y electrónica actual.",
+        "Ambos cuentan con tres bloques de efectos estéreo de gran calidad (delay, reverb, chorus/modulación)."
+      ]
+    },
+    {
+      "id": "teclado-polifonia-y-expresividad",
+      "heading": "Teclado de 37 teclas, polifonía (4 vs 6 voces) y aftertouch",
+      "level": 2,
+      "paragraphs": [
+        "Los dos instrumentos montan 37 teclas de tamaño reducido (slim), suficientes para tocar líneas de bajo, melodías y acordes a dos manos sin ocupar demasiado espacio en el escritorio. Ninguno tiene altavoces integrados: necesitarás auriculares, monitores de estudio o conectarlo a una interfaz de audio.",
+        "Aquí el Arturia MiniFreak marca dos tantos claros. Primero, pasa de 4 a 6 voces de polifonía, una diferencia enorme si te gusta tocar acordes con séptimas, novenas o usar notas pedal en el bajo. Segundo, sus teclas incorporan aftertouch de canal: al presionar con más fuerza una nota ya pulsada puedes abrir el filtro o activar un vibrato sin soltar las manos del teclado."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Si vienes del piano y acostumbras a tocar acordes amplios con pedal de sustain, 4 voces (Korg) se te quedarán cortas enseguida; las 6 voces del MiniFreak ofrecen un respiro notable."
+      }
+    },
+    {
+      "id": "flujo-de-trabajo-secuenciador-y-modulación",
+      "heading": "Flujo de trabajo, secuenciador y posibilidades de modulación",
+      "level": 2,
+      "paragraphs": [
+        "Si es tu primer sintetizador hardware, la ergonomía del Korg Minilogue XD te enamorará desde el primer minuto. Su diseño es prácticamente un potenciómetro por función, con un joystick de pitch/modulación muy cómodo y un secuenciador de 16 pasos capaz de grabar automatizaciones de hasta cuatro mandos.",
+        "El Arturia MiniFreak es mucho más profundo, pero exige acostumbrarse a su matriz de modulación y a sus dos tiras táctiles capacitivas para pitch bend y modulación (que requieren algo de práctica frente a ruedas físicas). A cambio, su secuenciador llega hasta los 64 pasos e incluye funciones generativas como Spice y Dice para variar ritmos y notas en directo."
+      ],
+      "bullets": [
+        "Korg Minilogue XD: más rápido para esculpir un sonido desde cero en 30 segundos.",
+        "Arturia MiniFreak: más profundo si te gusta asignar LFOs, envolventes y aftertouch a múltiples destinos."
+      ]
+    },
+    {
+      "id": "integracion-con-daw-y-conectividad",
+      "heading": "Integración con ordenador (DAW) y conexiones traseras",
+      "level": 2,
+      "paragraphs": [
+        "En la parte trasera, ambos ofrecen salidas estéreo de 6.3 mm, salida de auriculares, entrada y salida MIDI DIN de 5 pines, puerto USB-MIDI y sincronización por reloj analógico (Sync In/Out) para conectarlos con cajas de ritmos o módulos semimodulares.",
+        "La ventaja diferencial del Arturia MiniFreak en un estudio casero es el software incluido: MiniFreak V replica exactamente el sintetizador dentro de Ableton Live, Logic Pro o FL Studio. Puedes diseñar un parche en tu ordenador con el portátil en el sofá y volcarlo al hardware para el directo, o usar el hardware como controlador dedicado del plugin."
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar-en-amazon",
+      "heading": "Veredicto: ¿Korg Minilogue XD o Arturia MiniFreak?",
+      "level": 2,
+      "paragraphs": [
+        "Ambos cuestan prácticamente lo mismo en Amazon y son dos de los mejores sintetizadores en relación calidad-precio del mercado. La elección se reduce a qué valoras más en tu forma de hacer música.",
+        "Elige el Korg Minilogue XD si quieres el tacto y la respuesta orgánica de verdaderos osciladores analógicos, te atrae tener casi todos los controles a la vista sin navegar por menús y 4 voces te bastan para bajos, arpegios y acordes sencillos. Elige el Arturia MiniFreak si necesitas 6 voces, aftertouch expresivo, una paleta sonora camaleónica y la comodidad de tener el mismo sinte en formato plugin dentro de tu DAW."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué más necesitas para empezar con cualquiera de estos sintetizadores",
+    "paragraphs": [
+      "Recuerda que ni el Korg Minilogue XD ni el Arturia MiniFreak llevan altavoces incorporados. Para escucharlos en casa desde el primer día necesitarás unos auriculares con conector de 6.3 mm (o adaptador) o bien una pareja de cables TS de 6.3 mm conectados a tu interfaz de audio o monitores activos.",
+      "Si planeas disparar acordes largos con las manos ocupadas, añade también un pedal de sustain compatible (polaridad configurable en ambos desde los ajustes del sistema)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es mejor para aprender síntesis desde cero?",
+      "answer": "El Korg Minilogue XD es más intuitivo para principiantes porque sigue una estructura clásica de síntesis sustractiva con un control dedicado para cada paso de la señal y un osciloscopio visual que muestra los cambios al instante."
+    },
+    {
+      "question": "¿El Arturia MiniFreak es analógico o digital?",
+      "answer": "Es híbrido: sus osciladores son digitales (con más de 20 motores distintos), pero la señal pasa después por un filtro analógico real con resonancia, lo que combina la versatilidad digital con un recorte de frecuencias cálido."
+    },
+    {
+      "question": "¿Tienen altavoces integrados?",
+      "answer": "No. Ninguno de los dos incluye altavoces internos. Debes usarlos con auriculares, monitores de estudio o un amplificador de teclado."
+    },
+    {
+      "question": "¿Puedo usar el Arturia MiniFreak o el Korg Minilogue XD como controlador MIDI?",
+      "answer": "Sí, ambos envían MIDI por USB y por puertos DIN de 5 pines. El MiniFreak tiene la ventaja extra de enviar aftertouch de canal para controlar plugins expresivos en tu DAW."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sintetizadores-principiantes",
+    "korg-minilogue-xd",
+    "pianos-sintetizadores-korg",
+    "sintetizadores-analogicos-economicos"
+  ]
+}

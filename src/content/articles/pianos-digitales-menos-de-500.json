@@ -1,0 +1,278 @@
+{
+  "id": 137,
+  "slug": "pianos-digitales-menos-de-500",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Mejores Pianos Digitales Contrapesados por Menos de 500 € / USD",
+  "metaDescription": "Comparativa actualizada de pianos digitales menos de 500 euros en Amazon: tabla técnica, pros y contras de Roland FP-10, Yamaha P-145, Korg B2 y guía de compra.",
+  "primaryKeyword": "pianos digitales menos de 500 euros",
+  "secondaryKeywords": [
+    "pianos digitales menos de 500 euros amazon",
+    "pianos digitales menos de 500 euros precio",
+    "pianos digitales menos de 500 euros calidad precio",
+    "roland fp-10",
+    "yamaha p-145"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en \"pianos digitales menos de 500 euros\" evaluando Roland FP-10, Yamaha P-145, Korg B2, Casio CDP-S110 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Roland FP-10",
+    "Yamaha P-145",
+    "Korg B2",
+    "Casio CDP-S110"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "Acción martillo graduada",
+    "polyphony": "64 a 120 voces",
+    "idealFor": "Estudiantes de piano y adultos desde cero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "11 min de lectura",
+  "wordCount": 2287,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Roland FP-10 es la mejor compra entre los pianos digitales de menos de 500 euros gracias a su mecánica PHA-4 Standard con escape, la más cercana a un piano acústico en esta franja de precio. Si priorizas un sonido de piano cálido y altavoces orientados hacia el intérprete, el Yamaha P-145 es la alternativa más equilibrada, mientras que el Korg B2 destaca en potencia de audio y el Casio CDP-S110 en portabilidad extrema.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores pianos digitales contrapesados por menos de 500 € / USD",
+    "headers": [
+      "Modelo",
+      "Mecánica de teclas",
+      "Polifonía / Altavoces",
+      "Peso y conectividad clave"
+    ],
+    "rows": [
+      [
+        "Roland FP-10",
+        "PHA-4 Standard con escape y marfil sintético",
+        "96 voces / 2 x 6 W",
+        "12,6 kg — Bluetooth MIDI y USB-B"
+      ],
+      [
+        "Yamaha P-145",
+        "GHC (Graded Hammer Compact)",
+        "64 voces / 2 x 7 W",
+        "11,1 kg — USB Audio/MIDI"
+      ],
+      [
+        "Korg B2",
+        "NH (Natural Weighted Hammer)",
+        "120 voces / 2 x 15 W",
+        "11,4 kg — USB Audio/MIDI + Entrada Aux"
+      ],
+      [
+        "Casio CDP-S110",
+        "Scaled Hammer Action II",
+        "64 voces / 2 x 8 W",
+        "10,5 kg — Funciona con pilas + Entrada Aux"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland FP-10",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Estudiantes de conservatorio, escuelas de música y adultos que priorizan el tacto realista",
+      "priceRange": "390 – 465 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas PHA-4 Standard con escape",
+        "Motor de sonido SuperNATURAL Piano (96 voces)",
+        "Bluetooth MIDI integrado y puerto USB Tipo B"
+      ],
+      "pros": [
+        "Teclado con doble sensor y tacto de marfil sintético muy superior a su precio",
+        "Bluetooth MIDI nativo para usar apps de estudio sin cables",
+        "Respuesta dinámica precisa en pasajes suaves y rápidos"
+      ],
+      "cons": [
+        "Altavoces de 6 W algo justos para habitaciones grandes",
+        "El pedal incluido de serie es un interruptor plástico básico"
+      ],
+      "analysis": "El Roland FP-10 se mantiene como la referencia indiscutible por debajo de los 500 euros por un motivo muy concreto: monta exactamente la misma mecánica de teclas PHA-4 Standard que modelos bastante más caros de la marca. Al posar los dedos se nota una resistencia firme, textura mate antideslizante en las teclas blancas y el ligero clic característico del mecanismo de escape de un piano de cola al pulsar suavemente. Su motor SuperNATURAL ofrece 96 voces de polifonía y transiciones limpias entre notas suaves y fuertes. Sus altavoces de 2 x 6 W apuntan hacia abajo, por lo que suena mucho mejor con auriculares o apoyado sobre una mesa sólida, pero en calidad de teclado no tiene rival en este presupuesto.",
+      "queryES": "Roland FP-10 piano digital 88 teclas",
+      "queryUS": "Roland FP-10 digital piano 88 keys"
+    },
+    {
+      "name": "Yamaha P-145",
+      "badge": "Mejor Sonido Clásico y Compacidad",
+      "bestFor": "Principiantes que buscan el timbre Yamaha CFIIIS y un chasis más ligero y estrecho",
+      "priceRange": "420 – 485 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas GHC (Graded Hammer Compact)",
+        "Muestreo del piano de cola Yamaha CFIIIS (64 voces)",
+        "Puerto USB-B con transmisión de audio y MIDI"
+      ],
+      "pros": [
+        "Sonido de piano acústico brillante, claro y muy agradecido",
+        "Chasis más compacto y ligero (11,1 kg) que su predecesor P-45",
+        "Transmite audio digital directo por USB sin interfaz externa"
+      ],
+      "cons": [
+        "Polifonía de 64 voces algo justa para uso intensivo de pedal",
+        "No incluye Bluetooth integrado para apps"
+      ],
+      "analysis": "El Yamaha P-145 sustituyó al veterano P-45 con un diseño mucho más estilizado y una nueva mecánica GHC (Graded Hammer Compact) que acorta la profundidad del mueble sin perder el contrapesado graduado: más pesado en los graves y más ágil en los agudos. Su punto fuerte frente a la competencia es el carácter de su muestreo de piano de cola CFIIIS, muy equilibrado tanto para música clásica como para pop o acompañamiento vocal. Además, sus altavoces traseros de 2 x 7 W proyectan con claridad en un dormitorio, y su puerto USB permite grabar audio directamente en el ordenador o móvil con un solo cable, ahorrando dinero si quieres grabarte estudiando.",
+      "queryES": "Yamaha P-145 piano digital",
+      "queryUS": "Yamaha P-145 digital piano"
+    },
+    {
+      "name": "Korg B2",
+      "badge": "Mejores Altavoces Integrados",
+      "bestFor": "Quienes tocan sin auriculares en el salón y valoran gran potencia sonora",
+      "priceRange": "395 – 460 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas NH (Natural Weighted Hammer)",
+        "120 voces de polifonía y 12 sonidos esenciales",
+        "Sistema de altavoces MFB de 2 x 15 W"
+      ],
+      "pros": [
+        "30 W totales de potencia que superan claramente a sus rivales",
+        "120 voces de polifonía reales para piezas complejas con pedal",
+        "Incluye entrada de audio auxiliar y USB Audio/MIDI"
+      ],
+      "cons": [
+        "Teclado con acabado brillante más resbaladizo si sudan las manos",
+        "Menos opciones de personalización desde app móvil"
+      ],
+      "analysis": "Si tu prioridad es sentarte a tocar en el salón sin depender de auriculares, el Korg B2 marca una diferencia inmediata gracias a sus altavoces de 2 x 15 W con tecnología de realimentación de movimiento. Mientras otros modelos de esta gama suenan algo contenidos en graves, el B2 llena una estancia mediana con cuerpo y presencia. Sus 120 voces de polifonía evitan cortes de notas al sostener acordes densos con el pedal de resonancia, e incluye muestreados muy bien logrados tanto de piano alemán como de piano italiano y pianos eléctricos clásicos. Su teclado NH cumple con buena graduación de peso, aunque su superficie lisa resulta algo menos adherente que la del Roland.",
+      "queryES": "Korg B2 piano digital 88 teclas",
+      "queryUS": "Korg B2 digital piano 88 keys"
+    },
+    {
+      "name": "Casio CDP-S110",
+      "badge": "Más Económico y Ultraportátil",
+      "bestFor": "Presupuestos ajustados, pisos muy pequeños o músicos que necesitan tocar con pilas",
+      "priceRange": "330 – 390 € / USD",
+      "keySpecs": [
+        "88 teclas contrapesadas Scaled Hammer Action II con textura",
+        "Solo 23,2 cm de profundidad y 10,5 kg de peso",
+        "Funciona con adaptador de corriente o 6 pilas AA"
+      ],
+      "pros": [
+        "El más delgado, ligero y económico de los cuatro modelos",
+        "Acabado rugoso en teclas que imita el tacto de ébano y marfil",
+        "Autonomía con pilas para ensayar en cualquier lugar"
+      ],
+      "cons": [
+        "Recorrido de tecla más corto que se nota al tocar cerca del fondo",
+        "Sonido de piano algo más sintético en dinámicas altas"
+      ],
+      "analysis": "El Casio CDP-S110 demuestra que se puede acceder a un piano digital de 88 teclas contrapesadas reales gastando bastante menos de 400 euros. Su diseño ultradelgado de apenas 23 centímetros de fondo cabe en cualquier escritorio o rincón estrecho, y sus 10,5 kilos permiten guardarlo bajo la cama tras estudiar. Sorprende positivamente el texturizado mate de sus teclas, que ofrece buen agarre para principiantes, así como la posibilidad de alimentarlo con 6 pilas AA para tocar al aire libre o en salas sin enchufe. Su única concesión frente al Roland FP-10 o el Yamaha P-145 es un punto de pivote de tecla algo más corto, perceptible solo en pasajes clásicos avanzados.",
+      "queryES": "Casio CDP-S110 piano digital",
+      "queryUS": "Casio CDP-S110 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-puedes-esperar-por-menos-de-500-euros",
+      "heading": "Qué ofrece realmente un piano digital de menos de 500 euros",
+      "level": 2,
+      "paragraphs": [
+        "Hasta hace pocos años, bajar de los 500 euros implicaba conformarse con teclados de 61 teclas sin peso o marcas blancas con mecánicas ruidosas que frustraban a los profesores de piano. Hoy esta franja de entrada está cubierta por las gamas básicas de los cuatro fabricantes japoneses históricos: Roland, Yamaha, Korg y Casio.",
+        "En todos ellos obtienes 88 teclas de tamaño estándar, acción de martillo graduada (más pesada en los registros graves y más ligera en los agudos), sensibilidad dinámica realista y una salida de auriculares para practicar a cualquier hora sin molestar a los vecinos. Lo que se recorta respecto a gamas de 700 o 1.000 euros no es la capacidad de aprender correctamente, sino la potencia de los altavoces, la variedad de ritmos y el mueble de madera fijo."
+      ],
+      "bullets": [
+        "88 teclas completas: imprescindibles para estudiar repertorio clásico, moderno o partituras completas sin quedarte sin notas.",
+        "Acción contrapesada graduada: desarrolla fuerza e independencia en los dedos desde el primer mes.",
+        "Polifonía mínima de 64 voces: suficiente para piezas de nivel inicial e intermedio."
+      ],
+      "callout": {
+        "label": "Consejo de profesor",
+        "text": "Huye de los teclados de 88 teclas anunciados como 'semicontrapesados' por 180 o 220 euros. Usan muelles en lugar de martillos y no sirven para adquirir técnica pianística real."
+      }
+    },
+    {
+      "id": "tacto-y-mecanica-el-factor-decisivo",
+      "heading": "Tacto de las teclas: por qué el Roland FP-10 sigue liderando",
+      "level": 2,
+      "paragraphs": [
+        "Cuando estudias piano en casa, el componente con el que interactúas el 100 % del tiempo es el teclado físico. El sonido puede mejorarse en el futuro conectando unos buenos auriculares o un software de piano virtual en el ordenador, pero la mecánica de las teclas no se puede cambiar.",
+        "En pruebas lado a lado, el teclado PHA-4 Standard del Roland FP-10 ofrece la sensación más orgánica y controlada de esta lista. Permite repetir notas rápidamente gracias a su doble sensor y aporta un agarre seguro gracias al recubrimiento de marfil sintético. El Yamaha P-145 y el Korg B2 responden con mucha nobleza para nivel principiante e intermedio, mientras que el Casio CDP-S110 resulta algo más firme en la parte superior de la tecla."
+      ],
+      "bullets": [
+        "Roland FP-10: tacto más cercano a un piano acústico vertical y mayor control en pasajes suaves.",
+        "Yamaha P-145: pulsación ágil y cómoda, ideal si vienes de teclado ligero o tienes manos pequeñas.",
+        "Korg B2: peso equilibrado, aunque plástico más liso en la superficie de las teclas."
+      ]
+    },
+    {
+      "id": "sonido-altavoces-y-practica-con-auriculares",
+      "heading": "Altavoces integrados frente a práctica con auriculares",
+      "level": 2,
+      "paragraphs": [
+        "El punto débil más habitual en los pianos digitales portátiles por debajo de 500 euros es la amplificación integrada. Con chasis tan delgados, no hay espacio físico para cajas de resonancia amplias. Aquí es donde el Korg B2 saca pecho con 30 vatios totales (2 x 15 W), logrando graves llenos incluso a volumen medio en un salón.",
+        "El Yamaha P-145 compensa sus 2 x 7 W orientando parte de la proyección acústica con mucha claridad en frecuencias medias, mientras que el Roland FP-10 (2 x 6 W) suena contenido al aire libre pero brilla de forma espectacular en cuanto conectas unos auriculares cerrados o semicerrados de estudio."
+      ],
+      "bullets": [
+        "Si vas a tocar el 80 % del tiempo con auriculares: prioriza el tacto del Roland FP-10 o el sonido del Yamaha P-145.",
+        "Si vas a tocar sin auriculares en el salón o acompañar a alguien cantando: el Korg B2 tiene ventaja clara.",
+        "Usa auriculares con cable (jack 3,5 mm o 6,3 mm) y nunca Bluetooth para audio, ya que el Bluetooth introduce retardo al tocar."
+      ]
+    },
+    {
+      "id": "conectividad-apps-y-grabacion-en-casa",
+      "heading": "Conectividad MIDI, Bluetooth y grabación en el móvil",
+      "level": 2,
+      "paragraphs": [
+        "Aprender piano hoy suele ir acompañado de aplicaciones interactivas, partituras en tablet o grabación de vídeos para compartir avances o enviar al profesor. El Roland FP-10 facilita muchísimo esta tarea con Bluetooth MIDI nativo: vinculas tu iPad o Android sin cables en segundos.",
+        "Por su parte, tanto el Yamaha P-145 como el Korg B2 incorporan interfaz de audio y MIDI por USB. Esto significa que con un simple cable USB-B conectado al ordenador o teléfono puedes grabar el sonido real del piano con calidad de estudio sin ruido ambiental de la habitación. Además, el Korg B2 y el Casio CDP-S110 incluyen entrada auxiliar de audio (Aux In) para reproducir pistas de acompañamiento por los altavoces del piano."
+      ],
+      "bullets": [
+        "Bluetooth MIDI (Roland FP-10): ideal para apps educativas sin cables por en medio.",
+        "USB Audio + MIDI (Yamaha P-145 y Korg B2): perfecto para grabarte en vídeo o DAW con sonido limpio.",
+        "Entrada Aux In (Korg B2 y Casio CDP-S110): útil para tocar encima de canciones desde el móvil."
+      ]
+    },
+    {
+      "id": "accesorios-que-debes-sumar-al-presupuesto",
+      "heading": "Accesorios imprescindibles para no pasarte de presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Todos los pianos de esta comparativa incluyen únicamente el instrumento, el adaptador de corriente, un atril para partituras y un pedal de sustain muy básico de tipo interruptor cuadrado. Para estudiar con buena postura y sin dolores de espalda, conviene reservar entre 60 y 90 euros adicionales para tres accesorios clave.",
+        "El primero es un soporte estable (mejor en forma de Z o mueble dedicado que una tijera simple en X que tambalea al tocar fuerte). El segundo es un pedal de sustain estilo piano clásico (tipo M-Audio SP-2 o Roland DP-10) que no resbale por el suelo. El tercero es una banqueta regulable en altura para mantener los antebrazos paralelos al teclado."
+      ],
+      "bullets": [
+        "Soporte en Z o soporte de madera oficial: evita vibraciones molestas al tocar acordes rápidos.",
+        "Pedal de sustain con base de goma: los pedales cuadrados incluidos suelen deslizarse hacia adelante.",
+        "Banqueta regulable: fundamental para niños y adultos que comparten el mismo piano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuál elegir según tu situación",
+    "paragraphs": [
+      "Si quieres la mejor base técnica posible para estudiar piano clásico, moderno o asistir a clases durante varios años sin quedarte corto de tacto, elige el Roland FP-10. Su mecánica PHA-4 es la más agradecida y duradera por debajo de 500 euros, aunque te recomendamos añadir un pedal de sustain tipo piano más adelante.",
+      "Si prefieres un sonido de piano muy luminoso, un cuerpo algo más ligero y la comodidad de grabar audio directo por USB, quédate con el Yamaha P-145. Si necesitas volumen para tocar sin cascos en el salón, el Korg B2 es la compra más inteligente; y si tu presupuesto tope ronda los 350 euros o necesitas mover el piano con frecuencia, el Casio CDP-S110 cumple con creces."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un piano digital de menos de 500 euros para estudiar en el conservatorio?",
+      "answer": "Sí, especialmente para los primeros tres o cuatro años de grado elemental. Modelos como el Roland FP-10 o el Yamaha P-145 cuentan con 88 teclas contrapesadas graduadas que permiten desarrollar la fuerza y el control dinámico que exigen los profesores, algo imposible en teclados de 61 teclas."
+    },
+    {
+      "question": "¿Cuál dura más entre Roland FP-10, Yamaha P-145, Korg B2 y Casio CDP-S110?",
+      "answer": "Las cuatro marcas ofrecen una fiabilidad excelente y suelen durar muchos años sin averías en uso doméstico. En durabilidad mecánica de las teclas bajo práctica diaria intensa, Roland y Yamaha tienen un historial especialmente sólido, siempre que protejas el teclado del polvo con una funda cuando no lo uses."
+    },
+    {
+      "question": "¿Estos pianos incluyen mueble y banqueta por menos de 500 euros?",
+      "answer": "No, el precio base por debajo de 500 euros corresponde al piano portátil con su atril, fuente de alimentación y un pedal básico. Algunos vendedores en Amazon ofrecen packs con soporte en X y banqueta cerca de los 500–540 euros, aunque suele merecer más la pena comprar el soporte en Z y el pedal por separado."
+    },
+    {
+      "question": "¿La polifonía de 64 voces del Yamaha P-145 o Casio CDP-S110 se queda corta?",
+      "answer": "Para un principiante o estudiante de nivel intermedio tocando un sonido de piano solo, 64 voces son suficientes en el 95 % de las piezas. Solo notarás cortes de notas si mantienes el pedal de sustain pisado durante arpegios muy rápidos en modo Dual (dos sonidos superpuestos a la vez)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}

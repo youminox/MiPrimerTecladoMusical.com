@@ -1,0 +1,234 @@
+{
+  "id": 84,
+  "slug": "diferencia-teclado-pha4-roland-vs-ghc-yamaha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pianos-digitales-portatiles",
+  "title": "Acción Roland PHA-4 vs Yamaha GHC/GHS vs Korg NH: Comparativa Técnica",
+  "metaDescription": "Guía práctica en español sobre roland pha4 vs yamaha ghc ghs: explicación clara paso a paso, ejercicios útiles, tabla resumen y equipo recomendado para casa.",
+  "primaryKeyword": "roland pha4 vs yamaha ghc ghs",
+  "secondaryKeywords": [
+    "roland pha4 vs yamaha ghc ghs paso a paso",
+    "roland pha4 vs yamaha ghc ghs principiantes",
+    "guia roland pha4 vs yamaha ghc ghs",
+    "consejos pianos digitales portatiles"
+  ],
+  "searchIntentSummary": "Intención educativa/práctica centrada en \"roland pha4 vs yamaha ghc ghs\" con respuesta directa, tabla didáctica y recomendación contextual de equipo.",
+  "amazonBrandsModels": [
+    "Roland FP-10",
+    "Yamaha P-145"
+  ],
+  "keyboardSpecBadge": {
+    "keys": "88 teclas contrapesadas",
+    "action": "PHA-4 vs GHC/GHS vs NH",
+    "polyphony": "64 a 120 voces",
+    "idealFor": "Compradores comparando tacto entre marcas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "9 min de lectura",
+  "wordCount": 1715,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal entre Roland PHA-4 Standard, Yamaha GHC/GHS y Korg NH está en el peso, los sensores y el acabado: Roland PHA-4 ofrece el tacto más firme e incluye triple sensor, escape y textura marfil; Yamaha GHC (sucesora compacta de la GHS) es más ligera, ágil y corta en chasis con doble sensor; y Korg NH aporta una respuesta equilibrada y directa, algo más blanda en agudos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de mecanismos de teclado en gama de entrada (88 teclas)",
+    "headers": [
+      "Especificación",
+      "Roland PHA-4 Standard",
+      "Yamaha GHC (antes GHS)",
+      "Korg NH (Natural Weighted)"
+    ],
+    "rows": [
+      [
+        "Sensores por tecla",
+        "Triple sensor",
+        "Doble sensor",
+        "Doble sensor"
+      ],
+      [
+        "Simulación de escape",
+        "Sí (let-off táctil)",
+        "No",
+        "No"
+      ],
+      [
+        "Peso y resistencia percibida",
+        "Media-firme (más cercana a acústico)",
+        "Ligera-media (muy ágil)",
+        "Ligera-media gradual"
+      ],
+      [
+        "Superficie de teclas blancas",
+        "Mate con textura Ivory Feel",
+        "Brillante lisa (negras mate en GHC)",
+        "Lisa estándar"
+      ],
+      [
+        "Modelos representativos",
+        "Roland FP-10, FP-30X",
+        "Yamaha P-145, P-225 (GHS en P-45)",
+        "Korg B2, Korg Liano (no NH)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland FP-10",
+      "badge": "Mecánica Más Completa",
+      "bestFor": "Estudiantes de piano clásico y quienes buscan tacto firme con triple sensor",
+      "priceRange": "410 – 475 € / USD",
+      "keySpecs": [
+        "Teclado PHA-4 Standard de 88 teclas contrapesadas",
+        "Triple sensor, escape simulado y textura Ivory Feel",
+        "Bluetooth MIDI y motor de sonido SuperNATURAL Piano"
+      ],
+      "pros": [
+        "Mejor hoja técnica mecánica por debajo de 500 € / USD",
+        "Textura mate antideslizante muy cómoda si te sudan los dedos",
+        "Repetición rápida de notas gracias al tercer sensor"
+      ],
+      "cons": [
+        "Algo más pesado de transportar (12.3 kg) y más profundo de chasis",
+        "Pulsación más dura que puede cansar al principio a manos muy pequeñas"
+      ],
+      "analysis": "El Roland FP-10 monta exactamente el mismo teclado PHA-4 Standard que modelos bastante más caros de la marca como el FP-30X. Eso significa que, incluso en su piano portátil más económico, obtienes triple sensor, simulación de escape y teclas con acabado mate que absorben mejor la humedad. Es la opción predilecta de profesores cuando el alumno quiere desarrollar fuerza y control de dedos desde el primer mes.",
+      "queryES": "Roland FP-10 piano digital",
+      "queryUS": "Roland FP-10 digital piano"
+    },
+    {
+      "name": "Yamaha P-145",
+      "badge": "Más Compacto y Ágil",
+      "bestFor": "Principiantes de pop, modernos y pisos pequeños que priorizan ligereza y fluidez",
+      "priceRange": "430 – 495 € / USD",
+      "keySpecs": [
+        "Nueva acción GHC (Graded Hammer Compact) de 88 teclas",
+        "Chasis ultracompacto de 11.1 kg con altavoces traseros optimizados",
+        "Sonido de piano de cola Yamaha CFIIIS y USB Audio/MIDI"
+      ],
+      "pros": [
+        "Pulsación suave y rápida que reduce la fatiga en sesiones largas",
+        "Más estrecho y ligero que el P-45 antiguo y que el FP-10",
+        "Envía audio y MIDI por un único cable USB para grabar fácil"
+      ],
+      "cons": [
+        "Doble sensor sin simulación de escape",
+        "Las teclas blancas mantienen acabado liso brillante"
+      ],
+      "analysis": "El Yamaha P-145 estrenó la acción GHC (Graded Hammer Compact) para reemplazar a la veteranísima GHS del P-45. Aunque reduce la longitud interna del mecanismo para lograr un mueble más fino y portable, Yamaha ha conseguido mantener una graduación de peso muy natural entre graves y agudos. No busca imitar la resistencia pesada de un piano de cola de concierto, sino ofrecer una tecla amable, rápida y silenciosa para estudiar en casa.",
+      "queryES": "Yamaha P-145 piano digital",
+      "queryUS": "Yamaha P-145 digital piano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "roland-pha4-standard-en-detalle",
+      "heading": "Roland PHA-4 Standard: por qué es el favorito en especificaciones",
+      "level": 2,
+      "paragraphs": [
+        "La acción PHA-4 Standard (Progressive Hammer Action 4) lleva años siendo la referencia en la gama de entrada de Roland, presente desde el FP-10 hasta el FP-30X y algunos muebles domésticos. Su gran baza frente a sus rivales directos es incorporar tres elementos propios de gamas superiores: triple sensor de detección, muesca de escape y superficie Ivory Feel.",
+        "Al sentarte frente a un PHA-4 notas dos cosas de inmediato: primero, la tecla ofrece una resistencia inicial algo más firme al bajar; segundo, el acabado mate ligeramente rugoso da muy buen agarre a la yema del dedo. Si vienes de un piano acústico vertical o de estudio, la transición hacia un Roland PHA-4 suele sentirse muy natural."
+      ],
+      "bullets": [
+        "Triple sensor: permite repetir notas rápidas sin levantar la tecla por completo.",
+        "Ivory Feel: teclas blancas con tacto mate que evita resbalones.",
+        "Peso firme: ideal para fortalecer la articulación, aunque algo más exigente para niños pequeños."
+      ]
+    },
+    {
+      "id": "yamaha-ghc-frente-a-ghs",
+      "heading": "Yamaha GHC vs GHS: qué cambió en la nueva generación",
+      "level": 2,
+      "paragraphs": [
+        "Durante más de una década, la acción GHS (Graded Hammer Standard) del Yamaha P-45 y P-125 fue el estándar de referencia para principiantes. Con la llegada de los Yamaha P-145 y P-225, la marca introdujo la acción GHC (Graded Hammer Compact). El objetivo principal fue acortar la profundidad del chasis para hacer pianos más delgados y fáciles de colocar en escritorios estrechos.",
+        "A nivel de sensaciones, tanto la GHS como la GHC comparten la filosofía Yamaha: teclas blancas lisas, retorno ágil, doble sensor sin escalón de escape y una resistencia progresiva (más pesada en graves, más blanda en agudos) que resulta más ligera que la de Roland. Muchos usuarios encuentran la GHC ligeramente más rápida al rebote y menos ruidosa que la antigua GHS."
+      ],
+      "bullets": [
+        "GHC mantiene la graduación de peso de graves a agudos ocupando menos espacio.",
+        "Doble sensor limpio y directo, sin muesca de escape al final del recorrido.",
+        "Ideal si tocas pop, baladas, improvisación o pasas muchas horas practicando sin cansarte."
+      ],
+      "callout": {
+        "label": "Dato práctico",
+        "text": "La acción GHC de Yamaha pesa aproximadamente un 15-20 % menos en la sensación de bajada inicial que la PHA-4 de Roland, por eso suele gustar más a quienes vienen de teclados sin contrapeso."
+      }
+    },
+    {
+      "id": "korg-nh-y-su-lugar-en-la-comparativa",
+      "heading": "Korg NH (Natural Weighted Hammer Action): la tercera vía",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la batalla principal en Amazon suele librarse entre Roland y Yamaha, la acción NH (Natural Weighted Hammer Action) de Korg —presente en modelos como el Korg B2 o el B2SP— merece su propio análisis. Fabricada en Japón en muchas de sus series, la mecánica NH ofrece una graduación progresiva muy suave y un punto de rebote elástico.",
+        "Frente al PHA-4, el teclado NH es claramente más ligero y no tiene textura mate ni escape; frente al GHC de Yamaha, se siente algo más esponjoso en el fondo de la tecla y con un recorrido ligeramente distinto en la zona de las teclas negras. Es un teclado muy noble para acompañar voz o estudiar en casa, aunque con menos pegada técnica para repertorio clásico exigente."
+      ],
+      "bullets": [
+        "Graduación natural en cuatro zonas de peso de grave a agudo.",
+        "Buen equilibrio entre ligereza y control para estudiantes jóvenes.",
+        "Ojo: modelos ultraligeros como el Korg Liano usan teclas LS semi-contrapesadas, no NH."
+      ]
+    },
+    {
+      "id": "longitud-del-pivote-y-ruido-mecanico",
+      "heading": "Dos factores invisibles: longitud del pivote y ruido al golpear",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de los sensores, hay dos detalles que solo descubres cuando tocas el instrumento en casa. El primero es la longitud del pivote (la distancia entre el borde frontal de la tecla y su bisagra interna). Cuanto más corto es el pivote, más dura se vuelve la tecla si la pulsas cerca de la tapa, entre las teclas negras. En este punto, todas las acciones compactas de entrada tienen cierta rigidez arriba en comparación con pianos de mueble alto, siendo la PHA-4 ligeramente más estable en acordes con muchas teclas negras.",
+        "El segundo factor es el ruido mecánico del martillo golpeando el fieltro inferior cuando tocas con auriculares de noche. Tanto el PHA-4 como el GHC generan un golpe grave sordo inevitable en cualquier teclado contrapesado. Con el uso de los meses, el PHA-4 puede producir un ligero clic plástico si no se cuida la amortiguación, mientras que el GHC destaca por un retorno bastante contenido desde el primer día."
+      ],
+      "bullets": [
+        "Si tocas con muchos acordes complejos en tonalidades con sostenidos/bemoles, prueba pulsar cerca de las teclas negras.",
+        "Usa una alfombra gruesa bajo el soporte para absorber la vibración hacia el piso de abajo."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-tu-forma-de-tocar",
+      "heading": "Cómo decidir entre Roland PHA-4, Yamaha GHC y Korg NH",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna de estas tres acciones es «mala»; todas superan por muchísimo a cualquier teclado de 61 teclas sin contrapeso si quieres aprender piano. La elección inteligente depende de tu objetivo musical y de cómo responden tus manos.",
+        "Elige Roland PHA-4 (FP-10 / FP-30X) si estudias piano clásico, valoras la textura mate antideslizante y quieres triple sensor con escape desde el principio. Elige Yamaha GHC (P-145 / P-225) si prefieres un tacto más ágil y descansado, tocas pop o música moderna, o necesitas el chasis más compacto posible. Y considera Korg NH (B2) si encuentras una buena oferta con mueble y pedales para tocar de forma relajada en el salón."
+      ],
+      "bullets": [
+        "Conservatorio y técnica clásica: Roland PHA-4 Standard.",
+        "Versatilidad moderna, ligereza y USB Audio directo: Yamaha GHC.",
+        "Opción doméstica equilibrada a buen precio con mueble: Korg NH."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar tu piano de 88 teclas en Amazon",
+    "paragraphs": [
+      "Más allá de la acción del teclado, fíjate en el paquete de altavoces y en la conectividad que necesitas. El Roland FP-10 tiene mejor mecánica sobre el papel que el Yamaha P-145, pero sus altavoces de 6 W suenan algo más apagados y no envía audio por USB, solo MIDI.",
+      "Por otro lado, recuerda reservar presupuesto para un soporte rígido en Z o mueble original (los soportes en X baratos tambalean con el peso de 12 kg) y un pedal de sustain sólido tipo piano, ya que los pedales cuadrados de plástico que vienen en la caja suelen resbalar por el suelo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál se parece más a un piano acústico real: Roland PHA-4 o Yamaha GHC?",
+      "answer": "El Roland PHA-4 Standard se acerca más en sensaciones mecánicas porque tiene mayor resistencia, textura mate tipo marfil, triple sensor y simulación de escape. Aun así, ningún piano portátil de 500 € replica exactamente la palanca larga de un piano de cola acústico."
+    },
+    {
+      "question": "¿Es mejor la nueva acción Yamaha GHC que la antigua GHS?",
+      "answer": "Son muy similares en tacto y filosofía, pero la GHC permite un chasis más compacto y ligero (como en el P-145 frente al P-45) manteniendo una respuesta ligeramente más ágil y uniforme. Si ya tienes un P-45 con GHS, no hace falta cambiar solo por el teclado."
+    },
+    {
+      "question": "¿La acción PHA-4 de Roland es demasiado dura para un niño de 7 años?",
+      "answer": "No es imposible para un niño, y de hecho muchos conservatorios la recomiendan, pero si el niño está empezando sin profesor presencial puede cansarse antes que con una acción más ligera como la Yamaha GHC o la Korg NH. En cualquier caso, los dedos se adaptan en pocas semanas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el teclado del Roland FP-10 y el del FP-30X?",
+      "answer": "El mecanismo de teclas es exactamente el mismo: ambos montan el teclado PHA-4 Standard. Las diferencias están en los altavoces más potentes del FP-30X (2 x 11 W frente a 2 x 6 W), mayor polifonía (256 voces frente a 96), Bluetooth Audio y compatibilidad con pedalera triple."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pianos-digitales-88-teclas-contrapesadas",
+    "roland-fp-10",
+    "yamaha-p-145",
+    "roland-fp-30x"
+  ]
+}
