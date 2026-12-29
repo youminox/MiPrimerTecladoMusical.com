@@ -7,6 +7,7 @@ import ChatWidget from "@/components/ChatWidget";
 import ClientEffects from "@/components/ClientEffects";
 import { ADSENSE_CLIENT, SITE_DOMAIN, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 import "./globals.css";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const hankenGrotesk = Hanken_Grotesk({
   subsets: ["latin"],
@@ -55,6 +56,7 @@ export default function RootLayout({
         <main className="flex-1">{children}</main>
         <Footer />
         <ChatWidget />
+              <AmazonClickTracker />
       </body>
     </html>
   );
