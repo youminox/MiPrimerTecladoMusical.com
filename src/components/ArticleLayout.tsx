@@ -178,7 +178,7 @@ export default function ArticleLayout({
                 showImage ? "lg:grid-cols-12 lg:items-center" : "max-w-4xl"
               }`}
             >
-              <div className={showImage ? "lg:col-span-7" : ""}>
+              <div className={showImage ? "min-w-0 lg:col-span-7" : ""}>
                 <div className="flex flex-wrap items-center gap-2">
                   {cluster && (
                     <Link
@@ -252,7 +252,7 @@ export default function ArticleLayout({
               </div>
 
               {showImage && article.image && (
-                <div className="lg:col-span-5">
+                <div className="min-w-0 lg:col-span-5">
                   <div className="overflow-hidden rounded-3xl border border-[#100d0c]/15 bg-[#f5ede7] shadow-xl">
                     <img
                       src={article.image}
@@ -271,7 +271,7 @@ export default function ArticleLayout({
 
         {/* Main Content Grid */}
         <div className="wrap mt-10 grid gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-8 space-y-10">
+          <div className="min-w-0 lg:col-span-8 space-y-10">
             {/* Transparent Affiliate Disclosure */}
             <div className="rounded-2xl border border-[#100d0c]/12 bg-[#f5ede7] px-4 py-3 text-xs leading-relaxed text-[#4b3f3a]">
               <strong className="text-[#100d0c]">Transparencia editorial:</strong> {SITE_DOMAIN}{" "}
@@ -548,7 +548,7 @@ export default function ArticleLayout({
           </div>
 
           {/* Sticky Sidebar (Desktop TOC + Recommender CTA + Related Published Articles) */}
-          <aside className="lg:col-span-4 space-y-6">
+          <aside className="min-w-0 lg:col-span-4 space-y-6">
             <div className="lg:sticky lg:top-24 space-y-6">
               {tocItems.length > 0 && (
                 <nav
