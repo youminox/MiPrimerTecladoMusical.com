@@ -854,7 +854,7 @@ export default function KeyboardRecommender({
                   Resultado a Medida
                 </span>
                 <span className="text-xs font-bold text-[#4b3f3a]">
-                  {result.primary.keys} · {result.primary.priceRange}
+                  {result.primary.keys} · {result.primary.brand}
                 </span>
               </div>
 
@@ -870,7 +870,7 @@ export default function KeyboardRecommender({
                     #1 Recomendación Principal
                   </span>
                   <span className="text-xs font-black text-[#7a4a00]">
-                    {result.primary.priceRange}
+                    {result.primary.keys}
                   </span>
                 </div>
                 <p className="mt-2 text-2xl font-black tracking-tight text-[#100d0c]">
@@ -906,7 +906,7 @@ export default function KeyboardRecommender({
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div>
                     <span className="text-[11px] font-black uppercase tracking-wider text-[#0a2a9c]">
-                      #2 Alternativa recomendada · {result.alternative.priceRange}
+                      #2 Alternativa recomendada · {result.alternative.keys}
                     </span>
                     <p className="text-lg font-black text-[#100d0c]">{result.alternative.name}</p>
                     <p className="text-xs text-[#4b3f3a]">{result.alternative.why}</p>

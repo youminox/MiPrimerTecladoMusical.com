@@ -12,24 +12,35 @@ export default function AmazonButton({
   spec,
   label = "Ver precio en Amazon",
   className = "",
+  hrefOverride,
+  regionOverride,
 }: {
   spec: AmazonLinkSpec;
   label?: string;
   className?: string;
+  /** Optional direct ES detail_page_url from Creators API (only used when region === "ES") */
+  hrefOverride?: string | null;
+  /** Optional controlled region passed from parent */
+  regionOverride?: AmazonStoreRegion;
 }) {
-  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [detectedRegion, setDetectedRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
-    setRegion(detectUserAmazonRegion());
+    if (regionOverride) return;
+    setDetectedRegion(detectUserAmazonRegion());
     const onRegion = (e: Event) => {
       const ev = e as CustomEvent<AmazonStoreRegion>;
-      if (ev.detail === "ES" || ev.detail === "US") setRegion(ev.detail);
+      if (ev.detail === "ES" || ev.detail === "US") setDetectedRegion(ev.detail);
     };
     window.addEventListener("mptm-region-change", onRegion);
     return () => window.removeEventListener("mptm-region-change", onRegion);
-  }, []);
+  }, [regionOverride]);
 
-  const href = buildAmazonUrl(spec, region);
+  const region = regionOverride || detectedRegion;
+  const href =
+    region === "ES" && hrefOverride && /^https?:\/\/[^/]*amazon\.es\//i.test(hrefOverride)
+      ? hrefOverride
+      : buildAmazonUrl(spec, region);
   const storeTag = region === "ES" ? "Amazon.es" : "Amazon.com";
 
   return (

@@ -10,6 +10,7 @@ import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelPianoScrollFilm from "@/components/home/RavelPianoScrollFilm";
 import RavelThreadShowcase from "@/components/home/RavelThreadShowcase";
 import KeyboardRecommender from "@/components/KeyboardRecommender";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 
 export const revalidate = 86400;
 
@@ -117,6 +118,9 @@ export default function HomePage() {
 
       {/* 3. Interactive 6-Parameter Keyboard & Piano Recommender */}
       <KeyboardRecommender publishedSlugs={publishedSlugs} />
+
+      {/* 3.5 Live Amazon ES Flagship Showcase (Strict Hybrid Mode) */}
+      <AmazonHomeShowcase />
 
       {/* 4. Mandatory Home Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
